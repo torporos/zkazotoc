@@ -1,0 +1,65 @@
+{
+  "id": "organicka-chemie-ukazka",
+  "title": "Základy organické chemie",
+  "items": [
+    {
+      "id": "seg-1",
+      "type": "segment",
+      "heading": "Vazebnost a hybridizace uhlíku",
+      "body": "Uhlík tvoří čtyři kovalentní vazby, protože má čtyři valenční elektrony. Podle počtu sousedních atomů zaujímá hybridizaci **sp^3^** (tetraedr, $109{,}5^\\circ$), **sp^2^** (rovinný trojúhelník, $120^\\circ$) nebo **sp** (lineární uspořádání, $180^\\circ$).\n\n- Jednoduché vazby ($\\sigma$) umožňují volnou rotaci kolem osy vazby.\n- Dvojné vazby ($\\sigma + \\pi$) fixují substituenty v jedné rovině.\n- Trojné vazby ($\\sigma + 2\\pi$) vytvářejí lineární geometrii."
+    },
+    {
+      "id": "seg-2",
+      "type": "segment",
+      "heading": "Kyslíkaté funkční skupiny",
+      "body": "**Funkční skupina** je charakteristické seskupení atomů, které určuje chemickou reaktivitu molekuly. Mezi nejčastější kyslíkaté skupiny v organické chemii patří:\n\n- **Hydroxylová** (`-OH`): polární skupina schopná tvořit vodíkové můstky s H~2~O.\n- **Karbonylová** (`C=O`): výrazně polarizovaná díky vysoké elektronegativitě kyslíku.\n- **Karboxylová** (`-COOH`): spojuje karbonyl a hydroxyl na témže uhlíku, což způsobuje kyselý charakter.",
+      "image": {
+        "src": "images/functional-groups.svg",
+        "alt": "Schéma hydroxylové (R-OH), karbonylové (R2C=O) a karboxylové (R-COOH) funkční skupiny",
+        "caption": "Obr. 1. Tři základní kyslíkaté funkční skupiny. Klepnutím na schéma jej zvětšíte."
+      }
+    },
+    {
+      "id": "quiz-1",
+      "type": "quiz",
+      "question": "Která funkční skupina se skládá z **karbonylu** (`C=O`) a **hydroxylu** (`-OH`) navázaných na stejný atom uhlíku?",
+      "image": {
+        "src": "images/functional-groups.svg",
+        "alt": "Referenční schéma kyslíkatých funkčních skupin"
+      },
+      "options": [
+        "Hydroxylová skupina (`-OH`)",
+        "Karboxylová skupina (`-COOH`)",
+        "Etherová skupina (`R-O-R'`)",
+        "Ketonová skupina (`R-CO-R'`)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Karboxylová skupina (`-COOH`) kombinuje karbonyl `C=O` i hydroxyl `-OH` na jednom uhlíku, což umožňuje rezonanční stabilizaci konjugované báze (`-COO^-^`)."
+    },
+    {
+      "id": "seg-3",
+      "type": "segment",
+      "heading": "Síla kyselin a hodnota pKa",
+      "body": "Síla organické kyseliny $HA$ ve vodném roztoku se vyjadřuje disociační konstantou $K_a$ a jejím záporným dekadickým logaritmem $\\mathrm{p}K_a$:\n\n$$\\mathrm{p}K_a = -\\log_{10}(K_a) = -\\log_{10}\\left(\\frac{[\\mathrm{H}_3\\mathrm{O}^+][\\mathrm{A}^-]}{[\\mathrm{HA}]}\\right)$$\n\n**Nižší** hodnota $\\mathrm{p}K_a$ znamená *silnější* kyselinu. Například kyselina octová (`CH~3~COOH`) má $\\mathrm{p}K_a \\approx 4{,}76$, zatímco ethanol (`CH~3~CH~2~OH`) má $\\mathrm{p}K_a \\approx 16$."
+    },
+    {
+      "id": "seg-4",
+      "type": "segment",
+      "heading": "Rezonanční stabilizace",
+      "body": "Po odštěpení protonu z karboxylové kyseliny se záporný náboj karboxylátového aniontu (`R-COO^-^`) rovnoměrně delokalizuje přes **oba** atomy kyslíku. Díky tomuto snížení energie jsou karboxylové kyseliny zhruba $10^{11}$-krát kyselejší než jednoduché alkoholy.\n\nPod každým odstavcem můžete pomocí tlačítka **Poznámky** přidávat vlastní komentáře nebo mnemotechnické pomůcky — ukládají se lokálně a přežijí i synchronizaci z GitHubu."
+    },
+    {
+      "id": "quiz-2",
+      "type": "quiz",
+      "question": "Kyselina X má $\\mathrm{p}K_a = 3{,}8$ a kyselina Y má $\\mathrm{p}K_a = 9{,}2$. Které tvrzení je správné?",
+      "options": [
+        "Kyselina X je silnější, protože nižší $\\mathrm{p}K_a$ odpovídá větší hodnotě $K_a$.",
+        "Kyselina Y je silnější, protože vyšší $\\mathrm{p}K_a$ znamená vyšší disociaci.",
+        "Obě kyseliny jsou v H~2~O stejně silné.",
+        "Sílu kyselin nelze podle $\\mathrm{p}K_a$ porovnat."
+      ],
+      "correctIndex": 0,
+      "explanation": "Protože platí $\\mathrm{p}K_a = -\\log_{10}(K_a)$, menší hodnota $\\mathrm{p}K_a$ znamená vyšší disociační konstantu $K_a$, a tedy silnější kyselinu."
+    }
+  ]
+}

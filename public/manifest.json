@@ -1,0 +1,18 @@
+{
+  "name": "Zkázotoč",
+  "short_name": "Zkázotoč",
+  "description": "Minimalistická offline učebnice do kapsy synchronizovaná z GitHubu.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F4EC",
+  "theme_color": "#F7F4EC",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

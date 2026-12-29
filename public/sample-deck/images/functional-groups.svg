@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220">
+  <rect width="720" height="220" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="218" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Column dividers -->
+  <line x1="240" y1="16" x2="240" y2="204" stroke="#D4CEC0" stroke-width="1" />
+  <line x1="480" y1="16" x2="480" y2="204" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- 1. Hydroxyl -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#1D1A16">
+    <text x="120" y="38" text-anchor="middle" font-size="16" font-weight="700">Hydroxyl</text>
+    <text x="120" y="114" text-anchor="middle" font-size="24">R — O — H</text>
+    <text x="120" y="176" text-anchor="middle" font-size="13" fill="#5A5449">Alkoholy (polární, H-můstky)</text>
+  </g>
+
+  <!-- 2. Karbonyl -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#1D1A16">
+    <text x="360" y="38" text-anchor="middle" font-size="16" font-weight="700">Karbonyl</text>
+    <text x="360" y="76" text-anchor="middle" font-size="22">O</text>
+    <line x1="356" y1="84" x2="356" y2="108" stroke="#1D1A16" stroke-width="2" />
+    <line x1="364" y1="84" x2="364" y2="108" stroke="#1D1A16" stroke-width="2" />
+    <text x="360" y="130" text-anchor="middle" font-size="22">C</text>
+    <line x1="312" y1="146" x2="346" y2="128" stroke="#1D1A16" stroke-width="2" />
+    <line x1="408" y1="146" x2="374" y2="128" stroke="#1D1A16" stroke-width="2" />
+    <text x="298" y="154" text-anchor="middle" font-size="18">R</text>
+    <text x="422" y="154" text-anchor="middle" font-size="18">R'</text>
+    <text x="360" y="186" text-anchor="middle" font-size="13" fill="#5A5449">Aldehydy a ketony (C=O)</text>
+  </g>
+
+  <!-- 3. Karboxyl -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#1D1A16">
+    <text x="600" y="38" text-anchor="middle" font-size="16" font-weight="700">Karboxyl</text>
+    <text x="600" y="76" text-anchor="middle" font-size="22">O</text>
+    <line x1="596" y1="84" x2="596" y2="108" stroke="#1D1A16" stroke-width="2" />
+    <line x1="604" y1="84" x2="604" y2="108" stroke="#1D1A16" stroke-width="2" />
+    <text x="600" y="130" text-anchor="middle" font-size="22">C</text>
+    <line x1="552" y1="146" x2="586" y2="128" stroke="#1D1A16" stroke-width="2" />
+    <line x1="646" y1="146" x2="614" y2="128" stroke="#1D1A16" stroke-width="2" />
+    <text x="538" y="154" text-anchor="middle" font-size="18">R</text>
+    <text x="668" y="154" text-anchor="middle" font-size="18">OH</text>
+    <text x="600" y="186" text-anchor="middle" font-size="13" fill="#5A5449">Karboxylové kyseliny (−COOH)</text>
+  </g>
+</svg>
