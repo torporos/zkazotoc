@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+  <rect width="720" height="260" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="258" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <line x1="360" y1="16" x2="360" y2="244" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Left: ECG P-QRS-T waveform -->
+  <g font-family="Georgia, serif" fill="#1D1A16">
+    <text x="180" y="32" text-anchor="middle" font-size="15" font-weight="700">EKG křivka (P–QRS–T)</text>
+
+    <!-- Baseline -->
+    <line x1="28" y1="156" x2="332" y2="156" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="4,3" />
+
+    <!-- P-QRS-T trace -->
+    <path d="M 32,156 L 76,156 Q 92,132 108,156 L 138,156 L 148,172 L 164,66 L 180,186 L 192,156 L 234,156 Q 260,114 288,156 L 328,156"
+          fill="none" stroke="#8D4B3F" stroke-width="2.4" />
+
+    <text x="92" y="128" text-anchor="middle" font-size="13" font-weight="700">P</text>
+    <text x="142" y="190" text-anchor="middle" font-size="12" font-weight="700">Q</text>
+    <text x="164" y="58" text-anchor="middle" font-size="13" font-weight="700">R</text>
+    <text x="184" y="202" text-anchor="middle" font-size="12" font-weight="700">S</text>
+    <text x="261" y="114" text-anchor="middle" font-size="13" font-weight="700">T</text>
+
+    <text x="180" y="224" text-anchor="middle" font-size="11" fill="#5A5449">P: depolarizace síní · QRS: komory · T: repolarizace</text>
+    <text x="180" y="240" text-anchor="middle" font-size="11" fill="#5A5449">amplituda ~0,5–5 mV · pásmo 0,05–150 Hz</text>
+  </g>
+
+  <!-- Right: Biosignal amplitude / frequency summary + EEG bands -->
+  <g font-family="Georgia, serif" fill="#1D1A16">
+    <text x="540" y="32" text-anchor="middle" font-size="15" font-weight="700">EEG pásma a rozsahy biosignálů</text>
+
+    <!-- EEG bands table -->
+    <rect x="382" y="48" width="314" height="114" fill="#F7F4EC" stroke="#D4CEC0" stroke-width="1" />
+    <text x="394" y="68" font-size="12" font-weight="700">δ (delta): 0,5–4 Hz</text>
+    <text x="540" y="68" font-size="11" fill="#5A5449">hluboký spánek</text>
+
+    <text x="394" y="88" font-size="12" font-weight="700">θ (theta): 4–8 Hz</text>
+    <text x="540" y="88" font-size="11" fill="#5A5449">ospalost, lehký spánek</text>
+
+    <text x="394" y="108" font-size="12" font-weight="700" fill="#556B4D">α (alfa): 8–13 Hz</text>
+    <text x="540" y="108" font-size="11" fill="#556B4D">bdělý klid, zavřené oči</text>
+
+    <text x="394" y="128" font-size="12" font-weight="700">β (beta): 13–30 Hz</text>
+    <text x="540" y="128" font-size="11" fill="#5A5449">soustředění, aktivita</text>
+
+    <text x="394" y="148" font-size="12" font-weight="700">γ (gama): &gt; 30 Hz</text>
+    <text x="540" y="148" font-size="11" fill="#5A5449">vyšší kognitivní děje</text>
+
+    <!-- Comparison box -->
+    <rect x="382" y="174" width="314" height="62" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+    <text x="394" y="194" font-size="12"><tspan font-weight="700">EEG:</tspan> 10–100 µV · 0,5–70 Hz (nejmenší amplituda)</text>
+    <text x="394" y="212" font-size="12"><tspan font-weight="700">EKG:</tspan> 0,5–5 mV · 0,05–150 Hz</text>
+    <text x="394" y="229" font-size="12"><tspan font-weight="700">EMG:</tspan> 0,1–10 mV · 10–500 Hz (jehlové až 10 kHz)</text>
+  </g>
+</svg>

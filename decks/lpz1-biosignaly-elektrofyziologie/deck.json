@@ -1,0 +1,118 @@
+{
+  "id": "lpz1-biosignaly-elektrofyziologie",
+  "title": "LPZ I: Biosignály, EKG, EEG a EMG",
+  "items": [
+    {
+      "id": "bio-seg-1",
+      "type": "segment",
+      "heading": "Biosignály a jejich typické rozsahy",
+      "body": "**Biosignál** je fyzikální, chemický nebo biologický jev generovaný živým organismem, který nese informaci o jeho fyziologickém stavu. Může vznikat spontánně (EKG, EEG) nebo jako reakce na vnější podnět (evokované potenciály).\n\nPro návrh diagnostického přístroje jsou klíčové typické **amplitudy** a **frekvenční pásma** základních elektrických biosignálů:\n\n- **EEG (mozek):** nejmenší amplituda, typicky **$10\\text{–}100\\,\\mu\\mathrm{V}$**, pásmo $0{,}5\\text{–}70\\,\\mathrm{Hz}$.\n- **EKG (srdce):** amplituda **$0{,}5\\text{–}5\\,\\mathrm{mV}$**, diagnostické pásmo $0{,}05\\text{–}150\\,\\mathrm{Hz}$ (monitorovací $0{,}5\\text{–}40\\,\\mathrm{Hz}$).\n- **EMG (kosterní sval):** amplituda **$0{,}1\\text{–}10\\,\\mathrm{mV}$**, povrchové elektrody $10\\text{–}500\\,\\mathrm{Hz}$, jehlové elektrody až $10\\,\\mathrm{kHz}$."
+    },
+    {
+      "id": "bio-seg-2",
+      "type": "segment",
+      "heading": "Zesilovače biosignálů, CMRR a obvod pravé nohy (DRL)",
+      "body": "Protože jsou biopotenciály velmi slabé a zatížené silným síťovým rušením ($50\\,\\mathrm{Hz}$), musí vstupní **přístrojový (diferenční) zesilovač** splňovat přísné požadavky:\n\n- **Vysoká vstupní impedance** ($> 10\\,\\mathrm{M}\\Omega$ až $\\mathrm{G}\\Omega$), aby nezatěžoval zdroj signálu a neovlivňoval měřený proces přes přechodový odpor elektrod.\n- **Vysoký činitel potlačení souhlasného signálu (CMRR):** vyjadřuje, kolikrát lépe zesilovač zesiluje užitečný rozdílový signál než společné rušení (typicky $\\mathrm{CMRR} > 80\\text{–}120\\,\\mathrm{dB}$):\n\n$$\\mathrm{CMRR}_{\\mathrm{dB}} = 20 \\cdot \\log_{10}\\left(\\frac{A_d}{A_{cm}}\\right)$$\n\n- **Obvod buzení pravé nohy (DRL — Driven Right Leg):** invertuje a zpětně přivádí souhlasné rušení na tělo pacienta, čímž dramaticky snižuje rušení $50\\,\\mathrm{Hz}$.\n- **Galvanické oddělení** (optické či magnetické) pacientské části od síťového napájení pro ochranu před úrazem elektrickým proudem a **ochrana proti defibrilačnímu impulzu**."
+    },
+    {
+      "id": "bio-quiz-1",
+      "type": "quiz",
+      "question": "Jaký je hlavní účel **obvodu buzení pravé nohy (DRL — Driven Right Leg)** u EKG zesilovačů?",
+      "options": [
+        "Zesílení vlny R u pacientů s nízkou voltáží.",
+        "Aktivní potlačení souhlasného rušení (zejména síťových $50\\,\\mathrm{Hz}$) zpětným zavedením invertovaného souhlasného signálu na pacienta.",
+        "Dodání defibrilačního výboje při komorové fibrilaci.",
+        "Převod analogového signálu na digitální vzorky."
+      ],
+      "correctIndex": 1,
+      "explanation": "Obvod DRL aktivně snižuje potenciál těla vůči zemi vůči souhlasnému rušení, čímž zlepšuje účinné CMRR celého systému a zvyšuje i bezpečnost pacienta (není přímo uzemněn)."
+    },
+    {
+      "id": "bio-seg-3",
+      "type": "segment",
+      "heading": "Elektrokardiografie (EKG): původ signálu a průběh křivky",
+      "body": "**EKG** zaznamenává sumární elektrickou aktivitu srdečního svalu (myokardu) přenesenou na povrch těla. Vzruch fyziologicky vzniká v **SA uzlu** (sinusový uzel), šíří se přes síně do **AV uzlu**, dále Hisovým svazkem, Tawarovými raménky a Purkyňovými vlákny na komory.\n\nZákladní morfologie EKG cyklu:\n\n- **Vlna P:** depolarizace síní.\n- **Komplex QRS:** depolarizace komor (repolarizace síní je v něm skryta).\n- **Vlna T:** repolarizace komor.\n- **Úsek ST a interval PQ/QT:** klíčové pro diagnostiku ischemie, blokád vedení a rizika arytmií.",
+      "image": {
+        "src": "images/biosignaly-ekg-eeg.svg",
+        "alt": "Průběh EKG křivky P-QRS-T a přehled EEG pásem a rozsahů biosignálů",
+        "caption": "Obr. 1. Základní vlny EKG křivky (vlevo) a srovnání frekvenčních pásem EEG a rozsahů biosignálů (vpravo)."
+      }
+    },
+    {
+      "id": "bio-seg-4",
+      "type": "segment",
+      "heading": "Standardní 12svodové EKG a filtrace",
+      "body": "Standardní diagnostické EKG využívá **10 elektrod** (4 končetinové, 6 hrudních), ze kterých vytváří **12 svodů**:\n\n- **3 bipolární končetinové svody (Einthovenovy):** I ($L-R$), II ($F-R$), III ($F-L$).\n- **3 unipolární zesílené končetinové svody (Goldbergerovy):** aVR, aVL, aVF (proti průměru zbývajících dvou končetin).\n- **6 unipolárních hrudních svodů (Wilsonových):** $V_1\\text{–}V_6$ snímaných proti Wilsonově centrální svorce.\n\nPři záznamu je nutná přesná **filtrace**: horní propust ($0{,}05\\,\\mathrm{Hz}$ u diagnostického EKG, aby nezkreslila úsek ST; $0{,}5\\,\\mathrm{Hz}$ u monitorů proti driftu izolinie), dolní propust ($40\\text{–}150\\,\\mathrm{Hz}$ proti svalovému EMG třesu) a pásmová zádrž (*notch filter*) pro $50\\,\\mathrm{Hz}$."
+    },
+    {
+      "id": "bio-quiz-2",
+      "type": "quiz",
+      "question": "Kolik fyzických elektrod se přikládá na tělo pacienta pro záznam standardního **12svodového EKG**?",
+      "options": [
+        "12 elektrod (pro každý svod jedna).",
+        "10 elektrod (4 končetinové a 6 hrudních).",
+        "6 elektrod (pouze hrudní).",
+        "3 elektrody (červená, žlutá, zelená)."
+      ],
+      "correctIndex": 1,
+      "explanation": "Standardní 12svodové EKG používá 10 elektrod: 3 aktivní končetinové + 1 uzemňovací/DRL na pravé noze (vytvoří 6 končetinových svodů) a 6 hrudních elektrod ($V_1\\text{–}V_6$)."
+    },
+    {
+      "id": "bio-seg-5",
+      "type": "segment",
+      "heading": "Elektroencefalografie (EEG): původ signálu a systém 10–20",
+      "body": "**EEG** snímá spontánní bioelektrickou aktivitu mozkové kůry z povrchu hlavy. Biologickým zdrojem nejsou akční potenciály jednotlivých axonů, nýbrž sumace **postsynaptických potenciálů (EPSP/IPSP)** synchronně aktivovaných pyramidových neuronů kortexu.\n\nProtože signál prochází mozkomíšním mokem, lebkou a kůží, je na povrchu velmi slabý ($10\\text{–}100\\,\\mu\\mathrm{V}$). Elektrody se umisťují podle mezinárodního **systému 10–20** (vzdálenosti $10\\,\\%$ a $20\\,\\%$ mezi anatomickými body *nasion–inion* a preaurikulárními body), přičemž:\n\n- **Písmeno** určuje lalok: `Fp` (frontopolární), `F` (frontální), `C` (centrální), `P` (parietální), `O` (okcipitální), `T` (temporální).\n- **Číslo** určuje stranu: **lichá** vlevo, **sudá** vpravo, `z` ve střední čáře.\n\nSnímání může být **referenční (unipolární)** proti společné referenci (např. ušní lalůčky) nebo **bipolární** (rozdíl sousedních elektrod v řetězcích — tzv. montáže)."
+    },
+    {
+      "id": "bio-seg-6",
+      "type": "segment",
+      "heading": "Frekvenční pásma EEG a typické artefakty",
+      "body": "V klinickém EEG se signál dělí do pěti klasických frekvenčních pásem:\n\n- **Delta ($\\delta$, $0{,}5\\text{–}4\\,\\mathrm{Hz}$):** vysoká amplituda, hluboký spánek; v bdělosti u dospělého patologický nález.\n- **Theta ($\\theta$, $4\\text{–}8\\,\\mathrm{Hz}$):** ospalost, lehký spánek, dětské EEG.\n- **Alfa ($\\alpha$, $8\\text{–}13\\,\\mathrm{Hz}$):** fyziologický rytmus bdělého klidu se **zavřenýma očima** (maximum okcipitálně); při otevření očí mizí (Bergerova reakce).\n- **Beta ($\\beta$, $13\\text{–}30\\,\\mathrm{Hz}$):** duševní aktivita, soustředění, otevřené oči.\n- **Gama ($\\gamma$, $> 30\\,\\mathrm{Hz}$):** vyšší kognitivní a senzorické zpracování.\n\nVzhledem k mikrovoltové amplitudě je EEG mimořádně citlivé na **artefakty**: mrkání a pohyby očí (EOG), svalovou aktivitu (EMG — zatínání čelistí), EKG průnik, pocení (pomalý drift) a síťových $50\\,\\mathrm{Hz}$."
+    },
+    {
+      "id": "bio-quiz-3",
+      "type": "quiz",
+      "question": "Které frekvenční pásmo EEG ($8\\text{–}13\\,\\mathrm{Hz}$) dominuje v týlní (okcipitální) oblasti u bdělého, uvolněného člověka se zavřenýma očima?",
+      "options": [
+        "Delta ($\\delta$)",
+        "Theta ($\\theta$)",
+        "Alfa ($\\alpha$)",
+        "Gama ($\\gamma$)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rytmus alfa ($8\\text{–}13\\,\\mathrm{Hz}$) je typický pro klidový bdělý stav se zavřenýma očima a při jejich otevření se blokuje (nahrazuje jej rychlejší rytmus beta)."
+    },
+    {
+      "id": "bio-seg-7",
+      "type": "segment",
+      "heading": "Elektromyografie (EMG): princip a typy elektrod",
+      "body": "**EMG** snímá elektrickou aktivitu kosterních svalů. Základní funkční jednotkou je **motorická jednotka** (jeden motoneuron + všechna jím inervovaná svalová vlákna). Při kontrakci vznikají **akční potenciály motorických jednotek (MUAP)**, jejichž sumací vzniká výsledný EMG signál.\n\nPodle klinického cíle volíme dva hlavní typy elektrod:\n\n- **Povrchové (neinvazivní) elektrody:** nalepují se na kůži nad svalem (Ag/AgCl); snímají souhrnnou aktivitu celého svalu (kineziologie, rehabilitace, biofeedback, myoelektrické protézy). Pásmo typicky $10\\text{–}500\\,\\mathrm{Hz}$.\n- **Jehlové (invazivní) elektrody** (koncentrické, monopolární): zavádějí se přímo do svalu; umožňují detailní hodnocení jednotlivých motorických jednotek v neurologii (rozlišení neurogenních vs. myogenních lézí). Mají mnohem širší frekvenční pásmo (až $10\\,\\mathrm{kHz}$).\n\nSoučástí EMG vyšetření bývá i **elektroneurografie (ENG)** — elektrická stimulace periferního nervu a měření rychlosti vedení vzruchu."
+    },
+    {
+      "id": "bio-quiz-4",
+      "type": "quiz",
+      "question": "Proč se pro detailní neurologickou diagnostiku jednotlivých motorických jednotek používají **jehlové EMG elektrody** místo povrchových?",
+      "options": [
+        "Povrchové elektrody nedokážou snímat žádný svalový signál.",
+        "Jehlové elektrody jsou blíže konkrétním svalovým vláknům, mají vyšší prostorovou selektivitu a zachytí i vysokofrekvenční složky MUAP (až kHz).",
+        "Jehlové elektrody nevyžadují přístrojový zesilovač.",
+        "Povrchové elektrody fungují pouze na frekvencích pod $1\\,\\mathrm{Hz}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Kůže a podkoží působí jako dolní propust a rozmazávají prostorový původ signálu. Jehlová elektroda přímo ve svalu proto umožňuje analyzovat tvar jednotlivých MUAP i klidovou patologickou aktivitu (fibrilace)."
+    },
+    {
+      "id": "bio-quiz-5",
+      "type": "quiz",
+      "question": "Seřaďte biosignály **EEG**, **EKG** a **jehlové EMG** od nejnižší typické amplitudy po nejvyšší (příp. nejširší frekvenční pásmo):",
+      "options": [
+        "EKG ($\\mu\\mathrm{V}$) < EEG ($\\mathrm{mV}$) < EMG",
+        "EEG ($10\\text{–}100\\,\\mu\\mathrm{V}$) má nejnižší amplitudu; EKG ($0{,}5\\text{–}5\\,\\mathrm{mV}$) a EMG ($0{,}1\\text{–}10\\,\\mathrm{mV}$) mají řádově vyšší amplitudy, přičemž jehlové EMG má nejširší frekvenční pásmo (až $10\\,\\mathrm{kHz}$).",
+        "EMG má nejnižší amplitudu i nejužší frekvenční pásmo.",
+        "Všechny tři biosignály mají shodnou amplitudu kolem $1\\,\\mathrm{V}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "EEG se pohybuje v desítkách mikrovoltů ($0{,}5\\text{–}70\\,\\mathrm{Hz}$), EKG v milivoltech ($0{,}05\\text{–}150\\,\\mathrm{Hz}$) a EMG v desetinách až jednotkách milivoltů s nejširším spektrem (u jehlového až $10\\,\\mathrm{kHz}$)."
+    }
+  ]
+}
