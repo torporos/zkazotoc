@@ -209,6 +209,87 @@
       ],
       "correctIndex": 1,
       "explanation": "Ultrafast Doppler snímá celý řez rovinnými vlnami při extrémně vysoké snímkové frekvenci, takže poskytuje plnou Dopplerovskou informaci v každém pixelu obrazu najednou."
+    },
+    {
+      "id": "uz-seg-15",
+      "type": "segment",
+      "heading": "Artefakty v B-módu a jejich diagnostický význam",
+      "body": "Ultrazvukový přístroj předpokládá, že vlna se šíří přímočaře konstantní rychlostí $1540\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$, odrazí se právě jednou a útlum je všude rovnoměrný. Kdykoli je některý z těchto předpokladů porušen, vzniká **artefakt** — řada z nich přitom lékaři přímo pomáhá s diagnózou:\n\n- **Akustický stín:** tmavý pruh bez ech za silným reflektorem nebo silně tlumící strukturou (kost, žlučový či ledvinový kámen, plyn).\n- **Dorzální akustické zesílení:** jasnější oblast za strukturou s velmi nízkým útlumem (typicky tekutinová cysta, močový měchýř), protože TGC zesílí méně utlumený svazek stejně jako okolní tkáň.\n- **Reverberace:** ekvidistantní rovnoběžné linie vznikající opakovaným odrážením vlny mezi dvěma silnými rozhraními (např. sonda–pleura; krátké reverberace tvoří tzv. *ocas komety*).\n- **Zrcadlení (mirror artifact):** u silného zakřiveného rozhraní (typicky bránice–plíce) se skutečné ložisko zdánlivě zobrazí podruhé za rozhraním.",
+      "image": {
+        "src": "images/uz-artefakty.svg",
+        "alt": "Přehled čtyř základních artefaktů v B-módu: akustický stín, dorzální zesílení, reverberace a zrcadlení",
+        "caption": "Obr. 5. Čtyři nejčastější artefakty v B-módu. Akustický stín pomáhá potvrdit konkrement, dorzální zesílení tekutinovou cystu."
+      }
+    },
+    {
+      "id": "uz-quiz-9",
+      "type": "quiz",
+      "question": "Za kulatým anechogenním (černým) ložiskem v játrech vidíte v B-módu jasný pruh **dorzálního akustického zesílení**. O jakou strukturu se nejpravděpodobněji jedná?",
+      "options": [
+        "O kalcifikovaný žlučový kámen.",
+        "O prostou tekutinovou cystu s velmi nízkým útlumem ultrazvuku.",
+        "O vzduchovou bublinu ve střevě.",
+        "O kostní výběžek žebra."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tekutina tlumí ultrazvuk mnohem méně než okolní parenchym, takže svazek za cystou má vyšší intenzitu a TGC oblast za ní nadměrně zesílí. Kámen, kost i plyn naopak vrhají akustický stín."
+    },
+    {
+      "id": "uz-seg-16",
+      "type": "segment",
+      "heading": "Harmonické zobrazování tkání (THI) a elastografie",
+      "body": "**Harmonické zobrazování tkání (THI — Tissue Harmonic Imaging)** využívá nelineární šíření ultrazvukové vlny v tkáni: vlna o základní frekvenci $f_0$ se při průchodu postupně deformuje a generuje vyšší harmonické složky (zejména druhou harmonickou $2 f_0$). Přijímač filtruje základní frekvenci a obraz staví z $2 f_0$ — tím výrazně **potlačuje postranní laloky, povrchové reverberace a šum**.\n\n**Elastografie** hodnotí mechanickou tuhost (pružnost) tkání, protože zhoubné nádory a fibrotická tkáň bývají výrazně tužší než okolní zdravý parenchym:\n\n- **Deformační (strain) elastografie:** vyhodnocuje relativní stlačení tkáně při jemném mechanickém tlaku sondou (kvalitativní barevná mapa).\n- **Elastografie střižných vln (SWE — Shear Wave Elastography):** silnější akustický impulz (ARFI) vyvolá v tkáni příčné střižné vlny, jejichž rychlost šíření $c_s$ lze kvantitativně změřit a převést na Youngův modul pružnosti:\n\n$$E \\approx 3 \\cdot \\rho \\cdot c_s^2$$"
+    },
+    {
+      "id": "uz-quiz-10",
+      "type": "quiz",
+      "question": "Jaký je hlavní rozdíl mezi **elastografií střižných vln (SWE)** a klasickou deformační (**strain**) elastografií?",
+      "options": [
+        "SWE vyžaduje aplikaci radioaktivního kontrastu, zatímco strain elastografie ne.",
+        "SWE měří rychlost příčných střižných vln $c_s$ a poskytuje kvantitativní hodnotu tuhosti (v kPa nebo $\\mathrm{m}\\cdot\\mathrm{s}^{-1}$), zatímco strain hodnotí pouze relativní deformaci.",
+        "Strain elastografie měří průtok krve, zatímco SWE měří pouze kostní hustotu.",
+        "Mezi oběma metodami není fyzikální rozdíl, jde jen o obchodní názvy."
+      ],
+      "correctIndex": 1,
+      "explanation": "SWE umožňuje kvantitativní a méně na vyšetřujícím závislé měření tuhosti tkáně ze vztahu $E \\approx 3\\rho c_s^2$, kdežto deformační elastografie porovnává relativní stlačitelnost vůči okolní tkáni."
+    },
+    {
+      "id": "uz-seg-17",
+      "type": "segment",
+      "heading": "Biologické účinky a bezpečnostní indexy (TI, MI)",
+      "body": "Přestože diagnostický ultrazvuk nevyužívá ionizující záření, při vyšších intenzitách (zejména v **PW Doppleru** a při dlouhé expozici jednoho místa) může působit na tkáň dvěma hlavními mechanismy:\n\n- **Tepelný účinek (zahřívání absorpcí):** vyjadřuje jej **tepelný index (TI)**, který odhaduje poměr aktuálního akustického výkonu k výkonu potřebnému ke zvýšení teploty tkáně o $1\\,^\\circ\\mathrm{C}$. Rozlišujeme `TIS` (měkká tkáň), `TIB` (kost v ohnisku — důležité v porodnictví) a `TIC` (lebeční kost u sondy).\n- **Mechanický účinek (kavitace):** při prudkém poklesu tlaku ve zředěné fázi vlny mohou vznikat a kolabovat mikrobubliny (stabilní vs. inerciální kavitace). Riziko popisuje **mechanický index (MI)**:\n\n$$\\mathrm{MI} = \\frac{p_{\\mathrm{neg}}}{\\sqrt{f}}$$\n\nkde $p_{\\mathrm{neg}}$ je špičkový podtlak (v $\\mathrm{MPa}$) a $f$ pracovní frekvence (v $\\mathrm{MHz}$). V klinické praxi platí zásada **ALARA** (*As Low As Reasonably Achievable*) — použít nejnižší výkon a nejkratší dobu vyšetření nutnou pro diagnózu."
+    },
+    {
+      "id": "uz-quiz-11",
+      "type": "quiz",
+      "question": "Co hodnotí **mechanický index (MI)** zobrazovaný na obrazovce ultrazvukového přístroje?",
+      "options": [
+        "Pravděpodobnost zvýšení teploty měkké tkáně o více než $1\\,^\\circ\\mathrm{C}$.",
+        "Riziko vzniku mechanických účinků (zejména kavitace) — roste se špičkovým podtlakem a klesá s odmocninou frekvence.",
+        "Mechanickou životnost krystalu piezoelektrické sondy.",
+        "Maximální povolený přítlak sondy na kůži pacienta."
+      ],
+      "correctIndex": 1,
+      "explanation": "Mechanický index $\\mathrm{MI} = p_{\\mathrm{neg}} / \\sqrt{f}$ hodnotí riziko kavitace (zejména u tkání obsahujících plyn, plic nebo při použití mikrobublinkových kontrastních látek). Tepelné riziko vyjadřuje tepelný index TI."
+    },
+    {
+      "id": "uz-seg-18",
+      "type": "segment",
+      "heading": "Přehled klíčových výpočtů ke zkoušce",
+      "body": "Pro písemnou i ústní zkoušku se vyplatí umět rychle dosadit do čtyř základních vztahů (vždy pozor na převod jednotek na SI — $\\mathrm{m}$, $\\mathrm{s}$, $\\mathrm{Hz}$):\n\n1. **Vlnová délka:** $\\lambda = \\frac{c}{f}$. Pro $c = 1540\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$ a $f = 3{,}5\\,\\mathrm{MHz}$ je $\\lambda = \\frac{1540}{3{,}5 \\times 10^6} \\approx 0{,}44\\,\\mathrm{mm}$.\n2. **Čas návratu echa z hloubky $z$:** vlna letí tam i zpět, takže $t = \\frac{2z}{c}$. V měkké tkáni odpovídá každý $1\\,\\mathrm{cm}$ hloubky zpoždění přibližně **$13\\,\\mu\\mathrm{s}$**.\n3. **Blízké (Fresnelovo) pole:** $L \\approx \\frac{D^2}{4\\lambda}$. Zdvojnásobení průměru měniče $D$ prodlouží blízké pole **4×**.\n4. **PW Dopplerův limit rychlosti:** $v_{\\max} = \\frac{c^2}{8 f_c z_{\\max}}$. Zvětšení hloubky $z_{\\max}$ nebo zvýšení frekvence $f_c$ tedy maximální měřitelnou rychlost **snižuje**."
+    },
+    {
+      "id": "uz-quiz-12",
+      "type": "quiz",
+      "question": "Jaká je přibližná vlnová délka $\\lambda$ ultrazvuku o frekvenci $f = 5\\,\\mathrm{MHz}$ v měkké tkáni ($c = 1540\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$)?",
+      "options": [
+        "$3{,}08\\,\\mathrm{mm}$",
+        "$0{,}31\\,\\mathrm{mm}$",
+        "$0{,}031\\,\\mathrm{mm}$",
+        "$7{,}7\\,\\mathrm{mm}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ze vztahu $\\lambda = c / f = 1540 / (5 \\times 10^6) = 3{,}08 \\times 10^{-4}\\,\\mathrm{m} \\approx 0{,}31\\,\\mathrm{mm}$."
     }
   ]
 }
