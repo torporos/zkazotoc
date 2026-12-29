@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+  <rect width="720" height="260" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="258" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <line x1="360" y1="16" x2="360" y2="244" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Left: Oscillometric NIBP envelope -->
+  <g font-family="Georgia, serif" fill="#1D1A16">
+    <text x="180" y="30" text-anchor="middle" font-size="14" font-weight="700">Oscilometrická metoda (NIBP)</text>
+
+    <line x1="34" y1="186" x2="334" y2="186" stroke="#1D1A16" stroke-width="1.4" />
+    <line x1="34" y1="52" x2="34" y2="186" stroke="#1D1A16" stroke-width="1.4" />
+
+    <line x1="48" y1="64" x2="320" y2="174" stroke="#787063" stroke-width="1.3" stroke-dasharray="5,3" />
+    <text x="58" y="62" font-size="10" fill="#5A5449">klesající tlak v manžetě →</text>
+
+    <g stroke="#556B4D" stroke-width="3">
+      <line x1="76" y1="186" x2="76" y2="174" />
+      <line x1="96" y1="186" x2="96" y2="164" />
+      <line x1="116" y1="186" x2="116" y2="146" />
+      <line x1="136" y1="186" x2="136" y2="124" />
+      <line x1="156" y1="186" x2="156" y2="100" />
+      <line x1="176" y1="186" x2="176" y2="82" stroke="#8D4B3F" stroke-width="4" />
+      <line x1="196" y1="186" x2="196" y2="104" />
+      <line x1="216" y1="186" x2="216" y2="132" />
+      <line x1="236" y1="186" x2="236" y2="156" />
+      <line x1="256" y1="186" x2="256" y2="170" />
+      <line x1="276" y1="186" x2="276" y2="178" />
+    </g>
+
+    <path d="M 70,176 Q 130,148 176,80 Q 218,148 282,178" fill="none" stroke="#1D1A16" stroke-width="1.6" />
+    <text x="116" y="138" text-anchor="middle" font-size="11" font-weight="700">SBP</text>
+    <text x="176" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="#8D4B3F">MAP (max)</text>
+    <text x="236" y="148" text-anchor="middle" font-size="11" font-weight="700">DBP</text>
+
+    <text x="180" y="212" text-anchor="middle" font-size="11" fill="#5A5449">šířka manžety ≈ 40 % obvodu paže</text>
+    <text x="180" y="232" text-anchor="middle" font-size="11" fill="#5A5449">MAP ≈ DBP + 1/3 · (SBP − DBP)</text>
+  </g>
+
+  <!-- Right: IBP damping & Capnography -->
+  <g font-family="Georgia, serif" fill="#1D1A16">
+    <text x="540" y="30" text-anchor="middle" font-size="14" font-weight="700">IBP (tlumení) a Kapnogram (etCO₂)</text>
+
+    <!-- Top box: IBP damping -->
+    <rect x="382" y="44" width="314" height="86" fill="#F7F4EC" stroke="#D4CEC0" stroke-width="1" />
+    <text x="394" y="62" font-size="11" font-weight="700">Arteriální křivka IBP (square-wave test):</text>
+    <!-- Normal -->
+    <path d="M 394,116 L 414,76 L 434,102 L 444,96 L 474,116" fill="none" stroke="#1D1A16" stroke-width="2" />
+    <text x="434" y="125" text-anchor="middle" font-size="10">optimální</text>
+    <!-- Underdamped -->
+    <path d="M 504,116 L 520,66 L 530,104 L 542,84 L 552,102 L 578,116" fill="none" stroke="#8D4B3F" stroke-width="2" />
+    <text x="540" y="125" text-anchor="middle" font-size="10" fill="#8D4B3F">podtlumení (+SBP)</text>
+    <!-- Overdamped -->
+    <path d="M 604,116 Q 634,88 682,116" fill="none" stroke="#556B4D" stroke-width="2" />
+    <text x="644" y="125" text-anchor="middle" font-size="10" fill="#556B4D">přetlumení (bublina)</text>
+
+    <!-- Bottom box: Capnogram -->
+    <rect x="382" y="142" width="314" height="96" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+    <text x="394" y="160" font-size="11" font-weight="700">Fyziologický kapnogram (etCO₂: 35–45 mmHg):</text>
+    <polyline points="396,214 434,214 446,174 522,170 532,214 584,214 596,174 672,170 682,214" fill="none" stroke="#1D1A16" stroke-width="2" />
+    <circle cx="522" cy="170" r="3" fill="#8D4B3F" />
+    <text x="522" y="164" text-anchor="middle" font-size="10" fill="#8D4B3F">etCO₂</text>
+    <text x="540" y="230" text-anchor="middle" font-size="10" fill="#5A5449">I: mrtvý prostor · II: výstup · III: alveolární plató · 0: nádech</text>
+  </g>
+</svg>

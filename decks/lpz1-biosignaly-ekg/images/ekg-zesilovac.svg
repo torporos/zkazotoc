@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+  <rect width="720" height="260" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="258" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <line x1="360" y1="16" x2="360" y2="244" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Left: ECG P-QRS-T & intervals -->
+  <g font-family="Georgia, serif" fill="#1D1A16">
+    <text x="180" y="30" text-anchor="middle" font-size="14" font-weight="700">EKG křivka: vlny a intervaly</text>
+
+    <line x1="24" y1="146" x2="336" y2="146" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="4,3" />
+    <path d="M 28,146 L 72,146 Q 88,122 104,146 L 136,146 L 146,162 L 162,58 L 178,176 L 190,146 L 234,146 Q 260,104 288,146 L 332,146"
+          fill="none" stroke="#8D4B3F" stroke-width="2.4" />
+
+    <text x="88" y="118" text-anchor="middle" font-size="13" font-weight="700">P</text>
+    <text x="140" y="178" text-anchor="middle" font-size="12" font-weight="700">Q</text>
+    <text x="162" y="50" text-anchor="middle" font-size="13" font-weight="700">R</text>
+    <text x="182" y="192" text-anchor="middle" font-size="12" font-weight="700">S</text>
+    <text x="261" y="102" text-anchor="middle" font-size="13" font-weight="700">T</text>
+
+    <!-- PQ & QT markers -->
+    <line x1="72" y1="204" x2="142" y2="204" stroke="#556B4D" stroke-width="1.4" />
+    <text x="107" y="218" text-anchor="middle" font-size="10" fill="#556B4D">PQ (120–200 ms)</text>
+    <line x1="146" y1="204" x2="288" y2="204" stroke="#1D1A16" stroke-width="1.4" />
+    <text x="217" y="218" text-anchor="middle" font-size="10">QT (350–440 ms)</text>
+    <text x="180" y="238" text-anchor="middle" font-size="11" fill="#5A5449">QRS &lt; 110 ms · ST v izolinii</text>
+  </g>
+
+  <!-- Right: Signal chain & isolation -->
+  <g font-family="Georgia, serif" fill="#1D1A16">
+    <text x="540" y="30" text-anchor="middle" font-size="14" font-weight="700">Blokové schéma EKG zesilovače</text>
+
+    <rect x="382" y="54" width="84" height="44" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.2" />
+    <text x="424" y="73" text-anchor="middle" font-size="11" font-weight="700">Ochrana</text>
+    <text x="424" y="88" text-anchor="middle" font-size="10" fill="#5A5449">defib. + ESD</text>
+
+    <line x1="466" y1="76" x2="490" y2="76" stroke="#1D1A16" stroke-width="1.5" />
+
+    <rect x="490" y="54" width="96" height="44" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.2" />
+    <text x="538" y="73" text-anchor="middle" font-size="11" font-weight="700">Přístroj. zes.</text>
+    <text x="538" y="88" text-anchor="middle" font-size="10" fill="#5A5449">CMRR &gt; 100 dB</text>
+
+    <line x1="586" y1="76" x2="608" y2="76" stroke="#1D1A16" stroke-width="1.5" />
+
+    <rect x="608" y="54" width="88" height="44" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.2" />
+    <text x="652" y="73" text-anchor="middle" font-size="11" font-weight="700">Filtry + ADC</text>
+    <text x="652" y="88" text-anchor="middle" font-size="10" fill="#5A5449">0,05–150 Hz</text>
+
+    <!-- Isolation barrier -->
+    <line x1="382" y1="126" x2="696" y2="126" stroke="#8D4B3F" stroke-width="2" stroke-dasharray="6,4" />
+    <text x="539" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#8D4B3F">Galvanická bariéra (CF ≤ 10 µA)</text>
+
+    <!-- DRL box -->
+    <rect x="382" y="146" width="144" height="44" fill="#F7F4EC" stroke="#556B4D" stroke-width="1.2" />
+    <text x="454" y="165" text-anchor="middle" font-size="11" font-weight="700" fill="#556B4D">Obvod DRL (pravá noha)</text>
+    <text x="454" y="180" text-anchor="middle" font-size="10" fill="#5A5449">aktivní potlačení 50 Hz</text>
+
+    <!-- Processing box -->
+    <rect x="546" y="146" width="150" height="44" fill="#F7F4EC" stroke="#1D1A16" stroke-width="1.2" />
+    <text x="621" y="165" text-anchor="middle" font-size="11" font-weight="700">DSP / Záznam / Displej</text>
+    <text x="621" y="180" text-anchor="middle" font-size="10" fill="#5A5449">detekce QRS, arytmie</text>
+
+    <text x="540" y="218" text-anchor="middle" font-size="11" fill="#5A5449">10 elektrod → 12 svodů (I–III, aVR/L/F, V1–V6)</text>
+    <text x="540" y="236" text-anchor="middle" font-size="11" fill="#5A5449">vstupní impedance &gt; 10 MΩ · Ag/AgCl elektrody</text>
+  </g>
+</svg>

@@ -1,0 +1,155 @@
+{
+  "id": "lpz1-biosignaly-ekg",
+  "title": "LPZ I: Biosignály, zesilovače, bezpečnost a EKG",
+  "items": [
+    {
+      "id": "be-seg-1",
+      "type": "segment",
+      "heading": "Definice a klasifikace biosignálů",
+      "body": "**Biosignál** je časově nebo prostorově proměnný jev produkovaný živým organismem, který nese informaci o stavu jeho orgánů a regulačních systémů. Podle fyzikální podstaty nosiče dělíme biosignály na:\n\n- **Elektrické (biopotenciály):** EKG, EEG, EMG, EOG, ERG, evokované potenciály.\n- **Bioimpedanční:** změny elektrické impedance tkání (impedanční pneumografie, ICG, EIT).\n- **Mechanické a akustické:** krevní tlak, průtok vzduchu (spirometrie), fonokardiogram (ozvy srdce), otoakustické emise.\n- **Optické a chemické:** absorpce světla v pulzní oxymetrii ($\\mathrm{SpO}_2$), NIRS, koncentrace $\\mathrm{pH}$, $p\\mathrm{O}_2$, $p\\mathrm{CO}_2$, glukózy.\n\nZ hlediska teorie signálů rozlišujeme signály **kvaziperiodické** (EKG, arteriální tlaková vlna) a **stochastické** (EEG, interferenční EMG), a také signály **spontánní** vs. **evokované** (vyvolané definovaným podnětem)."
+    },
+    {
+      "id": "be-seg-2",
+      "type": "segment",
+      "heading": "Buněčný původ biopotenciálů: klidový a akční potenciál",
+      "body": "Zdrojem všech elektrických biosignálů je nerovnoměrné rozložení iontů ($\\mathrm{Na}^+$, $\\mathrm{K}^+$, $\\mathrm{Cl}^-$) přes semipermeabilní buněčnou membránu, udržované aktivní $\\mathrm{Na}^+/\\mathrm{K}^+$-ATPázovou pumpou.\n\n- **Klidový membránový potenciál:** uvnitř buňky je záporný vůči okolí ($-70\\,\\mathrm{mV}$ u neuronů, až $-90\\,\\mathrm{mV}$ u kardiomyocytů). Rovnovážný potenciál jednoho iontu popisuje **Nernstova rovnice**:\n\n$$E = \\frac{RT}{zF} \\ln\\frac{[\\mathrm{iont}]_{\\mathrm{vně}}}{[\\mathrm{iont}]_{\\mathrm{uvnitř}}}$$\n\n- **Akční potenciál (AP):** při nadprahové stimulaci se otevřou napěťově řízené $\\mathrm{Na}^+$ kanály → prudká **depolarizace** (až $+30\\,\\mathrm{mV}$), následovaná **repolarizací** výstupem $\\mathrm{K}^+$ a krátkou refrakterní fází. Na povrchu těla snímáme makroskopickou prostorovou sumaci milionů buněk šířící se objemovým vodičem."
+    },
+    {
+      "id": "be-seg-3",
+      "type": "segment",
+      "heading": "Rozhraní elektroda–elektrolyt a typy biopotenciálových elektrod",
+      "body": "Biopotenciálová elektroda převádí **iontový proud** v tkáni na **elektronový proud** v kovovém vodiči. Na rozhraní kovu a elektrolytu (pot, gel) vzniká elektrická dvojvrstva s **polarizačním (poločlánkovým) napětím** (stovky $\\mathrm{mV}$ — řádově více než samotné EKG nebo EEG!).\n\n- **Polarizovatelné elektrody** (např. platina, nerezová ocel): chovají se převážně kapacitně, při pohybu silně kolísá jejich poločlánkové napětí → velké pohybové artefakty a drift.\n- **Nepolarizovatelné elektrody (`Ag/AgCl`):** stříbrný podklad pokrytý vrstvou chloridu stříbrného umožňuje volnou výměnu iontů $\\mathrm{Cl}^-$; mají velmi nízké a stabilní poločlánkové napětí, nízký šum i malý přechodový odpor — dnes zlatý standard pro EKG, EEG i povrchové EMG.\n\nPro minimalizaci kožního odporu (rohová vrstva *stratum corneum*) se používá **vodivý elektrolytický gel** a u EEG i jemná abraze kůže."
+    },
+    {
+      "id": "be-quiz-1",
+      "type": "quiz",
+      "question": "Proč jsou elektrody **Ag/AgCl** zlatým standardem pro snímání povrchových biopotenciálů (EKG, EEG, EMG)?",
+      "options": [
+        "Protože jsou magnetické a zesilují biopotenciál přímo na kůži.",
+        "Protože jsou téměř nepolarizovatelné — mají stabilní a nízké poločlánkové napětí, nízký přechodový odpor a výrazně menší pohybové artefakty.",
+        "Protože zcela blokují frekvenci $50\\,\\mathrm{Hz}$.",
+        "Protože nevyžadují žádný kontakt s kůží."
+      ],
+      "correctIndex": 1,
+      "explanation": "Elektrody Ag/AgCl dovolují reverzibilní přenos náboje přes ionty $\\mathrm{Cl}^-$, takže stabilizují rozhraní elektroda–elektrolyt a minimalizují drift izolinie i pohybové artefakty."
+    },
+    {
+      "id": "be-seg-4",
+      "type": "segment",
+      "heading": "Přístrojový zesilovač, vstupní impedance a CMRR",
+      "body": "Vstupní stupeň každého elektrofyziologického přístroje tvoří **přístrojový (diferenční) zesilovač** (klasicky ze 3 operačních zesilovačů), který zesiluje pouze rozdíl napětí mezi dvěma elektrodami ($u_d = u_1 - u_2$) a potlačuje souhlasné rušení ($u_{cm} = \\frac{u_1 + u_2}{2}$).\n\nKlíčové parametry:\n\n- **Vysoká vstupní impedance ($Z_{\\mathrm{in}} > 10\\,\\mathrm{M}\\Omega$ až $\\mathrm{G}\\Omega$):** aby nedocházelo k úbytku užitečného signálu na přechodové impedanci elektrod ($Z_{e1}, Z_{e2}$) a k přeměně souhlasného rušení na rozdílový signál (tzv. **efekt děliče napětí** při nerovnosti $Z_{e1} \\neq Z_{e2}$).\n- **Činitel potlačení souhlasného signálu (CMRR):**\n\n$$\\mathrm{CMRR}_{\\mathrm{dB}} = 20 \\cdot \\log_{10}\\left(\\frac{A_d}{A_{cm}}\\right)$$\n\nPro EKG se požaduje $\\mathrm{CMRR} \\ge 80\\text{–}100\\,\\mathrm{dB}$, pro EEG dokonce $\\ge 100\\text{–}120\\,\\mathrm{dB}$ (každých $+20\\,\\mathrm{dB}$ znamená $10\\times$ lepší potlačení rušení)."
+    },
+    {
+      "id": "be-seg-5",
+      "type": "segment",
+      "heading": "Zdroje rušení, obvod pravé nohy (DRL) a stínění",
+      "body": "Při měření biopotenciálů proniká do systému několik typů rušení:\n\n- **Kapacitní vazba ze sítě $50\\,\\mathrm{Hz}$:** přes parazitní kapacity mezi síťovým vedením, tělem pacienta a zemí vzniká na těle souhlasné napětí až jednotky voltů.\n- **Indukční vazba:** proměnné magnetické pole transformátorů a kabelů indukuje napětí do smyčky tvořené pacientskými svody (potlačuje se **kroucením vodičů**).\n- **Biologické artefakty:** dýchání a pocení (pomalý drift izolinie $< 0{,}5\\,\\mathrm{Hz}$), svalový třes (EMG rušení v EKG/EEG).\n\nK aktivnímu potlačení síťového rušení slouží **obvod buzení pravé nohy (DRL — Driven Right Leg)**: zesilovač sejme souhlasné napětí ze vstupu, invertuje jej, zesílí a přes ochranný odpor přivede zpět na třetí (referenční) elektrodu na těle. Současně zvyšuje bezpečnost, protože pacient není spojen natvrdo se zemí. Stínění kabelů se navíc budí stejným souhlasným napětím (**aktivní stínění / driven shield**) pro eliminaci parazitní kapacity kabelu."
+    },
+    {
+      "id": "be-quiz-2",
+      "type": "quiz",
+      "question": "Proč nerovnoměrný přechodový odpor dvou EKG elektrod ($Z_{e1} \\neq Z_{e2}$) prudce zhoršuje potlačení síťového rušení $50\\,\\mathrm{Hz}$?",
+      "options": [
+        "Protože mění frekvenci elektrické sítě z $50\\,\\mathrm{Hz}$ na $60\\,\\mathrm{Hz}$.",
+        "Protože rozdílné děliče napětí na vstupech převedou původně souhlasné rušení na nežádoucí rozdílový signál, který už přístrojový zesilovač zesílí.",
+        "Protože způsobí zkrat v napájecím zdroji přístroje.",
+        "Protože zablokuje průchod vlny P."
+      ],
+      "correctIndex": 1,
+      "explanation": "I zesilovač s nekonečným vlastním CMRR podlehne rušení, pokud $Z_{e1} \\neq Z_{e2}$ a vstupní impedance není dostatečně vysoká — souhlasné napětí se na vstupech rozdělí nerovnoměrně a vznikne rozdílové rušení."
+    },
+    {
+      "id": "be-seg-6",
+      "type": "segment",
+      "heading": "Elektrická bezpečnost zdravotnických přístrojů (IEC 60601-1)",
+      "body": "Norma **IEC 60601-1** definuje přísné limity pro ochranu pacienta před úrazem elektrickým proudem:\n\n- **Makrošok:** proud procházející povrchem těla (např. ruka–ruka); fibrilace komor nastává přibližně od $50\\text{–}100\\,\\mathrm{mA}$ ($50\\,\\mathrm{Hz}$).\n- **Mikrošok:** proud zavedený přímo do srdce (katétr, elektroda kardiostimulátoru) — k vyvolání fibrilace komor stačí pouhých **$10\\text{–}100\\,\\mu\\mathrm{A}$**!\n\nProto dělíme **příložné části (Applied Parts)** do tří typů:\n\n- **Typ B (Body):** uzemněná příložná část, ne pro přímý kontakt se srdcem (limit pacientského unikajícího proudu v normálním stavu $100\\,\\mu\\mathrm{A}$).\n- **Typ BF (Body Floating):** plovoucí (galvanicky oddělená) příložná část, ne pro přímý kontakt se srdcem ($\\le 100\\,\\mu\\mathrm{A}$).\n- **Typ CF (Cardiac Floating):** nejpřísnější galvanicky oddělená příložná část určená i pro **přímý kontakt se srdcem** (EKG, IBP) — limit pacientského unikajícího proudu v normálním stavu je **$\\le 10\\,\\mu\\mathrm{A}$**!\n\nDalší povinnou ochranou EKG vstupů je **ochrana proti defibrilaci** (sériové odpory + doutnavky / TVS diody svedou energii výboje až $5\\,\\mathrm{kV}$ a přístroj se musí do několika sekund zotavit)."
+    },
+    {
+      "id": "be-quiz-3",
+      "type": "quiz",
+      "question": "Jaký je maximální přípustný pacientský unikající proud v normálním stavu pro příložnou část typu **CF (Cardiac Floating)** dle IEC 60601-1?",
+      "options": [
+        "$10\\,\\mathrm{mA}$",
+        "$500\\,\\mu\\mathrm{A}$",
+        "$100\\,\\mu\\mathrm{A}$",
+        "$10\\,\\mu\\mathrm{A}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Příložné části typu CF jsou určeny pro aplikace s možným přímým kontaktem se srdcem (riziko mikrošoku), a proto mají nejpřísnější limit unikajícího proudu $\\le 10\\,\\mu\\mathrm{A}$ v normálním stavu (a $\\le 50\\,\\mu\\mathrm{A}$ v stavu jedné poruchy)."
+    },
+    {
+      "id": "be-seg-7",
+      "type": "segment",
+      "heading": "Elektrofyziologie srdce a převodní systém",
+      "body": "Srdce má vlastní autonomní **převodní systém**, který zajišťuje koordinovanou kontrakci síní a následně komor:\n\n1. **Sinoatriální (SA) uzel** v pravé síni — primární pacemaker ($60\\text{–}90\\,\\mathrm{tepů/min}$).\n2. Šíření svalovinou síní → na EKG vzniká **vlna P**.\n3. **Atrioventrikulární (AV) uzel** — fyziologické zpoždění vedení (cca $0{,}1\\,\\mathrm{s}$), aby se komory stihly naplnit krví (**interval PQ/PR**, norma $120\\text{–}200\\,\\mathrm{ms}$).\n4. **Hisův svazek → pravé a levé Tawarovo raménko → Purkyňova vlákna** — velmi rychlé ($2\\text{–}4\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$) a synchronní rozvedení vzruchu do myokardu komor → **komplex QRS** (norma $< 110\\,\\mathrm{ms}$).\n5. **Úsek ST** (fáze plató akčního potenciálu — izoelektrický) a **vlna T** (repolarizace komor; **interval QT** se koriguje na tepovou frekvenci jako $QT_c$)."
+    },
+    {
+      "id": "be-seg-8",
+      "type": "segment",
+      "heading": "Dipólový model srdce a Einthovenův trojúhelník",
+      "body": "V každém okamžiku srdečního cyklu lze elektrickou aktivitu myokardu aproximovat jedním výsledným **elektrickým dipólovým vektorem** (srdeční vektor $\\vec{P}$), jehož velikost a směr se v prostoru a čase mění. Každý EKG svod pak měří **průmět tohoto vektoru** do své osy.\n\n**Einthovenův trojúhelník** modeluje rovnostranný trojúhelník tvořený pravou rukou ($R$), levou rukou ($L$) a levou nohou ($F$):\n\n- **Svod I:** $U_I = \\varphi_L - \\varphi_R$ (osa $0^\\circ$)\n- **Svod II:** $U_{II} = \\varphi_F - \\varphi_R$ (osa $+60^\\circ$)\n- **Svod III:** $U_{III} = \\varphi_F - \\varphi_L$ (osa $+120^\\circ$)\n\nZ Kirchhoffova zákona přímo plyne **Einthovenovo pravidlo**:\n\n$$U_{II} = U_I + U_{III}$$\n\nZe dvou libovolných končetinových svodů lze proto určit **elektrickou osu srdeční** (fyziologicky $-30^\\circ$ až $+90^\\circ$) a sestrojit vektorokardiogram (VCG)."
+    },
+    {
+      "id": "be-quiz-4",
+      "type": "quiz",
+      "question": "Jak zní **Einthovenovo pravidlo** pro vztah napětí v bipolárních končetinových svodech I, II a III?",
+      "options": [
+        "$U_I + U_{II} + U_{III} = 0$",
+        "$U_{II} = U_I + U_{III}$",
+        "$U_I = U_{II} + U_{III}$",
+        "$U_{III} = U_I \\cdot U_{II}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Protože $U_I = \\varphi_L - \\varphi_R$, $U_{II} = \\varphi_F - \\varphi_R$ a $U_{III} = \\varphi_F - \\varphi_L$, platí algebraicky přesně $U_I + U_{III} = (\\varphi_L - \\varphi_R) + (\\varphi_F - \\varphi_L) = \\varphi_F - \\varphi_R = U_{II}$."
+    },
+    {
+      "id": "be-seg-9",
+      "type": "segment",
+      "heading": "12svodové EKG: Goldbergerovy a Wilsonovy hrudní svody",
+      "body": "Kromě 3 bipolárních Einthovenových svodů zahrnuje standardní 12svodové EKG (z **10 fyzických elektrod**) dalších 9 unipolárních svodů:\n\n- **Goldbergerovy zesílené svody (`aVR`, `aVL`, `aVF`):** měří potenciál jedné končetiny proti průměru zbývajících dvou (odpojením měřené končetiny ze středu vzroste amplituda signálu o $50\\,\\%$ — odtud *augmented*). Spolu se svody I–III pokrývají **frontální rovinu** po $30^\\circ$.\n- **Wilsonovy hrudní (prekordiální) svody (`V1`–`V6`):** snímají aktivitu v **horizontální (transverzální) rovině** proti **Wilsonově centrální svorce** ($WCT = \\frac{\\varphi_R + \\varphi_L + \\varphi_F}{3}$, vytvořené třemi shodnými odpory):\n  - `V1`, `V2`: 4. mezižebří vpravo / vlevo od sterna\n  - `V4`: 5. mezižebří v medioklavikulární čáře (`V3` uprostřed mezi `V2` a `V4`)\n  - `V5`, `V6`: v úrovni `V4` v přední a střední axilární čáře.",
+      "image": {
+        "src": "images/ekg-zesilovac.svg",
+        "alt": "EKG křivka s vlnami P-QRS-T a blokové schéma EKG zesilovače s galvanickou izolací a DRL",
+        "caption": "Obr. 1. Morfologie EKG křivky a intervaly (vlevo) a základní blokové schéma vstupního stupně EKG přístroje (vpravo)."
+      }
+    },
+    {
+      "id": "be-seg-10",
+      "type": "segment",
+      "heading": "Filtrace, vzorkování a blokové schéma digitálního EKG",
+      "body": "Moderní EKG přístroj digitalizuje signál co nejblíže vstupu (24bitový $\\Sigma\\Delta$ ADC s vysokým dynamickým rozsahem umožňuje vynechat část analogové filtrace a zvládnout i velké stejnosměrné polarizační napětí elektrod).\n\n- **Diagnostické pásmo:** **$0{,}05\\text{–}150\\,\\mathrm{Hz}$** (u dětí až $250\\,\\mathrm{Hz}$). Nízká dolní mez $0{,}05\\,\\mathrm{Hz}$ je zásadní, protože vyšší horní propust by fázově zkreslila pomalý **úsek ST** (riziko falešné elevace/deprese ST při podezření na infarkt!).\n- **Monitorovací pásmo:** **$0{,}5\\text{–}40\\,\\mathrm{Hz}$** — obětuje přesnost úseku ST výměnou za stabilní izolinii bez driftu při pohybu pacienta na JIP.\n- **Vzorkovací frekvence:** dle Nyquistova–Shannonova teorému $f_s > 2 f_{\\max}$ — pro diagnostické EKG typicky $500\\text{–}1000\\,\\mathrm{Hz}$ (pro detekci velmi úzkých pulzů **kardiostimulátoru** $0{,}1\\text{–}2\\,\\mathrm{ms}$ se používá dedikovaný vysokorychlostní detektor nebo $f_s \\ge 4\\text{–}10\\,\\mathrm{kHz}$)."
+    },
+    {
+      "id": "be-quiz-5",
+      "type": "quiz",
+      "question": "Proč musí mít **diagnostické EKG** spodní mezní frekvenci horní propusti nastavenou až na **$0{,}05\\,\\mathrm{Hz}$** (místo monitorovacích $0{,}5\\,\\mathrm{Hz}$)?",
+      "options": [
+        "Aby se zvýšila amplituda rušení $50\\,\\mathrm{Hz}$.",
+        "Aby nedošlo ke zkreslení pomalého úseku ST a vlny T, které jsou klíčové pro diagnostiku ischemie a infarktu myokardu.",
+        "Protože tepová frekvence srdce je nižší než $0{,}05\\,\\mathrm{Hz}$.",
+        "Kvůli úspoře kapacity baterie."
+      ],
+      "correctIndex": 1,
+      "explanation": "Úsek ST obsahuje velmi nízké frekvenční složky. Nastavení horní propusti na $0{,}5\\,\\mathrm{Hz}$ sice výborně odstraní dechový drift izolinie, ale deformuje tvar úseku ST a může simulovat či zakrýt infarkt."
+    },
+    {
+      "id": "be-seg-11",
+      "type": "segment",
+      "heading": "Speciální EKG vyšetření: Holter, zátěžové EKG a záznamníky",
+      "body": "Jednorázový 10sekundový klidový záznam často nezachytí občasné (paroxysmální) arytmie nebo námahovou ischemii. Proto se v kardiologii používají:\n\n- **Holterovské monitorování (24–72 hod. až 7 dní):** přenosný bateriový záznamník se 3–12 svody, který nepřetržitě ukládá EKG při běžných denních aktivitách; následně software vyhodnotí arytmie, pauzy, variabilitu srdeční frekvence (HRV) a změny ST.\n- **Zátěžové EKG (ergometrie):** záznam 12svodového EKG při stupňované zátěži na bicyklovém ergometru nebo běžeckém pásu (odhalení ischemie myokardu — deprese ST — a zátěžových arytmií; vyžaduje robustní potlačení pohybových a EMG artefaktů).\n- **Záznamníky událostí (Event / Loop Recorders) a implantabilní smyčky (ILR):** ukládají smyčku před a po stisknutí tlačítka pacientem nebo automaticky při detekci arytmie (měsíce až roky)."
+    },
+    {
+      "id": "be-quiz-6",
+      "type": "quiz",
+      "question": "Jaký je hlavní technický problém, se kterým se musí vypořádat přístroj při **zátěžovém EKG (ergometrii)** oproti klidovému vyšetření?",
+      "options": [
+        "Absence vlny P při tělesné námaze.",
+        "Výrazné pohybové artefakty, pocení (změna impedance elektrod) a silné svalové EMG rušení překrývající spektrum EKG.",
+        "Pokles tepové frekvence pod $30\\,\\mathrm{tepů/min}$.",
+        "Nemožnost použít Ag/AgCl elektrody."
+      ],
+      "correctIndex": 1,
+      "explanation": "Při zátěži se intenzivně zapojují kosterní svaly (širokopásmové EMG), mění se kontakt elektrod potem a pohybem; používá se proto úprava uložení elektrod na trup (Mason–Likar) a adaptivní průměrování QRS komplexů."
+    }
+  ]
+}

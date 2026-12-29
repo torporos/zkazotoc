@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+  <rect width="720" height="260" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="258" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <line x1="360" y1="16" x2="360" y2="244" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Left: Bioimpedance equivalent circuit & EIT ring -->
+  <g font-family="Georgia, serif" fill="#1D1A16">
+    <text x="180" y="30" text-anchor="middle" font-size="14" font-weight="700">Bioimpedance a EIT (16–32 elektrod)</text>
+
+    <!-- Parallel circuit -->
+    <line x1="42" y1="92" x2="78" y2="92" stroke="#1D1A16" stroke-width="1.6" />
+    <line x1="78" y1="62" x2="78" y2="122" stroke="#1D1A16" stroke-width="1.6" />
+    <line x1="274" y1="62" x2="274" y2="122" stroke="#1D1A16" stroke-width="1.6" />
+    <line x1="274" y1="92" x2="314" y2="92" stroke="#1D1A16" stroke-width="1.6" />
+
+    <line x1="78" y1="62" x2="142" y2="62" stroke="#1D1A16" stroke-width="1.6" />
+    <rect x="142" y="50" width="66" height="24" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.6" />
+    <text x="175" y="67" text-anchor="middle" font-size="12" font-weight="700">R_e</text>
+    <line x1="208" y1="62" x2="274" y2="62" stroke="#1D1A16" stroke-width="1.6" />
+
+    <line x1="78" y1="122" x2="114" y2="122" stroke="#1D1A16" stroke-width="1.6" />
+    <rect x="114" y="110" width="56" height="24" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.6" />
+    <text x="142" y="127" text-anchor="middle" font-size="12" font-weight="700">R_i</text>
+    <line x1="170" y1="122" x2="206" y2="122" stroke="#1D1A16" stroke-width="1.6" />
+    <line x1="206" y1="108" x2="206" y2="136" stroke="#8D4B3F" stroke-width="2.4" />
+    <line x1="216" y1="108" x2="216" y2="136" stroke="#8D4B3F" stroke-width="2.4" />
+    <text x="211" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#8D4B3F">C_m</text>
+    <line x1="216" y1="122" x2="274" y2="122" stroke="#1D1A16" stroke-width="1.6" />
+
+    <rect x="34" y="152" width="292" height="82" fill="#F7F4EC" stroke="#D4CEC0" stroke-width="1" />
+    <text x="46" y="172" font-size="11" font-weight="700">Frekvenční chování a EIT:</text>
+    <text x="46" y="190" font-size="11" fill="#5A5449">• Nízká f: proud teče jen přes R_e (extracelulárně)</text>
+    <text x="46" y="207" font-size="11" fill="#5A5449">• Vysoká f: C_m propouští i přes R_i (intracelulárně)</text>
+    <text x="46" y="224" font-size="11" fill="#556B4D">• EIT: vzduch v plicích ↑ → lokální impedance ΔZ ↑</text>
+  </g>
+
+  <!-- Right: Audiogram & Tympanometry -->
+  <g font-family="Georgia, serif" fill="#1D1A16">
+    <text x="540" y="30" text-anchor="middle" font-size="14" font-weight="700">Tympanometrie (A, B, C) a Audiometrie</text>
+
+    <!-- Tympanogram box -->
+    <rect x="382" y="44" width="314" height="114" fill="#F7F4EC" stroke="#D4CEC0" stroke-width="1" />
+    <line x1="402" y1="138" x2="676" y2="138" stroke="#1D1A16" stroke-width="1.2" />
+    <line x1="540" y1="54" x2="540" y2="138" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="3,3" />
+
+    <!-- Type A (normal, peak at 0) -->
+    <path d="M 442,136 Q 518,132 540,66 Q 562,132 638,136" fill="none" stroke="#1D1A16" stroke-width="2" />
+    <text x="550" y="66" font-size="11" font-weight="700">A (norma)</text>
+
+    <!-- Type C (shifted to negative pressure) -->
+    <path d="M 406,136 Q 454,132 474,80 Q 494,132 548,136" fill="none" stroke="#556B4D" stroke-width="1.8" stroke-dasharray="4,2" />
+    <text x="448" y="74" font-size="11" fill="#556B4D">C (podtlak)</text>
+
+    <!-- Type B (flat) -->
+    <line x1="408" y1="130" x2="668" y2="130" stroke="#8D4B3F" stroke-width="2" />
+    <text x="634" y="122" font-size="11" fill="#8D4B3F">B (výpotek)</text>
+
+    <text x="412" y="151" font-size="10" fill="#5A5449">−400 daPa</text>
+    <text x="540" y="151" text-anchor="middle" font-size="10" fill="#5A5449">0 daPa</text>
+    <text x="674" y="151" text-anchor="end" font-size="10" fill="#5A5449">+200 daPa</text>
+
+    <!-- Audiometry summary box -->
+    <rect x="382" y="168" width="314" height="66" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+    <text x="394" y="187" font-size="11"><tspan font-weight="700">Převodní vada:</tspan> kostní norma, vzdušné ↓ (air-bone gap)</text>
+    <text x="394" y="205" font-size="11"><tspan font-weight="700">Percepční vada:</tspan> zhoršené kostní i vzdušné společně</text>
+    <text x="394" y="223" font-size="11" fill="#556B4D"><tspan font-weight="700">Objektivní:</tspan> OAE (vláskové b.) · BERA (vlny I–V)</text>
+  </g>
+</svg>

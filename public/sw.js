@@ -1,11 +1,11 @@
-const CACHE_NAME = 'zkazotoc-shell-v1';
+const CACHE_NAME = 'zkazotoc-shell-v2';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.json',
   './icon.svg',
   './sample-deck/deck.json',
-  './sample-deck/images/functional-groups.svg',
+  './sample-deck/images/uz-pole.svg',
 ];
 
 self.addEventListener('install', (event) => {

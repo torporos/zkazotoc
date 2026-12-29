@@ -1,0 +1,124 @@
+{
+  "id": "lpz1-oxymetrie-spirometrie",
+  "title": "LPZ I: Oxymetrie (SpO₂, NIRS) a Spirometrie",
+  "items": [
+    {
+      "id": "os-seg-1",
+      "type": "segment",
+      "heading": "Transport kyslíku a disociační křivka hemoglobinu (OHDC)",
+      "body": "Většina kyslíku v krvi ($\\approx 98\\,\\%$) je reverzibilně vázána na **hemoglobin** ($\\mathrm{Hb}$), jen malý zlomek je fyzikálně rozpuštěn v plazmě. Závislost saturace hemoglobinu ($\\mathrm{SaO}_2$) na parciálním tlaku kyslíku ($p\\mathrm{O}_2$) má charakteristický **sigmoidní (esovitý) tvar** — disociační křivka oxyhemoglobinu (**OHDC**):\n\n- **Plochá horní část ($p\\mathrm{O}_2 > 80\\,\\mathrm{mmHg}$):** v plicích zůstává saturace vysoká ($95\\text{–}100\\,\\%$) i při mírném poklesu $p\\mathrm{O}_2$.\n- **Strmá střední část ($p\\mathrm{O}_2 \\approx 20\\text{–}60\\,\\mathrm{mmHg}$):** v tkáních malý pokles $p\\mathrm{O}_2$ uvolní velké množství kyslíku; pod $\\mathrm{SpO}_2 \\approx 90\\,\\%$ ($p\\mathrm{O}_2 \\approx 60\\,\\mathrm{mmHg}$) klesá okysličení velmi prudce.\n- **Bohrův efekt (posun křivky doprava):** vyšší teplota, vyšší $p\\mathrm{CO}_2$, nižší $\\mathrm{pH}$ (acidóza) a vyšší $2{,}3$-BPG snižují afinitu Hb ke kyslíku (roste $P_{50}$) a usnadňují jeho uvolnění v metabolicky aktivních tkáních."
+    },
+    {
+      "id": "os-seg-2",
+      "type": "segment",
+      "heading": "Spektrofotometrie, Beer–Lambertův zákon a princip pulzní oxymetrie",
+      "body": "**Pulzní oxymetrie** spojuje **spektrofotometrii** (Beer–Lambertův zákon $I = I_0 \\cdot e^{-\\varepsilon(\\lambda) c d}$) a **fotopletysmografii** (oddělení pulzující arteriální složky od statické tkáňové a žilní složky).\n\nSonda střídavě bliká dvěma LED diodami (frekvence stovek Hz) + vkládá **fázi tmy** pro odečet rušivého okolního světla:\n\n- **Červená LED ($\\lambda \\approx 660\\,\\mathrm{nm}$):** silně ji pohlcuje **deoxyhemoglobin ($\\mathrm{Hb}$)**.\n- **Infračervená LED ($\\lambda \\approx 940\\,\\mathrm{nm}$):** silněji ji pohlcuje **oxyhemoglobin ($\\mathrm{HbO}_2$)**.\n- V **isosbestickém bodě** ($\\approx 805\\,\\mathrm{nm}$) mají $\\mathrm{Hb}$ i $\\mathrm{HbO}_2$ shodnou absorpci.\n\nPro odstranění vlivu tloušťky prstu a pigmentu se počítá bezrozměrný poměr normalizovaných pulzních složek:\n\n$$R = \\frac{(AC/DC)_{660}}{(AC/DC)_{940}}$$\n\nHodnota $\\mathrm{SpO}_2$ se pak odečítá z **empirické kalibrační křivky** (získané na dobrovolnících proti laboratornímu CO-oxymetru; pro $R \\approx 0{,}5$ je $\\mathrm{SpO}_2 \\approx 100\\,\\%$, pro $R \\approx 1{,}0$ cca $85\\,\\%$).",
+      "image": {
+        "src": "images/oxy-spiro.svg",
+        "alt": "Absorpční spektrum Hb a HbO2 při 660 a 940 nm (vlevo) a spirometrická křivka průtok-objem (vpravo)",
+        "caption": "Obr. 1. Princip pulzní oxymetrie (vlevo) a křivka průtok–objem u normy, obstrukce a restrikce (vpravo)."
+      }
+    },
+    {
+      "id": "os-seg-3",
+      "type": "segment",
+      "heading": "Senzory, zdroje chyb SpO₂ a regionální oxymetrie (NIRS)",
+      "body": "Senzory pulzní oxymetrie jsou **transmisní** (prst, ušní lalůček — LED naproti fotodiodě) nebo **reflexní** (čelo, hrudník — LED i fotodioda vedle sebe).\n\nHlavní **zdroje chyb** klasického dvouvlnového oxymetru:\n\n- **Dyshemoglobiny:** **karboxyhemoglobin ($\\mathrm{COHb}$, otrava CO)** imituje absorpci $\\mathrm{HbO}_2$ → **falešně vysoké $\\mathrm{SpO}_2$**; **methemoglobin ($\\mathrm{MetHb}$)** pohlcuje obě vlnové délky podobně ($R \\to 1$) → stahuje údaj k **$85\\,\\%$** bez ohledu na skutečnou saturaci. Řešením jsou **vícevlnové CO-oxymetry** (7–8+ vlnových délek).\n- **Pohybové artefakty a nízká perfuze** (šok, podchlazení, vazopresory): slabá pulzní AC složka (moderní algoritmy typu *Masimo SET* oddělují venózní pohybový šum adaptivní filtrací).\n- **Nitrožilní barviva** (methylenová modř — přechodný prudký pokles $\\mathrm{SpO}_2$), tmavý lak na nehty, silné okolní světlo.\n\n**Regionální oxymetrie (NIRS — Near-Infrared Spectroscopy)** využívá průnik blízkého IČ světla ($700\\text{–}1000\\,\\mathrm{nm}$) i přes lebeční kost a měří **tkáňovou saturaci $\\mathrm{rSO}_2$** (vážený průměr ~70 % žilní a ~30 % arteriální krve — nevyžaduje pulzní tok; klíčová v kardiochirurgii při mimotělním oběhu a u novorozenců)."
+    },
+    {
+      "id": "os-quiz-1",
+      "type": "quiz",
+      "question": "Jaký je typický projev **methemoglobinemie (vysoký MetHb)** na klasickém dvouvlnovém pulzním oxymetru?",
+      "options": [
+        "Údaj $\\mathrm{SpO}_2$ se bez ohledu na skutečnou saturaci blíží hodnotě kolem **$85\\,\\%$** ($R \\to 1$).",
+        "Přístroj ukazuje vždy $100\\,\\%$.",
+        "Přístroj zobrazí chybu senzoru a vypne se.",
+        "Údaj $\\mathrm{SpO}_2$ přesně sleduje skutečnou frakční saturaci kyslíkem."
+      ],
+      "correctIndex": 0,
+      "explanation": "Methemoglobin silně absorbuje jak červené ($660\\,\\mathrm{nm}$), tak infračervené ($940\\,\\mathrm{nm}$) světlo, takže poměr $R$ konverguje k $1$, což na kalibrační křivce odpovídá cca $85\\,\\%$."
+    },
+    {
+      "id": "os-quiz-2",
+      "type": "quiz",
+      "question": "Čím se zásadně liší **regionální mozková oxymetrie (NIRS)** od klasické pulzní oxymetrie ($\\mathrm{SpO}_2$)?",
+      "options": [
+        "NIRS měří pouze arteriální složku a vyžaduje silný pulzní tok.",
+        "NIRS nevyžaduje pulzní tok a měří smíšenou tkáňovou saturaci ($\\mathrm{rSO}_2$, cca 70 % venózní a 30 % arteriální krve) v hloubce pod senzorem.",
+        "NIRS používá rentgenové záření.",
+        "NIRS měří koncentraci $\\mathrm{CO}_2$ ve vydechovaném vzduchu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Díky tomu, že NIRS nevyžaduje pulzaci, spolehlivě monitoruje okysličení mozku i během bezpulzního mimotělního oběhu v kardiochirurgii nebo při těžkém šoku."
+    },
+    {
+      "id": "os-seg-4",
+      "type": "segment",
+      "heading": "Mechanika dýchání: ventilace, perfuze, poddajnost a odpor",
+      "body": "Účinná výměna plynů v plicích závisí na vyváženém poměru **alveolární ventilace a plicní perfuze ($\\dot{V}_A/\\dot{Q}$)** (v ideálním případě $\\approx 0{,}8\\text{–}1$):\n\n- **Anatomický mrtvý prostor ($V_D \\approx 150\\,\\mathrm{ml}$):** objem dýchacích cest, kde neprobíhá výměna plynů (při $\\mathrm{TV} = 500\\,\\mathrm{ml}$ se do alveolů dostane jen $350\\,\\mathrm{ml}$ čerstvého vzduchu).\n- **Poddajnost plic (Compliance, $C = \\Delta V / \\Delta P$):** schopnost plic roztáhnout se při změně tlaku — klesá u plicní fibrózy a ARDS (tuhé plíce), roste u emfyzému.\n- **Odpor dýchacích cest (Resistance, $R = \\Delta P / \\dot{V}$):** prudce roste při zúžení bronchů (astma, CHOPN — $R \\propto 1/r^4$)."
+    },
+    {
+      "id": "os-seg-5",
+      "type": "segment",
+      "heading": "Statické plicní objemy a kapacity",
+      "body": "Celkový objem plic se rozkládá na **4 nepřekrývající se základní objemy**, jejichž součty tvoří **4 kapacity**:\n\n- **TV (dechový objem):** klidový nádech/výdech ($\\approx 0{,}5\\,\\mathrm{l}$).\n- **IRV (inspirační rezervní objem):** maximální dodatečný nádech nad TV ($\\approx 2{,}5\\text{–}3{,}0\\,\\mathrm{l}$).\n- **ERV (exspirační rezervní objem):** maximální dodatečný výdech pod TV ($\\approx 1{,}0\\text{–}1{,}2\\,\\mathrm{l}$).\n- **RV (reziduální objem):** vzduch zůstávající v plicích po maximálním výdechu ($\\approx 1{,}2\\text{–}1{,}5\\,\\mathrm{l}$ — **nelze změřit spirometrií**!).\n\nKapacity:\n\n- **Vitální kapacita:** $\\mathrm{VC} = \\mathrm{TV} + \\mathrm{IRV} + \\mathrm{ERV}$.\n- **Funkční reziduální kapacita:** $\\mathrm{FRC} = \\mathrm{ERV} + \\mathrm{RV}$ (klidová rovnovážná poloha hrudníku a plic).\n- **Inspirační kapacita:** $\\mathrm{IC} = \\mathrm{TV} + \\mathrm{IRV}$.\n- **Celková kapacita plic:** $\\mathrm{TLC} = \\mathrm{VC} + \\mathrm{RV}$."
+    },
+    {
+      "id": "os-seg-6",
+      "type": "segment",
+      "heading": "Dynamická spirometrie, křivka průtok–objem a ventilační poruchy",
+      "body": "Základem klinické spirometrie je manévr usilovného výdechu po maximálním nádechu, zobrazený jako **křivka průtok–objem** (výdech nad osou, nádech pod osou):\n\n- **FVC:** usilovná vitální kapacita.\n- **FEV~1~:** objem vydechnutý za 1. sekundu usilovného výdechu.\n- **PEF:** vrcholový výdechový průtok (závislý na úsilí pacienta).\n- **FEF~25–75~:** střední výdechový průtok — citlivý ukazatel postižení malých dýchacích cest.\n- **Tiffeneauův index ($\\mathrm{FEV}_1/\\mathrm{FVC}$):** klíčový pro rozlišení typu poruchy:\n  - **Obstrukční porucha** (astma, CHOPN): **$\\mathrm{FEV}_1/\\mathrm{FVC} < 70\\,\\%$**, výrazný pokles $\\mathrm{FEV}_1$, konkávní projmutí výdechové křivky. **Bronchodilatační test** (salbutamol): nárůst $\\mathrm{FEV}_1$ o $\\ge 12\\,\\%$ a $\\ge 200\\,\\mathrm{ml}$ svědčí pro reverzibilní obstrukci (astma).\n  - **Restrikční porucha** (fibróza, deformity hrudníku): snížená $\\mathrm{FVC}$ i $\\mathrm{TLC}$, ale poměr $\\mathrm{FEV}_1/\\mathrm{FVC}$ je normální nebo zvýšený ($> 75\\,\\%$)."
+    },
+    {
+      "id": "os-quiz-3",
+      "type": "quiz",
+      "question": "Pacient má $\\mathrm{FVC} = 58\\,\\%$ náležité hodnoty, $\\mathrm{TLC} = 60\\,\\%$ náležité hodnoty a Tiffeneauův index $\\mathrm{FEV}_1/\\mathrm{FVC} = 84\\,\\%$. O jakou ventilační poruchu se jedná?",
+      "options": [
+        "Těžkou obstrukční ventilační poruchu.",
+        "Restrikční ventilační poruchu (snížené objemy plic při zachovaném poměru $\\mathrm{FEV}_1/\\mathrm{FVC}$).",
+        "Zcela normální spirometrický nález.",
+        "Chybu kalibrace pneumotachografu."
+      ],
+      "correctIndex": 1,
+      "explanation": "U restrikčních poruch (např. plicní fibróza) se zmenšují všechny plicní objemy (FVC, TLC), ale průchodnost dýchacích cest zůstává zachována, takže poměr $\\mathrm{FEV}_1/\\mathrm{FVC}$ je normální až vyšší."
+    },
+    {
+      "id": "os-seg-7",
+      "type": "segment",
+      "heading": "Snímače průtoku ve spirometrech, kalibrace a BTPS",
+      "body": "Moderní spirometry měří okamžitý **objemový průtok $\\dot{V}(t)$** a objem počítají numerickou integrací:\n\n- **Fleischův a Lillyho pneumotachograf:** převádí laminární proudění přes svazek kapilár (Fleisch) či jemnou síťku (Lilly) na malý tlakový spád $\\Delta p \\propto \\dot{V}$ snímaný diferenčním tlakoměrem. Musí být **vyhřívaný** ($\\approx 37\\,^\\circ\\mathrm{C}$), aby nekondenzovala vodní pára.\n- **Ultrazvukový průtokoměr (transit-time):** měří rozdíl doby letu ultrazvuku po proudu a proti proudu vzduchu — bez pohyblivých částí, zanedbatelný odpor, dlouhodobá stabilita.\n- **Turbínkový snímač:** optické čítání otáček lehké vrtulky (levný, přenosný, ale citlivý na setrvačnost při náhlém zastavení).\n- **Termoanemometr (horký drát):** změna elektrického výkonu nutného k udržení konstantní teploty vlákna.\n\n**Kalibrace a BTPS:** spirometry se denně ověřují **kalibrační $3\\,\\mathrm{l}$ stříkačkou** (při různých rychlostech průtoku, tolerance $\\pm 3\\,\\%$). Naměřené objemy za okolních podmínek (ATPS) se musí přepočítat na podmínky v plicích — **BTPS** ($37\\,^\\circ\\mathrm{C}$, atmosférický tlak, $100\\,\\%$ nasycení vodní párou)."
+    },
+    {
+      "id": "os-seg-8",
+      "type": "segment",
+      "heading": "Měření reziduálního objemu (pletysmografie) a difuzní kapacity (DLco)",
+      "body": "K doplnění parametrů, které klasická spirometrie neumí změřit ($\\mathrm{RV}$, $\\mathrm{FRC}$, $\\mathrm{TLC}$), slouží pokročilé metody:\n\n- **Celotělová pletysmografie (Bodybox):** pacient sedí v hermeticky uzavřené kabině o známém objemu a krátce dýchá proti uzavřené klapce (*panting*). Z drobných změn tlaku v ústech a v kabině se na základě **Boyle–Mariottova zákona** ($p_1 V_1 = p_2 V_2$) přesně určí nitrohrudní objem plynu ($\\mathrm{ITGV} \\approx \\mathrm{FRC}$), a tím i $\\mathrm{RV}$ a $\\mathrm{TLC}$ — navíc umožňuje změřit odpor dýchacích cest ($R_{aw}$).\n- **Diluční metoda s heliem (He):** pacient dýchá v uzavřeném okruhu se známou koncentrací nerozpustného helia, dokud se nepromíchá s plícemi ($C_1 V_1 = C_2(V_1 + \\mathrm{FRC})$).\n- **Difuzní kapacita plic ($\\mathrm{DL}_{\\mathrm{CO}}$):** jednorázový nádech stopového množství oxidu uhelnatého ($0{,}3\\,\\%$ CO) se zadržením dechu na $10\\,\\mathrm{s}$ hodnotí propustnost alveolokapilární membrány (klesá u fibrózy i emfyzému)."
+    },
+    {
+      "id": "os-quiz-4",
+      "type": "quiz",
+      "question": "Na jakém fyzikálním zákoně je založeno stanovení nitrohrudního objemu plynu (FRC/RV) v **celotělovém pletysmografu (Bodyboxu)**?",
+      "options": [
+        "Na Beer–Lambertově zákoně.",
+        "Na Boyle–Mariottově zákoně ($p_1 V_1 = p_2 V_2$ při konstantní teplotě).",
+        "Na Faradayově zákoně elektromagnetické indukce.",
+        "Na Dopplerově principu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Při dýchacím úsilí proti uzavřené klapce se v kabině mění objem hrudníku a tlak v ústech i v boxu za izotermických podmínek, což umožňuje přesný výpočet nitrohrudního objemu plynu z Boyle–Mariottova zákona."
+    },
+    {
+      "id": "os-quiz-5",
+      "type": "quiz",
+      "question": "Proč musí být **Fleischův či Lillyho pneumotachograf** vybaven elektrickým vyhříváním měřicí hlavy?",
+      "options": [
+        "Aby se zničily bakterie ve vydechovaném vzduchu.",
+        "Aby uvnitř kapilár či síťky nekondenzovala vlhkost z teplého vydechovaného vzduchu, což by změnilo odpor a zkreslilo měření průtoku.",
+        "Aby se snížila teplota na $0\\,^\\circ\\mathrm{C}$.",
+        "Aby se zvýšila koncentrace kyslíku."
+      ],
+      "correctIndex": 1,
+      "explanation": "Kondenzace vodní páry v jemných kapilárách nebo na síťce mění jejich průřez, narušuje laminární proudění a zvyšuje hydraulický odpor, čímž zkresluje převod $\\Delta p \\to \\dot{V}$."
+    }
+  ]
+}
