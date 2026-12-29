@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+  <rect width="720" height="260" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="258" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <line x1="395" y1="16" x2="395" y2="244" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Left: Doppler geometry -->
+  <g font-family="Georgia, serif" fill="#1D1A16">
+    <text x="198" y="32" text-anchor="middle" font-size="15" font-weight="700">Geometrie Dopplerova měření</text>
+
+    <!-- Vessel walls -->
+    <rect x="28" y="138" width="340" height="54" fill="#F1E4E1" stroke="none" />
+    <line x1="28" y1="138" x2="368" y2="138" stroke="#8D4B3F" stroke-width="2" />
+    <line x1="28" y1="192" x2="368" y2="192" stroke="#8D4B3F" stroke-width="2" />
+
+    <!-- Blood flow arrow -->
+    <line x1="62" y1="165" x2="290" y2="165" stroke="#8D4B3F" stroke-width="2.2" />
+    <polygon points="290,165 278,159 278,171" fill="#8D4B3F" />
+    <text x="318" y="170" font-size="14" font-style="italic" fill="#8D4B3F">v (krev)</text>
+
+    <!-- Probe angled -->
+    <g transform="translate(92,66) rotate(-32)">
+      <rect x="-18" y="-10" width="36" height="18" fill="#1D1A16" />
+    </g>
+    <text x="58" y="58" font-size="12" fill="#5A5449">sonda (f₀)</text>
+
+    <!-- Ultrasound beam to vessel -->
+    <line x1="100" y1="74" x2="188" y2="165" stroke="#1D1A16" stroke-width="1.8" stroke-dasharray="5,3" />
+    <circle cx="188" cy="165" r="5" fill="#1D1A16" />
+
+    <!-- Angle theta arc -->
+    <path d="M 158,134 A 42,42 0 0,0 146,165" fill="none" stroke="#556B4D" stroke-width="1.8" />
+    <text x="136" y="152" font-size="15" font-style="italic" fill="#556B4D">θ</text>
+
+    <text x="198" y="218" text-anchor="middle" font-size="14" font-weight="700">f_D = (2 · f₀ · v · cos θ) / c</text>
+    <text x="198" y="237" text-anchor="middle" font-size="11" fill="#5A5449">k sondě → +f_D (červená) · od sondy → −f_D (modrá)</text>
+  </g>
+
+  <!-- Right: CW vs PW comparison -->
+  <g font-family="Georgia, serif" fill="#1D1A16">
+    <text x="558" y="32" text-anchor="middle" font-size="15" font-weight="700">CW vs. PW Doppler</text>
+
+    <!-- CW Box -->
+    <rect x="418" y="48" width="278" height="84" fill="#F7F4EC" stroke="#D4CEC0" stroke-width="1" />
+    <text x="430" y="68" font-size="13" font-weight="700">CW (Kontinuální vlna)</text>
+    <text x="430" y="88" font-size="12" fill="#5A5449">• 2 měniče (trvalé vysílání i příjem)</text>
+    <text x="430" y="105" font-size="12" fill="#5A5449">• měří i velmi vysoké rychlosti (bez aliasingu)</text>
+    <text x="430" y="122" font-size="12" fill="#8D4B3F">• nerozlišuje hloubku (vše podél svazku)</text>
+
+    <!-- PW Box -->
+    <rect x="418" y="146" width="278" height="88" fill="#F7F4EC" stroke="#D4CEC0" stroke-width="1" />
+    <text x="430" y="166" font-size="13" font-weight="700">PW (Pulzní vlna)</text>
+    <text x="430" y="186" font-size="12" fill="#5A5449">• 1 měnič (střídavě vysílá a přijímá)</text>
+    <text x="430" y="203" font-size="12" fill="#556B4D">• přesná lokalizace hloubky (vzorkovací objem)</text>
+    <text x="430" y="220" font-size="12" fill="#8D4B3F">• limit rychlosti: v_max = c² / (8 · f_c · z_max)</text>
+  </g>
+</svg>

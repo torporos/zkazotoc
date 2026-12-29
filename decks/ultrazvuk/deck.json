@@ -1,0 +1,214 @@
+{
+  "id": "ultrazvuk",
+  "title": "Ultrazvukové zobrazovací systémy",
+  "items": [
+    {
+      "id": "uz-seg-1",
+      "type": "segment",
+      "heading": "Fyzikální základy ultrazvuku v lékařství",
+      "body": "Ultrazvuk je mechanické podélné vlnění s frekvencí nad hranicí slyšitelnosti ($f > 20\\,\\mathrm{kHz}$). V klinické diagnostice se typicky používají frekvence **$2{,}5$ až $10\\,\\mathrm{MHz}$** (u povrchových struktur i více) při nízké akustické intenzitě $1$ až $10\\,\\mathrm{mW}\\cdot\\mathrm{cm}^{-2}$.\n\nRychlost šíření $c$, vlnová délka $\\lambda$ a frekvence $f$ splňují základní vztah:\n\n$$c = \\lambda \\cdot f$$\n\nPřístroje standardně počítají se střední rychlostí v měkké tkáni **$c \\approx 1540\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$** (odpovídá vlnové délce $\\lambda \\approx 0{,}6$ až $0{,}15\\,\\mathrm{mm}$). Pro srovnání: ve vzduchu je $c \\approx 330\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$, v tuku $1470\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$, v krvi $1570\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$ a v kosti až $4080\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$."
+    },
+    {
+      "id": "uz-seg-2",
+      "type": "segment",
+      "heading": "Akustická impedance, odraz a význam gelu",
+      "body": "Klíčovou veličinou určující chování vlny na rozhraní dvou prostředí je **akustická impedance** $Z$ (jednotka $\\mathrm{kg}\\cdot\\mathrm{m}^{-2}\\cdot\\mathrm{s}^{-1}$, resp. rayl):\n\n$$Z = \\rho \\cdot c$$\n\nPři kolmém dopadu na rovinné rozhraní dvou tkání s impedancemi $Z_1$ a $Z_2$ je podíl odražené intenzity (koeficient odrazu $R$) dán vztahem:\n\n$$R = \\left(\\frac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$$\n\nMěkké tkáně mají velmi podobnou impedanci ($Z \\approx 1{,}42\\text{–}1{,}65 \\times 10^6\\,\\mathrm{kg}\\cdot\\mathrm{m}^{-2}\\cdot\\mathrm{s}^{-1}$), takže na rozhraní tkání se odrazí jen malá část energie a zbytek pokračuje do hloubky. Naopak vzduch má extrémně nízkou impedanci ($0{,}00043 \\times 10^6$) a kost velmi vysokou ($6{,}12 \\times 10^6$). Bez **ultrazvukového gelu** by tenká vrstva vzduchu mezi sondou a kůží odrazila téměř $99{,}9\\,\\%$ energie — gel tedy slouží k **přizpůsobení akustických impedancí** a vytlačení vzduchu."
+    },
+    {
+      "id": "uz-quiz-1",
+      "type": "quiz",
+      "question": "Co je hlavním fyzikálním důvodem pro použití ultrazvukového gelu mezi sondou a kůží pacienta?",
+      "options": [
+        "Chlazení piezoelektrického měniče při dlouhém vyšetření.",
+        "Vytlačení vzduchu a přizpůsobení akustických impedancí, aby nedošlo k téměř úplnému odrazu vlnění.",
+        "Zvýšení frekvence vysílaného ultrazvukového signálu pro lepší rozlišení.",
+        "Potlačení Dopplerova posuvu u povrchových cév."
+      ],
+      "correctIndex": 1,
+      "explanation": "Vzduch má oproti měkké tkáni řádově nižší akustickou impedanci, takže rozhraní sonda–vzduch–kůže odráží téměř veškerou energii. Gel vzduch vytlačí a zajistí dobrou akustickou vazbu."
+    },
+    {
+      "id": "uz-seg-3",
+      "type": "segment",
+      "heading": "Útlum, rozptyl a časová regulace zesílení (TGC)",
+      "body": "Při průchodu tkání ultrazvuková vlna slábne absorpcí a rozptylem. Útlum roste **exponenciálně s hloubkou** a přibližně **lineárně s frekvencí** (koeficient útlumu $\\alpha$ v $\\mathrm{dB}\\cdot\\mathrm{cm}^{-1}\\cdot\\mathrm{MHz}^{-1}$): pro krev je nízký ($0{,}18$), pro měkkou tkáň kolem $0{,}9\\text{–}1{,}0$ a pro kost velmi vysoký ($6{,}1$).\n\n- **Odraz** nastává na rozhraních větších než vlnová délka $\\lambda$.\n- **Rozptyl** nastává na strukturách menších než $\\lambda$ (vytváří charakteristickou zrnitou texturu parenchymu i signál z erytrocytů).\n\nProtože echa z větších hloubek přicházejí později a jsou mnohem slabší, používá přijímač **časovou regulaci zesílení (TGC — Time Gain Compensation)**, která zesiluje signál v závislosti na době příchodu (hloubce). Následná logaritmická komprese upraví široký dynamický rozsah signálu do zobrazitelné škály odstínů šedi."
+    },
+    {
+      "id": "uz-quiz-2",
+      "type": "quiz",
+      "question": "Z jakého důvodu se v ultrazvukových přístrojích používá časová regulace zesílení (**TGC — Time Gain Compensation**)?",
+      "options": [
+        "Ke kompenzaci exponenciálního útlumu ech přicházejících z větších hloubek tkáně.",
+        "K převodu polárních souřadnic sektorového obrazu na pravoúhlý rastr.",
+        "K oddělení dopředného a zpětného toku krve v Dopplerově režimu.",
+        "K omezení vzniku postranních laloků vyzařovacího diagramu sondy."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hlubší struktury vracejí silně zeslabená echa později v čase. TGC proto zvyšuje zisk přijímače v závislosti na čase od vyslání pulzu, aby stejně echogenní tkáně měly v celém řezu stejný jas."
+    },
+    {
+      "id": "uz-seg-4",
+      "type": "segment",
+      "heading": "Zdroje UZV vlnění a piezoelektrický jev",
+      "body": "Srdcem ultrazvukové sondy je **piezoelektrický měnič** (např. piezokeramika PZT), který funguje obousměrně:\n\n- **Nepřímý piezoelektrický jev (vysílání):** přiložené elektrické napětí způsobí mechanickou deformaci krystalu a vyzáření akustické vlny.\n- **Přímý piezoelektrický jev (příjem):** dopadající odražené echo krystal deformuje a generuje měřitelné elektrické napětí.\n\nRezonanční frekvence měniče je určena jeho tloušťkou ($d = \\lambda/2$). Konstrukce sondy vždy řeší kompromis mezi **co nejkratším pulzem** (nutným pro dobré hloubkové rozlišení — dosahuje se tlumicí vrstvou za měničem) a **vysokou citlivostí**."
+    },
+    {
+      "id": "uz-seg-5",
+      "type": "segment",
+      "heading": "Blízké (Fresnelovo) a vzdálené (Fraunhoferovo) pole",
+      "body": "Akustické pole vysílané kruhovým měničem o průměru $D$ se dělí na dvě oblasti:\n\n- **Blízké (Fresnelovo) pole:** svazek je přibližně válcový až mírně konvergentní a končí v přirozeném ohnisku ve vzdálenosti:\n\n$$L = \\frac{D^2 - \\lambda^2}{4\\lambda} \\approx \\frac{D^2}{4\\lambda}$$\n\n- **Vzdálené (Fraunhoferovo) pole:** svazek se za hranicí $L$ rozbíhá pod úhlem $\\vartheta$ daným Fraunhoferovou formulí:\n\n$$\\sin\\vartheta = 1{,}22\\,\\frac{\\lambda}{D} \\quad \\text{(kruhový měnič)}, \\qquad \\sin\\vartheta = \\frac{\\lambda}{b} \\quad \\text{(obdélníkový měnič)}$$\n\nKlíčovou roli hraje poměr $D/\\lambda$: větší průměr nebo kratší vlnová délka prodlužuje blízké pole a zmenšuje rozbíhavost ve vzdáleném poli, avšak mimo hlavní lalok vznikají i nežádoucí **postranní laloky**.",
+      "image": {
+        "src": "images/uz-pole.svg",
+        "alt": "Schéma blízkého Fresnelova a vzdáleného Fraunhoferova pole ultrazvukového měniče",
+        "caption": "Obr. 1. Tvar ultrazvukového svazku: blízké Fresnelovo pole délky L a divergence ϑ ve vzdáleném Fraunhoferově poli."
+      }
+    },
+    {
+      "id": "uz-seg-6",
+      "type": "segment",
+      "heading": "Prostorová rozlišovací schopnost: axiální a laterální",
+      "body": "Kvalitu zobrazení určují především dvě složky prostorového rozlišení:\n\n- **Hloubkové (axiální) rozlišení** — schopnost rozlišit dva body ležící za sebou ve směru šíření svazku. Je určeno prostorovou délkou pulzu ($\\Delta z \\ge \\mathrm{SPL}/2 = n\\lambda/2$). Zlepšuje se **zkrácením pulzu** a **zvýšením frekvence** (kratší $\\lambda$), což však zároveň zvyšuje útlum a zmenšuje dosažitelmou hloubku průniku.\n- **Stranové (laterální) rozlišení** — schopnost rozlišit dva body ležící vedle sebe kolmo na osu svazku. Je dáno **šířkou UZV svazku** v dané hloubce, a proto je nejlepší v ohniskové zóně a zlepšuje se fokuzací."
+    },
+    {
+      "id": "uz-quiz-3",
+      "type": "quiz",
+      "question": "Jaký je hlavní fyzikální důsledek zvýšení pracovní frekvence ultrazvukové sondy (např. z $3{,}5\\,\\mathrm{MHz}$ na $10\\,\\mathrm{MHz}$)?",
+      "options": [
+        "Zlepší se axiální rozlišení i hloubka průniku.",
+        "Zlepší se axiální rozlišení, ale zmenší se hloubka průniku kvůli vyššímu útlumu.",
+        "Zhorší se axiální rozlišení, ale zvýší se hloubka průniku.",
+        "Frekvence sondy ovlivňuje pouze Dopplerův režim, nikoli B-mód."
+      ],
+      "correctIndex": 1,
+      "explanation": "Vyšší frekvence znamená kratší vlnovou délku $\\lambda$, tedy kratší pulz a lepší hloubkové (axiální) rozlišení. Současně však roste útlum v tkáni, takže vlna pronikne do menší hloubky."
+    },
+    {
+      "id": "uz-seg-7",
+      "type": "segment",
+      "heading": "Základní zobrazovací módy: A, B, TM (M) a C",
+      "body": "Ultrazvukové přístroje zpracovávají přijatá echa do několika klasických zobrazovacích módů:\n\n- **A-mód (Amplitude):** jednorozměrný záznam amplitudy odražených ech v závislosti na hloubce (čase) podél jednoho paprsku.\n- **B-mód (Brightness):** dvourozměrný anatomický řez v reálném čase, kde je amplituda echa převedena na jas pixelu v odstínech šedi.\n- **TM / M-mód (Time-Motion):** pevný směr jednoho paprsku, kde na svislé ose je hloubka a na vodorovné ose čas — ideální pro sledování rychlých pohybů (např. srdečních chlopní).\n- **C-mód:** řez v rovině kolmé na směr šíření svazku v pevně zvolené hloubce.\n\nSpojením B-módu a Dopplerova měření (**Q-módu**) vznikají **duplexní** (B-Q) nebo **triplexní** (M-B-Q) systémy, které současně poskytují anatomickou i funkční informaci.",
+      "image": {
+        "src": "images/uz-mody.svg",
+        "alt": "Porovnání zobrazovacích módů A, B a TM/M",
+        "caption": "Obr. 2. Přehled základních módů: A-mód (amplituda), B-mód (2D jasový řez) a TM/M-mód (pohyb rozhraní v čase)."
+      }
+    },
+    {
+      "id": "uz-quiz-4",
+      "type": "quiz",
+      "question": "Jak je charakterizován **TM (M) mód** v ultrazvukovém zobrazování?",
+      "options": [
+        "Zobrazuje jednorozměrné špičky amplitudy ech v závislosti na hloubce.",
+        "Zobrazuje 2D anatomický řez ve stupních šedi v reálném čase.",
+        "Zobrazuje časový vývoj polohy (hloubky) odrážejících rozhraní podél jedné pevné linie svazku.",
+        "Zobrazuje pouze výkon Dopplerova signálu bez anatomického podkladu."
+      ],
+      "correctIndex": 2,
+      "explanation": "V TM (Time-Motion) módu směřuje paprsek stále jedním směrem a přístroj zaznamenává hloubku ech v závislosti na čase — využívá se zejména v echokardiografii k hodnocení pohybu chlopní a stěn."
+    },
+    {
+      "id": "uz-seg-8",
+      "type": "segment",
+      "heading": "Typy sond a vychylování ultrazvukového svazku",
+      "body": "Aby bylo možné sestavit 2D obraz v B-módu, musí se UZV paprsek systematicky posouvat (rozkládat) — dříve mechanicky (rotační či kývající měnič), dnes téměř výhradně **elektronicky** pomocí pole desítek až stovek piezoelementů:\n\n- **Lineární sonda (Linear Array):** rovná řada měničů, vytváří pravoúhlý obraz; typicky vyšší frekvence ($5\\text{–}15\\,\\mathrm{MHz}$) pro povrchové struktury, cévy a měkké tkáně.\n- **Konvexní sonda (Curved Array):** zakřivená řada měničů, širší vějířovité zorné pole v hloubce; typicky $3{,}5\\text{–}6{,}5\\,\\mathrm{MHz}$ pro břišní vyšetření a gynekologii.\n- **Fázovaná sektorová sonda (Phased Array):** malá kontaktní plocha, svazek je elektronicky vychylován fázovým zpožděním buzení; ideální pro **echokardiografii** přes úzké mezižeberní okno.\n- **Anulární sonda:** soustředné prstence měničů umožňující symetrickou fokuzaci ve všech rovinách.",
+      "image": {
+        "src": "images/uz-sondy-fokuzace.svg",
+        "alt": "Geometrie lineární, konvexní a sektorové sondy a princip elektronické fokuzace",
+        "caption": "Obr. 3. Geometrie zorného pole základních elektronických sond (vlevo) a princip elektronické fokuzace pomocí časového zpoždění (vpravo)."
+      }
+    },
+    {
+      "id": "uz-seg-9",
+      "type": "segment",
+      "heading": "Fokuzace ultrazvukového svazku",
+      "body": "Zúžení svazku v zájmové hloubce zásadně zlepšuje **stranové (laterální) rozlišení**. V praxi se kombinují tyto přístupy:\n\n- **Akustická čočka / zrcadla:** pevné mechanické zaostření (často zajišťuje fokuzaci v elevační rovině kolmé na rovinu řezu).\n- **Elektronická statická fokuzace (vysílání):** krajní prvky aktivní skupiny se budí o mikrosekundy dříve než středové, takže vlnoplochy se konstruktivně sečtou v zvoleném ohnisku $F$.\n- **Elektronická dynamická fokuzace (příjem):** přístroj během příjmu ech plynule přelazuje zpožďovací linky s rostoucím časem (hloubkou), takže přijímaný obraz je zaostřený v celém hloubkovém rozsahu.\n- **Dynamická změna efektivní apertury:** pro malé hloubky se aktivuje méně prvků a s rostoucí hloubkou se apertura rozšiřuje."
+    },
+    {
+      "id": "uz-quiz-5",
+      "type": "quiz",
+      "question": "Který typ ultrazvukové sondy je nejvhodnější pro vyšetření srdce přes úzké mezižeberní akustické okno?",
+      "options": [
+        "Vysokofrekvenční lineární sonda ($10\\,\\mathrm{MHz}$).",
+        "Fázovaná sektorová sonda (Phased Array) s malou kontaktní plochou.",
+        "Široká konvexní břišní sonda.",
+        "Jednoměničová A-mód sonda."
+      ],
+      "correctIndex": 1,
+      "explanation": "Fázovaná sektorová sonda má velmi malou kontaktní plochu, která se vejde mezi žebra, a díky fázovému vychylování svazku vytvoří široký vějířovitý obraz celého srdce v hloubce."
+    },
+    {
+      "id": "uz-seg-10",
+      "type": "segment",
+      "heading": "Geometrická distorze a digitální konverze obrazu",
+      "body": "Výsledný B-obraz může obsahovat **geometrické distorze a artefakty**, které vznikají zejména:\n\n- odchylkou skutečné rychlosti šíření $c$ od předpokládaných $1540\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$,\n- **násobnými reflexemi** (reverberacemi) mezi silnými rozhraními,\n- lomem vlny na šikmých rozhraních různé skladby tkání,\n- konečnou šířkou svazku a pohybem tkáňových struktur během snímání.\n\nU sektorových a konvexních sond jsou data nasnímána v **polárních souřadnicích** $(R, \\Theta)$, zatímco monitor pracuje s pravoúhlým pixelovým rastrem $(X, Y)$. Digitální **konvertor obrazu** proto převádí souřadnice ($\\Theta = \\operatorname{arctg}(X/Y)$, $R = Y/\\cos\\Theta$) a dopočítává hodnoty mezi liniemi svazku pomocí bilineární interpolace ve vyrovnávací paměti."
+    },
+    {
+      "id": "uz-seg-11",
+      "type": "segment",
+      "heading": "Dopplerův princip v ultrasonografii",
+      "body": "Dopplerovská ultrasonografie využívá frekvenční posuv vlnění odraženého od pohybujících se částic krve — především **erytrocytů** (červených krvinek). Protože krvinka funguje nejprve jako pohybující se přijímač a následně jako pohybující se zdroj odražené vlny, uplatní se Dopplerův jev **dvakrát** (faktor $2$):\n\n$$f_D = f_r - f_0 = \\frac{2 \\cdot f_0 \\cdot v \\cdot \\cos\\theta}{c}$$\n\nkde $f_0$ je vysílaná frekvence, $v$ rychlost toku krve, $c$ rychlost ultrazvuku v tkáni a $\\theta$ úhel mezi UZV svazkem a směrem toku krve.\n\nKladný posuv ($f_D > 0$) znamená tok **k sondě** (v barevném mapování tradičně červeně), záporný ($f_D < 0$) tok **od sondy** (modře). K rozlišení směru nestačí jednoduchý násobič (který ztratí znaménko $\\cos(-\\omega_D t) = \\cos(\\omega_D t)$); přístroje proto používají **směrový kvadraturní (fázový) demodulátor** se dvěma větvemi posunutými o $90^\\circ$.",
+      "image": {
+        "src": "images/uz-doppler.svg",
+        "alt": "Geometrie Dopplerova měření a srovnání kontinuálního (CW) a pulzního (PW) Dopplera",
+        "caption": "Obr. 4. Vliv úhlu θ na Dopplerův posuv (vlevo) a klíčové rozdíly mezi CW a PW Dopplerem (vpravo)."
+      }
+    },
+    {
+      "id": "uz-quiz-6",
+      "type": "quiz",
+      "question": "Jaký Dopplerův frekvenční posuv $f_D$ naměří sonda, pokud ultrazvukový svazek dopadá přesně **kolmo** ($\\theta = 90^\\circ$) na směr proudění krve v cévě?",
+      "options": [
+        "Maximální možný kladný posuv.",
+        "Nulový posuv ($f_D = 0$), protože $\\cos 90^\\circ = 0$.",
+        "Poloviční posuv oproti úhlu $0^\\circ$.",
+        "Záporný posuv bez ohledu na směr toku."
+      ],
+      "correctIndex": 1,
+      "explanation": "V Dopplerově rovnici $f_D = (2 f_0 v \\cos\\theta)/c$ je pro $\\theta = 90^\\circ$ hodnota $\\cos 90^\\circ = 0$, takže přístroj žádný průtok nezaznamená. V praxi se měří pod úhlem nejvýše $60^\\circ$."
+    },
+    {
+      "id": "uz-seg-12",
+      "type": "segment",
+      "heading": "Kontinuální (CW) vs. pulzní (PW) Doppler a limit rychlosti",
+      "body": "Podle způsobu vysílání a příjmu rozlišujeme dva základní spektrální Dopplerovské režimy:\n\n- **CW Doppler (Continuous Wave):** sonda obsahuje **dva piezoelementy** — jeden trvale vysílá a druhý trvale přijímá. Dokáže změřit i velmi vysoké rychlosti (např. na stenotických chlopních) bez aliasingu, ale **nerozlišuje hloubku** (snímá všechny rychlosti podél celého svazku).\n- **PW Doppler (Pulsed Wave):** využívá **jeden piezoelement**, který střídavě vysílá krátké pulzy a čeká na echo ze zvolené hloubky (tzv. **vzorkovací objem**). Díky časovému hradlování přesně lokalizuje hloubku měření, ale je omezen vzorkovacím (Nyquistovým) limitem maximální jednoznačně měřitelné rychlosti:\n\n$$v_{\\max} = \\frac{c^2}{8 \\cdot f_c \\cdot z_{\\max}}$$\n\nNapříklad pro $f_c = 2\\,\\mathrm{MHz}$, $c = 1500\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$ a hloubku $z_{\\max} = 10\\,\\mathrm{cm}$ lze v PW režimu bez aliasingu změřit maximálně $v_{\\max} \\approx 1{,}4\\,\\mathrm{m}\\cdot\\mathrm{s}^{-1}$."
+    },
+    {
+      "id": "uz-quiz-7",
+      "type": "quiz",
+      "question": "Jaká je hlavní výhoda a hlavní nevýhoda **pulzního (PW) Dopplera** oproti kontinuálnímu (CW) Doppleru?",
+      "options": [
+        "Výhoda: měří neomezeně vysoké rychlosti. Nevýhoda: nerozlišuje hloubku.",
+        "Výhoda: přesně rozlišuje hloubku měřeného vzorkovacího objemu. Nevýhoda: má omezený rozsah měřitelných rychlostí (aliasing).",
+        "Výhoda: nevyžaduje ultrazvukový gel. Nevýhoda: funguje jen na frekvencích nad $15\\,\\mathrm{MHz}$.",
+        "Výhoda: zobrazuje pouze statické tkáně. Nevýhoda: vyžaduje dva oddělené krystaly."
+      ],
+      "correctIndex": 1,
+      "explanation": "PW Doppler umožňuje přesně vybrat hloubku vzorkovacího objemu v konkrétní cévě, avšak opakovací frekvence pulzů (PRF) limituje maximální jednoznačně měřitelnou rychlost."
+    },
+    {
+      "id": "uz-seg-13",
+      "type": "segment",
+      "heading": "Barevné mapování průtoku (CFI) a odvozené modality",
+      "body": "Systémy **CFI (Colour Flow Imaging)** promítají Dopplerovskou informaci barevně přímo do 2D B-obrazu. Mezi hlavní modality patří:\n\n- **Colour Doppler Imaging (CDI):** v každém pixelu kóduje **střední rychlost a směr** toku (červeně k sondě, modře od sondy; jas/sytost odpovídá rychlosti).\n- **Power Doppler (výkonový):** zobrazuje celkový **výkon (energii)** Dopplerova signálu. Je mnohem citlivější na pomalé toky a méně závislý na úhlu $\\theta$, ale bez směrové informace (tu doplňuje *Directional Power Doppler*).\n- **Harmonic Colour / Power Doppler:** vyhodnocuje harmonické složky signálu, výrazně posílené při podání **mikrobublinkových kontrastních látek**.\n- **Colour Doppler M-mode:** spojuje vysoké časové rozlišení M-módu s barevným mapováním toku.\n- **Doppler Tissue Imaging (DTI):** upravený filtr pro zachycení signálů o **vysoké amplitudě a nízké frekvenci** — tedy pohybu samotné tkáně (např. myokardu), nikoli krve."
+    },
+    {
+      "id": "uz-seg-14",
+      "type": "segment",
+      "heading": "Ultrafast Doppler a moderní trendy v ultrasonografii",
+      "body": "Současný vývoj ultrazvukových systémů posouvá jak časové rozlišení, tak funkční a kvantitativní diagnostiku:\n\n- **Ultrafast Doppler:** namísto postupného řádkového skenování vysílá rovinné vlny do celého řezu najednou. Zatímco klasické CFI získá jen cca $10$ vzorků na pixel (pouze odhad střední rychlosti) a klasický PW Doppler $50\\text{–}150$ vzorků jen v jednom bodě, **Ultrafast Doppler** získá **$50\\text{–}150$ vzorků pro každý pixel v celém obraze současně**.\n- **Elastografie:** mapuje mechanickou tuhost tkání — umožňuje odlišit tuhá maligní ložiska od měkčích benigních i tam, kde jsou v běžném B-módu nerozlišitelná.\n- **Echokontrastní látky (CEUS):** stabilizované mikrobubliny plynu (např. s albuminovým obalem) silně zesilují zpětný rozptyl a generují harmonické frekvence pro hodnocení perfuze.\n- **Další směry:** 3D/4D objemové zobrazení, **endosonografie** (UZV sonda na konci endoskopu), intraoperační a panoramatický ultrazvuk, bezdrátové kapesní sondy a kontinuální hlídání expozičních podmínek proti tepelnému a kavitačnímu poškození tkání."
+    },
+    {
+      "id": "uz-quiz-8",
+      "type": "quiz",
+      "question": "Jakou zásadní výhodu přináší **Ultrafast Doppler** oproti konvenčnímu CFI a klasickému PW Doppleru?",
+      "options": [
+        "Zcela eliminuje potřebu akustické vazby (gelu).",
+        "Umožňuje získat kompletní Dopplerovskou spektrální informaci ($50\\text{–}150$ vzorků na pixel) současně ve všech pixelech celého obrazu.",
+        "Používá ionizující záření pro ostřejší zobrazení kostních struktur.",
+        "Snižuje počet piezoelektrických prvků v sondě na jediný krystal."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ultrafast Doppler snímá celý řez rovinnými vlnami při extrémně vysoké snímkové frekvenci, takže poskytuje plnou Dopplerovskou informaci v každém pixelu obrazu najednou."
+    }
+  ]
+}
