@@ -343,15 +343,18 @@ export function App() {
         {!loading && decks.length === 1 && decks[0].isSample && (
           <div className="sample-notice">
             <span>
-              Prohlížíte vestavěný ukázkový balíček. Připojte v Nastavení svůj GitHub repozitář pro
-              synchronizaci vlastních poznámek.
+              Prohlížíte vestavěnou ukázku. Klepněte na Synchronizovat pro stažení obsahu z{' '}
+              <code>
+                {settings.owner}/{settings.repo}
+              </code>{' '}
+              nebo změňte repozitář v Nastavení.
             </span>
             <button
               type="button"
               className="btn btn-sm"
-              onClick={() => setSettingsOpen(true)}
+              onClick={() => void handleSync()}
             >
-              Nastavit GitHub
+              Synchronizovat
             </button>
           </div>
         )}

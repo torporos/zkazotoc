@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import type { AppSettings, SyncProgress } from '../types';
+import { DEFAULT_GITHUB_REPO } from '../storage/settings';
 
 interface SettingsModalProps {
   settings: AppSettings;
@@ -163,6 +164,27 @@ export function SettingsModal({
                 onClick={() => void handleSaveAndSync()}
               >
                 {isSyncing ? 'Synchronizuji…' : 'Synchronizovat z GitHubu'}
+              </button>
+              <button
+                type="button"
+                className="btn btn-sm"
+                disabled={
+                  form.owner === DEFAULT_GITHUB_REPO.owner &&
+                  form.repo === DEFAULT_GITHUB_REPO.repo &&
+                  form.branch === DEFAULT_GITHUB_REPO.branch &&
+                  form.contentDir === DEFAULT_GITHUB_REPO.contentDir
+                }
+                onClick={() =>
+                  setForm({
+                    ...form,
+                    owner: DEFAULT_GITHUB_REPO.owner,
+                    repo: DEFAULT_GITHUB_REPO.repo,
+                    branch: DEFAULT_GITHUB_REPO.branch,
+                    contentDir: DEFAULT_GITHUB_REPO.contentDir,
+                  })
+                }
+              >
+                Výchozí ({DEFAULT_GITHUB_REPO.owner}/{DEFAULT_GITHUB_REPO.repo})
               </button>
               <span className="sync-timestamp">
                 Poslední synchronizace: {formatLastSynced(settings.lastSyncedAt)}
