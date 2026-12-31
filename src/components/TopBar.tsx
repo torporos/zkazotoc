@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react';
 import type { FilterMode, OrderMode, SyncProgress, ThemeMode } from '../types';
 
 interface TopBarProps {
@@ -37,8 +38,38 @@ export function TopBar({
       ? Math.min(100, Math.round((syncProgress.current / syncProgress.total) * 100))
       : 0;
 
+  const [hidden, setHidden] = useState(false);
+  const lastScrollY = useRef(0);
+
+  useEffect(() => {
+    lastScrollY.current = window.scrollY;
+
+    const handleScroll = () => {
+      const currentY = Math.max(0, window.scrollY);
+      const delta = currentY - lastScrollY.current;
+
+      if (currentY <= 60) {
+        setHidden(false);
+        lastScrollY.current = currentY;
+        return;
+      }
+
+      if (Math.abs(delta) < 8) return;
+
+      if (delta > 0) {
+        setHidden(true);
+      } else {
+        setHidden(false);
+      }
+      lastScrollY.current = currentY;
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   return (
-    <header className="topbar-wrap">
+    <header className={`topbar-wrap${hidden && !isSyncing ? ' topbar-hidden' : ''}`}>
       <div className="topbar">
         <button
           type="button"
