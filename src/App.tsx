@@ -82,7 +82,8 @@ export function App() {
   const [composeOpen, setComposeOpen] = useState(false);
   const [composeDefaultDeckId, setComposeDefaultDeckId] = useState<string>('');
   const [settingsOpen, setSettingsOpen] = useState(false);
-  const [accessModalOpen, setAccessModalOpen] = useState(false);
+  const [accessModalTab, setAccessModalTab] = useState<'request' | 'activate' | null>(null);
+  const [accessBannerDismissed, setAccessBannerDismissed] = useState(false);
   const [lightbox, setLightbox] = useState<LightboxState | null>(null);
   const [syncProgress, setSyncProgress] = useState<SyncProgress>(IDLE_SYNC);
 
@@ -625,7 +626,7 @@ export function App() {
     setComposeOpen(true);
   };
 
-  const openAccessRequest = () => setAccessModalOpen(true);
+  const openAccessRequest = (tab: 'request' | 'activate' = 'request') => setAccessModalTab(tab);
 
   const activeSubjectDeck =
     activeView.kind === 'subject-profile'
@@ -667,6 +668,41 @@ export function App() {
                 >
                   Synchronizovat
                 </button>
+              </div>
+            )}
+
+            {!canWrite && !accessBannerDismissed && (
+              <div className="access-banner" role="region" aria-label="Aktivace přístupu pro spolužáky">
+                <div className="access-banner-copy">
+                  <strong>Chcete komentovat a přidávat vlastní příspěvky?</strong>
+                  <span>
+                    Zvolte si <code>@handle</code> a odešlete krátkou ověřovací zprávu pro získání
+                    přístupového tokenu (PAT).
+                  </span>
+                </div>
+                <div className="access-banner-actions">
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-primary"
+                    onClick={() => openAccessRequest('request')}
+                  >
+                    Požádat o přístup (PAT)
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    onClick={() => openAccessRequest('activate')}
+                  >
+                    Už mám PAT
+                  </button>
+                  <button
+                    type="button"
+                    className="text-action"
+                    onClick={() => setAccessBannerDismissed(true)}
+                  >
+                    Skrýt
+                  </button>
+                </div>
               </div>
             )}
 
@@ -970,12 +1006,13 @@ export function App() {
         />
       )}
 
-      {accessModalOpen && (
+      {accessModalTab && (
         <AccessRequestModal
           settings={settings}
+          initialTab={accessModalTab}
           onSaveLocalIdentity={handleSaveLocalIdentity}
           onActivateAccess={handleActivateAccess}
-          onClose={() => setAccessModalOpen(false)}
+          onClose={() => setAccessModalTab(null)}
         />
       )}
 
