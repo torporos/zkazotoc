@@ -9,8 +9,7 @@ interface ComposePostModalProps {
   hasPat: boolean;
   defaultDeckId?: string;
   onPublish: (input: PublishPostInput, imageFile?: File | null) => Promise<void>;
-  onOpenSettings: () => void;
-  onOpenMyProfile: () => void;
+  onOpenAccessRequest: () => void;
   onClose: () => void;
 }
 
@@ -20,8 +19,7 @@ export function ComposePostModal({
   hasPat,
   defaultDeckId = '',
   onPublish,
-  onOpenSettings,
-  onOpenMyProfile,
+  onOpenAccessRequest,
   onClose,
 }: ComposePostModalProps) {
   const [postType, setPostType] = useState<'segment' | 'quiz'>('segment');
@@ -189,29 +187,18 @@ export function ComposePostModal({
           {!canWrite && (
             <div className="comment-setup-notice compose-setup-notice">
               <span>
-                Pro publikování do repozitáře potřebujete GitHub PAT (
-                <code>Contents: Read and write</code>) a nastavený <code>@handle</code>.
+                Pro publikování potřebujete svůj <code>@handle</code> a schválený PAT.
               </span>
               <div className="comment-setup-actions">
                 <button
                   type="button"
-                  className="btn btn-sm"
+                  className="btn btn-sm btn-primary"
                   onClick={() => {
                     onClose();
-                    onOpenSettings();
+                    onOpenAccessRequest();
                   }}
                 >
-                  Nastavení PAT
-                </button>
-                <button
-                  type="button"
-                  className="btn btn-sm"
-                  onClick={() => {
-                    onClose();
-                    onOpenMyProfile();
-                  }}
-                >
-                  Můj profil
+                  Získat @handle a PAT
                 </button>
               </div>
             </div>

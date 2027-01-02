@@ -27,8 +27,7 @@ interface QuizCardProps {
   onDeleteComment: (comment: PublicComment) => Promise<void>;
   onOpenSubjectProfile: (deckId: string) => void;
   onOpenUserProfile: (handle: string) => void;
-  onOpenSettings: () => void;
-  onOpenMyProfile: () => void;
+  onOpenAccessRequest: () => void;
   onOpenLightbox: (url: string, alt: string, caption?: string) => void;
 }
 
@@ -49,8 +48,7 @@ export function QuizCard({
   onDeleteComment,
   onOpenSubjectProfile,
   onOpenUserProfile,
-  onOpenSettings,
-  onOpenMyProfile,
+  onOpenAccessRequest,
   onOpenLightbox,
 }: QuizCardProps) {
   const [commentsOpen, setCommentsOpen] = useState(false);
@@ -188,8 +186,7 @@ export function QuizCard({
           onAddComment={(text) => onAddComment(entry, text)}
           onDeleteComment={onDeleteComment}
           onOpenUserProfile={onOpenUserProfile}
-          onOpenSettings={onOpenSettings}
-          onOpenMyProfile={onOpenMyProfile}
+          onOpenAccessRequest={onOpenAccessRequest}
         />
       )}
     </article>

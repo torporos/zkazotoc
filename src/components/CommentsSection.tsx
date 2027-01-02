@@ -13,8 +13,7 @@ interface CommentsSectionProps {
   onAddComment: (text: string) => Promise<void>;
   onDeleteComment: (comment: PublicComment) => Promise<void>;
   onOpenUserProfile: (handle: string) => void;
-  onOpenSettings: () => void;
-  onOpenMyProfile: () => void;
+  onOpenAccessRequest: () => void;
 }
 
 function CommentText({ text }: { text: string }) {
@@ -31,8 +30,7 @@ export function CommentsSection({
   onAddComment,
   onDeleteComment,
   onOpenUserProfile,
-  onOpenSettings,
-  onOpenMyProfile,
+  onOpenAccessRequest,
 }: CommentsSectionProps) {
   const [draft, setDraft] = useState('');
   const [submitting, setSubmitting] = useState(false);
@@ -159,15 +157,15 @@ export function CommentsSection({
       {!canWrite ? (
         <div className="comment-setup-notice">
           <span>
-            Pro přidání veřejného komentáře je potřeba GitHub PAT (
-            <code>Contents: Read and write</code>) a nastavený <code>@handle</code>.
+            Pro přidání komentáře si zvolte <code>@handle</code> a aktivujte PAT.
           </span>
           <div className="comment-setup-actions">
-            <button type="button" className="btn btn-sm" onClick={onOpenSettings}>
-              Nastavení PAT
-            </button>
-            <button type="button" className="btn btn-sm" onClick={onOpenMyProfile}>
-              Můj profil
+            <button
+              type="button"
+              className="btn btn-sm btn-primary"
+              onClick={onOpenAccessRequest}
+            >
+              Získat @handle a PAT
             </button>
           </div>
         </div>

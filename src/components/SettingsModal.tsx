@@ -9,6 +9,7 @@ interface SettingsModalProps {
   syncProgress: SyncProgress;
   onSaveSettings: (next: AppSettings) => void;
   onSyncNow: (overrideSettings: AppSettings) => Promise<void>;
+  onOpenAccessRequest: () => void;
   onClose: () => void;
 }
 
@@ -29,6 +30,7 @@ export function SettingsModal({
   syncProgress,
   onSaveSettings,
   onSyncNow,
+  onOpenAccessRequest,
   onClose,
 }: SettingsModalProps) {
   const [form, setForm] = useState<AppSettings>(settings);
@@ -203,11 +205,21 @@ export function SettingsModal({
             <div className="sync-action-row">
               <button
                 type="button"
+                className="btn btn-sm btn-primary"
+                onClick={() => {
+                  onClose();
+                  onOpenAccessRequest();
+                }}
+              >
+                Požádat o PAT / nastavit @handle
+              </button>
+              <button
+                type="button"
                 className="btn btn-sm"
                 disabled={ghLoading || !form.pat.trim()}
                 onClick={() => void handleDetectGitHubUser()}
               >
-                {ghLoading ? 'Načítám…' : 'Načíst profil z GitHubu (PAT)'}
+                {ghLoading ? 'Načítám…' : 'Načíst z vlastního GitHubu'}
               </button>
               {form.profile.handle && (
                 <span className="sync-timestamp">

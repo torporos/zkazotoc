@@ -27,8 +27,7 @@ interface SegmentCardProps {
   onDeleteComment: (comment: PublicComment) => Promise<void>;
   onOpenSubjectProfile: (deckId: string) => void;
   onOpenUserProfile: (handle: string) => void;
-  onOpenSettings: () => void;
-  onOpenMyProfile: () => void;
+  onOpenAccessRequest: () => void;
   onOpenLightbox: (url: string, alt: string, caption?: string) => void;
 }
 
@@ -47,8 +46,7 @@ export function SegmentCard({
   onDeleteComment,
   onOpenSubjectProfile,
   onOpenUserProfile,
-  onOpenSettings,
-  onOpenMyProfile,
+  onOpenAccessRequest,
   onOpenLightbox,
 }: SegmentCardProps) {
   const isRead = Boolean(progress?.read);
@@ -157,8 +155,7 @@ export function SegmentCard({
           onAddComment={(text) => onAddComment(entry, text)}
           onDeleteComment={onDeleteComment}
           onOpenUserProfile={onOpenUserProfile}
-          onOpenSettings={onOpenSettings}
-          onOpenMyProfile={onOpenMyProfile}
+          onOpenAccessRequest={onOpenAccessRequest}
         />
       )}
     </article>

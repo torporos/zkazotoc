@@ -44,8 +44,7 @@ interface SubjectProfileViewProps {
   onDeletePost: (post: UserPost) => Promise<void>;
   onOpenSubjectProfile: (deckId: string) => void;
   onOpenUserProfile: (handle: string) => void;
-  onOpenSettings: () => void;
-  onOpenMyProfile: () => void;
+  onOpenAccessRequest: () => void;
   onOpenLightbox: (url: string, alt: string, caption?: string) => void;
 }
 
@@ -75,8 +74,7 @@ export function SubjectProfileView({
   onDeletePost,
   onOpenSubjectProfile,
   onOpenUserProfile,
-  onOpenSettings,
-  onOpenMyProfile,
+  onOpenAccessRequest,
   onOpenLightbox,
 }: SubjectProfileViewProps) {
   const [tab, setTab] = useState<'content' | 'posts'>('content');
@@ -248,8 +246,7 @@ export function SubjectProfileView({
                   onDeleteComment={onDeleteComment}
                   onOpenSubjectProfile={onOpenSubjectProfile}
                   onOpenUserProfile={onOpenUserProfile}
-                  onOpenSettings={onOpenSettings}
-                  onOpenMyProfile={onOpenMyProfile}
+                  onOpenAccessRequest={onOpenAccessRequest}
                   onOpenLightbox={onOpenLightbox}
                 />
               );
@@ -271,8 +268,7 @@ export function SubjectProfileView({
                 onDeleteComment={onDeleteComment}
                 onOpenSubjectProfile={onOpenSubjectProfile}
                 onOpenUserProfile={onOpenUserProfile}
-                onOpenSettings={onOpenSettings}
-                onOpenMyProfile={onOpenMyProfile}
+                onOpenAccessRequest={onOpenAccessRequest}
                 onOpenLightbox={onOpenLightbox}
               />
             );
@@ -308,8 +304,7 @@ export function SubjectProfileView({
               onDeletePost={onDeletePost}
               onOpenUserProfile={onOpenUserProfile}
               onOpenSubjectProfile={onOpenSubjectProfile}
-              onOpenSettings={onOpenSettings}
-              onOpenMyProfile={onOpenMyProfile}
+              onOpenAccessRequest={onOpenAccessRequest}
               onOpenLightbox={onOpenLightbox}
             />
           ))}
@@ -346,8 +341,7 @@ interface UserProfileViewProps {
   onDeletePost: (post: UserPost) => Promise<void>;
   onOpenSubjectProfile: (deckId: string) => void;
   onOpenUserProfile: (handle: string) => void;
-  onOpenSettings: () => void;
-  onOpenMyProfile: () => void;
+  onOpenAccessRequest: () => void;
   onOpenLightbox: (url: string, alt: string, caption?: string) => void;
 }
 
@@ -378,13 +372,13 @@ export function UserProfileView({
   onDeletePost,
   onOpenSubjectProfile,
   onOpenUserProfile,
-  onOpenSettings,
-  onOpenMyProfile,
+  onOpenAccessRequest,
   onOpenLightbox,
 }: UserProfileViewProps) {
   const [tab, setTab] = useState<'posts' | 'following'>('posts');
   const [editing, setEditing] = useState(isSelf && !localProfile.handle);
   const [formHandle, setFormHandle] = useState(localProfile.handle);
+  const [handleManuallyEdited, setHandleManuallyEdited] = useState(Boolean(localProfile.handle));
   const [formName, setFormName] = useState(localProfile.displayName);
   const [formBio, setFormBio] = useState(localProfile.bio);
   const [formAvatarUrl, setFormAvatarUrl] = useState(localProfile.avatarUrl ?? '');
@@ -582,17 +576,23 @@ export function UserProfileView({
             onSubmit={(e) => void handleSaveSubmit(e, Boolean(pat.trim()))}
           >
             <div className="profile-edit-top-actions">
-              <button
-                type="button"
-                className="btn btn-sm"
-                disabled={busy || !pat.trim()}
-                onClick={() => void handleLoadFromGitHub()}
-              >
-                Načíst profil z GitHubu (PAT)
-              </button>
               {!pat.trim() && (
-                <button type="button" className="text-action" onClick={onOpenSettings}>
-                  Nastavit PAT
+                <button
+                  type="button"
+                  className="btn btn-sm btn-primary"
+                  onClick={onOpenAccessRequest}
+                >
+                  Požádat o PAT e-mailem
+                </button>
+              )}
+              {pat.trim() && (
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  disabled={busy}
+                  onClick={() => void handleLoadFromGitHub()}
+                >
+                  Načíst z vlastního GitHubu (PAT)
                 </button>
               )}
             </div>
@@ -604,18 +604,27 @@ export function UserProfileView({
                   type="text"
                   className="text-input"
                   value={formName}
-                  onChange={(e) => setFormName(e.target.value)}
+                  onChange={(e) => {
+                    const nextName = e.target.value;
+                    setFormName(nextName);
+                    if (!handleManuallyEdited) {
+                      setFormHandle(sanitizeHandle(nextName));
+                    }
+                  }}
                   placeholder="Např. Jan Novák"
                 />
               </label>
 
               <label className="field">
-                <span className="field-label">@handle (bez zavináče)</span>
+                <span className="field-label">@handle (generuje se automaticky)</span>
                 <input
                   type="text"
                   className="text-input"
                   value={formHandle}
-                  onChange={(e) => setFormHandle(e.target.value)}
+                  onChange={(e) => {
+                    setHandleManuallyEdited(true);
+                    setFormHandle(e.target.value);
+                  }}
                   placeholder="jan-novak"
                 />
               </label>
@@ -711,8 +720,7 @@ export function UserProfileView({
                 onDeletePost={onDeletePost}
                 onOpenUserProfile={onOpenUserProfile}
                 onOpenSubjectProfile={onOpenSubjectProfile}
-                onOpenSettings={onOpenSettings}
-                onOpenMyProfile={onOpenMyProfile}
+                onOpenAccessRequest={onOpenAccessRequest}
                 onOpenLightbox={onOpenLightbox}
               />
             ))}

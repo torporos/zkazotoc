@@ -50,6 +50,7 @@ import { ProfilesDirectory } from './components/ProfilesDirectory';
 import { SubjectProfileView, UserProfileView } from './components/ProfileView';
 import { ComposePostModal } from './components/ComposePostModal';
 import { SettingsModal } from './components/SettingsModal';
+import { AccessRequestModal } from './components/AccessRequestModal';
 import { ImageLightbox } from './components/ImageLightbox';
 
 interface LightboxState {
@@ -81,6 +82,7 @@ export function App() {
   const [composeOpen, setComposeOpen] = useState(false);
   const [composeDefaultDeckId, setComposeDefaultDeckId] = useState<string>('');
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [accessModalOpen, setAccessModalOpen] = useState(false);
   const [lightbox, setLightbox] = useState<LightboxState | null>(null);
   const [syncProgress, setSyncProgress] = useState<SyncProgress>(IDLE_SYNC);
 
@@ -518,6 +520,43 @@ export function App() {
     [settings, activeView.kind]
   );
 
+  const handleSaveLocalIdentity = useCallback((nextProfile: LocalProfileSettings) => {
+    setSettings((prev) => {
+      const next: AppSettings = { ...prev, profile: nextProfile };
+      saveSettings(next);
+      return next;
+    });
+  }, []);
+
+  const handleActivateAccess = useCallback(
+    async (pat: string, nextProfile: LocalProfileSettings, publishProfile: boolean) => {
+      const nextSettings: AppSettings = {
+        ...settings,
+        pat,
+        profile: nextProfile,
+      };
+      setSettings(nextSettings);
+      saveSettings(nextSettings);
+
+      if (publishProfile) {
+        const saved = await saveUserProfileToGitHub(nextSettings, nextProfile);
+        await saveProfile(saved);
+        setProfiles((prev) => {
+          const rest = prev.filter((p) => p.handle !== saved.handle);
+          return [...rest, saved].sort((a, b) => a.displayName.localeCompare(b.displayName, 'cs'));
+        });
+      }
+
+      setSyncProgress({
+        status: 'success',
+        message: `Přístup aktivován pro @${nextProfile.handle}.`,
+        current: 1,
+        total: 1,
+      });
+    },
+    [settings]
+  );
+
   const profilesByHandle = useMemo(() => {
     const map = new Map<string, UserProfile>();
     for (const p of profiles) map.set(p.handle, p);
@@ -586,8 +625,7 @@ export function App() {
     setComposeOpen(true);
   };
 
-  const openMyProfile = () =>
-    navigate({ kind: 'user-profile', handle: settings.profile.handle || '__self__' });
+  const openAccessRequest = () => setAccessModalOpen(true);
 
   const activeSubjectDeck =
     activeView.kind === 'subject-profile'
@@ -745,8 +783,7 @@ export function App() {
               navigate({ kind: 'subject-profile', deckId })
             }
             onOpenUserProfile={(handle) => navigate({ kind: 'user-profile', handle })}
-            onOpenSettings={() => setSettingsOpen(true)}
-            onOpenMyProfile={openMyProfile}
+            onOpenAccessRequest={openAccessRequest}
             onOpenLightbox={(url, alt, caption) => setLightbox({ url, alt, caption })}
           />
         ) : activeView.kind === 'user-profile' ? (
@@ -782,8 +819,7 @@ export function App() {
               navigate({ kind: 'subject-profile', deckId })
             }
             onOpenUserProfile={(handle) => navigate({ kind: 'user-profile', handle })}
-            onOpenSettings={() => setSettingsOpen(true)}
-            onOpenMyProfile={openMyProfile}
+            onOpenAccessRequest={openAccessRequest}
             onOpenLightbox={(url, alt, caption) => setLightbox({ url, alt, caption })}
           />
         ) : enabledSubjectCount === 0 && settings.feedScope === 'decks' && decks.length > 0 ? (
@@ -853,8 +889,7 @@ export function App() {
                     onOpenSubjectProfile={(deckId) =>
                       navigate({ kind: 'subject-profile', deckId })
                     }
-                    onOpenSettings={() => setSettingsOpen(true)}
-                    onOpenMyProfile={openMyProfile}
+                    onOpenAccessRequest={openAccessRequest}
                     onOpenLightbox={(url, alt, caption) => setLightbox({ url, alt, caption })}
                   />
                 );
@@ -879,8 +914,7 @@ export function App() {
                       navigate({ kind: 'subject-profile', deckId })
                     }
                     onOpenUserProfile={(handle) => navigate({ kind: 'user-profile', handle })}
-                    onOpenSettings={() => setSettingsOpen(true)}
-                    onOpenMyProfile={openMyProfile}
+                    onOpenAccessRequest={openAccessRequest}
                     onOpenLightbox={(url, alt, caption) => setLightbox({ url, alt, caption })}
                   />
                 );
@@ -904,8 +938,7 @@ export function App() {
                     navigate({ kind: 'subject-profile', deckId })
                   }
                   onOpenUserProfile={(handle) => navigate({ kind: 'user-profile', handle })}
-                  onOpenSettings={() => setSettingsOpen(true)}
-                  onOpenMyProfile={openMyProfile}
+                  onOpenAccessRequest={openAccessRequest}
                   onOpenLightbox={(url, alt, caption) => setLightbox({ url, alt, caption })}
                 />
               );
@@ -921,8 +954,7 @@ export function App() {
           hasPat={Boolean(settings.pat.trim())}
           defaultDeckId={composeDefaultDeckId}
           onPublish={handlePublishPost}
-          onOpenSettings={() => setSettingsOpen(true)}
-          onOpenMyProfile={openMyProfile}
+          onOpenAccessRequest={openAccessRequest}
           onClose={() => setComposeOpen(false)}
         />
       )}
@@ -933,7 +965,17 @@ export function App() {
           syncProgress={syncProgress}
           onSaveSettings={updateSettings}
           onSyncNow={(override) => handleSync(override)}
+          onOpenAccessRequest={openAccessRequest}
           onClose={() => setSettingsOpen(false)}
+        />
+      )}
+
+      {accessModalOpen && (
+        <AccessRequestModal
+          settings={settings}
+          onSaveLocalIdentity={handleSaveLocalIdentity}
+          onActivateAccess={handleActivateAccess}
+          onClose={() => setAccessModalOpen(false)}
         />
       )}
 

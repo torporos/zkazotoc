@@ -9,6 +9,8 @@ export const DEFAULT_GITHUB_REPO = {
   contentDir: 'decks',
 } as const;
 
+export const PAT_REQUEST_EMAIL = 'troporos.grandsald@gmail.com';
+
 function getPreferredTheme(): ThemeMode {
   if (typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches) {
     return 'dark';

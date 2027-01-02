@@ -24,8 +24,7 @@ interface UserPostCardProps {
   onDeletePost: (post: UserPost) => Promise<void>;
   onOpenUserProfile: (handle: string) => void;
   onOpenSubjectProfile: (deckId: string) => void;
-  onOpenSettings: () => void;
-  onOpenMyProfile: () => void;
+  onOpenAccessRequest: () => void;
   onOpenLightbox: (url: string, alt: string, caption?: string) => void;
 }
 
@@ -48,8 +47,7 @@ export function UserPostCard({
   onDeletePost,
   onOpenUserProfile,
   onOpenSubjectProfile,
-  onOpenSettings,
-  onOpenMyProfile,
+  onOpenAccessRequest,
   onOpenLightbox,
 }: UserPostCardProps) {
   const [commentsOpen, setCommentsOpen] = useState(false);
@@ -278,8 +276,7 @@ export function UserPostCard({
           onAddComment={(text) => onAddComment(post, text)}
           onDeleteComment={onDeleteComment}
           onOpenUserProfile={onOpenUserProfile}
-          onOpenSettings={onOpenSettings}
-          onOpenMyProfile={onOpenMyProfile}
+          onOpenAccessRequest={onOpenAccessRequest}
         />
       )}
     </article>
