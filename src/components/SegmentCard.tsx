@@ -1,19 +1,34 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { FeedEntry, ItemNote, ItemProgress, SegmentItem } from '../types';
+import type {
+  FeedEntry,
+  ItemProgress,
+  PublicComment,
+  SegmentItem,
+  ThemeMode,
+  UserProfile,
+} from '../types';
 import { renderStudyMarkdown } from '../utils/markdown';
+import { Avatar } from './Avatar';
 import { CachedImage } from './CachedImage';
-import { ItemNotes } from './ItemNotes';
+import { CommentsSection } from './CommentsSection';
 
 interface SegmentCardProps {
   entry: FeedEntry;
   item: SegmentItem;
   progress?: ItemProgress;
-  notes: ItemNote[];
+  comments: PublicComment[];
+  profilesByHandle: Map<string, UserProfile>;
+  currentUserHandle: string;
+  canWrite: boolean;
+  theme: ThemeMode;
   autoMarkOnScroll: boolean;
   onToggleRead: (deckId: string, itemId: string, read: boolean) => void;
-  onAddNote: (deckId: string, itemId: string, text: string) => Promise<void>;
-  onUpdateNote: (noteId: string, text: string) => Promise<void>;
-  onDeleteNote: (noteId: string) => Promise<void>;
+  onAddComment: (entry: FeedEntry, text: string) => Promise<void>;
+  onDeleteComment: (comment: PublicComment) => Promise<void>;
+  onOpenSubjectProfile: (deckId: string) => void;
+  onOpenUserProfile: (handle: string) => void;
+  onOpenSettings: () => void;
+  onOpenMyProfile: () => void;
   onOpenLightbox: (url: string, alt: string, caption?: string) => void;
 }
 
@@ -21,16 +36,23 @@ export function SegmentCard({
   entry,
   item,
   progress,
-  notes,
+  comments,
+  profilesByHandle,
+  currentUserHandle,
+  canWrite,
+  theme,
   autoMarkOnScroll,
   onToggleRead,
-  onAddNote,
-  onUpdateNote,
-  onDeleteNote,
+  onAddComment,
+  onDeleteComment,
+  onOpenSubjectProfile,
+  onOpenUserProfile,
+  onOpenSettings,
+  onOpenMyProfile,
   onOpenLightbox,
 }: SegmentCardProps) {
   const isRead = Boolean(progress?.read);
-  const [notesOpen, setNotesOpen] = useState(false);
+  const [commentsOpen, setCommentsOpen] = useState(false);
   const articleRef = useRef<HTMLElement | null>(null);
   const hasEnteredRef = useRef(false);
 
@@ -66,8 +88,28 @@ export function SegmentCard({
       data-unread={!isRead ? 'true' : 'false'}
       className={`feed-item segment-item${isRead ? ' is-read' : ''}`}
     >
-      <header className="item-meta">
-        <span className="item-subject">{entry.deckTitle}</span>
+      <header className="post-header">
+        <button
+          type="button"
+          className="post-author-btn"
+          onClick={() => onOpenSubjectProfile(entry.deckId)}
+        >
+          <Avatar
+            kind="subject"
+            name={entry.deckTitle}
+            handle={entry.deckSlug}
+            theme={theme}
+            size="md"
+          />
+          <span className="post-author-meta">
+            <span className="post-author-name">{entry.deckTitle}</span>
+            <span className="post-author-sub">
+              <span className="author-handle">@{entry.deckSlug}</span>
+              <span className="meta-dot">·</span>
+              <span>Předmět</span>
+            </span>
+          </span>
+        </button>
         <span className="item-index">
           § {entry.indexInDeck} / {entry.totalInDeck}
         </span>
@@ -97,20 +139,26 @@ export function SegmentCard({
 
         <button
           type="button"
-          className={`btn btn-sm${notesOpen || notes.length > 0 ? ' btn-subtle-active' : ''}`}
-          onClick={() => setNotesOpen((v) => !v)}
-          aria-expanded={notesOpen}
+          className={`btn btn-sm${commentsOpen || comments.length > 0 ? ' btn-subtle-active' : ''}`}
+          onClick={() => setCommentsOpen((v) => !v)}
+          aria-expanded={commentsOpen}
         >
-          {notes.length > 0 ? `Poznámky (${notes.length})` : 'Poznámky'}
+          {comments.length > 0 ? `Komentáře (${comments.length})` : 'Komentáře'}
         </button>
       </footer>
 
-      {notesOpen && (
-        <ItemNotes
-          notes={notes}
-          onAddNote={(text) => onAddNote(entry.deckId, item.id, text)}
-          onUpdateNote={onUpdateNote}
-          onDeleteNote={onDeleteNote}
+      {commentsOpen && (
+        <CommentsSection
+          comments={comments}
+          profilesByHandle={profilesByHandle}
+          currentUserHandle={currentUserHandle}
+          canWrite={canWrite}
+          theme={theme}
+          onAddComment={(text) => onAddComment(entry, text)}
+          onDeleteComment={onDeleteComment}
+          onOpenUserProfile={onOpenUserProfile}
+          onOpenSettings={onOpenSettings}
+          onOpenMyProfile={onOpenMyProfile}
         />
       )}
     </article>

@@ -39,6 +39,7 @@ export interface StoredDeck {
   enabled: boolean;
   isSample: boolean;
   syncedAt: number;
+  sha?: string;
 }
 
 export interface StoredImage {
@@ -46,10 +47,12 @@ export interface StoredImage {
   deckId: string;
   src: string;
   blob: Blob;
+  sha?: string;
+  repoPath?: string;
 }
 
 export interface ItemProgress {
-  key: string; // `${deckId}::${itemId}`
+  key: string; // `${deckId}::${itemId}` or `post::${postId}`
   deckId: string;
   itemId: string;
   read: boolean;
@@ -60,9 +63,10 @@ export interface ItemProgress {
   updatedAt: number;
 }
 
+/** Legacy private note type retained solely for IndexedDB v1 schema compatibility. */
 export interface ItemNote {
   id: string;
-  itemKey: string; // `${deckId}::${itemId}`
+  itemKey: string;
   deckId: string;
   itemId: string;
   text: string;
@@ -70,9 +74,68 @@ export interface ItemNote {
   updatedAt: number;
 }
 
+export interface UserProfile {
+  handle: string; // lowercase ASCII slug without '@'
+  displayName: string;
+  bio: string;
+  avatarUrl?: string;
+  githubLogin?: string;
+  updatedAt: number;
+  path?: string;
+  sha?: string;
+}
+
+export interface LocalProfileSettings {
+  handle: string;
+  displayName: string;
+  bio: string;
+  avatarUrl?: string;
+  githubLogin?: string;
+}
+
+export interface UserPost {
+  id: string;
+  type: 'segment' | 'quiz';
+  deckId?: string;
+  deckSlug?: string;
+  authorHandle: string;
+  authorName: string;
+  heading?: string;
+  body?: string;
+  question?: string;
+  options?: string[];
+  correctIndex?: number;
+  explanation?: string;
+  image?: ImageSpec;
+  createdAt: number;
+  path?: string;
+  sha?: string;
+}
+
+export interface PublicComment {
+  id: string;
+  itemKey: string; // `${deckId}::${itemId}` or `post::${postId}`
+  deckId: string; // deck.id or `_user:${authorHandle}` for personal posts
+  deckSlug: string; // subject slug or `_users/${authorHandle}` for personal posts
+  itemId: string; // deck item id or user post id
+  authorHandle: string;
+  authorName: string;
+  text: string;
+  createdAt: number;
+  path?: string;
+  sha?: string;
+}
+
 export type ThemeMode = 'light' | 'dark';
 export type OrderMode = 'by-subject' | 'interleaved';
 export type FilterMode = 'all' | 'unread';
+export type FeedScope = 'all' | 'posts' | 'decks';
+
+export type ActiveView =
+  | { kind: 'feed' }
+  | { kind: 'profiles'; tab?: 'subjects' | 'users' }
+  | { kind: 'subject-profile'; deckId: string }
+  | { kind: 'user-profile'; handle: string };
 
 export interface AppSettings {
   owner: string;
@@ -83,8 +146,11 @@ export interface AppSettings {
   theme: ThemeMode;
   orderMode: OrderMode;
   filterMode: FilterMode;
+  feedScope: FeedScope;
   autoMarkOnScroll: boolean;
   lastSyncedAt: number | null;
+  profile: LocalProfileSettings;
+  unfollowedUsers: string[];
 }
 
 export interface SyncProgress {
@@ -108,14 +174,26 @@ export interface SubjectStats {
   correctAttempts: number;
   accuracyPercent: number | null;
   firstTryPercent: number | null;
-  noteCount: number;
+  commentCount: number;
+  postCount: number;
 }
 
 export interface FeedEntry {
+  kind: 'deck-item';
   key: string; // `${deckId}::${itemId}`
   deckId: string;
+  deckSlug: string;
   deckTitle: string;
   item: DeckItem;
   indexInDeck: number;
   totalInDeck: number;
 }
+
+export interface UserPostFeedEntry {
+  kind: 'user-post';
+  key: string; // `post::${post.id}`
+  post: UserPost;
+  deckTitle?: string;
+}
+
+export type CombinedFeedEntry = FeedEntry | UserPostFeedEntry;

@@ -1,19 +1,34 @@
 import { useMemo, useState } from 'react';
-import type { FeedEntry, ItemNote, ItemProgress, QuizItem } from '../types';
+import type {
+  FeedEntry,
+  ItemProgress,
+  PublicComment,
+  QuizItem,
+  ThemeMode,
+  UserProfile,
+} from '../types';
 import { renderStudyMarkdown } from '../utils/markdown';
+import { Avatar } from './Avatar';
 import { CachedImage } from './CachedImage';
-import { ItemNotes } from './ItemNotes';
+import { CommentsSection } from './CommentsSection';
 
 interface QuizCardProps {
   entry: FeedEntry;
   item: QuizItem;
   progress?: ItemProgress;
-  notes: ItemNote[];
+  comments: PublicComment[];
+  profilesByHandle: Map<string, UserProfile>;
+  currentUserHandle: string;
+  canWrite: boolean;
+  theme: ThemeMode;
   onAnswerQuiz: (deckId: string, itemId: string, optionIndex: number, isCorrect: boolean) => void;
   onRetryQuiz: (deckId: string, itemId: string) => void;
-  onAddNote: (deckId: string, itemId: string, text: string) => Promise<void>;
-  onUpdateNote: (noteId: string, text: string) => Promise<void>;
-  onDeleteNote: (noteId: string) => Promise<void>;
+  onAddComment: (entry: FeedEntry, text: string) => Promise<void>;
+  onDeleteComment: (comment: PublicComment) => Promise<void>;
+  onOpenSubjectProfile: (deckId: string) => void;
+  onOpenUserProfile: (handle: string) => void;
+  onOpenSettings: () => void;
+  onOpenMyProfile: () => void;
   onOpenLightbox: (url: string, alt: string, caption?: string) => void;
 }
 
@@ -23,15 +38,22 @@ export function QuizCard({
   entry,
   item,
   progress,
-  notes,
+  comments,
+  profilesByHandle,
+  currentUserHandle,
+  canWrite,
+  theme,
   onAnswerQuiz,
   onRetryQuiz,
-  onAddNote,
-  onUpdateNote,
-  onDeleteNote,
+  onAddComment,
+  onDeleteComment,
+  onOpenSubjectProfile,
+  onOpenUserProfile,
+  onOpenSettings,
+  onOpenMyProfile,
   onOpenLightbox,
 }: QuizCardProps) {
-  const [notesOpen, setNotesOpen] = useState(false);
+  const [commentsOpen, setCommentsOpen] = useState(false);
 
   const selectedOption = progress?.selectedOption;
   const isAnswered = typeof selectedOption === 'number';
@@ -51,8 +73,28 @@ export function QuizCard({
       data-unread={!isRead ? 'true' : 'false'}
       className={`feed-item quiz-item${isRead ? ' is-read' : ''}`}
     >
-      <header className="item-meta">
-        <span className="item-subject">{entry.deckTitle}</span>
+      <header className="post-header">
+        <button
+          type="button"
+          className="post-author-btn"
+          onClick={() => onOpenSubjectProfile(entry.deckId)}
+        >
+          <Avatar
+            kind="subject"
+            name={entry.deckTitle}
+            handle={entry.deckSlug}
+            theme={theme}
+            size="md"
+          />
+          <span className="post-author-meta">
+            <span className="post-author-name">{entry.deckTitle}</span>
+            <span className="post-author-sub">
+              <span className="author-handle">@{entry.deckSlug}</span>
+              <span className="meta-dot">·</span>
+              <span>Kvíz</span>
+            </span>
+          </span>
+        </button>
         <span className="item-index">
           Otázka · {entry.indexInDeck} / {entry.totalInDeck}
         </span>
@@ -103,9 +145,7 @@ export function QuizCard({
 
       {isAnswered && (
         <div className={`quiz-explanation${isCorrect ? ' is-correct' : ' is-incorrect'}`}>
-          <div className="quiz-verdict">
-            {isCorrect ? 'Správně.' : 'Špatně.'}
-          </div>
+          <div className="quiz-verdict">{isCorrect ? 'Správně.' : 'Špatně.'}</div>
           {item.explanation && (
             <div
               className="quiz-explanation-body"
@@ -130,20 +170,26 @@ export function QuizCard({
 
         <button
           type="button"
-          className={`btn btn-sm${notesOpen || notes.length > 0 ? ' btn-subtle-active' : ''}`}
-          onClick={() => setNotesOpen((v) => !v)}
-          aria-expanded={notesOpen}
+          className={`btn btn-sm${commentsOpen || comments.length > 0 ? ' btn-subtle-active' : ''}`}
+          onClick={() => setCommentsOpen((v) => !v)}
+          aria-expanded={commentsOpen}
         >
-          {notes.length > 0 ? `Poznámky (${notes.length})` : 'Poznámky'}
+          {comments.length > 0 ? `Komentáře (${comments.length})` : 'Komentáře'}
         </button>
       </footer>
 
-      {notesOpen && (
-        <ItemNotes
-          notes={notes}
-          onAddNote={(text) => onAddNote(entry.deckId, item.id, text)}
-          onUpdateNote={onUpdateNote}
-          onDeleteNote={onDeleteNote}
+      {commentsOpen && (
+        <CommentsSection
+          comments={comments}
+          profilesByHandle={profilesByHandle}
+          currentUserHandle={currentUserHandle}
+          canWrite={canWrite}
+          theme={theme}
+          onAddComment={(text) => onAddComment(entry, text)}
+          onDeleteComment={onDeleteComment}
+          onOpenUserProfile={onOpenUserProfile}
+          onOpenSettings={onOpenSettings}
+          onOpenMyProfile={onOpenMyProfile}
         />
       )}
     </article>

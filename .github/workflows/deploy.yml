@@ -3,6 +3,8 @@ name: Deploy Zkázotoč to GitHub Pages
 on:
   push:
     branches: ['main']
+    paths-ignore:
+      - 'decks/**'
   workflow_dispatch:
 
 permissions:

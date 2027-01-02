@@ -1,6 +1,8 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import type { AppSettings, SyncProgress } from '../types';
 import { DEFAULT_GITHUB_REPO } from '../storage/settings';
+import { fetchGitHubUser } from '../sync/githubSync';
+import { sanitizeHandle } from '../utils/format';
 
 interface SettingsModalProps {
   settings: AppSettings;
@@ -31,6 +33,8 @@ export function SettingsModal({
 }: SettingsModalProps) {
   const [form, setForm] = useState<AppSettings>(settings);
   const [showPat, setShowPat] = useState(false);
+  const [ghLoading, setGhLoading] = useState(false);
+  const [ghStatus, setGhStatus] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
 
   useEffect(() => {
     setForm(settings);
@@ -48,13 +52,54 @@ export function SettingsModal({
 
   const handleSave = (e: FormEvent) => {
     e.preventDefault();
-    onSaveSettings(form);
+    onSaveSettings({
+      ...form,
+      profile: {
+        ...form.profile,
+        handle: sanitizeHandle(form.profile.handle),
+      },
+    });
     onClose();
   };
 
   const handleSaveAndSync = async () => {
-    onSaveSettings(form);
-    await onSyncNow(form);
+    const cleaned = {
+      ...form,
+      profile: {
+        ...form.profile,
+        handle: sanitizeHandle(form.profile.handle),
+      },
+    };
+    onSaveSettings(cleaned);
+    await onSyncNow(cleaned);
+  };
+
+  const handleDetectGitHubUser = async () => {
+    setGhLoading(true);
+    setGhStatus(null);
+    try {
+      const gh = await fetchGitHubUser(form.pat);
+      const nextHandle = form.profile.handle.trim() || sanitizeHandle(gh.login);
+      setForm((prev) => ({
+        ...prev,
+        profile: {
+          ...prev.profile,
+          handle: nextHandle,
+          displayName: prev.profile.displayName.trim() || gh.name || gh.login,
+          bio: prev.profile.bio.trim() || gh.bio || '',
+          avatarUrl: gh.avatarUrl || prev.profile.avatarUrl,
+          githubLogin: gh.login,
+        },
+      }));
+      setGhStatus({ kind: 'ok', text: `Načten účet @${gh.login} (${gh.name || gh.login}).` });
+    } catch (err) {
+      setGhStatus({
+        kind: 'err',
+        text: err instanceof Error ? err.message : 'Nepodařilo se načíst GitHub profil.',
+      });
+    } finally {
+      setGhLoading(false);
+    }
   };
 
   return (
@@ -77,7 +122,7 @@ export function SettingsModal({
 
         <form className="modal-body settings-form" onSubmit={handleSave}>
           <section className="settings-section">
-            <h3 className="settings-heading">GitHub repozitář s obsahem</h3>
+            <h3 className="settings-heading">GitHub repozitář a token</h3>
 
             <div className="form-grid">
               <label className="field">
@@ -87,7 +132,7 @@ export function SettingsModal({
                   className="text-input"
                   value={form.owner}
                   onChange={(e) => setForm({ ...form, owner: e.target.value })}
-                  placeholder="vase-github-jmeno"
+                  placeholder="torporos"
                   autoComplete="off"
                 />
               </label>
@@ -99,7 +144,7 @@ export function SettingsModal({
                   className="text-input"
                   value={form.repo}
                   onChange={(e) => setForm({ ...form, repo: e.target.value })}
-                  placeholder="studijni-poznamky"
+                  placeholder="zkazotoc"
                   autoComplete="off"
                 />
               </label>
@@ -130,9 +175,7 @@ export function SettingsModal({
             </div>
 
             <label className="field">
-              <span className="field-label">
-                GitHub Personal Access Token (volitelné, pro soukromé repozitáře)
-              </span>
+              <span className="field-label">GitHub Personal Access Token (PAT)</span>
               <div className="pat-row">
                 <input
                   type={showPat ? 'text' : 'password'}
@@ -151,10 +194,38 @@ export function SettingsModal({
                 </button>
               </div>
               <span className="field-hint">
-                Uloženo pouze lokálně v tomto prohlížeči. Použijte fine-grained PAT s oprávněním
-                Read-only pro Contents.
+                Uloženo pouze lokálně v prohlížeči. Pro čtení stačí <strong>Read-only</strong>; pro
+                komentáře, vlastní příspěvky a profil použijte fine-grained PAT s oprávněním{' '}
+                <strong>Contents: Read and write</strong>.
               </span>
             </label>
+
+            <div className="sync-action-row">
+              <button
+                type="button"
+                className="btn btn-sm"
+                disabled={ghLoading || !form.pat.trim()}
+                onClick={() => void handleDetectGitHubUser()}
+              >
+                {ghLoading ? 'Načítám…' : 'Načíst profil z GitHubu (PAT)'}
+              </button>
+              {form.profile.handle && (
+                <span className="sync-timestamp">
+                  Identita: <strong>{form.profile.displayName || form.profile.handle}</strong> (@
+                  {form.profile.handle})
+                </span>
+              )}
+            </div>
+
+            {ghStatus && (
+              <div
+                className={`settings-sync-status ${
+                  ghStatus.kind === 'ok' ? 'status-success' : 'status-error'
+                }`}
+              >
+                {ghStatus.text}
+              </div>
+            )}
 
             <div className="sync-action-row">
               <button
@@ -199,7 +270,7 @@ export function SettingsModal({
           </section>
 
           <section className="settings-section">
-            <h3 className="settings-heading">Předvolby čtení</h3>
+            <h3 className="settings-heading">Předvolby feedu a čtení</h3>
 
             <label className="checkbox-field">
               <input

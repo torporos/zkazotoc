@@ -1,5 +1,13 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
-import type { ItemNote, ItemProgress, StoredDeck, StoredImage } from '../types';
+import type {
+  ItemNote,
+  ItemProgress,
+  PublicComment,
+  StoredDeck,
+  StoredImage,
+  UserPost,
+  UserProfile,
+} from '../types';
 
 interface ScrollTextDB extends DBSchema {
   decks: {
@@ -21,10 +29,24 @@ interface ScrollTextDB extends DBSchema {
     value: ItemNote;
     indexes: { 'by-item': string; 'by-deck': string };
   };
+  comments: {
+    key: string;
+    value: PublicComment;
+    indexes: { 'by-item': string; 'by-deck': string };
+  };
+  posts: {
+    key: string;
+    value: UserPost;
+    indexes: { 'by-deck': string; 'by-author': string };
+  };
+  profiles: {
+    key: string;
+    value: UserProfile;
+  };
 }
 
 const DB_NAME = 'scrolltext-db';
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 
 let dbPromise: Promise<IDBPDatabase<ScrollTextDB>> | null = null;
 
@@ -48,6 +70,19 @@ function getDB(): Promise<IDBPDatabase<ScrollTextDB>> {
           notesStore.createIndex('by-item', 'itemKey');
           notesStore.createIndex('by-deck', 'deckId');
         }
+        if (!db.objectStoreNames.contains('comments')) {
+          const commentsStore = db.createObjectStore('comments', { keyPath: 'id' });
+          commentsStore.createIndex('by-item', 'itemKey');
+          commentsStore.createIndex('by-deck', 'deckId');
+        }
+        if (!db.objectStoreNames.contains('posts')) {
+          const postsStore = db.createObjectStore('posts', { keyPath: 'id' });
+          postsStore.createIndex('by-deck', 'deckId');
+          postsStore.createIndex('by-author', 'authorHandle');
+        }
+        if (!db.objectStoreNames.contains('profiles')) {
+          db.createObjectStore('profiles', { keyPath: 'handle' });
+        }
       },
     });
   }
@@ -58,6 +93,14 @@ export function makeItemKey(deckId: string, itemId: string): string {
   return `${deckId}::${itemId}`;
 }
 
+export function makePostKey(postId: string): string {
+  return `post::${postId}`;
+}
+
+export function makePostImageScope(post: Pick<UserPost, 'deckId' | 'authorHandle'>): string {
+  return post.deckId ? post.deckId : `_user:${post.authorHandle}`;
+}
+
 export function makeImageKey(deckId: string, src: string): string {
   return `${deckId}::${src}`;
 }
@@ -66,7 +109,7 @@ export function makeImageKey(deckId: string, src: string): string {
 export async function getAllDecks(): Promise<StoredDeck[]> {
   const db = await getDB();
   const decks = await db.getAll('decks');
-  return decks.sort((a, b) => a.title.localeCompare(b.title));
+  return decks.sort((a, b) => a.title.localeCompare(b.title, 'cs'));
 }
 
 export async function saveDeck(deck: StoredDeck): Promise<void> {
@@ -82,48 +125,11 @@ export async function setDeckEnabled(deckId: string, enabled: boolean): Promise<
   }
 }
 
-export async function deleteDeckAndImages(deckId: string): Promise<void> {
+export async function getAllImages(): Promise<StoredImage[]> {
   const db = await getDB();
-  const tx = db.transaction(['decks', 'images'], 'readwrite');
-  await tx.objectStore('decks').delete(deckId);
-  const imgKeys = await tx.objectStore('images').index('by-deck').getAllKeys(deckId);
-  for (const key of imgKeys) {
-    await tx.objectStore('images').delete(key);
-  }
-  await tx.done;
+  return db.getAll('images');
 }
 
-export async function replaceSyncedDecks(
-  newDecks: StoredDeck[],
-  newImages: StoredImage[]
-): Promise<void> {
-  const db = await getDB();
-  const existingDecks = await db.getAll('decks');
-  const existingEnabledMap = new Map(existingDecks.map((d) => [d.id, d.enabled]));
-
-  const tx = db.transaction(['decks', 'images'], 'readwrite');
-  const deckStore = tx.objectStore('decks');
-  const imageStore = tx.objectStore('images');
-
-  // Clear old decks and cached images (sample deck is automatically replaced)
-  await deckStore.clear();
-  await imageStore.clear();
-
-  for (const deck of newDecks) {
-    const preservedEnabled = existingEnabledMap.has(deck.id)
-      ? existingEnabledMap.get(deck.id)!
-      : true;
-    await deckStore.put({ ...deck, enabled: preservedEnabled });
-  }
-
-  for (const img of newImages) {
-    await imageStore.put(img);
-  }
-
-  await tx.done;
-}
-
-// Images
 export async function saveImage(image: StoredImage): Promise<void> {
   const db = await getDB();
   await db.put('images', image);
@@ -161,56 +167,128 @@ export async function resetDeckProgress(deckId: string): Promise<void> {
   await tx.done;
 }
 
-// Notes / Comments
-export async function getAllNotes(): Promise<Record<string, ItemNote[]>> {
+// Public Comments
+export async function getAllCommentsList(): Promise<PublicComment[]> {
   const db = await getDB();
-  const list = await db.getAll('notes');
-  list.sort((a, b) => a.createdAt - b.createdAt);
-  const grouped: Record<string, ItemNote[]> = {};
-  for (const note of list) {
-    if (!grouped[note.itemKey]) {
-      grouped[note.itemKey] = [];
+  const list = await db.getAll('comments');
+  return list.sort((a, b) => a.createdAt - b.createdAt);
+}
+
+export function groupCommentsByItemKey(
+  comments: PublicComment[]
+): Record<string, PublicComment[]> {
+  const grouped: Record<string, PublicComment[]> = {};
+  const sorted = [...comments].sort((a, b) => a.createdAt - b.createdAt);
+  for (const comment of sorted) {
+    if (!grouped[comment.itemKey]) {
+      grouped[comment.itemKey] = [];
     }
-    grouped[note.itemKey].push(note);
+    grouped[comment.itemKey].push(comment);
   }
   return grouped;
 }
 
-export async function addNote(deckId: string, itemId: string, text: string): Promise<ItemNote> {
-  const db = await getDB();
-  const now = Date.now();
-  const id =
-    typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function'
-      ? crypto.randomUUID()
-      : `note-${now}-${Math.random().toString(36).slice(2, 9)}`;
-
-  const note: ItemNote = {
-    id,
-    itemKey: makeItemKey(deckId, itemId),
-    deckId,
-    itemId,
-    text: text.trim(),
-    createdAt: now,
-    updatedAt: now,
-  };
-  await db.put('notes', note);
-  return note;
+export async function getAllComments(): Promise<Record<string, PublicComment[]>> {
+  const list = await getAllCommentsList();
+  return groupCommentsByItemKey(list);
 }
 
-export async function updateNote(noteId: string, text: string): Promise<ItemNote | null> {
+export async function saveComment(comment: PublicComment): Promise<void> {
   const db = await getDB();
-  const existing = await db.get('notes', noteId);
-  if (!existing) return null;
-  const updated: ItemNote = {
-    ...existing,
-    text: text.trim(),
-    updatedAt: Date.now(),
-  };
-  await db.put('notes', updated);
-  return updated;
+  await db.put('comments', comment);
 }
 
-export async function deleteNote(noteId: string): Promise<void> {
+export async function deleteLocalComment(commentId: string): Promise<void> {
   const db = await getDB();
-  await db.delete('notes', noteId);
+  await db.delete('comments', commentId);
+}
+
+// User Posts
+export async function getAllPosts(): Promise<UserPost[]> {
+  const db = await getDB();
+  const list = await db.getAll('posts');
+  return list.sort((a, b) => b.createdAt - a.createdAt);
+}
+
+export async function savePost(post: UserPost): Promise<void> {
+  const db = await getDB();
+  await db.put('posts', post);
+}
+
+export async function deleteLocalPost(postId: string): Promise<void> {
+  const db = await getDB();
+  await db.delete('posts', postId);
+}
+
+// User Profiles
+export async function getAllProfiles(): Promise<UserProfile[]> {
+  const db = await getDB();
+  const list = await db.getAll('profiles');
+  return list.sort((a, b) => a.displayName.localeCompare(b.displayName, 'cs'));
+}
+
+export async function saveProfile(profile: UserProfile): Promise<void> {
+  const db = await getDB();
+  await db.put('profiles', profile);
+}
+
+// Atomic Sync Commit (preserves enabled flags & avoids wiping unchanged cached blobs)
+export async function applySyncedState(payload: {
+  decks: StoredDeck[];
+  images: StoredImage[];
+  keepImageKeys: Set<string>;
+  comments: PublicComment[];
+  posts: UserPost[];
+  profiles: UserProfile[];
+}): Promise<void> {
+  const db = await getDB();
+  const existingDecks = await db.getAll('decks');
+  const existingEnabledMap = new Map(existingDecks.map((d) => [d.id, d.enabled]));
+
+  const tx = db.transaction(['decks', 'images', 'comments', 'posts', 'profiles'], 'readwrite');
+  const deckStore = tx.objectStore('decks');
+  const imageStore = tx.objectStore('images');
+  const commentStore = tx.objectStore('comments');
+  const postStore = tx.objectStore('posts');
+  const profileStore = tx.objectStore('profiles');
+
+  // Decks
+  await deckStore.clear();
+  for (const deck of payload.decks) {
+    const preservedEnabled = existingEnabledMap.has(deck.id)
+      ? existingEnabledMap.get(deck.id)!
+      : true;
+    await deckStore.put({ ...deck, enabled: preservedEnabled });
+  }
+
+  // Images: delete obsolete keys, upsert fetched/updated blobs
+  const existingImgKeys = await imageStore.getAllKeys();
+  for (const key of existingImgKeys) {
+    if (!payload.keepImageKeys.has(key)) {
+      await imageStore.delete(key);
+    }
+  }
+  for (const img of payload.images) {
+    await imageStore.put(img);
+  }
+
+  // Comments
+  await commentStore.clear();
+  for (const comment of payload.comments) {
+    await commentStore.put(comment);
+  }
+
+  // Posts
+  await postStore.clear();
+  for (const post of payload.posts) {
+    await postStore.put(post);
+  }
+
+  // Profiles
+  await profileStore.clear();
+  for (const profile of payload.profiles) {
+    await profileStore.put(profile);
+  }
+
+  await tx.done;
 }

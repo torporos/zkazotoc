@@ -25,8 +25,15 @@ export const DEFAULT_SETTINGS: AppSettings = {
   theme: getPreferredTheme(),
   orderMode: 'by-subject',
   filterMode: 'all',
+  feedScope: 'all',
   autoMarkOnScroll: false,
   lastSyncedAt: null,
+  profile: {
+    handle: '',
+    displayName: '',
+    bio: '',
+  },
+  unfollowedUsers: [],
 };
 
 export function loadSettings(): AppSettings {
@@ -42,6 +49,12 @@ export function loadSettings(): AppSettings {
       repo: hasCustomRepo ? parsed.repo?.trim() || '' : DEFAULT_GITHUB_REPO.repo,
       branch: parsed.branch?.trim() || DEFAULT_GITHUB_REPO.branch,
       contentDir: parsed.contentDir?.trim() || DEFAULT_GITHUB_REPO.contentDir,
+      feedScope: parsed.feedScope ?? 'all',
+      profile: {
+        ...DEFAULT_SETTINGS.profile,
+        ...(parsed.profile ?? {}),
+      },
+      unfollowedUsers: Array.isArray(parsed.unfollowedUsers) ? parsed.unfollowedUsers : [],
     };
   } catch {
     return { ...DEFAULT_SETTINGS, theme: getPreferredTheme() };
