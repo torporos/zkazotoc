@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 355" width="720" height="355">
+  <rect width="720" height="355" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="353" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1D1A16">Přístrojový zesilovač (3-OZ topologie)</text>
+
+  <!-- Stage boxes -->
+  <rect x="24" y="40" width="286" height="232" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="167" y="57" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#3A5A78">1. stupeň: vyrovnávací a zesilovací (vysoké Z_in)</text>
+
+  <rect x="322" y="40" width="374" height="232" rx="4" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="509" y="57" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#556B4D">2. stupeň: diferenční zesilovač (potlačení V_cm)</text>
+
+  <!-- Input V_in1 -->
+  <circle cx="48" cy="92" r="3.5" fill="#1D1A16" />
+  <text x="48" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">V<tspan dy="3" font-size="9">in1</tspan></text>
+  <line x1="52" y1="92" x2="128" y2="92" stroke="#1D1A16" stroke-width="1.5" />
+
+  <!-- Op-amp A1 -->
+  <polygon points="128,74 128,136 184,105" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+  <text x="135" y="96" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">+</text>
+  <text x="135" y="122" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">−</text>
+  <text x="150" y="109" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#3A5A78">A1</text>
+
+  <!-- Input V_in2 -->
+  <circle cx="48" cy="238" r="3.5" fill="#1D1A16" />
+  <text x="48" y="256" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">V<tspan dy="3" font-size="9">in2</tspan></text>
+  <line x1="52" y1="238" x2="128" y2="238" stroke="#1D1A16" stroke-width="1.5" />
+
+  <!-- Op-amp A2 -->
+  <polygon points="128,194 128,256 184,225" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+  <text x="135" y="216" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">−</text>
+  <text x="135" y="242" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">+</text>
+  <text x="150" y="229" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#3A5A78">A2</text>
+
+  <!-- Feedback vertical resistor network R1 - Rg - R1 at x=244 -->
+  <!-- A1 out to node -->
+  <line x1="184" y1="105" x2="348" y2="105" stroke="#1D1A16" stroke-width="1.5" />
+  <circle cx="244" cy="105" r="3" fill="#1D1A16" />
+  <!-- Top R1 -->
+  <line x1="244" y1="105" x2="244" y2="114" stroke="#1D1A16" stroke-width="1.5" />
+  <rect x="236" y="114" width="16" height="28" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.4" />
+  <text x="260" y="132" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">R<tspan dy="2" font-size="8.5">1</tspan></text>
+  <line x1="244" y1="142" x2="244" y2="150" stroke="#1D1A16" stroke-width="1.5" />
+
+  <!-- Node A1 minus feedback -->
+  <circle cx="244" cy="147" r="3" fill="#1D1A16" />
+  <polyline points="244,147 104,147 104,118 128,118" fill="none" stroke="#1D1A16" stroke-width="1.4" />
+
+  <!-- Middle Rg (highlighted) -->
+  <rect x="235" y="152" width="18" height="28" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="2" />
+  <text x="260" y="170" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#8D4B3F">R<tspan dy="2" font-size="9">g</tspan></text>
+
+  <!-- Node A2 minus feedback -->
+  <line x1="244" y1="180" x2="244" y2="188" stroke="#1D1A16" stroke-width="1.5" />
+  <circle cx="244" cy="184" r="3" fill="#1D1A16" />
+  <polyline points="244,184 104,184 104,212 128,212" fill="none" stroke="#1D1A16" stroke-width="1.4" />
+
+  <!-- Bottom R1 -->
+  <rect x="236" y="188" width="16" height="28" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.4" />
+  <text x="260" y="206" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">R<tspan dy="2" font-size="8.5">1</tspan></text>
+  <line x1="244" y1="216" x2="244" y2="225" stroke="#1D1A16" stroke-width="1.5" />
+
+  <!-- A2 out to node -->
+  <line x1="184" y1="225" x2="348" y2="225" stroke="#1D1A16" stroke-width="1.5" />
+  <circle cx="244" cy="225" r="3" fill="#1D1A16" />
+
+  <!-- Stage 2: R2 top and bottom -->
+  <rect x="348" y="96" width="44" height="18" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.4" />
+  <text x="370" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">R<tspan dy="2" font-size="8.5">2</tspan></text>
+  <polyline points="392,105 424,105 424,150 472,150" fill="none" stroke="#1D1A16" stroke-width="1.5" />
+
+  <rect x="348" y="216" width="44" height="18" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.4" />
+  <text x="370" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">R<tspan dy="2" font-size="8.5">2</tspan></text>
+  <polyline points="392,225 424,225 424,180 472,180" fill="none" stroke="#1D1A16" stroke-width="1.5" />
+
+  <!-- Op-amp A3 -->
+  <polygon points="472,134 472,196 528,165" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.8" />
+  <text x="479" y="154" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">−</text>
+  <text x="479" y="185" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">+</text>
+  <text x="494" y="169" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#556B4D">A3</text>
+
+  <!-- Feedback R3 above A3 -->
+  <circle cx="446" cy="150" r="3" fill="#1D1A16" />
+  <polyline points="446,150 446,88 476,88" fill="none" stroke="#1D1A16" stroke-width="1.5" />
+  <rect x="476" y="79" width="48" height="18" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.4" />
+  <text x="500" y="73" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">R<tspan dy="2" font-size="8.5">3</tspan></text>
+  <polyline points="524,88 564,88 564,165" fill="none" stroke="#1D1A16" stroke-width="1.5" />
+
+  <!-- Ground R3 below A3 -->
+  <circle cx="446" cy="180" r="3" fill="#1D1A16" />
+  <line x1="446" y1="180" x2="446" y2="206" stroke="#1D1A16" stroke-width="1.5" />
+  <rect x="437" y="206" width="18" height="36" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.4" />
+  <text x="464" y="228" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">R<tspan dy="2" font-size="8.5">3</tspan></text>
+  <line x1="446" y1="242" x2="446" y2="254" stroke="#1D1A16" stroke-width="1.5" />
+  <!-- GND symbol -->
+  <line x1="436" y1="254" x2="456" y2="254" stroke="#1D1A16" stroke-width="1.6" />
+  <line x1="440" y1="259" x2="452" y2="259" stroke="#1D1A16" stroke-width="1.4" />
+  <line x1="443" y1="264" x2="449" y2="264" stroke="#1D1A16" stroke-width="1.2" />
+
+  <!-- Output V_out -->
+  <line x1="528" y1="165" x2="646" y2="165" stroke="#1D1A16" stroke-width="1.6" />
+  <circle cx="564" cy="165" r="3" fill="#1D1A16" />
+  <circle cx="650" cy="165" r="3.5" fill="#1D1A16" />
+  <text x="650" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#1D1A16">V<tspan dy="3" font-size="9.5">out</tspan></text>
+
+  <!-- Bottom Formula Box -->
+  <rect x="24" y="282" width="672" height="58" rx="4" fill="#F4EFE6" stroke="#8D4B3F" stroke-width="1.2" />
+  <text x="360" y="305" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#1D1A16">V<tspan dy="3" font-size="9.5">out</tspan><tspan dy="-3"> = </tspan><tspan fill="#8D4B3F">(1 + 2R₁ / R_g)</tspan> · (R₃ / R₂) · (V<tspan dy="3" font-size="9.5">in2</tspan><tspan dy="-3"> − V</tspan><tspan dy="3" font-size="9.5">in1</tspan><tspan dy="-3">)</tspan></text>
+  <text x="360" y="328" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">Zisk se mění jediným rezistorem R_g bez zhoršení symetrie; oba vstupy mají extrémně vysokou impedanci a vysoké CMRR.</text>
+</svg>

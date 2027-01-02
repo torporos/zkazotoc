@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420">
+  <rect width="720" height="420" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="418" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <text x="360" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1D1A16">Základní frekvenční pásma (rytmy) EEG</text>
+  <text x="360" y="46" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#5A5449">Srovnání frekvence a relativní amplitudy v časovém okně 1 sekundy</text>
+
+  <!-- Vertical 1s grid lines in signal area (x=215 to x=535, width=320px = 1.0 s) -->
+  <g stroke="#E6E0D3" stroke-width="1">
+    <line x1="215" y1="64" x2="215" y2="380" />
+    <line x1="295" y1="64" x2="295" y2="380" />
+    <line x1="375" y1="64" x2="375" y2="380" />
+    <line x1="455" y1="64" x2="455" y2="380" />
+    <line x1="535" y1="64" x2="535" y2="380" />
+  </g>
+  <g font-family="Georgia, serif" font-size="10.5" fill="#787063" text-anchor="middle">
+    <text x="215" y="396">0,0 s</text>
+    <text x="295" y="396">0,25 s</text>
+    <text x="375" y="396">0,5 s</text>
+    <text x="455" y="396">0,75 s</text>
+    <text x="535" y="396">1,0 s</text>
+  </g>
+
+  <!-- Row 1: Delta (0.5-4 Hz, ~2 Hz shown, high amplitude) y=96 -->
+  <rect x="20" y="68" width="182" height="54" rx="3" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="32" y="88" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#8D4B3F">Delta (δ)</text>
+  <text x="32" y="106" font-family="Georgia, serif" font-size="11.5" fill="#1D1A16">0,5 – 4 Hz | až 100 μV</text>
+  <path d="M 215,96 C 242,64 268,64 295,96 C 322,128 348,128 375,96 C 402,64 428,64 455,96 C 482,128 508,128 535,96" fill="none" stroke="#8D4B3F" stroke-width="2.2" />
+  <text x="550" y="90" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Hluboký spánek (N3)</text>
+  <text x="550" y="107" font-family="Georgia, serif" font-size="11" fill="#5A5449">kojenci; bdělý = patologie</text>
+
+  <!-- Row 2: Theta (4-8 Hz, ~5 Hz shown, medium-high amplitude) y=160 -->
+  <rect x="20" y="132" width="182" height="54" rx="3" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="32" y="152" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#9A6B2F">Theta (θ)</text>
+  <text x="32" y="170" font-family="Georgia, serif" font-size="11.5" fill="#1D1A16">4 – 8 Hz | ≤ 30 μV</text>
+  <path d="M 215,160 Q 231,134 247,160 T 279,160 T 311,160 T 343,160 T 375,160 T 407,160 T 439,160 T 471,160 T 503,160 T 535,160" fill="none" stroke="#9A6B2F" stroke-width="2" />
+  <text x="550" y="154" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Ospalost (N1), děti</text>
+  <text x="550" y="171" font-family="Georgia, serif" font-size="11" fill="#5A5449">lehký spánek, meditace</text>
+
+  <!-- Row 3: Alfa (8-13 Hz, ~10 Hz shown, medium amplitude with spindle modulation) y=224 -->
+  <rect x="20" y="196" width="182" height="54" rx="3" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="32" y="216" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#556B4D">Alfa (α)</text>
+  <text x="32" y="234" font-family="Georgia, serif" font-size="11.5" fill="#1D1A16">8 – 13 Hz | ~50 μV</text>
+  <path d="M 215,224 Q 223,204 231,224 T 247,224 Q 255,198 263,224 T 279,224 Q 287,196 295,224 T 311,224 Q 319,200 327,224 T 343,224 Q 351,208 359,224 T 375,224 Q 383,200 391,224 T 407,224 Q 415,196 423,224 T 439,224 Q 447,198 455,224 T 471,224 Q 479,202 487,224 T 503,224 Q 511,206 519,224 T 535,224" fill="none" stroke="#556B4D" stroke-width="1.9" />
+  <text x="550" y="218" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Bdělý klid, zavř. oči</text>
+  <text x="550" y="235" font-family="Georgia, serif" font-size="11" fill="#5A5449">okcipitálně; Bergerův efekt</text>
+
+  <!-- Row 4: Beta (13-30 Hz, ~20 Hz shown, lower amplitude) y=288 -->
+  <rect x="20" y="260" width="182" height="54" rx="3" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="32" y="280" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#3A5A78">Beta (β)</text>
+  <text x="32" y="298" font-family="Georgia, serif" font-size="11.5" fill="#1D1A16">13 – 30 Hz | 10–30 μV</text>
+  <path d="M 215,288 L 219,276 L 223,299 L 227,278 L 231,297 L 235,275 L 239,300 L 243,279 L 247,298 L 251,277 L 255,299 L 259,276 L 263,298 L 267,278 L 271,299 L 275,276 L 279,300 L 283,277 L 287,298 L 291,275 L 295,299 L 299,278 L 303,297 L 307,276 L 311,300 L 315,278 L 319,298 L 323,276 L 327,299 L 331,277 L 335,298 L 339,275 L 343,300 L 347,278 L 351,299 L 355,276 L 359,297 L 363,278 L 367,299 L 371,276 L 375,300 L 379,278 L 383,298 L 387,276 L 391,299 L 395,277 L 399,298 L 403,275 L 407,300 L 411,278 L 415,299 L 419,276 L 423,297 L 427,278 L 431,299 L 435,276 L 439,300 L 443,278 L 447,298 L 451,276 L 455,299 L 459,277 L 463,298 L 467,275 L 471,300 L 475,278 L 479,299 L 483,276 L 487,297 L 491,278 L 495,299 L 499,276 L 503,300 L 507,278 L 511,298 L 515,276 L 519,299 L 523,277 L 527,298 L 531,276 L 535,288" fill="none" stroke="#3A5A78" stroke-width="1.5" />
+  <text x="550" y="282" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Aktivní soustředění</text>
+  <text x="550" y="299" font-family="Georgia, serif" font-size="11" fill="#5A5449">frontálně, otevřené oči</text>
+
+  <!-- Row 5: Gamma (>30 Hz, ~40 Hz shown, low amplitude) y=352 -->
+  <rect x="20" y="324" width="182" height="54" rx="3" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="32" y="344" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#1D1A16">Gama (γ)</text>
+  <text x="32" y="362" font-family="Georgia, serif" font-size="11.5" fill="#1D1A16">&gt; 30 Hz | &lt; 10 μV</text>
+  <path d="M 215,352 L 217,345 L 219,359 L 221,346 L 223,358 L 225,345 L 227,359 L 229,346 L 231,358 L 233,345 L 235,359 L 237,346 L 239,358 L 241,345 L 243,359 L 245,346 L 247,358 L 249,345 L 251,359 L 253,346 L 255,358 L 257,345 L 259,359 L 261,346 L 263,358 L 265,345 L 267,359 L 269,346 L 271,358 L 273,345 L 275,359 L 277,346 L 279,358 L 281,345 L 283,359 L 285,346 L 287,358 L 289,345 L 291,359 L 293,346 L 295,358 L 297,345 L 299,359 L 301,346 L 303,358 L 305,345 L 307,359 L 309,346 L 311,358 L 313,345 L 315,359 L 317,346 L 319,358 L 321,345 L 323,359 L 325,346 L 327,358 L 329,345 L 331,359 L 333,346 L 335,358 L 337,345 L 339,359 L 341,346 L 343,358 L 345,345 L 347,359 L 349,346 L 351,358 L 353,345 L 355,359 L 357,346 L 359,358 L 361,345 L 363,359 L 365,346 L 367,358 L 369,345 L 371,359 L 373,346 L 375,358 L 377,345 L 379,359 L 381,346 L 383,358 L 385,345 L 387,359 L 389,346 L 391,358 L 393,345 L 395,359 L 397,346 L 399,358 L 401,345 L 403,359 L 405,346 L 407,358 L 409,345 L 411,359 L 413,346 L 415,358 L 417,345 L 419,359 L 421,346 L 423,358 L 425,345 L 427,359 L 429,346 L 431,358 L 433,345 L 435,359 L 437,346 L 439,358 L 441,345 L 443,359 L 445,346 L 447,358 L 449,345 L 451,359 L 453,346 L 455,358 L 457,345 L 459,359 L 461,346 L 463,358 L 465,345 L 467,359 L 469,346 L 471,358 L 473,345 L 475,359 L 477,346 L 479,358 L 481,345 L 483,359 L 485,346 L 487,358 L 489,345 L 491,359 L 493,346 L 495,358 L 497,345 L 499,359 L 501,346 L 503,358 L 505,345 L 507,359 L 509,346 L 511,358 L 513,345 L 515,359 L 517,346 L 519,358 L 521,345 L 523,359 L 525,346 L 527,358 L 529,345 L 531,359 L 533,346 L 535,352" fill="none" stroke="#1D1A16" stroke-width="1.2" />
+  <text x="550" y="346" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Kognitivní integrace</text>
+  <text x="550" y="363" font-family="Georgia, serif" font-size="11" fill="#5A5449">vysoká pozornost, vazba</text>
+</svg>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 365" width="720" height="365">
+  <defs>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+    <marker id="arrBlu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+    <marker id="arrGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#556B4D" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="365" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="363" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1D1A16">Systém PiCCO: transpulmonální termodiluce + analýza pulzové křivky</text>
+
+  <!-- TOP FLOW DIAGRAM: Transpulmonary path -->
+  <rect x="18" y="42" width="684" height="128" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="360" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#3A5A78">1. Kalibrace: transpulmonální termodiluce (CŽK → srdce + plíce → femorální tepna)</text>
+
+  <!-- Box 1: CVC Injection -->
+  <rect x="30" y="76" width="118" height="74" rx="5" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.6" />
+  <text x="89" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">Centrální žilní</text>
+  <text x="89" y="110" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">katetr (CŽK)</text>
+  <text x="89" y="126" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">bolus 15–20 mL</text>
+  <text x="89" y="139" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">chladného FR</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="148" y1="113" x2="176" y2="113" stroke="#3A5A78" stroke-width="2" marker-end="url(#arrBlu)" />
+
+  <!-- Box 2: Right Heart -->
+  <rect x="180" y="82" width="88" height="62" rx="5" fill="#3A5A78" fill-opacity="0.14" stroke="#3A5A78" stroke-width="1.4" />
+  <text x="224" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#1D1A16">Pravé srdce</text>
+  <text x="224" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">(PS → PK)</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="268" y1="113" x2="296" y2="113" stroke="#9A6B2F" stroke-width="2" marker-end="url(#arrBlk)" />
+
+  <!-- Box 3: Lungs (EVLW + PBV) -->
+  <rect x="300" y="74" width="122" height="78" rx="5" fill="#9A6B2F" fill-opacity="0.14" stroke="#9A6B2F" stroke-width="1.6" />
+  <text x="361" y="95" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#9A6B2F">Plíce</text>
+  <text x="361" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#1D1A16">plicní cévní objem</text>
+  <text x="361" y="125" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">+ EVLW (plicní voda)</text>
+  <text x="361" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">plicní edém / ARDS</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="422" y1="113" x2="450" y2="113" stroke="#8D4B3F" stroke-width="2" marker-end="url(#arrRed)" />
+
+  <!-- Box 4: Left Heart -->
+  <rect x="454" y="82" width="84" height="62" rx="5" fill="#8D4B3F" fill-opacity="0.14" stroke="#8D4B3F" stroke-width="1.4" />
+  <text x="496" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#1D1A16">Levé srdce</text>
+  <text x="496" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">(LS → LK)</text>
+
+  <!-- Arrow 4->5 -->
+  <line x1="538" y1="113" x2="564" y2="113" stroke="#8D4B3F" stroke-width="2" marker-end="url(#arrRed)" />
+
+  <!-- Box 5: Femoral Artery PiCCO Catheter -->
+  <rect x="568" y="74" width="122" height="78" rx="5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.8" />
+  <text x="629" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">Arteriální kanyla</text>
+  <text x="629" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">(a. femoralis)</text>
+  <text x="629" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#556B4D">• termistor (ΔT)</text>
+  <text x="629" y="138" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#8D4B3F">• tlakový snímač</text>
+
+  <!-- BOTTOM LEFT: Pulse Contour Analysis (Continuous) -->
+  <rect x="18" y="182" width="336" height="168" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="186" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#8D4B3F">2. Kontinuální analýza pulzové křivky (beat-to-beat)</text>
+
+  <!-- Arterial pressure waveform plot -->
+  <rect x="48" y="212" width="286" height="94" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <line x1="48" y1="306" x2="334" y2="306" stroke="#1D1A16" stroke-width="1.2" />
+  <line x1="48" y1="306" x2="48" y2="212" stroke="#1D1A16" stroke-width="1.2" />
+
+  <!-- Systolic shaded area -->
+  <path d="M 68 292 L 82 224 C 90 220, 100 232, 114 258 L 114 292 Z" fill="#8D4B3F" fill-opacity="0.25" stroke="none" />
+  <!-- Arterial waveform (2 beats) -->
+  <path d="M 52 292 L 68 292 L 82 224 C 90 220, 100 232, 114 258 C 120 264, 126 254, 134 258 C 148 266, 166 284, 186 292 L 200 224 C 208 220, 218 232, 232 258 C 238 264, 244 254, 252 258 C 266 266, 286 284, 316 292" fill="none" stroke="#8D4B3F" stroke-width="2" />
+
+  <!-- Dicrotic notch marker -->
+  <circle cx="114" cy="258" r="3" fill="#1D1A16" />
+  <line x1="114" y1="258" x2="114" y2="292" stroke="#1D1A16" stroke-width="1.1" stroke-dasharray="3,2" />
+  <text x="150" y="238" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" font-weight="700" fill="#1D1A16">dikrotický zářez</text>
+  <line x1="138" y1="242" x2="118" y2="255" stroke="#1D1A16" stroke-width="1" />
+
+  <!-- Area label -->
+  <text x="90" y="278" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">A_sys</text>
+  <text x="34" y="262" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16" transform="rotate(-90, 34, 262)">P_art (mmHg)</text>
+
+  <!-- Formula under pulse contour -->
+  <text x="186" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10.2" font-weight="700" fill="#1D1A16">PCCO = cal · HR · ∫_sys [ P(t)/SVR + C(p)·dP/dt ] dt</text>
+  <text x="186" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">kalibrační faktor „cal“ z termodiluce + výpočet SVV a PPV</text>
+
+  <!-- BOTTOM RIGHT: Volumetric Parameters Box -->
+  <rect x="368" y="182" width="334" height="168" rx="6" fill="#EFEAE0" stroke="#556B4D" stroke-width="1.4" />
+  <text x="535" y="202" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#556B4D">3. Objemové parametry z termodiluční křivky</text>
+
+  <rect x="382" y="214" width="306" height="36" rx="4" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="392" y="229" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#3A5A78">GEDV (Global End-Diastolic Volume)</text>
+  <text x="392" y="243" font-family="Georgia, serif" font-size="9" fill="#5A5449">GEDV = ITTV − PTV  |  objemový preload (680–800 mL/m²)</text>
+
+  <rect x="382" y="256" width="306" height="36" rx="4" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="392" y="271" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#8D4B3F">EVLW (Extravascular Lung Water)</text>
+  <text x="392" y="285" font-family="Georgia, serif" font-size="9" fill="#5A5449">EVLW = ITTV − 1,25·GEDV  |  plicní edém (3–7 mL/kg)</text>
+
+  <rect x="382" y="298" width="306" height="38" rx="4" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="392" y="313" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#556B4D">Výhody oproti Swan–Ganzovu katetru</text>
+  <text x="392" y="328" font-family="Georgia, serif" font-size="9" fill="#5A5449">Bez katetrizace plicnice, méně citlivý na dýchání, měří EVLW</text>
+</svg>

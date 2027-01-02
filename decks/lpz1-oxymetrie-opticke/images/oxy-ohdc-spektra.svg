@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390">
+  <defs>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+    <marker id="arrBlu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="390" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="388" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Main Title -->
+  <text x="360" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Disociační křivka hemoglobinu (OHDC) a absorpční spektra derivátů Hb</text>
+
+  <!-- ==================== LEFT PANEL: OHDC ==================== -->
+  <rect x="16" y="38" width="334" height="336" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="183" y="57" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#8D4B3F">A) Disociační křivka kyslíku (OHDC)</text>
+
+  <!-- Plot area Left: x=62..328 (w=266), y=74..284 (h=210) -->
+  <rect x="62" y="74" width="266" height="210" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Horizontal Grid Lines (0, 25, 50, 75, 100%) -->
+  <line x1="62" y1="231.5" x2="328" y2="231.5" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="62" y1="179" x2="328" y2="179" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="62" y1="126.5" x2="328" y2="126.5" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="62" y1="79" x2="328" y2="79" stroke="#EFEAE0" stroke-width="1" />
+
+  <!-- Vertical Grid Lines (20, 40, 60, 80, 100 mmHg; scale 2.66 px/mmHg) -->
+  <line x1="115.2" y1="74" x2="115.2" y2="284" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="168.4" y1="74" x2="168.4" y2="284" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="221.6" y1="74" x2="221.6" y2="284" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="274.8" y1="74" x2="274.8" y2="284" stroke="#EFEAE0" stroke-width="1" />
+
+  <!-- Axes -->
+  <line x1="62" y1="284" x2="332" y2="284" stroke="#1D1A16" stroke-width="1.4" marker-end="url(#arrBlk)" />
+  <line x1="62" y1="284" x2="62" y2="70" stroke="#1D1A16" stroke-width="1.4" marker-end="url(#arrBlk)" />
+
+  <!-- Y-axis ticks & labels -->
+  <text x="56" y="287" text-anchor="end" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">0</text>
+  <text x="56" y="234" text-anchor="end" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">25</text>
+  <text x="56" y="182" text-anchor="end" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#1D1A16">50</text>
+  <text x="56" y="129" text-anchor="end" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">75</text>
+  <text x="56" y="81" text-anchor="end" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">100</text>
+  <text x="28" y="179" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16" transform="rotate(-90 28 179)">Saturace SaO₂ (%)</text>
+
+  <!-- X-axis ticks & labels -->
+  <text x="62" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">0</text>
+  <text x="115" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">20</text>
+  <text x="168" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">40</text>
+  <text x="222" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">60</text>
+  <text x="275" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">80</text>
+  <text x="326" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">100</text>
+  <text x="195" y="311" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">Parciální tlak pO₂ (mmHg)</text>
+
+  <!-- Left-shifted curve (higher affinity: HbF, ↑pH, ↓T, ↓2,3-BPG) -->
+  <path d="M 62 284 C 78 274, 92 225, 110 179 C 128 132, 152 96, 196 86 C 240 80, 285 78, 324 77" fill="none" stroke="#3A5A78" stroke-width="1.8" stroke-dasharray="5,3" />
+
+  <!-- Normal OHDC curve (P50 = 27 mmHg => x = 62 + 27*2.66 = 133.8, y = 179) -->
+  <path d="M 62 284 C 86 276, 108 232, 134 179 C 156 134, 184 99, 222 89 C 258 82, 292 80, 324 79" fill="none" stroke="#8D4B3F" stroke-width="2.6" />
+
+  <!-- Right-shifted curve (lower affinity: Bohr effect ↓pH, ↑pCO2, ↑T, ↑2,3-BPG) -->
+  <path d="M 62 284 C 98 278, 130 245, 162 179 C 188 132, 218 106, 256 94 C 284 87, 306 84, 324 82" fill="none" stroke="#9A6B2F" stroke-width="1.8" stroke-dasharray="5,3" />
+
+  <!-- P50 marker on Normal curve -->
+  <line x1="134" y1="179" x2="134" y2="284" stroke="#8D4B3F" stroke-width="1.2" stroke-dasharray="3,2" />
+  <circle cx="134" cy="179" r="3.5" fill="#8D4B3F" />
+  <text x="139" y="276" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#8D4B3F">P₅₀ ≈ 27 mmHg</text>
+
+  <!-- Shift arrows -->
+  <line x1="126" y1="158" x2="105" y2="158" stroke="#3A5A78" stroke-width="1.4" marker-end="url(#arrBlu)" />
+  <line x1="146" y1="196" x2="168" y2="196" stroke="#8D4B3F" stroke-width="1.4" marker-end="url(#arrRed)" />
+
+  <!-- Shift annotations inside plot -->
+  <rect x="68" y="80" width="96" height="46" rx="4" fill="#FBF9F4" fill-opacity="0.92" stroke="#3A5A78" stroke-width="0.9" />
+  <text x="116" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" font-weight="700" fill="#3A5A78">Posun doleva (↑afinita)</text>
+  <text x="116" y="103" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">↑pH, ↓pCO₂, ↓T</text>
+  <text x="116" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">↓2,3-BPG, HbF, COHb</text>
+
+  <rect x="196" y="196" width="126" height="48" rx="4" fill="#FBF9F4" fill-opacity="0.92" stroke="#9A6B2F" stroke-width="0.9" />
+  <text x="259" y="209" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" font-weight="700" fill="#9A6B2F">Posun doprava (Bohrův ef.)</text>
+  <text x="259" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">↓pH, ↑pCO₂, ↑T, ↑2,3-BPG</text>
+  <text x="259" y="231" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">→ snazší uvolnění O₂ tkáním</text>
+
+  <!-- Bottom note left -->
+  <rect x="26" y="322" width="314" height="42" rx="4" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="183" y="337" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#1D1A16">Plochá oblast (&gt;60 mmHg): ochrana saturace v plicích</text>
+  <text x="183" y="352" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">Strmá oblast (15–40 mmHg): rychlé odevzdání O₂ v tkáních</text>
+
+  <!-- ==================== RIGHT PANEL: ABSORPTION SPECTRA ==================== -->
+  <rect x="364" y="38" width="340" height="336" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="534" y="57" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#3A5A78">B) Absorpční spektra (600–1000 nm, log škála)</text>
+
+  <!-- Plot area Right: x=408..690 (w=282), y=74..284 (h=210) -->
+  <!-- Wavelength range: 600 to 1000 nm => 400 nm span => 0.705 px/nm -->
+  <!-- 660 nm => x = 408 + 60*0.705 = 450.3 -->
+  <!-- 805 nm => x = 408 + 205*0.705 = 552.5 -->
+  <!-- 940 nm => x = 408 + 340*0.705 = 647.7 -->
+  <rect x="408" y="74" width="282" height="210" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Vertical bands for 660 nm (Red) and 940 nm (IR) -->
+  <rect x="444" y="74" width="13" height="210" fill="#8D4B3F" fill-opacity="0.14" />
+  <rect x="641" y="74" width="13" height="210" fill="#3A5A78" fill-opacity="0.14" />
+  <line x1="450.3" y1="74" x2="450.3" y2="284" stroke="#8D4B3F" stroke-width="1.2" stroke-dasharray="3,2" />
+  <line x1="552.5" y1="74" x2="552.5" y2="284" stroke="#556B4D" stroke-width="1.2" stroke-dasharray="3,3" />
+  <line x1="647.7" y1="74" x2="647.7" y2="284" stroke="#3A5A78" stroke-width="1.2" stroke-dasharray="3,2" />
+
+  <!-- Horizontal Grid Lines (log decades) -->
+  <line x1="408" y1="126.5" x2="690" y2="126.5" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="408" y1="179" x2="690" y2="179" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="408" y1="231.5" x2="690" y2="231.5" stroke="#EFEAE0" stroke-width="1" />
+
+  <!-- Axes -->
+  <line x1="408" y1="284" x2="694" y2="284" stroke="#1D1A16" stroke-width="1.4" marker-end="url(#arrBlk)" />
+  <line x1="408" y1="284" x2="408" y2="70" stroke="#1D1A16" stroke-width="1.4" marker-end="url(#arrBlk)" />
+
+  <!-- Y-axis label -->
+  <text x="403" y="285" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#5A5449">0,1</text>
+  <text x="403" y="234" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#5A5449">1</text>
+  <text x="403" y="182" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#5A5449">10</text>
+  <text x="403" y="129" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#5A5449">100</text>
+  <text x="380" y="179" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16" transform="rotate(-90 380 179)">Molární ekstinkce ε(λ)</text>
+
+  <!-- X-axis ticks -->
+  <text x="408" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#5A5449">600</text>
+  <text x="450" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#8D4B3F">660</text>
+  <text x="553" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#556B4D">805</text>
+  <text x="648" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#3A5A78">940</text>
+  <text x="690" y="297" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#5A5449">1000</text>
+  <text x="549" y="311" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">Vlnová délka λ (nm)</text>
+
+  <!-- Spectral curves (stylized accurate log-scale shapes) -->
+  <!-- HHb (deoxy-Hb, blue): high at 660, dips around 730, small hump 760, crosses HbO2 at 805 (y=198), lower than HbO2 at 940 -->
+  <path d="M 412 108 C 425 135, 438 148, 450 156 C 470 168, 492 186, 505 190 C 514 192, 520 183, 526 184 C 534 186, 544 194, 553 198 C 580 207, 616 218, 648 225 C 668 230, 680 236, 688 242" fill="none" stroke="#3A5A78" stroke-width="2.4" />
+
+  <!-- HbO2 (oxy-Hb, red): sharp drop from 600 to 660 (much lower than HHb), rises gently to cross at 805 (y=198), peaks around 900-940 (higher than HHb) -->
+  <path d="M 412 114 C 422 175, 435 232, 450 245 C 468 254, 495 235, 522 214 C 534 206, 544 201, 553 198 C 578 190, 615 186, 648 188 C 668 190, 680 194, 688 198" fill="none" stroke="#8D4B3F" stroke-width="2.4" />
+
+  <!-- COHb (gold dashed): very similar to HbO2 at 660 nm, drops off steeply in NIR -->
+  <path d="M 412 122 C 424 185, 438 236, 450 249 C 472 260, 505 262, 553 266 C 600 270, 640 273, 684 275" fill="none" stroke="#9A6B2F" stroke-width="1.8" stroke-dasharray="5,3" />
+
+  <!-- MetHb (green dotted/dashed): high at 630-660 and remains high around 940 (similar absorbance at R and IR) -->
+  <path d="M 412 118 C 426 112, 438 118, 450 132 C 472 156, 504 176, 553 176 C 596 175, 626 154, 648 148 C 666 144, 678 145, 688 148" fill="none" stroke="#556B4D" stroke-width="1.9" stroke-dasharray="2,3" />
+
+  <!-- Isobestic point marker -->
+  <circle cx="552.5" cy="198" r="3.8" fill="#556B4D" stroke="#FBF9F4" stroke-width="1" />
+  <text x="553" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#556B4D">Izobestický bod</text>
+  <text x="553" y="99" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#556B4D">(≈ 805 nm)</text>
+
+  <!-- Wavelength top labels -->
+  <text x="450" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#8D4B3F">RED</text>
+  <text x="648" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#3A5A78">NIR</text>
+
+  <!-- Legend box right -->
+  <rect x="374" y="322" width="320" height="42" rx="4" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <line x1="384" y1="335" x2="404" y2="335" stroke="#8D4B3F" stroke-width="2.4" />
+  <text x="408" y="338" font-family="Georgia, serif" font-size="8.4" font-weight="700" fill="#1D1A16">HbO₂</text>
+  <line x1="454" y1="335" x2="474" y2="335" stroke="#3A5A78" stroke-width="2.4" />
+  <text x="478" y="338" font-family="Georgia, serif" font-size="8.4" font-weight="700" fill="#1D1A16">HHb (deoxy)</text>
+  <line x1="554" y1="335" x2="574" y2="335" stroke="#9A6B2F" stroke-width="1.9" stroke-dasharray="5,3" />
+  <text x="578" y="338" font-family="Georgia, serif" font-size="8.4" font-weight="700" fill="#1D1A16">COHb</text>
+  <line x1="622" y1="335" x2="642" y2="335" stroke="#556B4D" stroke-width="2" stroke-dasharray="2,3" />
+  <text x="646" y="338" font-family="Georgia, serif" font-size="8.4" font-weight="700" fill="#1D1A16">MetHb</text>
+  <text x="534" y="354" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#5A5449">660 nm: silněji absorbuje HHb · 940 nm: silněji absorbuje HbO₂</text>
+</svg>

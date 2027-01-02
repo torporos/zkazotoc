@@ -1,0 +1,407 @@
+{
+  "id": "lpz1-ekg",
+  "title": "LPZ I: Elektrokardiografie (EKG)",
+  "items": [
+    {
+      "id": "ekg-seg-1",
+      "type": "segment",
+      "heading": "Biosignály, definice EKG a základní parametry signálu",
+      "body": "**Signál** je fyzikální, chemický nebo biologický jev nesoucí informaci o stavu systému, který jej generuje. Je-li jeho zdrojem živý organismus, hovoříme o **biosignálu** bez ohledu na fyzikální podstatu nosiče informace.\n\nV kardiologii rozlišujeme dva pojmy:\n\n- **Elektrokardiogram (EKG):** grafická reprezentace časové závislosti rozdílu elektrických potenciálů (zpravidla snímaných z povrchu těla), které vznikají jako důsledek šíření elektrického vzruchu svalovou tkání srdečních síní a komor.\n- **Elektrokardiograf (EKG):** diagnostický zdravotnický prostředek sloužící ke snímání, zesílení, zpracování, zobrazení a archivování těchto biopotenciálů.\n\nPovrchový signál EKG má typickou amplitudu **$0{,}5\\text{–}4\\,\\mathrm{mV}$** (intrakardiální či v přehledech biopotenciálů řádově do $10^0\\text{–}10^2\\,\\mathrm{mV}$; naproti tomu fetální EKG z povrchu břicha matky má jen $\\sim 10^2\\,\\mathrm{\\mu V}$ a EEG $\\sim 10^1\\,\\mathrm{\\mu V}$). Diagnostické frekvenční spektrum EKG leží v pásmu **$0{,}05\\text{–}150\\,\\mathrm{Hz}$** (u vysokofrekvenční analýzy a pozdních potenciálů až do $500\\,\\mathrm{Hz}$)."
+    },
+    {
+      "id": "ekg-seg-2",
+      "type": "segment",
+      "heading": "Elektrický převodní systém srdce",
+      "body": "Srdce je autonomní svalová pumpa schopná **automacie** — vzruchy vznikají a šíří se specializovanou tkání převodního systému srdce v přesně daném pořadí:\n\n- **Sinoatriální (SA) uzel (Keithův–Flackův):** primární udavatel rytmu (pacemaker) ve stěně pravé síně u ústí horní duté žíly; spontánní frekvence **$60\\text{–}100\\,\\mathrm{min^{-1}}$**. Vzruch se z něj šíří pracovní svalovinou síní a internodálními dráhami rychlostí $\\approx 0{,}5\\text{–}1\\,\\mathrm{m\\cdot s^{-1}}$.\n- **Atrioventrikulární (AV) uzel (Aschoffův–Tawarův):** jediné fyziologické elektrické spojení mezi síněmi a komorami (jinak je odděluje nevodivý vazivový srdeční skelet). Vedení je zde výrazně pomalé ($\\approx 0{,}05\\,\\mathrm{m\\cdot s^{-1}}$), což vytváří **fyziologické AV zpoždění** ($\\approx 100\\,\\mathrm{ms}$), díky němuž se komory stihnou naplnit krví ze síní před vlastní systolou. Sekundární automacie činí $40\\text{–}60\\,\\mathrm{min^{-1}}$.\n- **Hisův svazek a Tawarova raménka:** Hisův svazek prostupuje vazivovým skeletem a dělí se na pravé a levé Tawarovo raménko (levé se dále větví na přední a zadní fascikulus).\n- **Purkyňova vlákna:** nejrychlejší složka převodního systému ($2\\text{–}4\\,\\mathrm{m\\cdot s^{-1}}$), rozvádějí vzruch subendokardiálně do pracovního myokardu komor a zajišťují téměř synchronní stah obou komor. Terciární automacie je $20\\text{–}40\\,\\mathrm{min^{-1}}$."
+    },
+    {
+      "id": "ekg-seg-3",
+      "type": "segment",
+      "heading": "Akční potenciál kardiomyocytu a fáze 0–4",
+      "body": "Na buněčné úrovni je zdrojem EKG **akční potenciál (AP)** pracovního kardiomyocytu, který trvá přibližně $250\\text{–}350\\,\\mathrm{ms}$ a dělí se na pět charakteristických fází:\n\n- **Fáze 0 (rychlá depolarizace):** otevření rychlých napěťově řízených kanálů pro $\\mathrm{Na}^+$ způsobí prudký nárůst membránového potenciálu z $-90\\,\\mathrm{mV}$ na $+20\\text{ až }+30\\,\\mathrm{mV}$.\n- **Fáze 1 (časná částečná repolarizace):** inaktivace $\\mathrm{Na}^+$ kanálů a krátký výtok $\\mathrm{K}^+$ (přechodný proud $I_{to}$).\n- **Fáze 2 (plató):** rovnováha mezi pomalým vtokem $\\mathrm{Ca}^{2+}$ (kanály typu L) a výtokem $\\mathrm{K}^+$. Tato dlouhá fáze udržuje membránu depolarizovanou, spouští mechanickou kontrakci a prodlužuje **absolutní refrakterní periodu**, čímž brání vzniku tetanického stahu myokardu.\n- **Fáze 3 (rychlá repolarizace):** uzavření $\\mathrm{Ca}^{2+}$ kanálů a převaha výtoku $\\mathrm{K}^+$ vrací membránový potenciál zpět ke klidové hodnotě.\n- **Fáze 4 (klidový membránový potenciál):** u pracovního myokardu stabilní hodnota kolem **$-90\\,\\mathrm{mV}$**, udržovaná $\\mathrm{Na}^+/\\mathrm{K}^+$-ATPázou. Naopak v buňkách SA a AV uzlu je fáze 4 nestabilní — dochází k **spontánní diastolické depolarizaci** (pomalý vtok $\\mathrm{Na}^+$ a $\\mathrm{Ca}^{2+}$) až k dosažení prahu dalšího impulzu."
+    },
+    {
+      "id": "ekg-quiz-1",
+      "type": "quiz",
+      "question": "Jaký je hlavní fyziologický význam fáze plató (fáze 2) akčního potenciálu pracovního kardiomyocytu?",
+      "options": [
+        "Zajišťuje spontánní diastolickou depolarizaci buněk v sinoatriálním uzlu.",
+        "Urychluje vedení elektrického vzruchu přes vazivový skelet v oblasti AV uzlu.",
+        "Prodlužuje refrakterní periodu myokardu a brání tak vzniku tetanické kontrakce.",
+        "Obnovuje klidový membránový potenciál aktivním transportem iontů sodíku z buňky."
+      ],
+      "correctIndex": 2,
+      "explanation": "Během fáze plató (vtok $\\mathrm{Ca}^{2+}$ v rovnováze s výtokem $\\mathrm{K}^+$) zůstává kardiomyocyt dlouhodobě depolarizovaný v absolutní refrakterní periodě. Srdce se tak nemůže dostat do trvalého (tetanického) stahu a musí se mezi stahy vždy uvolnit a naplnit krví."
+    },
+    {
+      "id": "ekg-seg-4",
+      "type": "segment",
+      "heading": "Srdeční elektrický dipól a tělo jako objemový vodič",
+      "body": "V klidu jsou všechny kardiomyocyty polarizované stejně (vně kladně, uvnitř záporně) a na povrchu těla neměříme žádný potenciálový rozdíl. Jakmile začne vlna depolarizace postupovat svalovinou, vzniká rozhraní mezi již depolarizovanou (vně zápornou) a dosud klidovou (vně kladnou) tkání — toto rozhraní se chová jako **elektrický dipól**.\n\nVektorový součet všech elementárních buněčných dipólů v daném okamžiku tvoří **výsledný srdeční elektrický vektor** $\\vec{P}(t)$, který během srdečního cyklu mění svou velikost i prostorovou orientaci. Elektrické pole tohoto dipólu se šíří hrudníkem jako **nehomogenním objemovým vodičem**, jehož jednotlivé tkáně mají výrazně odlišnou měrnou elektrickou vodivost $\\sigma$:\n\n- **Krev:** $660\\,\\mathrm{mS\\cdot m^{-1}}$ (nejvyšší vodivost — tzv. Brodyho efekt).\n- **Kosterní svalstvo (podélně):** $360\\,\\mathrm{mS\\cdot m^{-1}}$ (silně anizotropní tkáň).\n- **Srdeční svalovina (myokard):** $178\\,\\mathrm{mS\\cdot m^{-1}}$.\n- **Plíce:** $47\\,\\mathrm{mS\\cdot m^{-1}}$ (vysoký odpor daný vzduchem v alveolech).\n\nRozdíl potenciálů mezi dvěma povrchovými elektrodami představuje průmět okamžitého srdečního vektoru $\\vec{P}(t)$ do směru daného svodu."
+    },
+    {
+      "id": "ekg-seg-5",
+      "type": "segment",
+      "heading": "Standardní křivka EKG: vlny a kmity P, Q, R, S, T, U",
+      "body": "Každý srdeční cyklus se na standardním EKG (např. ve svodu II) promítá do typické posloupnosti vln a kmitů, které odrážejí depolarizaci a repolarizaci srdečních oddílů:\n\n- **Vlna P:** depolarizace pravé a levé síně (trvání $< 120\\,\\mathrm{ms}$, amplituda $< 0{,}25\\,\\mathrm{mV}$). Repolarizace síní (vlna $T_a$) má malou amplitudu a je skryta uvnitř mohutného komplexu QRS.\n- **Komplex QRS:** depolarizace svaloviny komor (trvání **$60\\text{–}100\\,\\mathrm{ms}$**). Skládá se z prvního negativního kmitu **Q** (depolarizace mezikomorového septa zleva doprava), prvního pozitivního kmitu **R** (hlavní masa levé komory) a negativního kmitu **S** následujícího po R (bazální části komor).\n- **Vlna T:** repolarizace komor. Přestože jde o opačný elektrický děj než depolarizace, má fyziologicky **stejnou polaritu jako QRS** (nejčastěji pozitivní), protože repolarizace probíhá v opačném prostorovém směru (od epikardu k endokardu).\n- **Vlna U:** malá pozitivní vlna občas viditelná za vlnou T; dává se do souvislosti s pozdní repolarizací Purkyňových vláken nebo papilárních svalů (výraznější při hypokalémii či bradykardii).",
+      "image": {
+        "src": "images/ekg-krivka-intervaly.svg",
+        "alt": "Fyziologická křivka EKG na milimetrové mřížce s vlnami P, Q, R, S, T, U a intervaly PR, QRS, QT a úsekem ST",
+        "caption": "Obr. 1. Standardní fyziologická křivka EKG s vyznačenými vlnami, intervaly (PR, QRS, QT), J-bodem, úsekem ST a kalibračním impulzem 1 mV."
+      }
+    },
+    {
+      "id": "ekg-seg-6",
+      "type": "segment",
+      "heading": "Intervaly a úseky EKG: PR, QRS, QT, QTc a úsek ST",
+      "body": "Pro diagnostiku poruch převodu, ischemie i účinku léčiv se hodnotí přesné časové intervaly (obsahují alespoň jednu vlnu) a úseky (ležící na izolinii mezi vlnami):\n\n- **Interval PR (PQ):** od začátku vlny P po začátek komplexu QRS; fyziologicky **$120\\text{–}200\\,\\mathrm{ms}$**. Odráží dobu převodu vzruchu ze síní přes AV uzel na komory (prodloužení $> 200\\,\\mathrm{ms}$ značí AV blokádu I. stupně).\n- **Interval QRS:** od začátku Q (nebo R) po konec S (tzv. **J-bod**); fyziologicky **$60\\text{–}100\\,\\mathrm{ms}$** (rozšíření $\\ge 120\\,\\mathrm{ms}$ svědčí např. pro blokádu Tawarova raménka či komorovou extrasystolu).\n- **Úsek ST:** od J-bodu po začátek vlny T. Odpovídá **fázi plató** akčního potenciálu, kdy jsou všechny komorové buňky depolarizovány a nevzniká žádný potenciálový rozdíl — úsek je proto **izoelektrický** (porovnává se s referenční izolinií úseku **TP**). Elevace nebo deprese ST ($\\ge 0{,}1\\,\\mathrm{mV}$) jsou klíčovou známkou **ischemie či akutního infarktu myokardu**.\n- **Interval QT a korigovaný $QT_c$:** od začátku QRS po konec vlny T ($350\\text{–}440\\,\\mathrm{ms}$), vyjadřuje celkovou elektrickou systolu komor. Protože závisí na srdeční frekvenci, přepočítává se na frekvenci $60\\,\\mathrm{min^{-1}}$ nejčastěji **Bazettovým vzorcem** (u extrémních frekvencí přesnějším Fridericiovým vzorcem $QT / \\sqrt[3]{RR}$):\n\n$$QT_c = \\frac{QT}{\\sqrt{RR}}$$\n\nkde $QT$ i interval $RR$ se dosazují v sekundách (prodloužení $QT_c > 450\\text{–}470\\,\\mathrm{ms}$ nese riziko maligní arytmie *torsades de pointes*)."
+    },
+    {
+      "id": "ekg-quiz-2",
+      "type": "quiz",
+      "question": "Proč je úsek ST na fyziologickém EKG izoelektrický a jakou klinickou informaci nese jeho posun?",
+      "options": [
+        "Odpovídá fázi plató depolarizovaných komor; jeho elevace či deprese ukazuje na ischemii nebo infarkt myokardu.",
+        "Odpovídá převodu vzruchu pomalým AV uzlem; jeho prodloužení či zkrácení ukazuje na atrioventrikulární blokádu.",
+        "Odpovídá klidové diastole síní i komor; jeho posun ukazuje na poruchu automacie sinoatriálního uzlu.",
+        "Odpovídá časné depolarizaci mezikomorového septa; jeho posun ukazuje na blokádu pravého Tawarova raménka."
+      ],
+      "correctIndex": 0,
+      "explanation": "Během úseku ST jsou všechny kardiomyocyty komor ve fázi 2 (plató) na přibližně stejném potenciálu, takže dipólový moment je nulový. Při ischemii nebo infarktu vznikají poškozovací proudy mezi zdravou a postiženou tkání, které způsobují elevace nebo deprese úseku ST."
+    },
+    {
+      "id": "ekg-seg-7",
+      "type": "segment",
+      "heading": "Willem Einthoven a bipolární končetinové svody I, II, III",
+      "body": "Moderní elektrokardiografii položil základy nizozemský fyziolog **Willem Einthoven** (1860–1927), který sestrojil citlivý strunový galvanometr, zavedl dodnes používané označení vln P, Q, R, S, T a v roce **1924 získal Nobelovu cenu** za objev mechanismů elektrokardiogramu.\n\nEinthoven definoval tři **bipolární končetinové svody** (měří rozdíl potenciálů mezi dvěma aktivními končetinovými elektrodami — pravá ruka $R$, levá ruka $L$, levá noha $F$; pravá noha $N/RL$ slouží jako referenční/DRL elektroda):\n\n$$U_I = \\varphi_L - \\varphi_R, \\qquad U_{II} = \\varphi_F - \\varphi_R, \\qquad U_{III} = \\varphi_F - \\varphi_L$$\n\nV idealizovaném modelu tvoří ramena a kořen levé dolní končetiny rovnostranný **Einthovenův trojúhelník** s elektrickým středem v srdci. Protože jde o uzavřenou smyčku, platí v každém okamžiku **Einthovenův zákon** (přímý důsledek 2. Kirchhoffova zákona):\n\n$$U_I + U_{III} = U_{II}$$\n\nZ toho plyne, že z těchto tří svodů jsou matematicky nezávislé pouze **dva** — třetí lze vždy přesně dopočítat."
+    },
+    {
+      "id": "ekg-seg-8",
+      "type": "segment",
+      "heading": "Wilsonova centrální svorka (WCT) a unipolární svody VR, VL, VF",
+      "body": "Pro snímání elektrického potenciálu v jednom konkrétním místě těla oproti stálé nulové referenci zavedl Frank N. Wilson (1934) tzv. **Wilsonovu centrální svorku (WCT — Wilson Central Terminal)**. Vzniká spojením tří končetinových elektrod ($R$, $L$, $F$) přes tři shodné rezistory (klasicky $5\\,\\mathrm{k\\Omega}$, dnes často $10\\text{–}50\\,\\mathrm{k\\Omega}$ pro potlačení vlivu rozdílných přechodových impedancí elektrod) do společného uzlu.\n\nPotenciál Wilsonovy svorky $\\varphi_W$ je aritmetickým průměrem potenciálů tří končetin:\n\n$$\\varphi_W = \\frac{\\varphi_R + \\varphi_L + \\varphi_F}{3} \\approx 0$$\n\nV ideálním Einthovenově modelu je tento středový potenciál během celého srdečního cyklu téměř konstantní (nulový). Připojením kladného vstupu zesilovače k jednotlivým končetinám a záporného vstupu k $\\varphi_W$ získal Wilson **unipolární končetinové svody**:\n\n$$U_{VR} = \\varphi_R - \\varphi_W, \\qquad U_{VL} = \\varphi_L - \\varphi_W, \\qquad U_{VF} = \\varphi_F - \\varphi_W$$\n\nNevýhodou původních Wilsonových končetinových svodů byla jejich **nízká amplituda** (o třetinu menší než u Goldbergerovy úpravy), proto se v klinické praxi nahradily zesílenými svody Goldbergerovými, avšak Wilsonova svorka zůstala zásadní jako reference pro všechny hrudní svody V1–V6."
+    },
+    {
+      "id": "ekg-seg-9",
+      "type": "segment",
+      "heading": "Goldbergerovy zesílené svody (aVR, aVL, aVF) a hexaxiální systém",
+      "body": "Emanuel Goldberger (1942) zvýšil amplitudu unipolárních končetinových svodů o **50 % (faktor $1{,}5$)** jednoduchou obvodovou úpravou: odpojil z Wilsonovy svorky rezistor té končetiny, jejíž potenciál se právě měří. Referenční potenciál tak tvoří průměr zbylých dvou končetin.\n\nOdvození faktoru $1{,}5$ pro svod **aVR** (*augmented Voltage Right*):\n\n$$U_{aVR} = \\varphi_R - \\frac{\\varphi_L + \\varphi_F}{2} = \\frac{3}{2}\\left(\\varphi_R - \\frac{\\varphi_R + \\varphi_L + \\varphi_F}{3}\\right) = 1{,}5\\,(\\varphi_R - \\varphi_W) = 1{,}5\\,U_{VR}$$\n\nAnalogicky platí:\n\n$$U_{aVL} = \\varphi_L - \\frac{\\varphi_R + \\varphi_F}{2} = 1{,}5\\,U_{VL}, \\qquad U_{aVF} = \\varphi_F - \\frac{\\varphi_R + \\varphi_L}{2} = 1{,}5\\,U_{VF}$$\n\nSloučením 3 bipolárních svodů (I: $0^\\circ$, II: $+60^\\circ$, III: $+120^\\circ$) a 3 Goldbergerových svodů (aVF: $+90^\\circ$, aVL: $-30^\\circ$, aVR: $-150^\\circ$) do společného středu vzniká **hexaxiální (Cabrerův) systém** pokrývající frontální rovinu v krocích po **$30^\\circ$**. Umožňuje rychle určit **elektrickou osu srdeční** (fyziologicky $-30^\\circ$ až $+90^\\circ$).",
+      "image": {
+        "src": "images/einthoven-goldberger.svg",
+        "alt": "Einthovenův trojúhelník s Wilsonovou centrální svorkou vlevo a hexaxiální Cabrerův systém vpravo",
+        "caption": "Obr. 2. Vlevo Einthovenův trojúhelník (svody I, II, III) se zapojením Wilsonovy svorky (WCT); vpravo hexaxiální systém šesti končetinových svodů ve frontální rovině."
+      }
+    },
+    {
+      "id": "ekg-quiz-3",
+      "type": "quiz",
+      "question": "Jakým obvodovým zásahem dosahují Goldbergerovy svody (aVR, aVL, aVF) $1{,}5\\times$ vyšší amplitudy oproti původním Wilsonovým svodům (VR, VL, VF)?",
+      "options": [
+        "Přepnutím zisku předzesilovače na pevnou hodnotu $1{,}5$ při snímání končetinových svodů.",
+        "Připojením všech tří končetinových elektrod paralelně k zápornému vstupu přes shodné odpory.",
+        "Zemněním aktivní končetinové elektrody přes ochranný rezistor a odečtem potenciálu pravé nohy.",
+        "Odpojením měřené končetiny od Wilsonovy svorky; referencí je průměr zbylých dvou."
+      ],
+      "correctIndex": 3,
+      "explanation": "Odpojením měřené končetiny od Wilsonovy centrální svorky vznikne reference jako průměr zbývajících dvou končetin: $U_{aVR} = \\varphi_R - (\\varphi_L + \\varphi_F)/2 = \\frac{3}{2}(\\varphi_R - \\varphi_W) = 1{,}5\\,U_{VR}$."
+    },
+    {
+      "id": "ekg-seg-10",
+      "type": "segment",
+      "heading": "Unipolární hrudní (prekordiální) svody V1–V6 a rozšířené svody",
+      "body": "Zatímco šest končetinových svodů sleduje srdeční vektor ve **frontální rovině**, šest **unipolárních hrudních (prekordiálních) svodů V1–V6** zachycuje jeho průmět v **horizontální (transverzální) rovině**. Každý svod měří potenciál hrudní elektrody proti Wilsonově centrální svorce ($U_{Vn} = \\varphi_{Vn} - \\varphi_W$).\n\nPřesné anatomické umístění elektrod V1–V6:\n\n- **V1:** 4. mezižebří vpravo těsně u okraje sterna (parasternálně vpravo).\n- **V2:** 4. mezižebří vlevo těsně u okraje sterna (parasternálně vlevo).\n- **V3:** přesně uprostřed spojnice mezi body V2 a V4.\n- **V4:** 5. mezižebří vlevo v medioklavikulární čáře (MCL).\n- **V5:** v horizontální úrovni V4 v přední axilární čáře (AAL).\n- **V6:** v horizontální úrovni V4 ve střední axilární čáře (MAL).\n\nFyziologicky sledujeme od V1 po V6 **progresi kmitu R** (růst R od malého r ve V1 po vysoké R ve V5–V6) a ústup kmitu S (přechodová zóna $R = S$ bývá ve V3–V4). Při podezření na infarkt pravé komory se přidávají pravostranné svody **V3R–V4R** (zrcadlově vpravo) a pro zadní stěnu levé komory zadní svody **V7–V9** (zadní axilární, skapulární a paravertebrální čára v úrovni V4).",
+      "image": {
+        "src": "images/hrudni-svody-v1-v6.svg",
+        "alt": "Anatomické umístění hrudních svodů V1 až V6 na hrudníku podle mezižebří a anatomických čar s barevným značením IEC",
+        "caption": "Obr. 3. Přesné anatomické umístění prekordiálních elektrod V1–V6 v mezižebřích a svislých čarách (MCL, AAL, MAL) včetně barevného kódu normy IEC."
+      }
+    },
+    {
+      "id": "ekg-seg-11",
+      "type": "segment",
+      "heading": "Barevné značení EKG elektrod: evropská norma IEC vs. americká AHA",
+      "body": "Standardní 12svodové klinické EKG používá **10 fyzických elektrod** (4 končetinové a 6 hrudních), ze kterých přístroj vytváří 12 svodů (I, II, III, aVR, aVL, aVF, V1–V6). Pro prevenci záměny existují dvě hlavní mezinárodní normy barevného značení — v Evropě **IEC 60601-2-25** a v USA **AHA**:\n\n- **Končetinové elektrody dle IEC (evropská):** pravá ruka **R = červená**, levá ruka **L = žlutá**, levá noha **F = zelená**, pravá noha **N = černá** (mnemotechnika *semafor* po směru hodinových ručiček od pravé ruky: červená–žlutá–zelená–černá).\n- **Končetinové elektrody dle AHA (americká):** pravá ruka **RA = bílá**, levá ruka **LA = černá**, levá noha **LL = červená**, pravá noha **RL = zelená**.\n- **Hrudní elektrody dle IEC (označení C1–C6):** C1 červená, C2 žlutá, C3 zelená, C4 hnědá, C5 černá, C6 fialová (barvy C1–C3 opět odpovídají semaforu).\n- **Hrudní elektrody dle AHA (označení V1–V6):** V1 červená, V2 žlutá, V3 zelená, V4 modrá, V5 oranžová, V6 fialová.\n\nNa pracovištích s přístroji různých výrobců je nutné vždy kontrolovat **písmenný kód** na kabelu (R/RA, L/LA, F/LL, N/RL), nikoli spoléhat pouze na barvu — např. červený kabel znamená u IEC pravou ruku, zatímco u AHA levou nohu!"
+    },
+    {
+      "id": "ekg-quiz-4",
+      "type": "quiz",
+      "question": "Kde se na hrudníku anatomicky přesně umisťuje prekordiální elektroda V4?",
+      "options": [
+        "Ve 4. mezižebří vlevo těsně u levého okraje hrudní kosti.",
+        "V 5. mezižebří vlevo v průsečíku s medioklavikulární čárou.",
+        "V 5. mezižebří vlevo v průsečíku s přední axilární čárou.",
+        "Ve 4. mezižebří vpravo těsně u pravého okraje hrudní kosti."
+      ],
+      "correctIndex": 1,
+      "explanation": "Elektroda V4 patří do 5. mezižebří vlevo v medioklavikulární čáře (MCL). Od její horizontální roviny se pak odvozuje poloha V5 (přední axilární čára) a V6 (střední axilární čára)."
+    },
+    {
+      "id": "ekg-quiz-5",
+      "type": "quiz",
+      "question": "Kolik fyzických elektrod je potřeba pro záznam standardního 12svodového klidového EKG a jaká je funkce elektrody na pravé noze (N / RL)?",
+      "options": [
+        "10 elektrod; pravá noha slouží jako reference pro potlačení rušení (obvod DRL).",
+        "12 elektrod; pravá noha tvoří společný uzel Wilsonovy centrální svorky pro hrudní svody.",
+        "10 elektrod; pravá noha tvoří kladný pól bipolárního končetinového svodu II a svodu III.",
+        "12 elektrod; pravá noha slouží výhradně k bioimpedančnímu měření dechové frekvence."
+      ],
+      "correctIndex": 0,
+      "explanation": "Pro 12 svodů stačí 10 elektrod: 3 aktivní končetinové (R, L, F), 1 referenční/DRL na pravé noze (N/RL) a 6 hrudních (V1–V6). Z končetinových elektrod R, L, F se tvoří 6 končetinových svodů i Wilsonova svorka."
+    },
+    {
+      "id": "ekg-seg-12",
+      "type": "segment",
+      "heading": "Náhradní umístění elektrod: Mason–Likar a 3-/5-elektrodové monitorování",
+      "body": "Při zátěžovém vyšetření, Holterově záznamu či dlouhodobém monitorování na JIP/ARO je umístění elektrod na zápěstích a kotnících nevhodné — pohyby končetin generují silné **myopotenciály a pohybové artefakty** a kabely omezují mobilitu pacienta.\n\n- **Mason–Likarova modifikace (10 elektrod na trupu):** elektrody pro ruce (R, L) se přesunou do podklíčkových jamek (infraklavikulárně mediálně od ramenního kloubu) a elektrody pro nohy (F, N) do dolní části břicha nad hřebeny kyčelních kostí (fossa iliaca). Tím se dramaticky sníží svalové rušení při zachování 12 svodů; drobnou daní je mírná změna tvaru křivky (posun elektrické osy lehce doprava a nižší R v aVL), takže Mason–Likarovo EKG není plně zaměnitelné s klidovým diagnostickým záznamem.\n- **3-elektrodový monitorovací systém:** elektrody R, L, F na hrudníku umožňují snímat vždy jeden bipolární svod (nejčastěji modifikovaný svod II) pro základní kontrolu rytmu a srdeční frekvence.\n- **5-elektrodový monitorovací systém (standard pacientských monitorů):** 4 končetinové elektrody umístěné na trupu + 1 volitelná hrudní elektroda (nejčastěji V1 pro analýzu arytmií nebo V5 pro detekci ischemie). Umožňuje současné zobrazení 6 končetinových a 1 hrudního svodu i souběžné měření respirace (RR)."
+    },
+    {
+      "id": "ekg-seg-13",
+      "type": "segment",
+      "heading": "Ortogonální svodové systémy a vektorokardiografie (Frankův systém)",
+      "body": "**Ortogonální svodové systémy** popisují prostorové vlastnosti elektrického pole srdce pomocí pouhých tří na sebe navzájem kolmých (ortogonálních) signálů podél anatomických os:\n\n- **Osa X:** horizontální, směřující zprava doleva.\n- **Osa Y:** vertikální, směřující od hlavy k nohám.\n- **Osa Z:** sagitální, směřující zepředu dozadu (případně dle konvence zezadu dopředu).\n\nVynesením dvojic těchto signálů proti sobě vzniká **vektorokardiogram (VCG)** tvořený třemi rovinnými prostorovými smyčkami (frontální XY, horizontální XZ a sagitální YZ), přičemž každá obsahuje smyčku P, velkou smyčku QRS a smyčku T.\n\nV klinické praxi je nejrozšířenější **Frankův korigovaný ortogonální systém (1956)**, který využívá **7 aktivních elektrod** (a 8. referenční RL): pět elektrod leží v horizontální rovině 5. mezižebří kolem hrudníku (**I** v pravé střední axilární čáře, **E** na přední střední čáře, **A** v levé střední axilární čáře, **M** na zadní střední čáře nad páteří a **C** pod úhlem $45^\\circ$ mezi E a A), šestá elektroda **H** je na zadní straně krku a sedmá **F** na levé noze. Elektrody jsou propojeny přes **přesnou odporovou váhovací síť**, která kompenzuje excentrickou polohu srdce v hrudníku i jeho nesymetrický tvar. Alternativou s jednodušší sítí je **McFeeův–Parungaův systém** (9 elektrod).",
+      "image": {
+        "src": "images/frankuv-ortogonalni.svg",
+        "alt": "Frankův ortogonální svodový systém se sedmi elektrodami I, E, C, A, M, H, F, osami X, Y, Z a vektorokardiografickou smyčkou",
+        "caption": "Obr. 4. Frankův ortogonální systém: příčný řez v 5. mezižebří (I, E, C, A, M), vertikální osa Y (H, F) a princip zobrazení vektorokardiografických smyček (VCG)."
+      }
+    },
+    {
+      "id": "ekg-quiz-6",
+      "type": "quiz",
+      "question": "Jaký je hlavní technický důvod pro použití Mason–Likarova náhradního umístění končetinových elektrod na trup při zátěžovém EKG?",
+      "options": [
+        "Umožňuje vynechat Wilsonovu centrální svorku a snímat hrudní svody bipolárně.",
+        "Zvyšuje amplitudu všech končetinových svodů přesně na $1{,}5$-násobek bez zesilovače.",
+        "Omezuje pohybové artefakty a myopotenciály z končetin při zachování mobility.",
+        "Odstraňuje nutnost použít galvanickou izolaci a přepěťovou ochranu na vstupu přístroje."
+      ],
+      "correctIndex": 2,
+      "explanation": "Přesun končetinových elektrod pod klíční kosti a na podbřišek (Mason–Likar) výrazně omezuje rušivé EMG myopotenciály z pracujících svalů paží a nohou i pohybové artefakty, aniž by kabely omezovaly pohyb pacienta na ergometru."
+    },
+    {
+      "id": "ekg-quiz-7",
+      "type": "quiz",
+      "question": "Čím se vyznačuje Frankův ortogonální svodový systém používaný ve vektorokardiografii?",
+      "options": [
+        "Používá 10 standardních elektrod bez jakýchkoli rezistorů k přímému měření svodů V1–V6.",
+        "Používá 7 elektrod (I, E, C, A, M, H, F) a odporovou síť pro osy X, Y, Z.",
+        "Používá pouze 3 elektrody na končetinách, ze kterých aproximuje frontální a sagitální rovinu.",
+        "Používá jícnovou sondu zavedenou za levou síň v kombinaci se dvěma hrudními svody."
+      ],
+      "correctIndex": 1,
+      "explanation": "Frankův systém využívá 7 elektrod (pět v horizontálním prstenci 5. mezižebří I, E, C, A, M plus H na krku a F na levé noze) zapojených do odporové váhovací sítě, která koriguje excentricitu srdce a poskytuje tři kolmé složky X, Y, Z."
+    },
+    {
+      "id": "ekg-seg-14",
+      "type": "segment",
+      "heading": "Jícnová elektrokardiografie",
+      "body": "**Jícnová (ezofageální) elektrokardiografie** je poloinvazivní metoda, při níž se tenká ohebná sonda s jednou či více elektrodami zavádí nosem nebo ústy do dolní části jícnu, do hloubky zhruba $35\\text{–}40\\,\\mathrm{cm}$ od řezáků.\n\nJícen anatomicky těsně naléhá na zadní stěnu **levé síně**. Díky minimální vzdálenosti od síňového myokardu má jícnový svod mimořádně vysokou a ostrou **vlnu P** (často s amplitudou srovnatelnou či větší než komplex QRS), zatímco na povrchovém EKG bývá vlna P při tachykardiích skryta v QRS nebo vlně T.\n\nHlavní klinické využití:\n\n- **Diferenciální diagnostika arytmií:** přesné odlišení supraventrikulárních a komorových tachykardií, rozpoznání AV disociace, flutteru síní nebo skrytých síňových extrasystol.\n- **Jícnová stimulace síní:** stejnou sondou lze aplikovat elektrické stimulační pulzy k přerušení některých supraventrikulárních tachykardií nebo k zátěžovému testování převodního systému."
+    },
+    {
+      "id": "ekg-seg-15",
+      "type": "segment",
+      "heading": "Přístrojový zesilovač a požadavky na snímání EKG",
+      "body": "Vstupní biopotenciálový zesilovač EKG musí spolehlivě oddělit užitečný milivoltový signál srdce od mnohem silnějších rušivých složek (síťové rušení $50\\,\\mathrm{Hz}$, polarizační potenciál elektrod až $\\pm 300\\,\\mathrm{mV}$, myopotenciály a šum), aniž by sledovaný fyzikální děj zatížil či zkreslil.\n\nZ toho plynou klíčové technické požadavky na vstupní **diferenční (přístrojový) zesilovač**:\n\n- **Velmi vysoký vstupní odpor ($10\\text{–}100\\,\\mathrm{M\\Omega}$ i více):** minimalizuje proud odebíraný z elektrod a zabraňuje útlumu i zkreslení signálu na proměnné impedanci rozhraní kůže–elektroda.\n- **Vysoké zesílení ($10^3\\text{–}10^5$, tj. $60\\text{–}100\\,\\mathrm{dB}$):** převádí milivoltový biopotenciál na voltovou úroveň vhodnou pro filtraci a A/D převod (první stupeň mívá menší zisk $\\sim 10\\text{–}50\\times$, aby se nezahltil DC polarizačním offsetem elektrod).\n- **Vysoký činitel potlačení soufázového signálu (CMRR $\\ge 80\\text{–}100\\,\\mathrm{dB}$):**\n\n$$\\mathrm{CMRR} = 20\\,\\log_{10}\\frac{A_d}{A_{cm}}$$\n\nkde $A_d$ je diferenční zesílení a $A_{cm}$ soufázové zesílení. Vysoké CMRR potlačuje síťové rušení $50\\,\\mathrm{Hz}$, které se na obou vstupních elektrodách objevuje ve stejné fázi."
+    },
+    {
+      "id": "ekg-seg-16",
+      "type": "segment",
+      "heading": "Vstupní ochrana EKG proti defibrilaci a elektrochirurgii",
+      "body": "Elektrokardiograf a pacientský monitor pracují na JIP, ARO i operačních sálech souběžně s dalšími vysokoenergetickými přístroji. Vstupní obvody proto musí obsahovat robustní ochranu proti poškození přístroje i proti ohrožení pacienta:\n\n- **Ochrana proti defibrilačnímu impulzu (až $5000\\,\\mathrm{V}$):** v každém svodovém vodiči je zařazen vysokonapěťový **sériový rezistor** (typicky $10\\text{–}20\\,\\mathrm{k\\Omega}$) omezující proud a za ním **přepěťový omezovač** (doutnavka / plynová bleskojistka nebo TVS diody či antiparalelní diody) svedený k referenci, který ořeže napětí nad bezpečnou mez (např. $\\pm 0{,}7\\,\\mathrm{V}$ až několik voltů) dříve, než se dostane na vstup zesilovače. Zároveň nesmí ochrana odčerpávat významnou část defibrilační energie z hrudníku pacienta a přístroj se musí po výboji zotavit do několika sekund.\n- **Ochrana proti elektrochirurgii (ESU / elektrokauter):** vysokofrekvenční chirurgické nože pracují s frekvencemi $300\\,\\mathrm{kHz}\\text{–}3\\,\\mathrm{MHz}$ a výkony stovek wattů. Sériové **VF tlumivky a RC dolní propusti (RF filtry)** přímo na vstupu brání vzniku popálenin pod EKG elektrodami a zamezují demodulaci VF signálu na nelineárních přechodech zesilovače."
+    },
+    {
+      "id": "ekg-seg-17",
+      "type": "segment",
+      "heading": "Blokové schéma EKG přístroje a galvanická izolace",
+      "body": "Moderní elektrokardiograf je rozdělen na **plovoucí (pacientskou) část** a **uzemněnou zpracovatelskou část**, které jsou odděleny **galvanickou izolační bariérou** s vysokou izolační pevností (typicky $\\ge 4\\,\\mathrm{kV}$).\n\nSignálová cesta zahrnuje tyto funkční bloky:\n\n- **Vstupní ochrana** (defibrilace + RF filtr) a **přepínač svodů** s odpory Wilsonovy svorky.\n- **Kontrola připojení elektrod (lead-off detekce):** nepřetržitě sleduje impedanci elektrod (malým DC nebo AC proudem mimo pásmo EKG) a okamžitě hlásí uvolněnou či zaschlou elektrodu.\n- **Přístrojový zesilovač** a zpětnovazební **obvod DRL**.\n- **Galvanická izolace signálu a napájení:** přenos signálu přes bariéru zajišťují optočleny, kapacitní nebo indukční digitální izolátory (dnes často až za A/D převodníkem v plovoucí části); napájení plovoucí části obstarává izolovaný DC/DC měnič. Cílem je zabránit průchodu nebezpečných unikajících proudů ze sítě přes pacienta do země.\n- **Filtrační blok, detekce kardiostimulátoru, A/D převodník a DSP jednotka** pro automatickou analýzu QRS, výpočet srdeční frekvence, zobrazení, tisk a přenos do nemocničního informačního systému (KIS/NIS).",
+      "image": {
+        "src": "images/ekg-blokove-schema.svg",
+        "alt": "Kompletní blokové schéma moderního elektrokardiografu rozděleného galvanickou izolací na plovoucí a uzemněnou část",
+        "caption": "Obr. 5. Blokové schéma elektrokardiografu: plovoucí pacientská část (ochrana, Wilsonova síť, zesilovač, DRL) oddělená galvanickou izolací od filtrů, A/D převodníku a DSP."
+      }
+    },
+    {
+      "id": "ekg-quiz-8",
+      "type": "quiz",
+      "question": "Jakou funkci plní kombinace sériových rezistorů a doutnavek (či TVS diod) zařazených bezprostředně na vstupu EKG zesilovače?",
+      "options": [
+        "Vytváří střední referenční potenciál Wilsonovy svorky ze tří končetinových elektrod.",
+        "Potlačuje síťové rušení $50\\,\\mathrm{Hz}$ pomocí aktivní záporné zpětné vazby do pravé nohy.",
+        "Odděluje vysokofrekvenční svalové myopotenciály od pomalé složky úseku ST.",
+        "Omezuje proud a ořezává vysoké napětí při defibrilačním výboji až $5000\\,\\mathrm{V}$."
+      ],
+      "correctIndex": 3,
+      "explanation": "Sériové vysokonapěťové rezistory omezují špičkový proud a paralelní přepěťové prvky (doutnavky, TVS diody) ořezávají přepětí defibrilačního impulzu (až $5000\\,\\mathrm{V}$), aby nedošlo ke zničení citlivého přístrojového zesilovače."
+    },
+    {
+      "id": "ekg-seg-18",
+      "type": "segment",
+      "heading": "Obvod řízení pravé nohy (DRL — Driven Right Leg)",
+      "body": "Tělo pacienta je v nemocničním prostředí kapacitně navázáno na silové rozvody elektrické sítě ($230\\,\\mathrm{V} / 50\\,\\mathrm{Hz}$), což v něm indukuje soufázové rušivé napětí $u_{cm}$. Kdybychom pacienta jednoduše připojili k referenční zemi přes elektrodu na pravé noze (RL), vzniklo by bezpečnostní riziko a přechodová impedance elektrody by rušení potlačila jen částečně.\n\nŘešením je aktivní zpětnovazební **obvod DRL (Driven Right Leg — řízení pravé nohy)**:\n\n- Z vnitřní struktury přístrojového zesilovače (ze středu děliče mezi vstupními sledovači) se odečte **vzorek soufázového rušivého signálu** $u_{cm}$.\n- Pomocný operační zesilovač tento signál **invertuje a zesílí** (typicky s faktorem $10\\text{–}100\\times$).\n- Invertovaný signál se vrací přes proudově omezující ochranný rezistor $R_o$ zpět do pacienta přes elektrodu na **pravé noze (RL / N)**.\n\nTím vzniká záporná zpětná vazba, která aktivně snižuje soufázové napětí na těle pacienta o desítky decibelů a dramaticky zvyšuje efektivní **CMRR** celého systému. Současně v případě poruchy omezí rezistor $R_o$ proud do pacienta na bezpečnou hodnotu pod hranici mikrošoku."
+    },
+    {
+      "id": "ekg-quiz-9",
+      "type": "quiz",
+      "question": "Na jakém principu potlačuje obvod DRL (Driven Right Leg) soufázové síťové rušení v elektrokardiografu?",
+      "options": [
+        "Odebírá vzorek soufázového rušení, invertuje jej a vrací zpět do pravé nohy (RL).",
+        "Připojuje pravou nohu pacienta přímo k ochrannému vodiči PE elektrické sítě bez sériového odporu.",
+        "Využívá digitální pásmovou zádrž $50\\,\\mathrm{Hz}$ zařazenou až za analogově-digitálním převodníkem.",
+        "Vstřikuje do pravé nohy vysokofrekvenční nosný signál pro kompenzaci přechodové impedance kůže."
+      ],
+      "correctIndex": 0,
+      "explanation": "Obvod DRL snímá soufázové napětí z vnitřního uzlu přístrojového zesilovače, invertuje jej, zesílí a vrací zpět do pravé nohy (RL). Záporná zpětná vazba aktivně sráží soufázové rušení pacienta a zvyšuje efektivní CMRR."
+    },
+    {
+      "id": "ekg-seg-19",
+      "type": "segment",
+      "heading": "Filtrace EKG signálu: diagnostický vs. monitorovací režim a úsek ST",
+      "body": "K potlačení nežádoucích složek využívá EKG soustavu filtrů: **horní propust (HPF)** proti stejnosměrnému offsetu a bloudění izolinie, **dolní propust (LPF)** proti svalovému třesu (EMG) a vysokofrekvenčnímu šumu a volitelnou **pásmovou zádrž (notch filtr $50\\,\\mathrm{Hz}$)** proti síťovému rušení.\n\nZásadní je rozdíl mezi dvěma režimy šířky pásma:\n\n- **Diagnostický režim ($0{,}05\\text{–}150\\,\\mathrm{Hz}$):** povinný pro klidové 12svodové EKG. Velmi nízký mezní kmitočet horní propusti ($0{,}05\\,\\mathrm{Hz}$) zachovává věrný tvar nízkofrekvenčního **úseku ST** a vlny T; horní mez $150\\,\\mathrm{Hz}$ (u dětí až $250\\,\\mathrm{Hz}$) nezkresluje strmé hrany a jemné zářezy komplexu QRS.\n- **Monitorovací režim ($0{,}5\\text{–}40\\,\\mathrm{Hz}$):** používá se na JIP, při transportu či ergometrii pro stabilní, čistou křivku bez bloudění izolinie a svalového třesu.\n\n**Kritické klinické riziko:** zvýšení dolní mezní frekvence HPF z $0{,}05\\,\\mathrm{Hz}$ na $0{,}5\\,\\mathrm{Hz}$ vnáší do nízkofrekvenčních složek výrazné **fázové a amplitudové zkreslení úseku ST**! Monitorovací režim tak může vytvářet falešné elevace či deprese ST, nebo naopak maskovat skutečnou ischemii myokardu. Diagnostika akutního infarktu se proto **nikdy nesmí opírat o monitorovací filtr**."
+    },
+    {
+      "id": "ekg-quiz-10",
+      "type": "quiz",
+      "question": "Proč nesmí být k diagnostice elevací či depresí úseku ST (akutní ischemie myokardu) použit monitorovací filtr EKG ($0{,}5\\text{–}40\\,\\mathrm{Hz}$)?",
+      "options": [
+        "Protože dolní propust $40\\,\\mathrm{Hz}$ zcela odstraňuje základní vlnu P i interval PR.",
+        "Protože monitorovací filtr vypíná obvod DRL a zvyšuje citlivost na síťové rušení $50\\,\\mathrm{Hz}$.",
+        "Protože horní propust $0{,}5\\,\\mathrm{Hz}$ fázově a amplitudově zkresluje nízkofrekvenční úsek ST.",
+        "Protože monitorovací režim přepíná standardní citlivost záznamu z $10\\,\\mathrm{mm/mV}$ na $5\\,\\mathrm{mm/mV}$."
+      ],
+      "correctIndex": 2,
+      "explanation": "Úsek ST nese důležitou energii ve velmi nízkých frekvencích. Horní propust nastavená na $0{,}5\\,\\mathrm{Hz}$ (místo diagnostických $0{,}05\\,\\mathrm{Hz}$) deformuje úsek ST a může falešně napodobit nebo zakrýt ischemické změny."
+    },
+    {
+      "id": "ekg-seg-20",
+      "type": "segment",
+      "heading": "Detekce kardiostimulátoru, A/D převod a standardy záznamu EKG",
+      "body": "Při digitálním zpracování EKG je třeba vyřešit tři specifické inženýrské úlohy:\n\n- **Detekce impulzů kardiostimulátoru (KS):** stimulační pulzy jsou extrémně úzké (**$0{,}1\\text{–}2\\,\\mathrm{ms}$**) a standardní dolní propust $150\\,\\mathrm{Hz}$ či vzorkování $500\\,\\mathrm{Hz}$ by je odfiltrovaly nebo přehlédly. Moderní EKG proto používají buď samostatný širokopásmový analogový detektor špiček před filtrací, nebo vysokofrekvenční A/D vzorkování ($\\ge 10\\,\\mathrm{kHz}$), a do záznamu vkládají jasnou značku stimulačního pulzu.\n- **Analogově-digitální převod:** moderní 24bitové $\\Sigma\\Delta$ převodníky umožňují přímou digitalizaci signálu i se stejnosměrným polarizačním offsetem elektrod ($\\pm 300\\,\\mathrm{mV}$) při rozlišení pod $1\\,\\mathrm{\\mu V}$, čímž odpadá nutnost složitého analogového potlačení DC složky.\n- **Standardy záznamu a kalibrace:** standardní rychlost posuvu papíru je **$25\\,\\mathrm{mm/s}$** ($1\\,\\mathrm{mm}$ = $40\\,\\mathrm{ms}$, jeden velký $5\\,\\mathrm{mm}$ čtverec = $200\\,\\mathrm{ms}$); pro detailnější rozbor rychlých arytmií se používá **$50\\,\\mathrm{mm/s}$** ($1\\,\\mathrm{mm}$ = $20\\,\\mathrm{ms}$). Standardní citlivost (zisk) je **$10\\,\\mathrm{mm/mV}$** ($1\\,\\mathrm{mm} = 0{,}1\\,\\mathrm{mV}$), což na začátku každého záznamu ověřuje obdélníkový **kalibrační impulz** o výšce $10\\,\\mathrm{mm}$ ($1\\,\\mathrm{mV}$) a šířce $5\\,\\mathrm{mm}$ ($200\\,\\mathrm{ms}$). Při pravidelném rytmu lze srdeční frekvenci snadno určit jako $f_s = 300 / N$, kde $N$ je počet velkých $5\\,\\mathrm{mm}$ čtverců mezi dvěma R kmity (při $25\\,\\mathrm{mm/s}$)."
+    },
+    {
+      "id": "ekg-quiz-11",
+      "type": "quiz",
+      "question": "Při standardní rychlosti posuvu papíru $25\\,\\mathrm{mm/s}$ naměříte u pravidelného rytmu vzdálenost mezi dvěma sousedními kmity R přesně $4$ velké čtverce ($20\\,\\mathrm{mm}$). Jaká je srdeční frekvence pacienta?",
+      "options": [
+        "$60\\,\\mathrm{min^{-1}}$ (interval $RR = 1{,}00\\,\\mathrm{s}$).",
+        "$75\\,\\mathrm{min^{-1}}$ (interval $RR = 0{,}80\\,\\mathrm{s}$).",
+        "$100\\,\\mathrm{min^{-1}}$ (interval $RR = 0{,}60\\,\\mathrm{s}$).",
+        "$150\\,\\mathrm{min^{-1}}$ (interval $RR = 0{,}40\\,\\mathrm{s}$)."
+      ],
+      "correctIndex": 1,
+      "explanation": "Při rychlosti $25\\,\\mathrm{mm/s}$ odpovídá jeden velký čtverec ($5\\,\\mathrm{mm}$) době $0{,}20\\,\\mathrm{s}$. Čtyři velké čtverce tedy představují $RR = 4 \\times 0{,}20 = 0{,}80\\,\\mathrm{s}$, což dává srdeční frekvenci $f_s = 60 / 0{,}80 = 300 / 4 = 75\\,\\mathrm{min^{-1}}$."
+    },
+    {
+      "id": "ekg-seg-21",
+      "type": "segment",
+      "heading": "Typy EKG vyšetření: klidové a zátěžové EKG (ergometrie)",
+      "body": "Podle klinického cíle a délky záznamu rozdělujeme vyšetření na krátkodobá (klidová a zátěžová) a dlouhodobá:\n\n- **Klidové 12svodové EKG:** standardní krátkodobý záznam (obvykle $10\\,\\mathrm{s}$) vleže v klidu v diagnostickém pásmu $0{,}05\\text{–}150\\,\\mathrm{Hz}$. Slouží k morfologické analýze křivky (hypertrofie, ischemie, infarkt, poruchy převodu) i k posouzení rytmu u dospělých i dětí.\n- **Zátěžové EKG (ergometrie):** kontinuální snímání 12svodového EKG (v Mason–Likarově zapojení) během řízené fyzické zátěže na **bicyklovém ergometru** nebo **běžeckém pásu (treadmill)** podle standardizovaných protokolů (např. stupňovaný **Bruceův protokol** se zvyšováním rychlosti a sklonu každé 3 minuty), případně i při mentální zátěži.\n\nCílem zátěžového EKG je odhalit **skrytou koronární ischemii** (horizontální či descendentní deprese úseku ST při zvýšené spotřebě kyslíku myokardem), zátěží provokované arytmie a posoudit toleranci fyzické zátěže i reakci krevního tlaku. Přístroje využívají pokročilou digitální filtraci a průměrování QRS komplexů pro potlačení pohybových a svalových artefaktů."
+    },
+    {
+      "id": "ekg-seg-22",
+      "type": "segment",
+      "heading": "Dlouhodobé monitorování: Holterovo EKG a smyčkové rekordéry",
+      "body": "Mnoho poruch srdečního rytmu má **paroxysmální (záchvatovitý, náhodný)** charakter a na desetisekundovém klidovém EKG se vůbec neobjeví. K jejich záchytu slouží dlouhodobé ambulantní systémy:\n\n- **Holterovo monitorování EKG:** přenosný bateriový záznamník (dříve kazetový, dnes polovodičový s paměťovou kartou) snímající kontinuálně **24 až 72 hodin** (někdy až 7–14 dní) během běžných denních aktivit pacienta. Používá 3 až 7 nalepovacích elektrod na hrudníku (2–3 kanály, příp. 12svodový Holter). Pacient si vede **deník obtíží a aktivit** a při subjektivních potížích (palpitace, závrať) stiskne tlačítko události (*event marker*). Uplatňuje se při diagnostice arytmií, nejasných synkop, němé ischemie a kontrole účinnosti antiarytmické léčby.\n- **Epizodické a smyčkové rekordéry (ELR / ILR):** pro zřídkavé potíže objevující se jen jednou za týdny či měsíce. **Smyčkový rekordér** ukládá EKG do cyklické paměti a při aktivaci pacientem (nebo automatickým algoritmem) trvale uloží úsek před i po události. **Implantabilní smyčkový rekordér (ILR)** je miniaturní podkožní čip schopný monitorovat pacienta až 3–4 roky s možností dálkového telemetrického přenosu."
+    },
+    {
+      "id": "ekg-quiz-12",
+      "type": "quiz",
+      "question": "Která vyšetřovací metoda EKG je nejvhodnější pro záchyt náhodných, záchvatovitých poruch srdečního rytmu objevujících se několikrát týdně během běžného dne?",
+      "options": [
+        "Standardní desetisekundové klidové 12svodové EKG v ambulanci.",
+        "Jícnová elektrokardiografie v kombinaci s vysokofrekvenčním ESU filtrem.",
+        "Vektorokardiografie pomocí Frankova ortogonálního systému v klidu vleže.",
+        "Dlouhodobé ambulantní Holterovo monitorování (24–72 h) nebo smyčkový rekordér."
+      ],
+      "correctIndex": 3,
+      "explanation": "Krátkodobý klidový záznam zachytí pouze trvalé nebo právě probíhající poruchy. Pro záchyt náhodných, přechodných (paroxysmálních) arytmií během běžných aktivit se používá Holterovo monitorování, případně epizodický či implantabilní smyčkový rekordér."
+    },
+    {
+      "id": "ekg-seg-23",
+      "type": "segment",
+      "heading": "EKG elektrody a elektrochemické rozhraní (Nernstova rovnice)",
+      "body": "V živé tkáni vedou elektrický proud **ionty**, zatímco v kabelech elektrokardiografu jej vedou **elektrony**. EKG elektroda slouží jako elektrochemický převodník mezi těmito dvěma prostředími. Na rozhraní kov–elektrolyt vzniká elektrická dvojvrstva a tzv. **polo-článkový (polarizační) potenciál**, jehož rovnovážnou hodnotu popisuje **Nernstova rovnice**:\n\n$$E = E_0 + \\frac{RT}{zF}\\ln a$$\n\nkde $E_0$ je standardní elektrodový potenciál kovu, $R = 8{,}314\\,\\mathrm{J\\cdot mol^{-1}\\cdot K^{-1}}$ univerzální plynová konstanta, $T$ termodynamická teplota v kelvinech, $z$ nábojové číslo (počet vyměněných elektronů), $F = 96\\,485\\,\\mathrm{C\\cdot mol^{-1}}$ Faradayova konstanta a $a$ aktivita (efektivní koncentrace) iontů.\n\nZ praktického hlediska rozlišujeme elektrody polarizovatelné (např. nerezová ocel — při pohybu generují velké kolísání potenciálu) a **nepolarizovatelné elektrody $\\mathrm{Ag/AgCl}$** (stříbro potažené vrstvou chloridu stříbrného s chloridovým gelem), které mají nízké a velmi stabilní polo-článkové napětí ($E_0 \\approx +223\\,\\mathrm{mV}$), nízký šum a odolnost proti pohybovým artefaktům.\n\nKonstrukční provedení: jednorázové **samolepicí gelové elektrody** (standard pro monitoring, Holter i ergonomii), **končetinové klipsové (svorkové) elektrody** a **hrudní přísavné (balónkové) elektrody** pro rychlé ambulantní klidové EKG."
+    },
+    {
+      "id": "ekg-quiz-13",
+      "type": "quiz",
+      "question": "Proč se pro kvalitní dlouhodobé snímání EKG preferují nepolarizovatelné elektrody typu $\\mathrm{Ag/AgCl}$ před běžnými kovovými elektrodami?",
+      "options": [
+        "Mají nízký a stabilní polo-článkový potenciál a vysokou odolnost proti pohybovým artefaktům.",
+        "Umožňují bezpečný průchod vysokofrekvenčního proudu elektrochirurgického nože bez zahřívání pokožky.",
+        "Zcela eliminují nutnost použít vodivý elektrolytický gel a odmaštění rohové vrstvy kůže.",
+        "Zajišťují galvanické oddělení pacienta od uzemněné části přístroje bez izolační bariéry."
+      ],
+      "correctIndex": 0,
+      "explanation": "Rozhraní $\\mathrm{Ag/AgCl}$ s chloridovým gelem funguje jako nepolarizovatelná elektroda — náboj snadno přechází mezi kovem a elektrolytem, takže polo-článkový potenciál (dle Nernstovy rovnice) zůstává stabilní i při drobných pohybech elektrody."
+    },
+    {
+      "id": "ekg-seg-24",
+      "type": "segment",
+      "heading": "Fyzikální a biologické artefakty v EKG záznamu",
+      "body": "Schopnost odlišit skutečnou srdeční patologii od technického či biologického rušení je zásadní pro správnou interpretaci EKG i servis přístrojů:\n\n- **Bloudění (drift) izolinie:** pomalé vlnění křivky s frekvencí pod $0{,}5\\,\\mathrm{Hz}$. Způsobuje jej dýchání pacienta, pohyb kabelů, pocení nebo vysychající gel pod elektrodou měnící polarizační napětí. Odstraňuje se pečlivou přípravou kůže, novou elektrodou, fixací kabelu a správným nastavením HPF.\n- **Síťové rušení ($50\\,\\mathrm{Hz}$, v USA $60\\,\\mathrm{Hz}$):** pravidelné husté sinusové kmitání o přesné periodě $20\\,\\mathrm{ms}$ „zesilující“ tloušťku čáry EKG. Vzniká při vysoké nebo nesymetrické impedanci elektrod (která zhoršuje efektivní CMRR), při odpojené elektrodě RL (selhání DRL) nebo v blízkosti nestíněných silových kabelů a zářivek.\n- **Svalový třes (EMG artefakt):** nepravidelné vysokofrekvenční špičky ($20\\text{–}300\\,\\mathrm{Hz}$) způsobené chladem, napětím pacienta nebo třesem (např. Parkinsonova choroba — může nebezpečně napodobit fibrilaci či flutter síní!). Řešením je zahřátí a uvolnění pacienta, opora končetin, případně zapnutí svalového filtru (dolní propust $35\\text{–}40\\,\\mathrm{Hz}$).\n- **Pohybové a kontaktní artefakty:** náhlé strmé skoky či výpadky signálu při uvolnění elektrody nebo zlomeném přívodním vodiči."
+    },
+    {
+      "id": "ekg-seg-25",
+      "type": "segment",
+      "heading": "Technické chyby a záměna elektrod v 12svodovém EKG",
+      "body": "Velmi častým a klinicky zrádným zdrojem chyb je nesprávné přiložení nebo záměna elektrod, která může simulovat infarkt myokardu, dextrokardii či hypertrofii:\n\n- **Záměna pravé a levé ruky (R ↔ L):** nejčastější chyba. Způsobí kompletní **inverzi svodu I** (negativní vlna P, negativní QRS i negativní vlna T), vzájemnou záměnu svodů II ↔ III a aVL ↔ aVR — svod **aVR se stává pozitivním**! Rozlišení od vzácné skutečné dextrokardie je snadné: u záměny R ↔ L zůstává **normální progrese kmitu R v hrudních svodech V1–V6**, zatímco u dextrokardie amplituda R od V1 k V6 klesá.\n- **Záměna končetinové elektrody s pravou nohou (N / RL):** pokud se např. pravá ruka zamění s pravou nohou, svod II vykazuje téměř **rovnou čáru** (potenciály obou dolních končetin jsou si velmi blízké).\n- **Příliš vysoké umístění V1 a V2 (ve 2. místo 4. mezižebří):** vede k falešně negativní vlně P ve V1–V2, obrazci $rSr'$ připomínajícímu neúplnou blokádu pravého raménka a může simulovat i přední infarkt či Brugada vzor.\n\n**Zlaté pravidlo kontroly:** u každého 12svodového EKG zkontroluj nejdříve kalibrační impulz, rychlost posuvu ($25\\,\\mathrm{mm/s}$), pozitivitu vlny P ve svodech I a II a negativitu v aVR."
+    },
+    {
+      "id": "ekg-quiz-14",
+      "type": "quiz",
+      "question": "Na 12svodovém EKG vidíte negativní vlnu P i komplex QRS ve svodu I a pozitivní vlnu P i QRS ve svodu aVR, avšak hrudní svody V1–V6 mají zcela normální progresi kmitu R. Co je nejpravděpodobnější příčinou?",
+      "options": [
+        "Skutečná vrozená dextrokardie se zrcadlovým uložením srdce v pravém hemithoraxu.",
+        "Zapnutý monitorovací filtr $0{,}5\\text{–}40\\,\\mathrm{Hz}$ způsobující fázové zkreslení svodu I.",
+        "Technická záměna elektrod pravé a levé horní končetiny (R ↔ L).",
+        "Odpojení referenční elektrody pravé nohy (RL) a výpadek obvodu DRL."
+      ],
+      "correctIndex": 2,
+      "explanation": "Záměna elektrod R ↔ L obrátí polaritu svodu I ($U_I = \\varphi_R - \\varphi_L$) a zamění aVR s aVL (aVR se stane pozitivním), přičemž hrudní svody V1–V6 zůstávají nezměněny. U pravé dextrokardie by v hrudních svodech V1–V6 amplituda R naopak klesala."
+    },
+    {
+      "id": "ekg-seg-26",
+      "type": "segment",
+      "heading": "Bioimpedanční měření dechové frekvence (RR) pomocí EKG elektrod",
+      "body": "Pacientské monitory životních funkcí na JIP a ARO běžně měří **dechovou frekvenci (RR — Respiratory Rate)** bez nutnosti přikládat samostatný dechový senzor — využívají přímo stávající **EKG elektrody** (typicky mezi R a L nebo R a F) metodou **transtorakální bioimpedance**.\n\n- **Fyzikální princip:** do hrudníku se přes EKG elektrody zavádí slabý vysokofrekvenční měřicí proud (typicky $20\\text{–}100\\,\\mathrm{kHz}$, amplituda pod $100\\,\\mathrm{\\mu A}$, tedy bezpečně mimo pásmo EKG i práh dráždivosti srdce) a snímá se úbytek napětí odpovídající elektrické impedanci hrudníku.\n- **Mechanika dýchání:** během nádechu roste objem vzduchu v plicních alveolech a zvětšuje se vzdálenost elektrod; protože vzduch je výborný izolant, **elektrická impedance hrudníku při nádechu roste** (typicky o $0{,}5\\text{–}3\\,\\Omega$ nad základní hodnotou $200\\text{–}1000\\,\\Omega$) a při výdechu klesá.\n- **Frekvenční závislost tkáně:** buněčná membrána (tloušťka $\\approx 6\\,\\mathrm{nm}$) se elektricky chová jako paralelní kombinace odporu a kondenzátoru (kapacity) mezi rezistivním extracelulárním a intracelulárním roztokem. Pro nízkofrekvenční proud představuje membrána rozpojený obvod (proud teče jen extracelulárně), zatímco pro vysokofrekvenční proud představuje kapacitní zkrat a proud prochází i nitrem buněk."
+    },
+    {
+      "id": "ekg-seg-27",
+      "type": "segment",
+      "heading": "Bezpečnost pacienta, třídy ZP a příložné části BF / CF",
+      "body": "Protože EKG elektrody vytvářejí přímou vodivou cestu k tělu pacienta (a na katetrizačních sálech či JIP mohou být přítomny i intrakardiální katétry), podléhá konstrukce elektrokardiografů a pacientských monitorů přísné normě **ČSN EN 60601-1**:\n\n- **Klasifikace zdravotnických prostředků (MDR):** standardní diagnostické EKG spadá typicky do třídy rizika **IIa**, zatímco pacientské monitory životních funkcí (kde výpadek či chyba monitorace může bezprostředně ohrozit život) patří do třídy **IIb**.\n- **Příložná část typu BF (*Body Floating*):** plovoucí, galvanicky izolovaná část určená pro povrchový kontakt s pacientem.\n- **Příložná část typu CF (*Cardiac Floating*):** nejpřísnější kategorie povinná tam, kde hrozí přímý elektrický kontakt se srdcem (intrakardiální svody, dočasná stimulace, JIP/ARO). Maximální dovolený pacientský unikající proud v normálním stavu je u typu CF pouhých **$10\\,\\mathrm{\\mu A}$** (v podmínkách jedné poruchy $50\\,\\mathrm{\\mu A}$), což spolehlivě chrání před **mikrošokem** (fibrilace komor může při přímém proudu do myokardu nastat již při $50\\text{–}100\\,\\mathrm{\\mu A}$!).\n- **Alarm management:** monitory disponují nastavitelnými profily pacienta (novorozenec, dítě, dospělý), přednastavenými alarmovými mezemi, detekcí odpojení elektrody (*lead-off*) a možností síťového propojení s centrální monitorovací jednotkou."
+    },
+    {
+      "id": "ekg-quiz-15",
+      "type": "quiz",
+      "question": "Jaký je hlavní důvod pro požadavek příložné části typu CF (Cardiac Floating) u pacientských EKG monitorů na odděleních JIP a ARO?",
+      "options": [
+        "Umožňuje přímé snímání bioimpedanční dechové frekvence bez použití vysokofrekvenčního proudu.",
+        "Omezuje unikající proud pacienta na $10\\,\\mathrm{\\mu A}$ a chrání před mikrošokem u srdce.",
+        "Zajišťuje automatické přepínání mezi evropským (IEC) a americkým (AHA) barevným značením kabelů.",
+        "Zvyšuje vstupní impedanci přístrojového zesilovače nad $100\\,\\mathrm{M\\Omega}$ pro potlačení svalového třesu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Příložná část typu CF má nejpřísnější limity unikajících proudů ($10\\,\\mathrm{\\mu A}$ v normálním stavu, $50\\,\\mathrm{\\mu A}$ při jedné poruše), aby ani při přítomnosti intrakardiálního katétru či elektrody nemohl unikající proud vyvolat fibrilaci komor (mikrošok)."
+    },
+    {
+      "id": "ekg-seg-28",
+      "type": "segment",
+      "heading": "Závěrečné zkouškové shrnutí: klíčové vztahy, čísla a souvislosti",
+      "body": "Přehled stěžejních faktů a rovnic z elektrokardiografie pro rychlé zopakování před zkouškou:\n\n- **Převodní systém:** SA uzel ($60\\text{–}100\\,\\mathrm{min^{-1}}$) → AV uzel ($40\\text{–}60\\,\\mathrm{min^{-1}}$, fyziologické zpoždění) → Hisův svazek → Tawarova raménka → Purkyňova vlákna ($20\\text{–}40\\,\\mathrm{min^{-1}}$). Fáze 2 (plató) AP kardiomyocytu brání tetanii.\n- **Normální časy EKG:** PR $120\\text{–}200\\,\\mathrm{ms}$, QRS $60\\text{–}100\\,\\mathrm{ms}$, QT $350\\text{–}440\\,\\mathrm{ms}$, $QT_c = QT / \\sqrt{RR}$, úsek ST izoelektrický. Posuv **$25\\,\\mathrm{mm/s}$** ($1\\,\\mathrm{mm} = 40\\,\\mathrm{ms}$), citlivost **$10\\,\\mathrm{mm/mV}$**.\n- **12svodový systém (10 elektrod):** Einthoven $U_I + U_{III} = U_{II}$; Wilson $\\varphi_W = (\\varphi_R + \\varphi_L + \\varphi_F)/3$; Goldberger $U_{aVx} = 1{,}5\\,U_{Vx}$; hrudní $U_{Vn} = \\varphi_{Vn} - \\varphi_W$ (V1–V6). Barevný kód IEC: R červená, L žlutá, F zelená, N černá.\n- **Speciální systémy:** Mason–Likar (elektrody na trupu při zátěži), Frankův ortogonální systém (7 elektrod I, E, C, A, M, H, F → osy X, Y, Z → VCG), jícnové EKG (zvýrazněná vlna P), Holter (24h+ záchyt paroxysmálních arytmií).\n- **Technika EKG přístroje:** $R_{vst} = 10\\text{–}100\\,\\mathrm{M\\Omega}$, $\\mathrm{CMRR} \\ge 80\\text{–}100\\,\\mathrm{dB}$, ochrana proti defibrilaci $5000\\,\\mathrm{V}$, galvanická izolace (CF $\\le 10\\,\\mathrm{\\mu A}$), DRL do RL, filtry **diagnostický $0{,}05\\text{–}150\\,\\mathrm{Hz}$** vs. **monitorovací $0{,}5\\text{–}40\\,\\mathrm{Hz}$** (zkresluje ST!), elektrody $\\mathrm{Ag/AgCl}$ (Nernstova rovnice)."
+    },
+    {
+      "id": "ekg-quiz-16",
+      "type": "quiz",
+      "question": "Během vyšetření naměříte v jednom okamžiku napětí bipolárních svodů $U_I = +0{,}4\\,\\mathrm{mV}$ a $U_{III} = +0{,}8\\,\\mathrm{mV}$. Jakou hodnotu musí v témže okamžiku podle Einthovenova zákona nabývat svod $U_{II}$?",
+      "options": [
+        "$U_{II} = +0{,}4\\,\\mathrm{mV}$, protože se oba svody vektorově odečítají.",
+        "$U_{II} = +0{,}6\\,\\mathrm{mV}$, protože odpovídá aritmetickému průměru obou svodů.",
+        "$U_{II} = +1{,}8\\,\\mathrm{mV}$, protože se součet násobí Goldbergerovým faktorem $1{,}5$.",
+        "$U_{II} = +1{,}2\\,\\mathrm{mV}$, protože v každém okamžiku platí $U_{II} = U_I + U_{III}$."
+      ],
+      "correctIndex": 3,
+      "explanation": "Einthovenův zákon vyplývá přímo z definice bipolárních svodů a 2. Kirchhoffova zákona: $U_I + U_{III} = (\\varphi_L - \\varphi_R) + (\\varphi_F - \\varphi_L) = \\varphi_F - \\varphi_R = U_{II}$. Dosazením získáme $0{,}4 + 0{,}8 = +1{,}2\\,\\mathrm{mV}$."
+    }
+  ]
+}

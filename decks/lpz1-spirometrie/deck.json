@@ -1,0 +1,432 @@
+{
+  "id": "lpz1-spirometrie",
+  "title": "LPZ I: Spirometrie a funkční vyšetření plic",
+  "items": [
+    {
+      "id": "spiro-seg-1",
+      "type": "segment",
+      "heading": "Dýchání (respirace): definice, tři úrovně a klidové parametry",
+      "body": "Pojem **spirometrie** vychází z latinského *spiro* (dýchat) a řeckého *metron* (měření) — doslova tedy znamená **měření dýchání**. Základní fyziologickou rolí dýchacího systému je **respirace**, tj. kontinuální výměna dýchacích plynů (především kyslíku $\\mathrm{O_2}$ a oxidu uhličitého $\\mathrm{CO_2}$) mezi organismem a vnějším prostředím za účelem udržení vnitřní homeostázy a acidobazické rovnováhy.\n\nV klinické fyziologii rozlišujeme **tři na sebe navazující úrovně dýchání**:\n\n- **Vnější (plicní) respirace:** mechanická výměna vzduchu mezi atmosférou a plicními sklípky (ventilace — střídání nádechu *inspiria* a výdechu *exspiria*) a následná difuze plynů přes alveolokapilární membránu do krve.\n- **Přenos dýchacích plynů krví:** transport $\\mathrm{O_2}$ (převážně navázaného na hemoglobin v erytrocytech) a $\\mathrm{CO_2}$ (zejména ve formě hydrogenuhličitanových iontů $\\mathrm{HCO_3^-}$, karbaminohemoglobinu a fyzikálně rozpuštěného plynu) krevním oběhem.\n- **Vnitřní (tkáňová) respirace:** difuze plynů mezi systémovými kapilárami a buňkami a samotné buněčné dýchání v mitochondriích.\n\n**Typické hodnoty klidného dýchání u zdravého dospělého:**\n\n- **Dechová frekvence ($f$):** přibližně **$12\\text{–}14\\,\\mathrm{dechů/min}$** (širší fyziologické rozmezí $12\\text{–}16\\,\\mathrm{min^{-1}}$).\n- **Minutová ventilace ($\\dot{V}_E$):** přibližně **$6\\text{–}7\\,\\mathrm{L/min}$** (součin dechového objemu $V_T \\approx 0{,}5\\,\\mathrm{L}$ a dechové frekvence)."
+    },
+    {
+      "id": "spiro-seg-2",
+      "type": "segment",
+      "heading": "Anatomie dýchacích cest, alveoly a mechanika dýchání",
+      "body": "Z hlediska mechaniky proudění i výměny plynů se dýchací soustava dělí na **vodivé cesty dýchací** a **respirační zónu**:\n\n- **Horní cesty dýchací:** dutina nosní, vedlejší dutiny nosní a nosohltan (*nasopharynx*). Zajišťují ohřátí vdechovaného vzduchu na tělesnou teplotu, jeho zvlhčení a mechanickou filtraci prachových částic.\n- **Dolní cesty dýchací:** hrtan (*larynx*), průdušnice (*trachea*), hlavní a lobární průdušky (*bronchy*) a postupně se větvící průdušinky (*bronchioly*). Větvením exponenciálně narůstá celkový průřez dýchacích cest, takže v periferních generacích klesá rychlost proudění a proudění se stává převážně laminárním.\n- **Alveoly (plicní sklípky):** vlastní místo výměny plynů. Lidské plíce obsahují přibližně **300 milionů alveolů** s celkovou respirační plochou **až $70\\,\\mathrm{m^2}$**, což při mimořádně tenké alveolokapilární membráně ($< 1\\,\\mathrm{\\mu m}$) umožňuje vysoce efektivní difuzi.\n\n**Dýchací svaly a mechanika ventilace:** Plíce samotné neobsahují kosterní svalovinu — fungují jako pasivní elastická pumpa ovládaná hrudní stěnou a podtlakem v pleurální dutině. Hlavním nádechovým svalem je **bránice** (*diaphragma*) doplněná o **zevní mezižeberní svaly**. Klidný výdech je děj převážně pasivní (díky elastickému retrakčnímu napětí plicní tkáně). Při usilovném dýchání nebo dušnosti se zapojují **pomocné dýchací svaly** (prsní svaly, kývač hlavy *m. sternocleidomastoideus*, pilovitý sval a při usilovném výdechu břišní svaly a vnitřní mezižeberní svaly)."
+    },
+    {
+      "id": "spiro-seg-3",
+      "type": "segment",
+      "heading": "Difuze O₂ a CO₂ přes alveolokapilární membránu",
+      "body": "Vlastní výměna dýchacích plynů mezi alveolárním vzduchem a krví v plicních kapilárách probíhá pasivní **difuzí** přes alveolokapilární membránu. Hnací silou difuze je **gradient parciálních tlaků** daného plynu mezi oběma stranami membrány.\n\nRychlost difuze plynu $\\dot{V}_{\\text{gas}}$ popisuje **Fickův zákon difuze**:\n\n$$\\dot{V}_{\\text{gas}} = \\frac{A \\cdot D}{d} \\cdot (p_1 - p_2)$$\n\nkde $A$ je plocha membrány ($\\sim 70\\,\\mathrm{m^2}$), $d$ je její tloušťka, $D$ je difuzní koeficient plynu (závisí na rozpustnosti a molekulové hmotnosti; pro $\\mathrm{CO_2}$ je zhruba $20\\times$ vyšší než pro $\\mathrm{O_2}$) a $(p_1 - p_2)$ je rozdíl parciálních tlaků.\n\n**Kaskáda parciálního tlaku kyslíku ($p_{\\mathrm{O_2}}$):**\n\n- **Alveolární vzduch:** $p_{\\mathrm{O_2}} \\approx 100\\,\\mathrm{mmHg}$ (cca $13{,}3\\,\\mathrm{kPa}$), zatímco ve smíšené žilní krvi přitékající plicní tepnou je $p_{\\mathrm{O_2}} \\approx 40\\,\\mathrm{mmHg}$. Kyslík proto rychle difunduje do kapilár a váže se na **hemoglobin** v červených krvinkách.\n- **Arteriální krev:** $p_{\\mathrm{O_2}} \\approx 95\\text{–}100\\,\\mathrm{mmHg}$ (saturace $SpO_2 \\approx 97\\text{–}99\\,\\%$).\n- **Periferní tkáně:** $p_{\\mathrm{O_2}} \\approx 40\\,\\mathrm{mmHg}$ (i méně při zátěži), což pohání uvolňování kyslíku z hemoglobinu do buněk.\n\nOxid uhličitý difunduje v opačném směru z žilní krve ($p_{\\mathrm{CO_2}} \\approx 46\\,\\mathrm{mmHg}$) do alveolů ($p_{\\mathrm{CO_2}} \\approx 40\\,\\mathrm{mmHg}$); navzdory malému tlakovému spádu ($\\sim 6\\,\\mathrm{mmHg}$) stačí jeho vysoká rozpustnost k úplnému vyrovnání tlaků během zlomku sekundy."
+    },
+    {
+      "id": "spiro-quiz-1",
+      "type": "quiz",
+      "question": "Jaký je hlavní fyzikální mechanismus přenosu kyslíku z alveolů do krve a jak se mění jeho parciální tlak na cestě k tkáním?",
+      "options": [
+        "Aktivní transport přes buněčnou membránu; parciální tlak roste z 40 mmHg v alveolech na 100 mmHg v periferních tkáních.",
+        "Pasivní difuze poháněná gradientem tlaku: z cca 100 mmHg v alveolech a tepnách k cca 40 mmHg v tkáních.",
+        "Filtrace poháněná hydrostatickým tlakem krve: z cca 160 mmHg v alveolech k cca 95 mmHg ve smíšené žilní krvi.",
+        "Pasivní osmóza vázaná na pohyb vodních par: tlak zůstává konstantní na 100 mmHg v celém velkém i malém oběhu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Výměna plynů přes alveolokapilární membránu probíhá pasivní difuzí podle Fickova zákona. Hnací silou je gradient parciálních tlaků: z přibližně 100 mmHg v alveolárním vzduchu a arteriální krvi k přibližně 40 mmHg ve smíšené žilní krvi a tkáních."
+    },
+    {
+      "id": "spiro-seg-4",
+      "type": "segment",
+      "heading": "Ventilace vs. perfuze: poměr V/Q, plicní zkrat a mrtvý prostor",
+      "body": "Aby byla výměna plynů v plicích účinná, musí být v rovnováze dva procesy: **alveolární ventilace ($\\dot{V}$)** — přívod čerstvého vzduchu do alveolů — a **plicní perfuze ($\\dot{Q}$)** — průtok krve plicními kapilárami. Klíčovým ukazatelem efektivity výměny plynů je **ventilačně-perfuzní poměr $V/Q$**.\n\nV klidových podmínkách činí alveolární ventilace přibližně $4\\,\\mathrm{L/min}$ a srdeční výdej (plicní perfuze) přibližně $5\\,\\mathrm{L/min}$, takže **fyziologický poměr $V/Q \\approx 0{,}8$**. V důsledku gravitace se poměr $V/Q$ u stojícího člověka mírně mění od vrcholů plic (vyšší $V/Q$) směrem k bázím (nižší $V/Q$).\n\nKlinicky zásadní jsou dva extrémy poruchy poměru $V/Q$:\n\n- **Nízký poměr $V/Q$ až zkrat ($V/Q \\to 0$):** plicní kapiláry jsou perfundovány krví, ale příslušné alveoly jsou špatně nebo vůbec ventilovány (např. **astma**, **CHOPN**, hlenová zátka, **atelektáza**, plicní edém). Neokysličená žilní krev prochází do systémového oběhu (**pravolevý plicní zkrat**), což vede k poklesu $p_{\\mathrm{O_2}}$ v arteriální krvi (**hypoxémii**).\n- **Vysoký poměr $V/Q$ až alveolární mrtvý prostor ($V/Q \\to \\infty$):** alveoly jsou normálně ventilovány, ale chybí jim odpovídající průtok krve (typicky při **plicní embolii**, kdy trombus ucpe větev plicní tepny, nebo při těžkém emfyzému se zánikem kapilárního řečiště). Ventilace těchto oblastí probíhá „naprázdno“ bez výměny plynů."
+    },
+    {
+      "id": "spiro-seg-5",
+      "type": "segment",
+      "heading": "Anatomický, alveolární a fyziologický mrtvý prostor",
+      "body": "**Mrtvý prostor** (*dead space*, $V_D$) je ta část dýchacího systému, v níž vzduch pouze proudí, ale **neúčastní se výměny plynů** (nedochází v ní k difuzi $\\mathrm{O_2}$ a $\\mathrm{CO_2}$).\n\nRozlišujeme tři přesně definované složky mrtvého prostoru:\n\n- **Anatomický mrtvý prostor ($V_{D,\\mathrm{anat}}$):** vnitřní objem vodivých dýchacích cest od nosu a úst přes tracheu a bronchy až po terminální bronchioly. U dospělého člověka činí přibližně **$150\\,\\mathrm{mL}$** (zhruba $2\\,\\mathrm{mL/kg}$ tělesné hmotnosti).\n- **Alveolární mrtvý prostor ($V_{D,\\mathrm{alv}}$):** objem alveolů, které jsou sice ventilovány, ale nejsou perfundovány ($V/Q \\to \\infty$, např. u plicní embolie). U zdravého jedince je téměř nulový.\n- **Fyziologický mrtvý prostor ($V_{D,\\mathrm{fyz}}$):** celkový neefektivní objem rovný součtu obou složek: $V_{D,\\mathrm{fyz}} = V_{D,\\mathrm{anat}} + V_{D,\\mathrm{alv}}$ (u zdravého dospělého tedy $\\approx 150\\,\\mathrm{mL}$).\n\n**Důsledek pro spirometrii a efektivní ventilaci:** Při každém klidném nádechu ($V_T \\approx 500\\,\\mathrm{mL}$) zůstane zhruba $150\\,\\mathrm{mL}$ vzduchu v mrtvém prostoru a do alveolů se dostane jen $350\\,\\mathrm{mL}$ čerstvého vzduchu. Skutečná **alveolární ventilace** činí:\n\n$$\\dot{V}_A = f \\cdot (V_T - V_D)$$\n\nSpirometr měří celkové ventilační objemy a průtoky v ústech, ale **sám o sobě nezjistí, jaká část nádechu zůstala v mrtvém prostoru** — mělké a rychlé dýchání proto může mít stejnou minutovou ventilaci $\\dot{V}_E$ jako hluboké pomalé dýchání, ale dramaticky horší alveolární ventilaci $\\dot{V}_A$."
+    },
+    {
+      "id": "spiro-quiz-2",
+      "type": "quiz",
+      "question": "Jak se změní ventilačně-perfuzní poměr V/Q v postižené oblasti plic při plicní embolii a jaký mrtvý prostor tím narůstá?",
+      "options": [
+        "Poměr V/Q klesá k nule (vzniká plicní zkrat) a narůstá objem anatomického mrtvého prostoru vodivých cest.",
+        "Poměr V/Q zůstává na fyziologické hodnotě 0,8, ale klesá celková difuzní plocha terminálních bronchiolů.",
+        "Poměr V/Q klesá pod 0,4 vlivem uzávěru bronchiolů hlenem a zvyšuje se efektivní alveolární ventilace.",
+        "Poměr V/Q stoupá k nekonečnu (ventilace bez perfuze) a narůstá alveolární i fyziologický mrtvý prostor."
+      ],
+      "correctIndex": 3,
+      "explanation": "Při plicní embolii je zablokován průtok krve (perfuze Q → 0), zatímco ventilace V postižených alveolů pokračuje. Poměr V/Q proto roste k nekonečnu a vzniká alveolární mrtvý prostor, který zvětšuje celkový fyziologický mrtvý prostor."
+    },
+    {
+      "id": "spiro-seg-6",
+      "type": "segment",
+      "heading": "Statické plicní objemy (VT, IRV, ERV, RV)",
+      "body": "Plicní objemy jsou čtyři základní, **vzájemně se nepřekrývající** části celkového objemu vzduchu v plicích. Označují se jako **statické parametry**, protože popisují objemové poměry bez ohledu na rychlost (časovou derivaci) proudění vzduchu.\n\n**Čtyři základní statické plicní objemy** (typické orientační hodnoty pro zdravého dospělého muže ~30 let, 180 cm):\n\n- **Dechový objem ($V_T$ — Tidal Volume):** objem vzduchu vdechnutý nebo vydechnutý během jednoho klidného, neusilovného dechu; přibližně **$0{,}5\\,\\mathrm{L}$** ($500\\,\\mathrm{mL}$).\n- **Inspirační rezervní objem ($IRV$ — Inspiratory Reserve Volume):** maximální objem vzduchu, který lze ještě dodatečně nadechnout po skončení normálního klidného nádechu; přibližně **$3{,}3\\,\\mathrm{L}$**.\n- **Exspirační rezervní objem ($ERV$ — Expiratory Reserve Volume):** maximální objem vzduchu, který lze ještě dodatečně usilovně vydechnout po skončení normálního klidného výdechu; přibližně **$1{,}2\\,\\mathrm{L}$**.\n- **Reziduální objem ($RV$ — Residual Volume):** objem vzduchu, který v plicích a dýchacích cestách zůstává i po absolutně maximálním usilovném výdechu; přibližně **$1{,}2\\,\\mathrm{L}$**. Zabraňuje kolapsu alveolů na konci výdechu a udržuje nepřetržitou výměnu plynů mezi jednotlivými dechy.\n\nZásadní poznámka: první tři objemy ($V_T$, $IRV$, $ERV$) jsou **přímo měřitelné klasickou spirometrií**, zatímco **$RV$ spirometrem změřit nelze**, protože tento vzduch nelze vydechnout do měřicího přístroje."
+    },
+    {
+      "id": "spiro-seg-7",
+      "type": "segment",
+      "heading": "Statické plicní kapacity jako součty objemů (IC, FRC, VC, TLC)",
+      "body": "**Plicní kapacity** jsou vždy definovány jako **součet dvou nebo více základních plicních objemů**. Každá z nich má přímý fyziologický a klinický význam:\n\n- **Inspirační kapacita ($IC$ — Inspiratory Capacity):** maximální objem vzduchu, který lze nadechnout z klidové výdechové polohy:\n\n$$IC = V_T + IRV \\approx 3{,}8\\,\\mathrm{L}$$\n\n- **Funkční reziduální kapacita ($FRC$ — Functional Residual Capacity):** objem vzduchu zůstávající v plicích na konci klidného pasivního výdechu (v rovnovážné poloze mezi elastickým tahem plic dovnitř a hrudní stěny ven):\n\n$$FRC = ERV + RV \\approx 2{,}4\\,\\mathrm{L}$$\n\n- **Vitální kapacita ($VC$ — Vital Capacity):** maximální objem vzduchu, který lze vydechnout po maximálním nádechu (příp. nadechnout po maximálním výdechu — $IVC$):\n\n$$VC = V_T + IRV + ERV \\approx 5{,}0\\text{–}5{,}1\\,\\mathrm{L}$$\n\n- **Celková kapacita plic ($TLC$ — Total Lung Capacity):** veškerý vzduch v plicích na vrcholu maximálního nádechu:\n\n$$TLC = VC + RV = V_T + IRV + ERV + RV \\approx 6{,}2\\text{–}6{,}3\\,\\mathrm{L}$$\n\nProtože $FRC$ a $TLC$ obsahují reziduální objem $RV$, **nelze je (stejně jako samotný $RV$) změřit běžnou spirometrií** — vyžadují celotělovou pletysmografii nebo metody s inertními plyny.",
+      "image": {
+        "src": "images/spiro-objemy-kapacity.svg",
+        "alt": "Statický spirogram objem-čas s vyznačením 4 plicních objemů (VT, IRV, ERV, RV) a 4 kapacit (IC, FRC, VC, TLC) a hranicí neměřitelnosti RV klasickou spirometrií",
+        "caption": "Obr. 1. Statický spirogram (objem–čas) znázorňující rozdělení plicního objemu na 4 nepřekrývající se objemy a 4 kapacity. Šrafované pásmo (RV) a kapacity FRC a TLC nelze klasickou spirometrií přímo změřit."
+      }
+    },
+    {
+      "id": "spiro-quiz-3",
+      "type": "quiz",
+      "question": "Pacient má naměřeny hodnoty VT = 0,5 L, IRV = 3,1 L, ERV = 1,2 L a celotělovou pletysmografií zjištěnou FRC = 2,6 L. Jaká je jeho celková kapacita plic (TLC)?",
+      "options": [
+        "TLC = 6,2 L, protože RV = FRC − ERV = 1,4 L a TLC = VT + IRV + ERV + RV.",
+        "TLC = 5,0 L, protože TLC odpovídá součtu inspirační kapacity IC a exspiračního rezervního objemu ERV.",
+        "TLC = 7,4 L, protože k vitální kapacitě VC se přičítá celá funkční reziduální kapacita FRC.",
+        "TLC = 4,8 L, protože reziduální objem RV se u zdravých dospělých do celkové kapacity nezapočítává."
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitální kapacita je VC = VT + IRV + ERV = 0,5 + 3,1 + 1,2 = 4,8 L. Protože FRC = ERV + RV, získáme reziduální objem RV = FRC − ERV = 2,6 − 1,2 = 1,4 L. Celková kapacita plic je pak TLC = VC + RV = 4,8 + 1,4 = 6,2 L (případně rychleji TLC = IC + FRC = 3,6 + 2,6 = 6,2 L)."
+    },
+    {
+      "id": "spiro-seg-8",
+      "type": "segment",
+      "heading": "Funkční vyšetření plic a spirometrie: role, standardy ERS/ATS a omezení",
+      "body": "**Funkční vyšetření plic** (spirometrie, pneumotachografie, celotělová pletysmografie, měření difuzní kapacity plic a zátěžová ergospirometrie) představuje soubor neinvazivních metod pro diagnostiku plicních onemocnění, sledování účinnosti léčby, posouzení progrese choroby i předoperačního rizika.\n\n**Spirometrie** je v klinické praxi **prvním screeningovým vyšetřením** u pacientů s dušností, chronickým kašlem či podezřením na astma a CHOPN. Správné provedení, technické požadavky na přístroje i kritéria kvality manévrů jsou striktně definovány mezinárodními standardy **ERS (Evropská respirační společnost)** a **ATS (Americká hrudní společnost)**.\n\n**Hodnocení vůči predikovaným hodnotám:** Naměřené plicní objemy a průtoky vykazují výraznou fyziologickou variabilitu podle **pohlaví, věku, tělesné výšky, hmotnosti a etnicity** (a rovněž fyzické kondice). Proto se výsledky vždy porovnávají s tzv. **náležitými (predikovanými) hodnotami** (udávají se v % náležité hodnoty nebo jako Z-skóre / dolní hranice normy LLN).\n\n**Hlavní omezení klasické spirometrie:**\n\n- **Nutná aktivní spolupráce pacienta:** kvalita výsledku zcela závisí na maximálním úsilí a správném provedení dechových manévrů (problematické u malých dětí, seniorů nebo nespolupracujících osob).\n- **Nehodnotí difuzi přes membránu:** spirometrie hodnotí mechaniku ventilace, ale **nemusí odhalit izolovanou poruchu alveolokapilární membrány** (k tomu slouží měření $DL_{CO}$, pulzní oxymetrie $SpO_2$, kapnografie či analýza krevních plynů).\n- **Nezměří $RV$, $FRC$ a $TLC$** (vyžadují pletysmografii či inertní plyny)."
+    },
+    {
+      "id": "spiro-seg-9",
+      "type": "segment",
+      "heading": "Příprava pacienta, průběh vyšetření a hygiena",
+      "body": "Protože spirometrický výsledek je citlivý na úsilí pacienta i na technické artefakty, vyžaduje standardizovanou přípravu před vyšetřením i během vlastního měření.\n\n**Příprava pacienta před příchodem na vyšetření:**\n\n- **Nekouřit** (alespoň 1–6 hodin před vyšetřením; u $DL_{CO}$ ještě déle), vyhnout se alkoholu a náročné fyzické zátěži.\n- **Nejíst těžká a nadýmavá jídla** bezprostředně před testem (plný žaludek omezuje pohyb bránice).\n- **Pohodlné volné oblečení**, které neomezuje rozepnutí hrudníku a břicha při maximálním nádechu.\n- **Medikace:** dle pokynu lékaře může být pacient vyzván k dočasnému vysazení bronchodilatačních léků (např. před diagnostickým bronchodilatačním testem).\n\n**Průběh vyšetření a hygienická opatření:**\n\n- Před testem se přesně zadají **antropometrické údaje** (pohlaví, věk, výška v cm, hmotnost) pro výpočet predikovaných hodnot.\n- Pacient sedí vzpřímeně, na nos se nasadí **nosní kolíček (spona)**, aby nedocházelo k úniku vzduchu nosem, a pacient **pevně obemkne náustek rty** bez vkládání jazyka do průsvitu sondy.\n- **Hygiena a ochrana před křížovou infekcí:** moderní spirometry povinně používají jednorázové náustky a certifikované **antibakteriální a antivirové filtry** s vysokou účinností záchytu (typicky $> 99{,}9\\,\\%$) a současně velmi nízkým pneumatickým odporem, aby nezkreslovaly naměřené průtoky."
+    },
+    {
+      "id": "spiro-seg-10",
+      "type": "segment",
+      "heading": "Kalibrace spirometru a korekce ATPS → BTPS",
+      "body": "Metrologická správnost spirometrie stojí na dvou pilířích: pravidelné **objemové kalibraci** a **termodynamické korekci ATPS → BTPS**.\n\n**Objemová kalibrace (kalibrační pumpa $3\\,\\mathrm{L}$):**\n\n- Před začátkem měřicího dne (a po každé změně podmínek či servisu) se ověřuje přesnost spirometru pomocí certifikované **3litrové kalibrační stříkačky (pumpy)** s přesností $\\pm 0{,}5\\,\\%$.\n- Pumpou se vhání a nasává známý objem $3{,}00\\,\\mathrm{L}$ při několika různých rychlostech průtoku (nízký, střední, vysoký), aby se ověřila linearita průtokového snímače a přesnost numerické integrace; standard ERS/ATS vyžaduje shodu naměřeného objemu v toleranci přibližně **$\\pm 2{,}5\\text{–}3\\,\\%$**.\n\n**Termodynamická korekce ATPS → BTPS:**\n\nVzduch uvnitř plic má tělesnou teplotu **$37\\,^\\circ\\mathrm{C}$** a je **$100\\,\\%$ nasycen vodními parami** (stav **BTPS** — *Body Temperature and Pressure, Saturated*). Jakmile pacient vzduch vydechne do chladnějšího spirometru o pokojové teplotě (např. $20\\text{–}22\\,^\\circ\\mathrm{C}$, stav **ATPS** — *Ambient Temperature and Pressure, Saturated*), plyn se ochladí a část vodní páry zkondenzuje — **jeho objem se zmenší o zhruba $8\\text{–}10\\,\\%$**.\n\nAby se získal skutečný objem v plicích, musí přístroj naměřený objem $V_{\\mathrm{ATPS}}$ přepočítat podle stavové rovnice ideálního plynu s odečtením parciálního tlaku vodní páry ($p_{\\mathrm{H_2O}}$):\n\n$$V_{\\mathrm{BTPS}} = V_{\\mathrm{ATPS}} \\cdot \\frac{273{,}15 + 37}{273{,}15 + T_a} \\cdot \\frac{p_B - p_{\\mathrm{H_2O}}(T_a)}{p_B - p_{\\mathrm{H_2O}}(37\\,^\\circ\\mathrm{C})}$$\n\nkde $T_a$ je okolní teplota ($^\\circ\\mathrm{C}$), $p_B$ barometrický tlak a $p_{\\mathrm{H_2O}}(37\\,^\\circ\\mathrm{C}) \\approx 47\\,\\mathrm{mmHg}$ ($6{,}27\\,\\mathrm{kPa}$). Proto mají moderní spirometry integrovaný teploměr, vlhkoměr a barometr."
+    },
+    {
+      "id": "spiro-quiz-4",
+      "type": "quiz",
+      "question": "Proč musí spirometr provádět korekci naměřených objemů ze stavu ATPS na stav BTPS?",
+      "options": [
+        "Protože 3litrová kalibrační stříkačka pracuje pod přetlakem 2 bar, který je nutné přepočítat na normální atmosférický tlak.",
+        "Protože při průchodu antibakteriálním filtrem klesá podíl kyslíku ve vydechovaném vzduchu o přibližně deset procent.",
+        "Protože vydechovaný vzduch se v přístroji ochladí z 37 °C na pokojovou teplotu a kondenzací páry zmenší svůj objem.",
+        "Protože teplota uvnitř plic kolísá mezi 20 °C a 37 °C podle dechové frekvence a musí se zprůměrovat na normu."
+      ],
+      "correctIndex": 2,
+      "explanation": "Vzduch v plicích je ve stavu BTPS (37 °C, okolní tlak, 100 % relativní vlhkost). Po vydechnutí do chladnějšího prostředí spirometru (ATPS) se plyn ochladí a část vodní páry zkondenzuje, takže naměřený objem je o cca 8–10 % menší než skutečný objem v plicích. Korekce ATPS → BTPS tuto systematickou chybu kompenzuje."
+    },
+    {
+      "id": "spiro-seg-11",
+      "type": "segment",
+      "heading": "Statický spirogram (objem–čas) a klíčové usilovné parametry (FVC, FEV₁, Tiffeneauův index)",
+      "body": "**Spirogram** je grafický záznam spirometrického vyšetření. V **statickém (objemově-časovém) zobrazení** se na svislou osu vynáší objem $V\\,(\\mathrm{L})$ a na vodorovnou osu čas $t\\,(\\mathrm{s})$. Vedle pomalé vitální kapacity ($VC$) je hlavním diagnostickým manévrem **usilovný výdech** (pacient provede maximální nádech a poté co nejrychleji a nejúplněji vydechne po dobu alespoň 6 sekund).\n\nZ křivky objem–čas během usilovného výdechu se odečítají tři základní klinické parametry (uvedeny typické hodnoty pro 30letého muže, 180 cm):\n\n- **Usilovná vitální kapacita ($FVC$ — Forced Vital Capacity):** celkový objem vzduchu vydechnutý při maximálně usilovném výdechu po maximálním nádechu (typicky $\\sim 4{,}9\\,\\mathrm{L}$; u zdravých je téměř shodná s pomalou $VC$, u těžké obstrukce může být $FVC < VC$ kvůli dynamickému kolapsu dýchacích cest).\n- **Usilovně vydechnutý objem za 1. sekundu ($FEV_1$ — Forced Expiratory Volume in 1 second):** objem vzduchu vydechnutý během první sekundy usilovného výdechu (typicky $\\sim 4{,}35\\,\\mathrm{L}$). Jde o nejdůležitější ukazatel průchodnosti dýchacích cest.\n- **Tiffeneauův index ($FEV_1/VC$, resp. modifikovaný Gaenslerův poměr $FEV_1/FVC$):** podíl vzduchu vydechnutého za první sekundu k celkové (usilovné) vitální kapacitě. U zdravého mladého dospělého činí typicky **$\\ge 80\\,\\%$ ($0{,}80$)**; hranice pod **$70\\,\\%$ ($< 0{,}70$)** (případně pod dolní hranicí normy LLN) je základním diagnostickým kritériem **obstrukce**.\n\n**Kritéria kvality (ERS/ATS):** Pro spolehlivý výsledek se provádějí minimálně **3 technicky přijatelné manévry**, přičemž dvě nejvyšší hodnoty $FVC$ i dvě nejvyšší hodnoty $FEV_1$ se nesmí lišit o více než **$150\\,\\mathrm{mL}$**."
+    },
+    {
+      "id": "spiro-seg-12",
+      "type": "segment",
+      "heading": "Dynamický spirogram — smyčka průtok–objem a průtokové parametry (PEF, FEF₂₅₋₇₅)",
+      "body": "**Dynamický spirogram** zobrazuje závislost okamžitého **objemového průtoku $\\dot{V}\\,(\\mathrm{L\\cdot s^{-1}})$** na **objemu $V\\,(\\mathrm{L})$**. Při spojení usilovného výdechu (zobrazuje se nad vodorovnou osou jako kladný průtok) a následného maximálního nádechu (pod osou jako záporný průtok) vzniká charakteristická **smyčka průtok–objem (*Flow–Volume Loop*)**.\n\nVelkou výhodou smyčky průtok–objem je možnost okamžité vizuální kontroly spolupráce pacienta (ostrý počáteční vrchol) i rozpoznání typu ventilační poruchy podle samotného tvaru výdechové větve.\n\n**Klíčové průtokové parametry** (orientační hodnoty pro 30letého muže, 180 cm):\n\n- **$PEF$ (Peak Expiratory Flow — vrcholový výdechový průtok):** nejvyšší průtok dosažený na samém začátku usilovného výdechu (typicky $\\sim 9{,}9\\,\\mathrm{L\\cdot s^{-1}}$). Závisí na spolupráci pacienta, síle výdechových svalů a průchodnosti **velkých dýchacích cest**. V domácím monitoringu astmatu se měří jednoduchým mechanickým *peak-flow metrem*.\n- **$PIF$ (Peak Inspiratory Flow — vrcholový nádechový průtok):** maximum průtoku při usilovném nádechu (typicky $\\sim 6{,}6\\,\\mathrm{L\\cdot s^{-1}}$); jeho oploštění upozorňuje na extratorakální obstrukci horních cest dýchacích.\n- **$MEF_{75}, MEF_{50}, MEF_{25}$** (resp. americké značení $FEF_{25}, FEF_{50}, FEF_{75}$ — pozor na opačné číslování: $MEF_{25}$ znamená průtok, když v plicích *zbývá* 25 % FVC, tj. na konci výdechu, což odpovídá $FEF_{75}$ po vydechnutí 75 % FVC): průtoky v průběhu sestupné větve výdechu (typicky $8{,}1$, $5{,}3$ a $2{,}4\\,\\mathrm{L\\cdot s^{-1}}$).\n- **$FEF_{25\\text{–}75}$ (resp. $MEF_{25\\text{–}75}$ — střední maximální výdechový průtok):** průměrný průtok ve střední části usilovného výdechu (typicky $\\sim 4{,}6\\,\\mathrm{L\\cdot s^{-1}}$). Je méně závislý na úsilí pacienta a je **citlivým časným ukazatelem postižení malých (periferních) dýchacích cest**."
+    },
+    {
+      "id": "spiro-quiz-5",
+      "type": "quiz",
+      "question": "Který spirometrický parametr nejlépe odráží časné postižení malých (periferních) dýchacích cest a je méně závislý na počátečním svalovém úsilí pacienta?",
+      "options": [
+        "Vrcholový nádechový průtok PIF měřený v dolní polovině dynamické smyčky průtok–objem při nádechu.",
+        "Střední maximální výdechový průtok FEF₂₅₋₇₅ (MEF₂₅₋₇₅) ze střední části výdechové větve.",
+        "Pomalá inspirační vitální kapacita IVC odečtená ze statického záznamu plicního objemu v čase.",
+        "Vrcholový výdechový průtok PEF odečtený na samém počátku usilovného výdechového manévru."
+      ],
+      "correctIndex": 1,
+      "explanation": "Počáteční část výdechu (PEF) je silně závislá na úsilí a odráží hlavně velké dýchací cesty. Střední a závěrečná část usilovného výdechu (zejména FEF₂₅₋₇₅ / MEF₂₅₋₇₅ a MEF₂₅) je determinována elastickou retrakcí plic a odporem malých periferních dýchacích cest."
+    },
+    {
+      "id": "spiro-seg-13",
+      "type": "segment",
+      "heading": "Obstrukční ventilační porucha a bronchodilatační test",
+      "body": "**Obstrukční ventilační porucha** vzniká v důsledku **zvýšení odporu (rezistance) v dýchacích cestách** — jejich zúžení bronchospasmem, otokem sliznice, nadprodukcí hlenu nebo ztrátou elastické opory dýchacích cest (emfyzém). Typickými představiteli jsou **bronchiální astma**, **chronická obstrukční plicní nemoc (CHOPN)** a **cystická fibróza**.\n\n**Charakteristické spirometrické znaky obstrukce:**\n\n- **Výrazný pokles $FEV_1$** a pokles **Tiffeneauova indexu $FEV_1/FVC < 70\\,\\%$ ($< 0{,}70$)** (případně pod dolní hranicí normy LLN).\n- **$FVC$** bývá zpočátku normální nebo jen mírně snížená (při těžké obstrukci klesá v důsledku předčasného kolapsu malých DC a zachycování vzduchu — *air-trapping*, roste $RV$).\n- **Tvar smyčky průtok–objem:** snížený vrchol $PEF$ a především charakteristické **konkávní („lžičkovité“) prohnutí sestupné výdechové křivky** směrem k vodorovné ose objemu, spolu s výrazným poklesem $FEF_{25\\text{–}75}$ a $MEF_{25}$.\n\n**Bronchodilatační test (BDT):** Slouží k posouzení **reverzibility obstrukce** a k odlišení astmatu od CHOPN. Po vstupní spirometrii pacient inhaluje krátkodobě působící bronchodilatans (nejčastěji $\\beta_2$-mimetikum **salbutamol**, typicky $400\\,\\mathrm{\\mu g}$) a po **15–20 minutách** se spirometrie opakuje. Za **pozitivní bronchodilatační odpověď** se klasicky považuje vzestup $FEV_1$ (nebo $FVC$) o alespoň **$12\\,\\%$ a současně minimálně $200\\,\\mathrm{mL}$** (dle novějšího standardu ERS/ATS o $> 10\\,\\%$ náležité hodnoty). Výrazná reverzibilita je typická pro **astma**, zatímco u **CHOPN** přetrvává fixovaná (neúplně reverzibilní) obstrukce."
+    },
+    {
+      "id": "spiro-seg-14",
+      "type": "segment",
+      "heading": "Restrikční a smíšená ventilační porucha a klinická interpretace",
+      "body": "**Restrikční ventilační porucha** je způsobena **zhoršením poddajnosti (compliance) plic nebo hrudní stěny**, případně ztrátou funkční plicní tkáně či slabostí dýchacích svalů. Plíce se nemohou dostatečně rozepnout, avšak dýchací cesty zůstávají průchodné. Příklady: **intersticiální plicní fibróza**, **sarkoidóza**, stavy po resekci plic, deformity hrudníku (**kyfoskolióza**), těžká obezita nebo **neuromuskulární onemocnění**.\n\n**Charakteristické znaky restrikce:**\n\n- **Souměrný pokles statických i usilovných objemů:** výrazně snížená **$FVC$**, **$VC$** a především **$TLC < 80\\,\\%$** náležité hodnoty (pokles $TLC$ je pro definitivní potvrzení restrikce nezbytný!). Snižuje se i absolutní hodnota $FEV_1$, protože je k dispozici menší celkový objem.\n- **Poměr $FEV_1/FVC$ je normální nebo dokonce zvýšený** (často $> 80\\text{–}90\\,\\%$), protože zvýšená tuhost plicní tkáně urychluje vyprázdnění malého objemu.\n- **Tvar smyčky průtok–objem:** smyčka je **celkově zmenšená a „úzká“** (zkrácená na ose objemu $V$), ale bez konkávního prohnutí výdechové větve.\n\n**Smíšená ventilační porucha:** Kombinuje rysy obstrukce i restrikce — současně je snížený poměr **$FEV_1/FVC < 0{,}70$** i celková kapacita **$TLC$** (a výrazně klesají $FEV_1$ i $FVC$). Protože samotná těžká obstrukce může sekundárně snížit $FVC$ (tzv. pseudorestrikce při hyperinflaci), lze smíšenou poruchu spolehlivě odlišit pouze doplněním měření **$TLC$** (pletysmografií).",
+      "image": {
+        "src": "images/spiro-prutok-objem-poruchy.svg",
+        "alt": "Dynamická smyčka průtok-objem porovnávající normální křivku, obstrukční poruchu s konkávním prohnutím a restrikční poruchu se zúženou smyčkou",
+        "caption": "Obr. 2. Srovnání tvaru dynamické smyčky průtok–objem u zdravého jedince, při obstrukční poruše (konkávní výdechová větev, snížený PEF) a při restrikční poruše (zúžená smyčka s malým FVC)."
+      }
+    },
+    {
+      "id": "spiro-quiz-6",
+      "type": "quiz",
+      "question": "Pacient I má FEV₁ = 65 % náležité hodnoty, FVC = 95 % a FEV₁/FVC = 0,58. Pacient II má FEV₁ = 55 %, FVC = 60 % a FEV₁/FVC = 0,92. Jaký je nejpravděpodobnější výklad?",
+      "options": [
+        "Pacient I má čistě restrikční poruchu (např. plicní fibróza) a pacient II má čistě obstrukční poruchu (např. astma).",
+        "Oba pacienti mají normální ventilační nález, protože u obou přesahuje hodnota FEV₁ hranici 50 % predikované hodnoty.",
+        "Pacient I má smíšenou poruchu se sníženou poddajností plic a pacient II má akutní záchvat bronchiálního astmatu.",
+        "Pacient I má obstrukční poruchu (zúžení dýchacích cest) a pacient II má suspektní restrikční poruchu (malé objemy)."
+      ],
+      "correctIndex": 3,
+      "explanation": "U pacienta I je celkový objem (FVC = 95 %) téměř normální, ale vydechuje pomalu (FEV₁ = 65 %, FEV₁/FVC = 0,58 < 0,70) — jde o typickou obstrukční poruchu (astma, CHOPN). U pacienta II jsou souměrně sníženy FVC i FEV₁, ale poměr FEV₁/FVC = 0,92 je vysoký — jde o obraz restrikční poruchy (k potvrzení se doplňuje TLC)."
+    },
+    {
+      "id": "spiro-quiz-7",
+      "type": "quiz",
+      "question": "Jaký nález na smyčce průtok–objem a při bronchodilatačním testu (BDT) je typický pro bronchiální astma?",
+      "options": [
+        "Konkávní prohnutí výdechové větve smyčky a výrazný vzestup FEV₁ (≥ 12 % a ≥ 200 mL) po salbutamolu.",
+        "Zúžená vysoká smyčka bez konkávního prohnutí a pokles poměru FEV₁/FVC pod 0,70 až po inhalaci salbutamolu.",
+        "Symetrické oploštění nádechové i výdechové větve smyčky, které se po inhalaci bronchodilatancia vůbec nemění.",
+        "Normální hodnota PEF i FEF₂₅₋₇₅ na výdechové větvi při současném snížení vitální kapacity o více než 40 %."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bronchiální astma je charakterizováno reverzibilní obstrukcí dýchacích cest: na smyčce průtok–objem se projevuje snížením PEF a konkávním prohnutím výdechové větve a po podání bronchodilatancia (salbutamolu) dochází k významnému zlepšení FEV₁."
+    },
+    {
+      "id": "spiro-seg-15",
+      "type": "segment",
+      "heading": "Rozdělení přístrojů: objemové spirometry vs. průtokové pneumotachografy",
+      "body": "Přístroje pro měření základních ventilačních parametrů plic se z hlediska fyzikálního principu dělí do dvou velkých skupin podle toho, jaká veličina je měřena primárně:\n\n- **Objemové spirometry (přímé měření objemu $V(t)$):** historicky nejstarší skupina přístrojů. Primární měřenou veličinou je **objem vzduchu $V\\,(\\mathrm{L})$**, zaznamenávaný mechanickým posuvem zvonu, měchu či pístu (případně optickým či potenciometrickým snímačem polohy). Okamžitý průtok se získává časovou derivací $\\dot{V}(t) = \\frac{\\mathrm{d}V(t)}{\\mathrm{d}t}$. Dělí se na typy s **vodním uzávěrem** a se **suchým uzávěrem** (v uzavřeném nebo otevřeném okruhu).\n- **Průtokové spirometry — pneumotachografy (měření objemového průtoku $\\dot{V}(t)$):** naprostá většina současných klinických spirometrů pracuje právě na principu pneumotachografu. Primární měřenou veličinou je okamžitý **objemový průtok $q_V = \\dot{V}(t)\\,(\\mathrm{L\\cdot s^{-1}})$** a objem se v elektronice/softwaru získává **numerickou integrací průtoku v čase**:\n\n$$V(t) = \\int_{t_0}^{t} \\dot{V}(\\tau)\\,\\mathrm{d}\\tau$$\n\n**Metrologické specifikum integrace:** Integrace sice přirozeně potlačuje vysokofrekvenční šum, ale **každý nepatrný stejnosměrný posuv nuly (offset)** průtokového snímače se v čase sčítá a způsobuje **drift objemové křivky**. Moderní pneumotachografy proto provádějí automatické nulování před každým manévrem."
+    },
+    {
+      "id": "spiro-seg-16",
+      "type": "segment",
+      "heading": "Objemové spirometry: spirometr s vodním uzávěrem (Hutchinsonův zvonový spirometr)",
+      "body": "**Spirometr s vodním uzávěrem** (klasický **Hutchinsonův zvonový spirometr**, vynalezený již v 19. století) tvoří lehký kovový nebo plastový **zvon** obrácený dnem vzhůru a ponořený do válcové nádoby naplněné vodou, která funguje jako hermetické těsnění (uzávěr). Zvon je zavěšen přes kladku a vyvážen protizávažím.\n\n**Princip funkce:**\n\n- Pacient dýchá hadicí do prostoru pod zvonem. Při výdechu se objem pod zvonem zvětšuje a zvon stoupá; při nádechu zvon klesá. Pohyb zvonu (nebo protizávaží) se přímo zapisoval pisátkem na rotující buben (kymograf) nebo se převáděl potenciometrem na elektrický signál.\n- **Uzavřený okruh:** pacient opakovaně dýchá stejný vzduch uvnitř zvonu — v okruhu proto musí být zařazen **pohlcovač $\\mathrm{CO_2}$** (natronové vápno) a zdroj doplňování $\\mathrm{O_2}$, jinak by docházelo k hyperkapnii a hypoxii.\n- **Otevřený okruh:** pacient nadechuje okolní vzduch a vydechuje jednocestným ventilem do zvonu.\n\n**Výhody a nevýhody:** Výhodou byla přímočarost měření objemu a snadná mechanická ověřitelnost. Zásadními nevýhodami, pro které je dnes již historií, jsou **vysoká mechanická setrvačnost** zvonu a vodního sloupce (nevhodný pro měření rychlých dynamických změn jako $PEF$ a $FEV_1$), **riziko koroze**, obtížná manipulace a **závažné hygienické riziko množení choroboplodných zárodků ve vodě**."
+    },
+    {
+      "id": "spiro-seg-17",
+      "type": "segment",
+      "heading": "Objemové spirometry: spirometr se suchým uzávěrem (měchový a pístový)",
+      "body": "Aby se odstranily hygienické i dynamické nedostatky vody, byly vyvinuty **objemové spirometry se suchým uzávěrem**, u nichž vzduch proudí do utěsněné komory s pohyblivou stěnou bez kapalného média.\n\n**Dvě hlavní konstrukční provedení:**\n\n- **Měchový (klínový) spirometr (*wedge / bellows spirometer*):** sestává ze skládaného pružného měchu (např. z tenké pryže či silikonu), který se při výdechu roztahuje a při nádechu stlačuje. Úhlové nebo lineární rozevření měchu snímá přesný potenciometr či optický enkodér.\n- **Pístový (válcový) spirometr (*rolling-seal spirometer*):** využívá lehký píst pohybující se s minimálním třením uvnitř přesně kalibrovaného válce, utěsněný pružnou valivou membránou (*rolling seal*). V laboratořích se pístové systémy dodnes uplatňují jako referenční standardy.\n\n**Výhody a nevýhody:**\n\n- **Výhody:** odpadají problémy s vodou, korozí a vlhčením; díky výrazně **nižší setrvačnosti** oproti vodnímu zvonu dokážou spolehlivě zachytit i **rychlé dynamické změny** průtoku a objemu.\n- **Nevýhody:** stále poměrně **velké rozměry a hmotnost** (nepřenosné), **mechanické opotřebení** těsnění/měchu a **náročná pravidelná údržba a dezinfekce** vnitřního objemu (riziko netěsností)."
+    },
+    {
+      "id": "spiro-quiz-8",
+      "type": "quiz",
+      "question": "Jaký je zásadní rozdíl mezi klasickým objemovým spirometrem s vodním uzávěrem a moderním pneumotachografem?",
+      "options": [
+        "Spirometr s vodním uzávěrem integruje průtok v čase, zatímco pneumotachograf měří mechanický posuv pružného měchu.",
+        "Spirometr s vodním uzávěrem vyžaduje korekci na tělesnou teplotu, zatímco pneumotachograf korekci BTPS nevyžaduje.",
+        "Spirometr s vodním uzávěrem měří přímo objem (velká setrvačnost), pneumotachograf měří průtok a objem integruje.",
+        "Spirometr s vodním uzávěrem dokáže přímo stanovit reziduální objem RV, zatímco pneumotachograf měří pouze vitální kapacitu."
+      ],
+      "correctIndex": 2,
+      "explanation": "Zvonový spirometr s vodním uzávěrem je objemový přístroj (přímo měří objem posuvem zvonu) zatížený velkou setrvačností, korozí a hygienickými riziky. Moderní pneumotachograf měří okamžitý objemový průtok a objem získává jeho numerickou integrací v čase."
+    },
+    {
+      "id": "spiro-seg-18",
+      "type": "segment",
+      "heading": "Pneumotachografy s pneumatickým odporem: Fleischův a Lillyho princip",
+      "body": "**Pneumotachograf s pneumatickým odporem** (diferenčně-tlakový pneumotachograf) měří průtok vzduchu nepřímo: do proudu plynu je vložen přesně definovaný **lineární pneumatický odpor $R_p$** a citlivý **diferenční tlakový snímač** měří tlakový spád $\\Delta p = p_1 - p_2$ před a za odporem.\n\nPokud je proudění v odporovém prvku **laminární** (nízké Reynoldsovo číslo), platí **Hagen–Poiseuilleův zákon**, z něhož plyne **přímá (lineární) úměrnost** mezi tlakovým rozdílem a objemovým průtokem:\n\n$$\\Delta p = R_p \\cdot \\dot{V} \\qquad \\left(R_p = \\frac{8 \\cdot \\eta \\cdot L}{\\pi \\cdot r^4}\\right)$$\n\nkde $\\eta$ je dynamická viskozita plynu, $L$ délka a $r$ poloměr kapiláry.\n\n**Dvě klasické konstrukce lineárního odporu:**\n\n- **Fleischův pneumotachograf:** odpor tvoří svazek mnoha úzkých **rovnoběžných kovových kapilár** (nebo vlnitých kanálků). Zajišťuje výborné laminární proudění a **vysokou přesnost i při velmi malých průtocích**.\n- **Lillyho pneumotachograf:** odpor tvoří **jemná kovová nebo plastová (příp. jednorázová papírová) síťka či membrána** umístěná v rozšířené části trubice. Má menší mrtvý prostor a snadnější údržbu (výměnné síťky).\n\n**Nutnost vyhřívání a klíčové vlastnosti:** Oba typy umožňují **obousměrné měření průtoku** (nádech i výdech). Protože vydechovaný vzduch je nasycen vodní párou, musí být odporový prvek **elektricky vyhříván nad $37\\,^\\circ\\mathrm{C}$** (typicky $38\\text{–}40\\,^\\circ\\mathrm{C}$), aby na kapilárách či síťce nekondenzovala voda, která by změnila odpor $R_p$. Nevýhodou je **závislost měření na složení plynu, teplotě a viskozitě** (nutná kalibrace pro danou plynnou směs)."
+    },
+    {
+      "id": "spiro-seg-19",
+      "type": "segment",
+      "heading": "Pneumotachograf s Venturiho trubicí (Bernoulliho princip)",
+      "body": "Dalším diferenčně-tlakovým principem je **Venturiho trubice** (případně měřicí clona), která místo kapilár či síťky využívá plynulé **zúžení průřezu trubice** z plochy $S_1$ na menší plochu $S_2$.\n\nPodle rovnice kontinuity ($S_1 v_1 = S_2 v_2 = \\dot{V}$) se proudící plyn v zúženém místě urychlí ($v_2 > v_1$). Podle **Bernoulliho rovnice** pro nestlačitelnou tekutinu klesne v místě vyšší rychlosti statický tlak:\n\n$$p_1 + \\frac{1}{2}\\rho v_1^2 = p_2 + \\frac{1}{2}\\rho v_2^2 \\quad \\Longrightarrow \\quad \\Delta p = p_1 - p_2 = \\frac{1}{2}\\rho \\left(\\frac{1}{S_2^2} - \\frac{1}{S_1^2}\\right) \\dot{V}^2$$\n\nkde $\\rho$ je hustota plynu.\n\n**Technické důsledky kvadratické závislosti:**\n\n- Na rozdíl od Fleischova a Lillyho pneumotachografu není vztah lineární, ale **kvadratický ($\\Delta p \\propto \\dot{V}^2$)**. Pro získání objemového průtoku musí elektronika signál **linearizovat pomocí druhé odmocniny ($\\dot{V} \\propto \\sqrt{\\Delta p}$)**.\n- **Výhody:** velmi jednoduchá, mechanicky odolná konstrukce bez jemných kapilár či síťky, které by se zanášely hlenem či kondenzátem.\n- **Nevýhody:** kvůli kvadratické závislosti je **velmi nízká citlivost při malých průtocích** (malý průtok vytvoří extrémně malý tlakový rozdíl), měření je přímo **závislé na hustotě, teplotě a složení plynu** a vyžaduje pečlivou kalibraci."
+    },
+    {
+      "id": "spiro-quiz-9",
+      "type": "quiz",
+      "question": "Jak se liší závislost tlakového rozdílu Δp na objemovém průtoku V̇ u Fleischova pneumotachografu oproti Venturiho trubici a proč se Fleischova hlavice vyhřívá?",
+      "options": [
+        "U Fleischova typu je závislost kvadratická podle Bernoulliho rovnice; vyhřívání snižuje viskozitu dusíku na nulu.",
+        "U Fleischova typu je závislost lineární (laminární), u Venturiho kvadratická; vyhřívání brání kondenzaci.",
+        "U obou typů je závislost striktně lineární díky turbulentnímu proudění; vyhřívání slouží pouze k dezinfekci sondy.",
+        "U Venturiho trubice je závislost lineární nezávislá na hustotě; Fleischův typ se vyhřívá pro zvýšení rozpustnosti CO₂."
+      ],
+      "correctIndex": 1,
+      "explanation": "Fleischův pneumotachograf využívá paralelní kapiláry k dosažení laminárního proudění, kde platí Hagen–Poiseuilleův zákon (lineární vztah Δp = R·V̇); vyhřívání nad 37 °C zabraňuje kondenzaci vodní páry v kapilárách. Venturiho trubice pracuje na principu Bernoulliho rovnice, takže Δp roste s kvadrátem průtoku."
+    },
+    {
+      "id": "spiro-seg-20",
+      "type": "segment",
+      "heading": "Lopatkový (turbínkový) pneumotachograf",
+      "body": "**Lopatkový (turbínkový) pneumotachograf** (*turbine flow meter*) je velmi rozšířený v přenosných, PC/USB a screeningových spirometrech. Uvnitř měřicí trubice je před rotorem umístěn statický usměrňovač (stator), který uvádí proud vzduchu do vířivého pohybu a roztáčí lehkou **miniaturní lopatkovou turbínku (vrtulku)**.\n\n**Princip snímání:**\n\n- Otáčení lopatek periodicky přerušuje infračervený světelný paprsek mezi **LED diodou a fotodiodou (fototranzistorem)** umístěnými po stranách průhledného těla turbínky.\n- Frekvence generovaných optických pulzů je přímo úměrná objemovému průtoku $\\dot{V}$ a celkový počet pulzů přímo udává proteklý objem $V$ (každá otáčka odpovídá definovanému objemu plynu).\n\n**Výhody:**\n\n- **Nezávislost měření na složení plynu, vlhkosti a teplotě** (na rozdíl od tlakových a tepelných snímačů).\n- **Nízká cena, malé rozměry a přenosnost**.\n- **Snadná dezinfekce** — turbínky jsou často vyjímatelné, dezinfikovatelné nebo přímo jednorázové.\n\n**Nevýhody:**\n\n- **Mechanická setrvačnost rotoru:** při velmi nízkých průtocích se turbínka hůře rozbíhá (mrtvé pásmo) a při náhlém zastavení výdechu má tendenci setrvačností **dobíhat** (*spin-down*), což zkresluje rychlé změny průtoku.\n- **Menší mechanická odolnost a omezená životnost** jemných ložisek (citlivost na prach, vlhkost a pády).\n- U jednodušších konstrukcí pouze **jednosměrné měření** (výdech); moderní dvoupaprskové optické senzory však umí rozeznat i směr otáčení."
+    },
+    {
+      "id": "spiro-seg-21",
+      "type": "segment",
+      "heading": "Vyhřívaný drátkový anemometr (hot-wire anemometer)",
+      "body": "**Pneumotachograf s vyhřívaným drátkovým anemometrem** (*heated-wire / hot-wire anemometer*) využívá principu **nucené konvekce tepla** — ochlazování tenkého elektricky vyhřívaného kovového vlákna (z platiny nebo wolframu, průměr řádově mikrometry) proudícím vzduchem.\n\n**Princip funkce a dvoudrátková konstrukce:**\n\n- Drátek je zapojen v můstkovém obvodu se zpětnovazební regulací na **konstantní teplotu** (typicky $200\\text{–}400\\,^\\circ\\mathrm{C}$). Proudící plyn drátek ochlazuje a elektronika musí zvýšit elektrický proud $I$, aby jeho teplotu (a tedy i elektrický odpor) udržela konstantní. Potřebný topný výkon roste s rychlostí proudění nelineárně podle **Kingova zákona** ($I^2 R = A + B\\sqrt{v}$).\n- **Rozpoznání směru proudění (konstrukce se 2 drátky):** jediný drátek je ochlazován stejně bez ohledu na směr proudu. Proto se v dýchací trubici umisťují **dva vyhřívané drátky těsně za sebou** (případně oddělené drobnou clonkou). První drátek v cestě proudu se ochlazuje více než druhý, který leží v jeho teplém aerodynamickém stínu — z rozdílu jejich proudů přístroj jednoznačně určí **směr proudění (nádech vs. výdech)**.\n\n**Výhody a nevýhody:**\n\n- **Výhody:** **obousměrné měření**, **extrémně rychlá dynamická odezva** (bez mechanické setrvačnosti), **minimální pneumatický odpor** a velmi malý mrtvý prostor (často využíváno v plicních ventilátorech a neonatologii).\n- **Nevýhody:** **vysoká citlivost na složení plynu** (tepelná vodivost $\\mathrm{O_2}$, $\\mathrm{CO_2}$, helia a vodních par se liší), nelineární charakteristika, křehkost jemných drátků a náchylnost k zanesení aerosolem či sekretem."
+    },
+    {
+      "id": "spiro-seg-22",
+      "type": "segment",
+      "heading": "Ultrazvukový pneumotachograf (transit-time a fázový posun)",
+      "body": "**Ultrazvukový pneumotachograf** představuje technologicky nejpokročilejší princip moderní spirometrie. Na stěnách dýchací trubice jsou proti sobě **šikmo pod úhlem $\\theta$** umístěny dva piezoelektrické ultrazvukové měniče ($\\mathrm{UZV\\,1}$ a $\\mathrm{UZV\\,2}$), které střídavě vysílají a přijímají ultrazvukové pulzy přes proudící plyn.\n\n**Fyzikální princip měření doby průletu (*transit-time*):**\n\nUltrazvuková vlna šířící se **po proudu** vzduchu se pohybuje výslednou rychlostí $c + v \\cos\\theta$, takže urazí vzdálenost $L$ za kratší dobu $t_1$. Vlna šířící se **proti proudu** se pohybuje rychlostí $c - v \\cos\\theta$ a potřebuje delší dobu $t_2$:\n\n$$t_1 = \\frac{L}{c + v \\cos\\theta}, \\qquad t_2 = \\frac{L}{c - v \\cos\\theta}$$\n\nOdečtením převrácených hodnot obou časů se **rychlost zvuku $c$ v daném plynu zcela vyruší**:\n\n$$\\frac{1}{t_1} - \\frac{1}{t_2} = \\frac{2 v \\cos\\theta}{L} \\quad \\Longrightarrow \\quad v = \\frac{L}{2 \\cos\\theta} \\left(\\frac{1}{t_1} - \\frac{1}{t_2}\\right)$$\n\nObdobně lze rychlost proudění určit z **fázového posunu** kontinuálního ultrazvukového signálu. Z rychlosti $v$ a známého průřezu trubice $S$ se přímo vypočte objemový průtok $\\dot{V} = S \\cdot v$.\n\n**Klíčové výhody:** **obousměrné měření**, **nulový pneumatický odpor**, **žádné pohyblivé části** ani křehké drátky, **úplná nezávislost na hustotě, teplotě, vlhkosti a složení plynu** (protože $c$ z rovnice vypadne!), dlouhodobá kalibrační stabilita a **vynikající hygiena** (do sondy se vkládá levná jednorázová dýchací trubička — *spirette*).",
+      "image": {
+        "src": "images/spiro-pneumotachografy.svg",
+        "alt": "Přehled 5 principů pneumotachografů: Fleischův kapilární, Lillyho síťkový, turbínkový, dvoudrátkový anemometr a ultrazvukový transit-time",
+        "caption": "Obr. 3. Srovnání pěti hlavních konstrukcí průtokových spirometrů (pneumotachografů): diferenčně-tlakové (Fleischův a Lillyho), optický turbínkový, vyhřívaný dvoudrátkový anemometr a ultrazvukový transit-time."
+      }
+    },
+    {
+      "id": "spiro-quiz-10",
+      "type": "quiz",
+      "question": "Proč je měření objemového průtoku v ultrazvukovém transit-time pneumotachografu nezávislé na hustotě, teplotě a chemickém složení plynu?",
+      "options": [
+        "Protože ultrazvukové vlnění se v dýchací trubici šíří vždy konstantní rychlostí 343 m/s bez ohledu na složení plynu.",
+        "Protože přístroj před průchodem ultrazvuku automaticky odfiltruje vodní páru a ohřeje plyn na referenčních 37 °C.",
+        "Protože piezoelektrické měniče měří tlakový spád na lineární síťce, který nezávisí na molární hmotnosti plynu.",
+        "Protože výpočet z rozdílu převrácených dob průletu po a proti proudu (1/t₁ − 1/t₂) zcela eliminuje rychlost zvuku c."
+      ],
+      "correctIndex": 3,
+      "explanation": "Rychlost zvuku c sice závisí na teplotě, hustotě a složení plynu, ale v rozdílu převrácených hodnot transitních časů po proudu (t₁) a proti proudu (t₂) se c matematicky odečte a zmizí. Rychlost proudění v tak závisí jen na geometrii trubice a měřených časech."
+    },
+    {
+      "id": "spiro-quiz-11",
+      "type": "quiz",
+      "question": "Jaké je hlavní konstrukční řešení pro detekci směru proudění u vyhřívaného drátkového anemometru a jaká je typická slabina turbínkového pneumotachografu?",
+      "options": [
+        "Anemometr používá dva vyhřívané drátky za sebou; turbínkový snímač trpí mechanickou setrvačností při nízkých průtocích.",
+        "Anemometr používá jednocestný vodní ventil; turbínkový snímač vyžaduje vyhřívání na 40 °C proti kondenzaci páry.",
+        "Anemometr mění polaritu napájení drátku; turbínkový snímač je silně citlivý na změny tepelné vodivosti a hustoty plynu.",
+        "Anemometr využívá šikmé ultrazvukové měniče; turbínkový snímač vyžaduje odmocňovací linearizaci Bernoulliho rovnice."
+      ],
+      "correctIndex": 0,
+      "explanation": "Jediný vyhřívaný drátek nerozliší směr proudu, proto se používají dva drátky za sebou (návětrný se ochlazuje více než závětrný). Turbínkový pneumotachograf je sice nezávislý na složení a teplotě plynu, ale má mechanickou setrvačnost rotoru (mrtvé pásmo při nízkých průtocích a doběh)."
+    },
+    {
+      "id": "spiro-seg-23",
+      "type": "segment",
+      "heading": "Architektura moderního spirometru a kategorie přístrojů",
+      "body": "Současný spirometr představuje integrovaný biomedicínský systém složený z několika funkčních bloků:\n\n- **Měřicí sonda (senzorická jednotka):** jednorázový náustek, antibakteriální/antivirový filtr, vlastní pneumotachograf (tlakový, turbínkový, ultrazvukový) a senzory okolních podmínek (teplota, tlak, vlhkost pro korekci BTPS).\n- **Signálový a převodní interface:** nízkošumové předzesilovače, analogové filtry a A/D převodník.\n- **Řídicí a výpočetní jednotka + software:** integrace průtoku na objem, výpočet statických a dynamických parametrů, srovnání s predikovanými normami, grafické zobrazení křivek v reálném čase, animační motivace pacienta (zejména u dětí) a archivace do nemocničního informačního systému.\n\n**Čtyři hlavní kategorie přístrojů v praxi:**\n\n- **Klasické stolní spirometry:** robustní přístroje pro pneumologická a funkční pracoviště, často modulárně rozšiřitelné o měření $DL_{CO}$, ergospirometrii či bodypletysmografii.\n- **PC / USB spirometry:** kompaktní plně funkční průtokové sondy připojované k notebooku nebo tabletu (ordinace praktických lékařů, alergologie, výjezdová vyšetření).\n- **Ruční (screeningové) spirometry:** kapesní bateriové přístroje pro orientační screening $FEV_1$, $FVC$ a $PEF$ v terénu či domácí telemedicíně.\n- **Incentive spirometry (rehabilitační trenažéry):** **nejsou diagnostické přístroje!** Slouží k dechové rehabilitaci a vizuální motivaci pacienta (např. zvedání kuliček či pístu pomalým hlubokým nádechem) po operacích hrudníku a břicha nebo při dlouhodobém upoutání na lůžko za účelem posílení dechových svalů a **prevence pooperačních atelektáz**."
+    },
+    {
+      "id": "spiro-seg-24",
+      "type": "segment",
+      "heading": "Ergospirometrie (CPET — zátěžová spirometrie)",
+      "body": "**Ergospirometrie** (*CPET — Cardiopulmonary Exercise Testing*) je komplexní zátěžové vyšetření, které současně a kontinuálně hodnotí odpověď **respiračního, kardiovaskulárního i svalového metabolického systému** během přesně dávkované fyzické zátěže (nejčastěji na **bicyklovém ergometru** nebo **běžeckém pásu**).\n\nPacient dýchá přes masku či náustek s rychlým pneumotachografem a analyzátory $\\mathrm{O_2}$ a $\\mathrm{CO_2}$ (analýza *breath-by-breath* — dech po dechu), zatímco je současně snímáno **12svodové EKG** (srdeční frekvence $HR$), krevní tlak ($BP$) a pulzní oxymetrie ($SpO_2$).\n\n**Klíčové ergospirometrické ukazatele:**\n\n- **Spotřeba kyslíku ($\\dot{V}_{\\mathrm{O_2}}$) a maximální spotřeba kyslíku ($\\dot{V}_{\\mathrm{O_2\\max}}$):** nejvyšší dosažená rychlost příjmu a využití kyslíku při maximální zátěži (udává se absolutně v $\\mathrm{L/min}$ nebo vztažená na hmotnost v **$\\mathrm{mL\\cdot kg^{-1}\\cdot min^{-1}}$**). Je zlatým standardem pro hodnocení **aerobní zdatnosti**.\n- **Výdej oxidu uhličitého ($\\dot{V}_{\\mathrm{CO_2}}$) a respirační kvocient ($RER$):** poměr $RER = \\dot{V}_{\\mathrm{CO_2}} / \\dot{V}_{\\mathrm{O_2}}$ odráží dominantně spalovaný substrát (v klidu $\\sim 0{,}8$, čistě sacharidy $1{,}0$; hodnoty $RER > 1{,}10$ svědčí o maximálním zátěžovém úsilí s produkcí laktátu).\n- **Anaerobní práh ($AT$ — Anaerobic Threshold):** intenzita zátěže, nad níž aerobní metabolismus přestává stačit, začíná se hromadit laktát a jeho pufrováním bikarbonátem prudce roste výdej $\\mathrm{CO_2}$ a ventilace.\n\n**Klinické a sportovní využití:** diferenciální diagnostika nejasné námahové dušnosti (odlišení srdeční, plicní a dekondiční příčiny), předoperační zhodnocení rizika (např. před resekcí plic), stanovení prognózy u srdečního selhání a precizní nastavení rehabilitačních či sportovních tréninkových zón."
+    },
+    {
+      "id": "spiro-quiz-12",
+      "type": "quiz",
+      "question": "Který parametr vyjadřuje v ergospirometrii (CPET) maximální aerobní zdatnost organismu a k čemu naproti tomu slouží tzv. incentive spirometr?",
+      "options": [
+        "Aerobní zdatnost vyjadřuje Tiffeneauův index FEV₁/FVC; incentive spirometr měří difuzní kapacitu plic pro CO.",
+        "Aerobní zdatnost vyjadřuje reziduální objem RV; incentive spirometr slouží ke kalibraci pneumotachografu 3 L pumpou.",
+        "Aerobní zdatnost vyjadřuje VO₂max (mL·kg⁻¹·min⁻¹); incentive spirometr je trenažér k prevenci atelektáz.",
+        "Aerobní zdatnost vyjadřuje odpor dýchacích cest Raw; incentive spirometr slouží k diagnostice námahového astmatu."
+      ],
+      "correctIndex": 2,
+      "explanation": "VO₂max (maximální spotřeba kyslíku vztažená na kilogram tělesné hmotnosti za minutu) je základním ukazatelem aerobní zdatnosti v ergospirometrii. Incentive spirometr není diagnostický přístroj, ale motivační dechový trenažér využívaný v pooperační rehabilitaci k prevenci atelektáz."
+    },
+    {
+      "id": "spiro-seg-25",
+      "type": "segment",
+      "heading": "Co klasická spirometrie neumí změřit a proč",
+      "body": "Přestože je spirometrie základem plicní diagnostiky, má nepřekonatelný fyzikální limit: dokáže měřit pouze vzduch, který **skutečně projde ústy pacienta** do měřicího přístroje.\n\n**Tři klíčové parametry, které klasická spirometrie NEZMĚŘÍ:**\n\n- **Reziduální objem ($RV$)** — vzduch, který v plicích zůstává i po maximálním výdechu.\n- **Funkční reziduální kapacita ($FRC = ERV + RV$)** — objem v plicích na konci klidného výdechu.\n- **Celková kapacita plic ($TLC = VC + RV$)** — celkový objem vzduchu v plicích při maximálním nádechu.\n\n**Proč je měření $RV$, $FRC$ a $TLC$ v klinické praxi nezbytné?**\n\n- **Definitivní potvrzení restrikční poruchy:** samotné snížení $FVC$ na spirometrii může být způsobeno i těžkou obstrukcí se zachycováním vzduchu; pravou restrikci lze prokázat jedině poklesem **$TLC$**.\n- **Průkaz hyperinflace a *air-trappingu*:** u emfyzému a pokročilé CHOPN dochází ke ztrátě elastické retrakce a předčasnému uzávěru dýchacích cest, což vede k výraznému nárůstu **$RV$**, **$FRC$** a poměru **$RV/TLC$**.\n\nK nepřímému stanovení $FRC$ (z níž se po odečtení spirometrického $ERV$ dopočítá $RV = FRC - ERV$ a následně $TLC = VC + RV$) se používají dvě skupiny metod: **celotělová pletysmografie** a **metody s inertními plyny** (diluce helia / $SF_6$ a vyplavování dusíku)."
+    },
+    {
+      "id": "spiro-seg-26",
+      "type": "segment",
+      "heading": "Celotělová pletysmografie (bodypletysmografie) — Boyle–Mariottův zákon a Raw",
+      "body": "**Celotělová pletysmografie** (*bodyplethysmography*) je nejpřesnější a nejrychlejší referenční metoda pro stanovení **intratorakálního objemu plynu ($TGV \\approx FRC$)**, odvozených objemů ($RV$, $TLC$) a navíc **odporu dýchacích cest ($R_{aw}$)**.\n\n**Technické provedení a postup měření:**\n\n- Pacient sedí v **hermeticky uzavřené prosklené kabině** (objem $V_{\\mathrm{box}} \\approx 800\\text{–}1000\\,\\mathrm{L}$) a dýchá přes náustek s pneumotachografem a rychle ovladatelnou **elektrickou uzávěrkou (klapkou)**. Kabina je vybavena vysoce citlivým tlakovým snímačem kabiny ($p_{\\mathrm{box}}$) a snímačem tlaku v ústech ($p_{\\mathrm{mouth}}$).\n- Na konci klidného výdechu (v okamžiku, kdy je v plicích objem $FRC$) se uzávěrka uzavře a pacient provede několik mělkých dechových pokusů proti zavřené klapce (*panting*). Protože vzduch neproudí ($\\dot{V} = 0$), je tlak v ústech roven alveolárnímu tlaku ($p_{\\mathrm{mouth}} = p_{\\mathrm{alv}}$).\n- Při nádechovém úsilí proti zavřené klapce se hrudník rozepne o $\\Delta V$: plyn v plicích se rozepne (tlak $p_{\\mathrm{mouth}}$ klesne o $\\Delta p_{\\mathrm{mouth}}$) a vzduch v kabině se naopak stlačí (tlak $p_{\\mathrm{box}}$ vzroste — ze změny $\\Delta p_{\\mathrm{box}}$ se kalibračně určí $\\Delta V$).\n\n**Výpočet z Boyle–Mariottova zákona** (za konstantní teploty platí $p \\cdot V = \\mathrm{konst.}$):\n\n$$p_1 V_1 = p_2 V_2 \\quad \\Longrightarrow \\quad p_{\\mathrm{atm}} \\cdot FRC = (p_{\\mathrm{atm}} + \\Delta p_{\\mathrm{mouth}}) \\cdot (FRC + \\Delta V)$$\n\nPo roznásobení a zanedbání malého součinu $\\Delta p_{\\mathrm{mouth}} \\cdot \\Delta V$ dostáváme klíčový vztah:\n\n$$FRC \\approx -p_{\\mathrm{atm}} \\cdot \\frac{\\Delta V}{\\Delta p_{\\mathrm{mouth}}}$$\n\nPři otevřené uzávěrce (během klidného dýchání) přístroj současně měří průtok $\\dot{V}$ a ze změn tlaku v kabině určuje alveolární tlak $\\Delta p_{\\mathrm{alv}}$, čímž stanoví **odpor dýchacích cest $R_{aw} = \\Delta p_{\\mathrm{alv}} / \\dot{V}$**.",
+      "image": {
+        "src": "images/spiro-pletysmografie.svg",
+        "alt": "Princip celotělové pletysmografie: pacient v hermetické kabině, uzávěrka náustku, tlakové snímače p_mouth a p_box a výpočet FRC z Boyle-Mariottova zákona",
+        "caption": "Obr. 4. Princip celotělové pletysmografie: měřením drobných změn tlaku v ústech (p_mouth) a v hermetické kabině (p_box) při dýchání proti zavřené uzávěrce se pomocí Boyle–Mariottova zákona stanoví TGV (FRC)."
+      }
+    },
+    {
+      "id": "spiro-quiz-13",
+      "type": "quiz",
+      "question": "Jaký fyzikální zákon využívá celotělová pletysmografie pro výpočet funkční reziduální kapacity (TGV / FRC) a co se děje s tlaky při nádechovém úsilí proti zavřené uzávěrce?",
+      "options": [
+        "Hagen–Poiseuilleův zákon; tlak v ústech i tlak v hermetické kabině současně klesají úměrně dynamické viskozitě vzduchu.",
+        "Boyle–Mariottův zákon (p·V = konst.); rozepnutím hrudníku klesá p_mouth a roste tlak v kabině p_box.",
+        "Fickův zákon difuze; helium v uzavřené kabině proniká stěnou hrudníku do alveolů a snižuje tlak v ústech.",
+        "Bernoulliho rovnice; zrychlení proudu v uzavřené uzávěrce zvyšuje statický tlak v ústech a snižuje tlak v kabině."
+      ],
+      "correctIndex": 1,
+      "explanation": "Celotělová pletysmografie je založena na Boyle–Mariottově zákonu (p₁V₁ = p₂V₂ při konstantní teplotě). Při nádechovém úsilí proti zavřené uzávěrce se hrudník rozepne (+ΔV), čímž se zředí plyn v plicích (p_mouth klesá) a stlačí okolní vzduch v kabině (p_box roste)."
+    },
+    {
+      "id": "spiro-seg-27",
+      "type": "segment",
+      "heading": "Metody s inertními plyny: heliová diluční metoda (vícedechová a jednodechová)",
+      "body": "Druhou skupinou metod pro stanovení $FRC$ (a následně $RV$ a $TLC$) jsou **plynové metody využívající inertní plyny** — zejména **helium ($\\mathrm{He}$)**, **hexafluorid síry ($\\mathrm{SF_6}$)**, **methan ($\\mathrm{CH_4}$)** nebo **dusík ($\\mathrm{N_2}$)**. Společnou vlastností inertních plynů je, že jsou biologicky netečné a **neprocházejí (resp. téměř nerozpouštějí se) přes alveolokapilární membránu do krve**.\n\n**Vícedechová heliová diluční metoda (uzavřený okruh):**\n\n- Spirometr o známém objemu $V_1$ je naplněn směsí obsahující známou výchozí koncentraci helia $C_1$ (obvykle $\\sim 10\\,\\%\\,\\mathrm{He}$). Na konci klidného výdechu (v plicích je neznámý objem $FRC$ s nulovou koncentrací helia) se ventil otevře a pacient několik minut klidně dýchá z uzavřeného okruhu (s pohlcovačem $\\mathrm{CO_2}$ a doplňováním $\\mathrm{O_2}$).\n- Jakmile se helium rovnoměrně promíchá mezi spirometrem a plícemi, ustálí se nižší rovnovážná koncentrace $C_2$ (měřená např. tepelně-vodivostním analyzátorem). Ze zákona zachování látkového množství helia platí:\n\n$$C_1 \\cdot V_1 = C_2 \\cdot (V_1 + FRC) \\quad \\Longrightarrow \\quad FRC = V_1 \\cdot \\frac{C_1 - C_2}{C_2}$$\n\n**Jednodechová diluční metoda:** Pacient provede jeden maximální nádech směsi se známou koncentrací inertního plynu ($\\mathrm{He}$, $\\mathrm{CH_4}$ nebo $\\mathrm{SF_6}$) a po krátkém zadržení vydechne. Ze zředění plynu se rychle stanoví **alveolární objem ($V_A$)** či $FRC$. Metoda je rychlá, vhodná i pro méně spolupracující pacienty a tvoří přímou součást měření **transfer faktoru plic ($DL_{CO}$)**."
+    },
+    {
+      "id": "spiro-seg-28",
+      "type": "segment",
+      "heading": "Vyplavovací metoda s dusíkem (N₂ washout) a porovnání s pletysmografií",
+      "body": "**Metoda vyplavování dusíku (*Nitrogen washout*, otevřený okruh):**\n\n- Využívá skutečnosti, že normální alveolární vzduch v plicích obsahuje na začátku vyšetření přibližně **$78\\text{–}79\\,\\%$ inertního dusíku ($F_{A,\\mathrm{N_2}} \\approx 0{,}79$)**.\n- Na konci klidného výdechu (úroveň $FRC$) začne pacient přes jednocestný ventil vdechovat **čistý $100\\,\\%$ kyslík**. Každý výdech postupně **vyplavuje** původní dusík z plic (vyšetření trvá typicky do poklesu koncentrace $\\mathrm{N_2}$ pod $1{,}5\\text{–}2\\,\\%$). Z celkového změřeného objemu vydechnutého dusíku $V_{\\mathrm{N_2}}$ se přímo vypočte funkční reziduální kapacita: $FRC = V_{\\mathrm{N_2}} / F_{A,\\mathrm{N_2}}$.\n- Velkou klinickou výhodou metod s inertními plyny (diluce i *washout*) je, že je **lze provést i u ležících pacientů nebo na umělé plicní ventilaci (UPV)**, kam nelze přemístit celotělovou kabinu.\n\n**Zásadní klinický rozdíl oproti celotělové pletysmografii:**\n\n- **Diluční a *washout* metody** měří pouze **ventilovaný (komunikující) objem plic**, do kterého se inertní plyn dokáže dostat dýchacími cestami.\n- **Celotělová pletysmografie** měří **veškerý stlačitelný intratorakální plyn ($TGV$)** — tedy i vzduch uzavřený v **neventilovaných emfyzematózních bulách**, cystách či za zcela ucpanými průduškami.\n- U zdravého člověka jsou obě hodnoty shodné ($TGV \\approx FRC_{\\mathrm{diluce}}$). U pacienta s těžkým emfyzémem nebo bulami platí **$TGV > FRC_{\\mathrm{diluce}}$**, a právě rozdíl obou metod kvantifikuje objem neventilovaného „uvězněného“ plynu (*trapped gas*)."
+    },
+    {
+      "id": "spiro-quiz-14",
+      "type": "quiz",
+      "question": "U pacienta s těžkým emfyzémem a velkými neventilovanými plicními bulami byla změřena FRC heliovou dilucí (3,1 L) i celotělovou pletysmografií (4,4 L). Jaký je důvod tohoto rozdílu?",
+      "options": [
+        "Helium se při emfyzému rychle rozpouští v plicní krvi, čímž uměle zvyšuje výslednou hodnotu FRC v pletysmografu.",
+        "Pletysmografie měří pouze objem anatomického mrtvého prostoru, zatímco heliová diluce zahrnuje i objem žaludečních plynů.",
+        "Heliová diluce měří jen ventilované (komunikující) oblasti, zatímco pletysmografie zachytí i neventilovaný plyn v bulách.",
+        "Rozdíl vzniká výhradně chybou kalibrace, protože u všech plicních onemocnění musí obě metody dávat shodný výsledek."
+      ],
+      "correctIndex": 2,
+      "explanation": "Inertní plyn (helium) se dostane jen do těch částí plic, které komunikují s dýchacími cestami. Celotělová pletysmografie využívá stlačitelnost plynu podle Boyle–Mariottova zákona a změří veškerý intratorakální plyn včetně neventilovaných emfyzematózních bul, takže u emfyzému dává vyšší hodnotu (TGV > FRC_diluce)."
+    },
+    {
+      "id": "spiro-quiz-15",
+      "type": "quiz",
+      "question": "Který výrok správně popisuje princip metody vyplavování dusíku (Nitrogen washout) a praktickou výhodu metod s inertními plyny?",
+      "options": [
+        "Pacient dýchá 100 % O₂ a z množství vyplaveného N₂ se určí FRC; metodu lze provést i u pacientů na UPV.",
+        "Pacient dýchá 100 % N₂ v uzavřené kabině a měří se tlak v ústech; metoda vyžaduje rychlé dýchání proti zavřené klapce.",
+        "Pacient zadrží dech na 10 sekund s 0,3 % CO a měří se odpor dýchacích cest Raw; metodu nelze použít u ležících pacientů.",
+        "Pacient dýchá směs s 50 % helia, které difunduje do hemoglobinu; z poklesu SpO₂ se vypočítá celková kapacita plic TLC."
+      ],
+      "correctIndex": 0,
+      "explanation": "Při metodě Nitrogen washout pacient vdechuje 100 % kyslík, čímž se z plic postupně vyplavuje původní dusík (cca 79 % objemu); ze změřeného celkového objemu vydechnutého N₂ se vypočte FRC. Na rozdíl od bodypletysmografie lze plynové metody provádět i u lůžka pacienta a při UPV."
+    },
+    {
+      "id": "spiro-seg-29",
+      "type": "segment",
+      "heading": "Transfer faktor plic (DL_CO / TL_CO): princip a jednodechová metodika",
+      "body": "**Transfer faktor plic ($TL_{\\mathrm{CO}}$)** — v americké literatuře označovaný jako **difuzní kapacita plic ($DL_{\\mathrm{CO}}$ — Diffusing Capacity for Carbon Monoxide)** — hodnotí **efektivitu přenosu plynů přes alveolokapilární membránu** z alveolárního vzduchu až po vazbu na hemoglobin červených krvinek. Udává množství plynu, které projde membránou za jednotku času při jednotkovém rozdílu parciálních tlaků (jednotka $\\mathrm{mmol\\cdot min^{-1}\\cdot kPa^{-1}}$ nebo $\\mathrm{mL\\cdot min^{-1}\\cdot mmHg^{-1}}$).\n\n**Proč se jako indikátorový plyn používá oxid uhelnatý ($\\mathrm{CO}$)?**\n\n- $\\mathrm{CO}$ má velmi podobné difuzní vlastnosti přes alveolokapilární membránu jako $\\mathrm{O_2}$, avšak jeho **afinita k hemoglobinu je zhruba $200\\text{–}250\\times$ vyšší**. Okamžitě se váže na hemoglobin za vzniku karboxyhemoglobinu ($\\mathrm{COHb}$), takže jeho parciální tlak v plazmě plicních kapilár zůstává prakticky **nulový ($p_{\\mathrm{cap,CO}} \\approx 0$)** a přenos je limitován výhradně difuzí (nikoli prokrvením).\n- Nevýhodou je toxicita $\\mathrm{CO}$, proto se používá pouze ve stopové koncentraci **$0{,}3\\,\\%$**.\n\n**Jednodechová metoda se zadržením dechu (*single-breath*):**\n\n- Pacient provede maximální výdech na úroveň $RV$, poté rychle maximálně vdechne standardizovanou testovací směs: **$0{,}3\\,\\%\\,\\mathrm{CO}$** (indikátor difuze), **$0{,}3\\,\\%\\,\\mathrm{CH_4}$** nebo **$10\\,\\%\\,\\mathrm{He}$** (inertní tracer pro současné stanovení alveolárního objemu $V_A$), **$21\\,\\%\\,\\mathrm{O_2}$** a zbytek **$N_2$**.\n- **Zadrží dech na cca $10\\,\\mathrm{sekund}$** na úrovni $TLC$, aby mohl $\\mathrm{CO}$ difundovat do krve, a poté plynule vydechne.\n- První část výdechu (mrtvý prostor) se vyřadí a z alveolárního vzorku se pomocí rychlých **optických infračervených (IR) absorpčních analyzátorů** stanoví výdechová koncentrace $\\mathrm{CO}$ a $\\mathrm{CH_4}$ (příp. tepelně-vodivostně $\\mathrm{He}$). Z poklesu $\\mathrm{CO}$ a zředění traceru se vypočte $DL_{\\mathrm{CO}}$ i specifický transfer koeficient $K_{\\mathrm{CO}} = DL_{\\mathrm{CO}} / V_A$.",
+      "image": {
+        "src": "images/spiro-diluce-dlco.svg",
+        "alt": "Schéma heliové diluční metody pro FRC a jednodechové metody měření transfer faktoru plic DL_CO se zadržením dechu 10 s a IR analyzátorem",
+        "caption": "Obr. 5. A) Princip heliové diluční metody pro výpočet FRC ze zákona zachování látkového množství; B) jednodechové měření transfer faktoru DL_CO (difuze 0,3 % CO do krve vs. zředění inertního traceru CH₄/He)."
+      }
+    },
+    {
+      "id": "spiro-seg-30",
+      "type": "segment",
+      "heading": "Klinická interpretace DL_CO a vliv kumulace COHb při opakovaném měření",
+      "body": "Měření transfer faktoru $DL_{\\mathrm{CO}}$ přináší funkční pohled na samotnou výměnu plynů, kterou běžná spirometrie nepostihne. Naměřená hodnota se koriguje podle **pohlaví, věku, výšky** a v klinické praxi také na **koncentraci hemoglobinu** (těžká anémie falešně snižuje $DL_{\\mathrm{CO}}$).\n\n**Stavy spojené se sníženým $DL_{\\mathrm{CO}}$** (zhoršená difuze či úbytek kapilárního řečiště):\n\n- **Intersticiální plicní fibróza** (zesílení alveolokapilární membrány — klíčové pro diagnostiku a monitoraci léčby).\n- **Plicní emfyzém** (destrukce alveolárních stěn a ztráta difuzní plochy — pomáhá odlišit emfyzém od astmatu).\n- **Plicní embolie** a **plicní hypertenze** (omezení plochy funkčního plicního kapilárního řečiště), případně **anémie**.\n\n**Stavy spojené se zvýšeným $DL_{\\mathrm{CO}}$:**\n\n- **Bronchiální astma** (často normální nebo mírně zvýšený $DL_{\\mathrm{CO}}$ vlivem redistribuce krevního průtoku), **polycytémie** (nadbytek erytrocytů a hemoglobinu) a **intraalveolární krvácení** (volný hemoglobin přímo v alveolech váže vdechovaný $\\mathrm{CO}$).\n\n**Příprava pacienta a efekt opakovaných měření (výsledky studie na FBMI):**\n\nPřed testem je nutné **nekouřit** (kuřáci mají zvýšenou bazální hladinu karboxyhemoglobinu $\\mathrm{COHb}$). Experimentální studie prováděná na FBMI ČVUT (7 opakovaných jednodechových měření $TL_{\\mathrm{CO}}$ s odstupem 3 minut na přístroji Diffustik s neinvazivním monitorováním $SpO_2$ a $SpCO$) prokázala, že opakovaná expozice testovací směsi s $0{,}3\\,\\%\\,\\mathrm{CO}$ vede ke **statisticky významnému vzestupu $SpCO$ ($\\mathrm{COHb}$), poklesu $SpO_2$ a k postupnému poklesu naměřeného $TL_{\\mathrm{CO}}$** (tzv. efekt zpětného tlaku $\\mathrm{CO}$ v kapilárách). Proto se v klinické praxi mezi jednotlivými pokusy dodržuje pauza alespoň 4 minuty a počet opakování se omezuje."
+    },
+    {
+      "id": "spiro-quiz-16",
+      "type": "quiz",
+      "question": "Jakou funkci plní jednotlivé plyny ve standardizované směsi pro jednodechové měření transfer faktoru plic (DL_CO) a jak se analyzují?",
+      "options": [
+        "0,3 % CO slouží k výpočtu alveolárního objemu a 0,3 % CH₄ difunduje na hemoglobin; analýza probíhá pletysmograficky.",
+        "21 % O₂ nahrazuje inertní tracer a N₂ měří tloušťku alveolární membrány; analýza probíhá pomocí turbínkového senzoru.",
+        "10 % CO slouží k nasycení hemoglobinu a 0,3 % O₂ brání kondenzaci vodní páry; analýza probíhá hmotnostní titrací.",
+        "0,3 % CO je indikátor difuze (vysoká afinita k Hb) a CH₄/He je tracer pro V_A; analýza CO a CH₄ je IR optická."
+      ],
+      "correctIndex": 3,
+      "explanation": "V jednodechové metodě DL_CO (se zadržením dechu cca 10 s) slouží stopové množství 0,3 % CO díky vysoké afinitě k hemoglobinu jako indikátor difuze přes membránu, zatímco inertní plyn (0,3 % CH₄ nebo He) nedifunduje a ze svého zředění určuje alveolární objem V_A. Koncentrace CO a CH₄ ve výdechu měří optické infračervené (IR) absorpční analyzátory."
+    },
+    {
+      "id": "spiro-quiz-17",
+      "type": "quiz",
+      "question": "U kterých klinických stavů typicky klesá transfer faktor plic (DL_CO) a jaký vliv má kouření či časté opakování testu s krátkými pauzami?",
+      "options": [
+        "DL_CO klesá u polycytémie a intraalveolárního krvácení; nahromadění COHb z kouření uměle zvyšuje naměřenou difuzi.",
+        "DL_CO klesá u plicní fibrózy, emfyzému a embolie; zvýšený COHb z kouření či opakování testu DL_CO snižuje.",
+        "DL_CO klesá výhradně u nekomplikovaného bronchiálního astmatu; opakovaná měření nemají na SpCO ani TL_CO žádný vliv.",
+        "DL_CO klesá při zvýšeném obsahu hemoglobinu v krvi; kouření před vyšetřením zvyšuje přesnost infračerveného analyzátoru."
+      ],
+      "correctIndex": 1,
+      "explanation": "Transfer faktor DL_CO je snížen při zesílení membrány (intersticiální plicní fibróza), ztrátě difuzní plochy (emfyzém) nebo omezení kapilárního řečiště (plicní embolie, plicní hypertenze). Kouření i časté opakování měření zvyšují hladinu COHb v krvi (zpětný tlak CO), což snižuje naměřenou hodnotu DL_CO."
+    }
+  ]
+}

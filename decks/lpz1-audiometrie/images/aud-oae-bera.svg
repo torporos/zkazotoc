@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390">
+  <defs>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+    <marker id="arrGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#556B4D" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="390" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="388" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Objektivní audiologické metody: OAE a kmenové potenciály BERA / ABR</text>
+
+  <!-- LEFT PANEL: OAE Principle -->
+  <rect x="16" y="42" width="320" height="332" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="176" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">A) Otoakustické emise (OAE)</text>
+
+  <!-- OAE Probe -->
+  <rect x="30" y="84" width="114" height="72" rx="5" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.4" />
+  <text x="87" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#3A5A78">OAE sonda</text>
+  <text x="87" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">• minireproduktor</text>
+  <text x="87" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">  (klik / f1 + f2)</text>
+  <text x="87" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#556B4D">• citlivý mikrofon</text>
+
+  <!-- Middle ear bridge -->
+  <line x1="144" y1="106" x2="210" y2="106" stroke="#3A5A78" stroke-width="2" marker-end="url(#arrBlue)" />
+  <text x="178" y="99" text-anchor="middle" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#3A5A78">stimul</text>
+  <line x1="212" y1="134" x2="146" y2="134" stroke="#556B4D" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arrGrn)" />
+  <text x="178" y="149" text-anchor="middle" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#556B4D">OAE odezva</text>
+
+  <!-- Cochlea OHC Box -->
+  <rect x="214" y="84" width="108" height="72" rx="5" fill="#556B4D" fill-opacity="0.12" stroke="#556B4D" stroke-width="1.4" />
+  <text x="268" y="103" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#556B4D">Kochlea (OHC)</text>
+  <text x="268" y="119" text-anchor="middle" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">Vnější vláskové</text>
+  <text x="268" y="131" text-anchor="middle" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">buňky (aktivní</text>
+  <text x="268" y="143" text-anchor="middle" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">zesilovač)</text>
+
+  <!-- OAE Types Table/Cards -->
+  <rect x="30" y="172" width="292" height="54" rx="4" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="40" y="188" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#3A5A78">TEOAE (tranzientní — krátký klik)</text>
+  <text x="40" y="202" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">Širokopásmová odezva 0,5–6 kHz; klíčový test pro</text>
+  <text x="40" y="214" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">novorozenecký screening sluchu (ztráta &gt; 30 dB HL).</text>
+
+  <rect x="30" y="234" width="292" height="58" rx="4" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="40" y="250" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#556B4D">DPOAE (distorzní produkt 2f1 − f2)</text>
+  <text x="40" y="264" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">Stimulace dvěma tóny f1, f2 (poměr ~1,22); detailní</text>
+  <text x="40" y="276" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">frekvenčně specifické mapování funkce OHC.</text>
+
+  <rect x="30" y="300" width="292" height="58" rx="4" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="40" y="316" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#9A6B2F">SOAE (spontánní — bez stimulu)</text>
+  <text x="40" y="330" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">Tonální emise 1–2 kHz u ~70 % zdravých uší; vyžadují</text>
+  <text x="40" y="342" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">průchodné střední ucho (výpotek OAE blokuje).</text>
+
+  <!-- RIGHT PANEL: BERA / ABR Waveform (0-10 ms) -->
+  <rect x="348" y="42" width="356" height="332" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="526" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">B) Kmenové potenciály BERA / ABR (0–10 ms)</text>
+
+  <!-- Waveform plot box -->
+  <rect x="382" y="76" width="306" height="176" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Vertical ms gridlines: 0=394, 2=448, 4=502, 6=556, 8=610, 10=664 (27 px per ms) -->
+  <line x1="394" y1="76" x2="394" y2="252" stroke="#D4CEC0" stroke-width="1" />
+  <line x1="448" y1="76" x2="448" y2="252" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="502" y1="76" x2="502" y2="252" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="556" y1="76" x2="556" y2="252" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="610" y1="76" x2="610" y2="252" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="664" y1="76" x2="664" y2="252" stroke="#EFEAE0" stroke-width="1" />
+
+  <!-- Baseline -->
+  <line x1="382" y1="184" x2="688" y2="184" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="3,2" />
+
+  <!-- Axes -->
+  <line x1="382" y1="252" x2="688" y2="252" stroke="#1D1A16" stroke-width="1.3" />
+  <line x1="382" y1="76" x2="382" y2="252" stroke="#1D1A16" stroke-width="1.3" />
+
+  <!-- X-axis labels -->
+  <text x="394" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">0</text>
+  <text x="448" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">2</text>
+  <text x="502" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">4</text>
+  <text x="556" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">6</text>
+  <text x="610" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">8</text>
+  <text x="664" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">10</text>
+  <text x="535" y="279" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#1D1A16">Latence po akustickém kliku [ms]</text>
+
+  <!-- Y-axis label -->
+  <text x="364" y="164" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#1D1A16" transform="rotate(-90, 364, 164)">Napětí [~0,5 µV]</text>
+
+  <!-- Typical ABR Waveform:
+       I (~1.5 ms = x 435), II (~2.6 ms = x 464), III (~3.7 ms = x 494),
+       IV (~4.8 ms = x 524), V (~5.7 ms = x 548, tallest + deep SN10 trough!) -->
+  <path d="M 394 184 L 414 184 C 424 184, 428 148, 435 148 C 442 148, 446 186, 452 186 C 458 186, 460 156, 466 156 C 472 156, 476 184, 482 184 C 488 184, 491 138, 498 138 C 505 138, 509 178, 515 178 C 520 178, 522 134, 528 134 C 533 134, 535 148, 539 148 C 543 148, 545 104, 552 104 C 560 104, 566 218, 580 218 C 594 218, 608 170, 622 174 C 638 178, 654 184, 678 184" fill="none" stroke="#8D4B3F" stroke-width="2.3" />
+
+  <!-- Peak labels -->
+  <text x="435" y="139" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">I</text>
+  <text x="466" y="147" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">II</text>
+  <text x="498" y="129" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">III</text>
+  <text x="527" y="125" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">IV</text>
+  <circle cx="552" cy="104" r="3.5" fill="#8D4B3F" />
+  <text x="552" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">V</text>
+
+  <!-- Interpeak interval I-V bracket -->
+  <line x1="435" y1="230" x2="552" y2="230" stroke="#3A5A78" stroke-width="1.4" />
+  <line x1="435" y1="225" x2="435" y2="235" stroke="#3A5A78" stroke-width="1.4" />
+  <line x1="552" y1="225" x2="552" y2="235" stroke="#3A5A78" stroke-width="1.4" />
+  <text x="494" y="244" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" font-weight="700" fill="#3A5A78">interval I–V (~4,0 ms)</text>
+
+  <!-- Generators & clinical summary box -->
+  <rect x="360" y="288" width="332" height="76" rx="4" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="370" y="303" font-family="Georgia, serif" font-size="8.4" fill="#1D1A16"><tspan font-weight="700">I:</tspan> distální n. cochlearis   <tspan font-weight="700">II:</tspan> kochleární jádra</text>
+  <text x="370" y="317" font-family="Georgia, serif" font-size="8.4" fill="#1D1A16"><tspan font-weight="700">III:</tspan> horní oliva   <tspan font-weight="700">IV:</tspan> lemniscus lat.   <tspan font-weight="700" fill="#8D4B3F">V: colliculus inf.</tspan></text>
+  <text x="370" y="334" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">• <tspan font-weight="700">Vlna V:</tspan> nejstálejší — určuje objektivní sluchový práh.</text>
+  <text x="370" y="348" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">• <tspan font-weight="700">Prodloužení I–V:</tspan> retrokochleární léze (neurinom akustiku).</text>
+</svg>

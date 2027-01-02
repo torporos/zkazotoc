@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390">
+  <defs>
+    <marker id="arrowD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A5449" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="390" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="388" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1D1A16">Oscilometrická metoda — pokles tlaku v manžetě a obálka tlakových oscilací</text>
+
+  <!-- Upper panel: Cuff pressure (DC + small AC) y=44..176 -->
+  <rect x="70" y="44" width="600" height="132" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <line x1="70" y1="176" x2="676" y2="176" stroke="#5A5449" stroke-width="1.3" marker-end="url(#arrowD)" />
+  <line x1="70" y1="176" x2="70" y2="40" stroke="#5A5449" stroke-width="1.3" marker-end="url(#arrowD)" />
+
+  <!-- Y-axis ticks upper -->
+  <g font-family="Georgia, serif" font-size="10.5" fill="#5A5449" text-anchor="end">
+    <text x="62" y="60">160</text>
+    <text x="62" y="92" font-weight="700" fill="#8D4B3F">120</text>
+    <text x="62" y="114" font-weight="700" fill="#556B4D">93</text>
+    <text x="62" y="128" font-weight="700" fill="#3A5A78">80</text>
+    <text x="62" y="164">40</text>
+  </g>
+  <text x="20" y="110" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16" transform="rotate(-90 20 110)">Tlak manžety (mmHg)</text>
+
+  <!-- Horizontal guide lines in upper panel -->
+  <line x1="70" y1="88" x2="670" y2="88" stroke="#8D4B3F" stroke-width="0.8" stroke-dasharray="4,4" />
+  <line x1="70" y1="110" x2="670" y2="110" stroke="#556B4D" stroke-width="0.8" stroke-dasharray="4,4" />
+  <line x1="70" y1="124" x2="670" y2="124" stroke="#3A5A78" stroke-width="0.8" stroke-dasharray="4,4" />
+
+  <!-- Vertical alignment lines across both panels:
+       STK at x=240 (p=120, y=88)
+       MAP at x=365 (p=93, y=110)
+       DTK at x=470 (p=80, y=124) -->
+  <line x1="240" y1="44" x2="240" y2="338" stroke="#8D4B3F" stroke-width="1.2" stroke-dasharray="4,3" />
+  <line x1="365" y1="44" x2="365" y2="338" stroke="#556B4D" stroke-width="1.4" stroke-dasharray="4,3" />
+  <line x1="470" y1="44" x2="470" y2="338" stroke="#3A5A78" stroke-width="1.2" stroke-dasharray="4,3" />
+
+  <!-- Cuff deflation ramp with superimposed small ripples -->
+  <!-- Line from (85, 58) through (240, 88), (365, 110), (470, 124) to (655, 160) -->
+  <path d="M 85 58 L 130 67 L 175 76 L 210 82 L 240 88 L 265 92 L 290 97 L 315 101 L 340 106 L 365 110 L 390 114 L 415 117 L 440 120 L 470 124 L 510 132 L 560 142 L 655 160"
+        fill="none" stroke="#1D1A16" stroke-width="2" />
+
+  <!-- Dots on upper ramp -->
+  <circle cx="240" cy="88" r="4" fill="#8D4B3F" stroke="#FBF9F4" stroke-width="1.2" />
+  <circle cx="365" cy="110" r="4.5" fill="#556B4D" stroke="#FBF9F4" stroke-width="1.2" />
+  <circle cx="470" cy="124" r="4" fill="#3A5A78" stroke="#FBF9F4" stroke-width="1.2" />
+
+  <text x="240" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">STK</text>
+  <text x="365" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#556B4D">MAP (p_tm = 0)</text>
+  <text x="470" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#3A5A78">DTK</text>
+
+  <!-- Callout box upper right -->
+  <rect x="506" y="52" width="154" height="52" rx="4" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="583" y="69" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#1D1A16">Pásmová filtrace</text>
+  <text x="583" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">oddělení DC tlaku manžety</text>
+  <text x="583" y="97" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">a AC oscilací (1–3 mmHg)</text>
+
+  <!-- Lower panel: Extracted oscillations & envelope y=200..338 -->
+  <rect x="70" y="200" width="600" height="138" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <line x1="70" y1="338" x2="676" y2="338" stroke="#5A5449" stroke-width="1.3" marker-end="url(#arrowD)" />
+  <line x1="70" y1="338" x2="70" y2="196" stroke="#5A5449" stroke-width="1.3" marker-end="url(#arrowD)" />
+  <text x="20" y="270" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16" transform="rotate(-90 20 270)">Amplituda oscilací</text>
+  <text x="662" y="354" text-anchor="end" font-family="Georgia, serif" font-size="11" fill="#5A5449">Čas t (klesající tlak v manžetě)</text>
+
+  <!-- Baseline of oscillations at y=338 (rectified / peak-to-peak amplitude representation) -->
+  <!-- Individual oscillation bars/pulses from x=100 to x=640 -->
+  <g stroke="#5A5449" stroke-width="2" stroke-linecap="round">
+    <line x1="115" y1="338" x2="115" y2="330" />
+    <line x1="140" y1="338" x2="140" y2="325" />
+    <line x1="165" y1="338" x2="165" y2="318" />
+    <line x1="190" y1="338" x2="190" y2="309" />
+    <line x1="215" y1="338" x2="215" y2="296" />
+    <line x1="240" y1="338" x2="240" y2="281" stroke="#8D4B3F" stroke-width="2.6" />
+    <line x1="265" y1="338" x2="265" y2="265" />
+    <line x1="290" y1="338" x2="290" y2="250" />
+    <line x1="315" y1="338" x2="315" y2="236" />
+    <line x1="340" y1="338" x2="340" y2="226" />
+    <line x1="365" y1="338" x2="365" y2="222" stroke="#556B4D" stroke-width="2.8" />
+    <line x1="390" y1="338" x2="390" y2="226" />
+    <line x1="415" y1="338" x2="415" y2="235" />
+    <line x1="440" y1="338" x2="440" y2="246" />
+    <line x1="470" y1="338" x2="470" y2="257" stroke="#3A5A78" stroke-width="2.6" />
+    <line x1="495" y1="338" x2="495" y2="274" />
+    <line x1="520" y1="338" x2="520" y2="292" />
+    <line x1="545" y1="338" x2="545" y2="308" />
+    <line x1="570" y1="338" x2="570" y2="320" />
+    <line x1="595" y1="338" x2="595" y2="328" />
+    <line x1="620" y1="338" x2="620" y2="332" />
+  </g>
+
+  <!-- Smooth envelope curve (A_max height = 338 - 222 = 116px) -->
+  <!-- STK at 50% of A_max: y = 338 - 58 = 280 (x=240) -->
+  <!-- DTK at 70% of A_max: y = 338 - 81 = 257 (x=470) -->
+  <path d="M 100 333
+           C 145 326, 195 308, 240 280
+           C 285 252, 325 222, 365 222
+           C 405 222, 435 242, 470 257
+           C 515 277, 560 322, 635 334"
+        fill="none" stroke="#9A6B2F" stroke-width="2.4" />
+
+  <!-- Horizontal threshold markers on envelope -->
+  <line x1="240" y1="280" x2="365" y2="280" stroke="#8D4B3F" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="365" y1="257" x2="470" y2="257" stroke="#3A5A78" stroke-width="1" stroke-dasharray="3,3" />
+
+  <!-- Points on envelope -->
+  <circle cx="240" cy="280" r="4" fill="#8D4B3F" stroke="#FBF9F4" stroke-width="1.2" />
+  <circle cx="365" cy="222" r="4.5" fill="#556B4D" stroke="#FBF9F4" stroke-width="1.2" />
+  <circle cx="470" cy="257" r="4" fill="#3A5A78" stroke="#FBF9F4" stroke-width="1.2" />
+
+  <!-- Envelope annotations -->
+  <text x="365" y="213" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#556B4D">A_max → přímo měřený MAP</text>
+
+  <rect x="86" y="238" width="142" height="36" rx="3" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1" />
+  <text x="157" y="253" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">Empirický práh STK</text>
+  <text x="157" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">~45–55 % A_max (výpočet)</text>
+
+  <rect x="498" y="214" width="156" height="36" rx="3" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1" />
+  <text x="576" y="229" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">Empirický práh DTK</text>
+  <text x="576" y="243" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">~70–85 % A_max (výpočet)</text>
+
+  <!-- Bottom note -->
+  <text x="360" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-style="italic" fill="#5A5449">Alternativně: metoda 1. derivace obálky — nulová derivace určuje MAP, extrémní strmosti (max/min derivace) určují STK a DTK.</text>
+</svg>

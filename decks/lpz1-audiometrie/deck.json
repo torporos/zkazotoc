@@ -1,0 +1,432 @@
+{
+  "id": "lpz1-audiometrie",
+  "title": "LPZ I: Audiometrie a diagnostika sluchu",
+  "items": [
+    {
+      "id": "aud-seg-1",
+      "type": "segment",
+      "heading": "Význam sluchu a fyzikální základy akustického signálu",
+      "body": "**Sluch** je klíčový distanční smysl umožňující mezilidskou komunikaci, rozvoj řeči, prostorovou orientaci a včasné varování před nebezpečím. Poruchy sluchu patří k nejčastějším smyslovým postižením; ve vyšším věku představují jednu z nejrozšířenějších chronických poruch a bez včasné diagnostiky vedou k sociální izolaci a poklesu kvality života.\n\nZ fyzikálního hlediska je zvuk mechanické podélné vlnění pružného prostředí charakterizované **frekvencí $f$** (určuje výšku tónu) a **akustickým tlakem $p$** či **intenzitou $I$** (určují hlasitost):\n\n- **Frekvenční rozsah lidského sluchu:** u mladého zdravého jedince přibližně **$20\\,\\mathrm{Hz}\\text{–}20\\,\\mathrm{kHz}$**, přičemž horní hranice s věkem fyziologicky klesá. **Nejvyšší citlivost** má lidské ucho v pásmu **$1\\text{–}4\\,\\mathrm{kHz}$** (klíčová oblast lidské řeči).\n- **Referenční práh slyšení:** ucho je schopno detekovat nepatrné změny tlaku řádu desítek mikropascalů. Referenční hodnotou pro tón $1\\,\\mathrm{kHz}$ je akustický tlak **$p_0 = 20\\,\\mathrm{\\mu Pa}$** (odpovídá intenzitě $I_0 = 10^{-12}\\,\\mathrm{W\\cdot m^{-2}}$).\n- **Dynamický rozsah a logaritmická stupnice:** rozsah od prahu slyšení po práh bolesti pokrývá 6 řádů akustického tlaku ($12$ řádů intenzity), proto se vyjadřuje v **decibelech (dB)** jako hladina akustického tlaku $L_p$ (cca **$0\\text{–}120\\,\\mathrm{dB\\,SPL}$**):\n\n$$L_p = 20 \\cdot \\log_{10}\\left(\\frac{p}{p_0}\\right)\\,[\\mathrm{dB\\,SPL}]$$"
+    },
+    {
+      "id": "aud-seg-2",
+      "type": "segment",
+      "heading": "Vnější ucho a akustická rezonance zvukovodu",
+      "body": "**Vnější ucho** zajišťuje zachycení, směrovou filtraci a vedení akustických vln k ušnímu bubínku. Tvoří jej dvě funkčně provázané struktury:\n\n- **Boltec (auricula):** chrupavčitý útvar se složitým reliéfem, který sbírá zvukové vlny z okolí a pomocí směrově závislých odrazů a difrakcí pomáhá určit **směr příchodu zvuku** (zejména v předozadní a vertikální rovině).\n- **Zevní zvukovod (meatus acusticus externus):** trubice dlouhá u dospělého přibližně **$2{,}5\\text{–}3\\,\\mathrm{cm}$**, na vnitřním konci uzavřená bubínkem. Kůže zevní části obsahuje mazové žlázy produkující **ušní maz (cerumen)**, jenž zvukovod chrání před prachem, vlhkostí a infekcí (nadměrná akumulace však tvoří mazovou zátku způsobující převodní nedoslýchavost).\n\nZ akustického hlediska se zvukovod chová jako **jednostranně uzavřený čtvrtvlnný rezonátor** ($\\lambda / 4 \\approx L$). Pro délku $L \\approx 2{,}8\\,\\mathrm{cm}$ a rychlost zvuku ve vzduchu $c \\approx 340\\,\\mathrm{m\\cdot s^{-1}}$ leží jeho základní rezonanční frekvence kolem **$3\\,\\mathrm{kHz}$** ($f = c / 4L$). Zvukovod tak pasivně **zesiluje zvuky v pásmu $2\\text{–}4\\,\\mathrm{kHz}$ o $10\\text{–}15\\,\\mathrm{dB}$**, což výrazně přispívá k maximální citlivosti lidského sluchu v řečovém pásmu."
+    },
+    {
+      "id": "aud-seg-3",
+      "type": "segment",
+      "heading": "Střední ucho jako akustický impedanční transformátor",
+      "body": "**Střední ucho** je vzduchem vyplněná dutina za bubínkem, jejímž hlavním biofyzikálním úkolem je **impedanční přizpůsobení** mezi nízkoimpedančním vzduchem ve zvukovodu a vysokoimpedanční tekutinou (**perilymfou**) ve vnitřním uchu. Bez tohoto mechanického transformátoru by se na rozhraní vzduch–tekutina odrazilo **přes $99\\,\\%$ akustické energie** (ztráta cca $30\\,\\mathrm{dB}$).\n\nPřenos a zesílení akustického tlaku zajišťuje soustava **ušního bubínku** a tří **sluchových kůstek** — **kladívka (malleus)**, **kovadlinky (incus)** a **třmínku (stapes)** — prostřednictvím dvou hlavních mechanismů:\n\n- **Poměr účinných ploch (hydraulický převod):** plocha kmitající části bubínku (cca $55\\,\\mathrm{mm^2}$) je přibližně **$17\\times$ větší** než plocha baze třmínku v oválném okénku (cca $3{,}2\\,\\mathrm{mm^2}$). Stejná síla soustředěná na menší plochu přímo zvyšuje akustický tlak ($p = F/S$).\n- **Pákový převod sluchových kůstek:** kladívko a kovadlinka tvoří nerovnoramennou páku s převodovým poměrem přibližně **$1{,}3 : 1$**.\n\nCelkové zvýšení tlaku mezi bubínkem a oválným okénkem dosahuje přibližně **$17 \\times 1{,}3 \\approx 22\\times$** (odpovídá zesílení o cca **$27\\,\\mathrm{dB}$**), čímž se ztráta odrazem téměř plně kompenzuje. Důležitou součástí středouší je rovněž **Eustachova (sluchová) trubice**, která spojuje středoušní dutinu s nosohltanem a při polykání či zívání **vyrovnává tlak vzduchu** po obou stranách bubínku. Při její dysfunkci vzniká ve středouší podtlak a bubínek tuhne."
+    },
+    {
+      "id": "aud-quiz-1",
+      "type": "quiz",
+      "question": "Jaký je hlavní biofyzikální význam poměru ploch bubínku a oválného okénka spolu s pákovým převodem středoušních kůstek?",
+      "options": [
+        "Zajišťuje pasivní čtvrtvlnnou rezonanci v pásmu 3 kHz a směrovou lokalizaci přicházejících zvukových vln.",
+        "Vyrovnává velký rozdíl akustických impedancí mezi vzduchem a perilymfou vnitřního ucha zvýšením tlaku.",
+        "Slouží k tonotopickému rozkladu složitých zvuků podle frekvence ještě před jejich vstupem do hlemýždě.",
+        "Převede mechanické kmity zvuku přímo na elektrické akční potenciály šířící se sluchovým nervem."
+      ],
+      "correctIndex": 1,
+      "explanation": "Vzduch má mnohonásobně nižší akustickou impedanci než tekutina (perilymfa) v kochlei; bez středoušního převodu by se odrazilo přes 99 % energie. Poměr ploch (~17:1) a pákový převod (~1,3:1) zvýší tlak zhruba 22× (~27 dB) a umožní účinný přenos do vnitřního ucha."
+    },
+    {
+      "id": "aud-seg-4",
+      "type": "segment",
+      "heading": "Vnitřní ucho: kochlea a tonotopické uspořádání bazilární membrány",
+      "body": "**Vnitřní ucho** (labyrint) uložené ve spánkové kosti zahrnuje rovnovážný **vestibulární aparát** (polokruhové kanálky, utrikulus, sakulus) a sluchový orgán — spirálovitě stočeného **hlemýždě (kochleu)** o zhruba $2{,}5$ závitech.\n\nKochlea je rozdělena na tři tekutinou naplněné kanály: **scala vestibuli** (začíná u oválného okénka, vyplněna perilymfou), **scala media / ductus cochlearis** (vyplněna endolymfou, obsahuje Cortiho orgán na bazilární membráně) a **scala tympani** (končí u pružného **okrouhlého okénka**, které vyrovnává objemové změny nestlačitelné tekutiny). Kmitání baze třmínku v oválném okénku vyvolá podél **bazilární membrány** tzv. **postupnou vlnu** (G. von Békésy).\n\nKlíčovým principem frekvenční analýzy v kochlei je **tonotopické uspořádání bazilární membrány** — její mechanické vlastnosti se plynule mění od báze ke špičce (apexu / helikotremě):\n\n- **Báze kochley (blíže k oválnému okénku):** bazilární membrána je **úzká a tuhá**, proto zde dosahují maxima rozkmitu **vysoké frekvence** (až $20\\,\\mathrm{kHz}$). Báze je zároveň mechanicky nejvíce namáhána a nejcitlivější k poškození hlukem i věkem.\n- **Vrchol / apex kochley:** bazilární membrána je **široká a poddajná**, proto zde rezonují **nízké (hluboké) frekvence** (kolem $20\\text{–}250\\,\\mathrm{Hz}$).\n\nKaždé frekvenci tak odpovídá konkrétní anatomické místo podél spirály hlemýždě (tzv. **místní teorie slyšení**).",
+      "image": {
+        "src": "images/aud-ucho-tonotopie.svg",
+        "alt": "Průřez uchem se srovnáním vzdušného a kostního vedení a rozvinutá bazilární membrána kochley s tonotopickým rozložením frekvencí",
+        "caption": "Obr. 1. A) Cesty vedení zvuku (AC přes celé ucho vs. BC přímo do kochley); B) tonotopické mapování frekvencí na bazilární membráně (vysoké tóny u báze, nízké u apexu)."
+      }
+    },
+    {
+      "id": "aud-seg-5",
+      "type": "segment",
+      "heading": "Cortiho orgán: vnitřní a vnější vláskové buňky a kochleární zesilovač",
+      "body": "Na bazilární membráně uvnitř *scala media* leží **Cortiho orgán** — vlastní smyslový receptor sluchu. Při průchodu postupné vlny dochází ke smykovému pohybu bazilární membrány vůči krycí **tektoriální membráně**, což ohýbá jemné **stereocilie** smyslových vláskových buněk. Ohybem se mechanicky otevírají draslíkové ($\\mathrm{K^+}$) kanály, do buňky vtéká $\\mathrm{K^+}$ z endolymfy (vysoce pozitivní endokochleární potenciál cca $+80\\,\\mathrm{mV}$), buňka se depolarizuje a uvolňuje neurotransmiter na vlákna **sluchového nervu (n. cochlearis, n. VIII)**.\n\nV Cortiho orgánu plní dva typy vláskových buněk zcela odlišné funkce:\n\n- **Vnitřní vláskové buňky (IHC — Inner Hair Cells):** uspořádány v jedné řadě (cca $3500$ buněk). Nesou **přibližně $95\\,\\%$ aferentní nervové inervace** a jsou **hlavními senzorickými převodníky**, které předávají akustickou informaci do mozku.\n- **Vnější vláskové buňky (OHC — Outer Hair Cells):** uspořádány ve třech řadách (cca $12\\,000$ buněk). Díky motorickému proteinu **prestinu** ve své buněčné membráně vykazují rychlou **elektromotilitu** (zkracují se a prodlužují v rytmu zvukových vln). Tvoří aktivní **kochleární zesilovač**, který selektivně zesiluje slabé zvuky (o $40\\text{–}50\\,\\mathrm{dB}$) a prudce **zostřuje frekvenční selektivitu** bazilární membrány.\n\nVedlejším projevem aktivní mechanické činnosti vnějších vláskových buněk jsou **otoakustické emise (OAE)**. Jejich selektivní poškození (např. hlukem či ototoxickými léky) vede k vymizení OAE, zvýšení sluchového prahu a ztrátě ostré frekvenční rozlišitelnosti."
+    },
+    {
+      "id": "aud-quiz-2",
+      "type": "quiz",
+      "question": "Jaké je správné přiřazení tonotopie bazilární membrány a role vnějších vláskových buněk (OHC) v Cortiho orgánu?",
+      "options": [
+        "Vysoké frekvence rezonují u apexu kochley; vnější vláskové buňky nesou 95 % aferentní inervace do CNS.",
+        "Nízké frekvence rezonují u tuhé báze kochley; vnější vláskové buňky vyrovnávají tlak tekutiny u okénka.",
+        "Vysoké frekvence rezonují u úzké a tuhé báze; vnější vláskové buňky tvoří aktivní kochleární zesilovač.",
+        "Frekvence se mapují rovnoměrně po celé membráně; vnější vláskové buňky převádějí zvuk jen u kostního vedení."
+      ],
+      "correctIndex": 2,
+      "explanation": "Bazilární membrána je u báze (oválného okénka) úzká a tuhá, takže zachycuje vysoké frekvence, zatímco u širokého poddajného apexu rezonují nízké tóny. Vnější vláskové buňky (OHC) fungují díky elektromotilitě jako aktivní kochleární zesilovač a zdroj OAE, kdežto hlavní aferentní signál (95 %) vedou vnitřní vláskové buňky (IHC)."
+    },
+    {
+      "id": "aud-seg-6",
+      "type": "segment",
+      "heading": "Decibelové stupnice v audiologii: dB SPL vs. dB HL vs. dB SL",
+      "body": "V akustice a klinické audiometrii se používají tři různé decibelové stupnice, jejichž záměna vede k zásadním chybám v interpretaci výsledků:\n\n- **dB SPL (Sound Pressure Level — hladina akustického tlaku):** čistě **fyzikální veličina** vztažená k pevnému referenčnímu tlaku **$p_0 = 20\\,\\mathrm{\\mu Pa}$** nezávisle na frekvenci. Hladina $50\\,\\mathrm{dB\\,SPL}$ na $125\\,\\mathrm{Hz}$ i na $1\\,\\mathrm{kHz}$ představuje naprosto stejný fyzikální tlak vzduchu. Protože je však lidské ucho mnohem méně citlivé na hluboké a velmi vysoké tóny než na pásmo $1\\text{–}4\\,\\mathrm{kHz}$, má práh normálního slyšení v dB SPL výrazně zakřivený tvar (U-křivka). Používá se ve fyzice, hlukoměrech a technické kalibraci.\n- **dB HL (Hearing Level — hladina sluchu):** **biologická (audiometrická) stupnice** používaná na audiogramech. Pro každou frekvenci a konkrétní typ měniče se k fyzikální hodnotě aplikuje normovaná korekce **RETSPL** (*Reference Equivalent Threshold Sound Pressure Level*, norma **ČSN EN ISO 389**), která odpovídá průměrnému prahu slyšení mladých otologicky zdravých jedinců. Díky této korekci se zakřivený fyziologický práh „narovná“ a **$0\\,\\mathrm{dB\\,HL}$ tvoří na audiogramu rovnou vodorovnou čáru** napříč všemi frekvencemi (např. $0\\,\\mathrm{dB\\,HL}$ odpovídá cca $45\\,\\mathrm{dB\\,SPL}$ na $125\\,\\mathrm{Hz}$, ale jen cca $7\\,\\mathrm{dB\\,SPL}$ na $1\\,\\mathrm{kHz}$).\n- **dB SL (Sensation Level — hladina počitku):** relativní veličina vztažená k **individuálnímu sluchovému prahu konkrétního pacienta** na dané frekvenci. Má-li pacient práh $30\\,\\mathrm{dB\\,HL}$, pak tón prezentovaný při $50\\,\\mathrm{dB\\,HL}$ má pro něj hladinu **$20\\,\\mathrm{dB\\,SL}$** (používá se u nadprahových testů a reflexů)."
+    },
+    {
+      "id": "aud-quiz-3",
+      "type": "quiz",
+      "question": "Proč tvoří práh normálního lidského sluchu na klinickém audiogramu rovnou vodorovnou linii kolem 0 dB HL, přestože citlivost ucha silně závisí na frekvenci?",
+      "options": [
+        "Stupnice dB HL zahrnuje frekvenčně závislou korekci RETSPL vztaženou k průměrnému prahu zdravého ucha.",
+        "Sluchátka audiometru mají konstantní fyzikální akustický tlak 20 µPa na všech měřených frekvencích.",
+        "Stupnice dB HL měří pouze hladinu nad individuálním prahem vyšetřovaného pacienta v každém bodě.",
+        "Audiometr při měření automaticky potlačuje rezonanci zvukovodu tak, aby byla citlivost fyzikálně plochá."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fyzikální práh slyšení v dB SPL je silně frekvenčně závislý (kolem 125 Hz vyžaduje o desítky dB vyšší tlak než na 1–4 kHz). Biologická stupnice dB HL proto připočítává normovanou korekci RETSPL (ISO 389), čímž křivku normálního sluchu narovná do vodorovné linie 0 dB HL."
+    },
+    {
+      "id": "aud-seg-7",
+      "type": "segment",
+      "heading": "Přehled audiologických metod: subjektivní vs. objektivní vyšetření",
+      "body": "Moderní diagnostika sluchu kombinuje dvě velké skupiny metod podle toho, zda výsledek vyžaduje vědomou behaviorální odpověď pacienta:\n\n- **Subjektivní audiologické metody (vyžadují aktivní spolupráci pacienta):** pacient signalizuje, zda podnět slyší, nebo opakuje slyšená slova. Patří sem **klasické řečové zkoušky** (hlasitá řeč, šepot), **ladičkové zkoušky** (Weber, Rinne, Schwabach), **prahová tónová audiometrie**, **slovní (řečová) audiometrie** a nadprahové testy. Výhodou je hodnocení celé sluchové dráhy až po vědomé vnímání a porozumění; nevýhodou je nepoužitelnost u novorozenců, nespolupracujících osob, v kómatu či při simulaci.\n- **Objektivní audiologické metody (nevyžadují spolupráci pacienta):** registrují fyzikální či elektrofyziologickou odezvu sluchového orgánu přímo přístrojem. V klinické praxi se mezi základní objektivní metody **vždy řadí tři pilíře**:\n  1. **Impedanční audiometrie (tympanometrie a stapediální reflexy)** — hodnotí mechanickou převodní funkci středního ucha.\n  2. **Otoakustické emise (OAE)** — hodnotí aktivní funkci vnějších vláskových buněk v kochlei.\n  3. **Sluchové evokované potenciály (AEP / ERA — zejména BERA/ABR, CERA a ASSR)** — hodnotí průchod bioelektrického signálu sluchovým nervem, mozkovým kmenem až do kůry.\n\nKombinace obou přístupů umožňuje přesně určit **stupeň poruchy**, **topickou lokalizaci léze** (převodní, kochleární, retrokochleární) i ověřit klinickou věrohodnost měření."
+    },
+    {
+      "id": "aud-seg-8",
+      "type": "segment",
+      "heading": "Klasické řečové zkoušky: Vox magna a Vox sibilans",
+      "body": "**Klasické řečové zkoušky** představují nejrychlejší orientační subjektivní vyšetření sluchu bez nutnosti složitého přístrojového vybavení (provádějí se v ordinacích praktických lékařů, pediatrů i na ORL). Vyšetřují každé ucho zvlášť na vymezenou vzdálenost v tiché místnosti:\n\n- **Vox sibilans (vyšetření šepotem):** lékař šeptá s výdechovou rezervou (po běžném výdechu, aby byla intenzita stabilní kolem $25\\text{–}30\\,\\mathrm{dB}$) standardní dvojslabičná slova či číslovky s obsahem vysokých i nízkých hlásek (např. sykavky *šedesát šest* pro vysoké frekvence, *čtyřicet čtyři* pro hlubší složky). **Fyziologický doslech šepotu** činí minimálně **$6\\,\\mathrm{m}$** (v běžné ordinaci se vyšetřuje ze $4\\text{–}6\\,\\mathrm{m}$).\n- **Vox magna (vyšetření hlasitou konverzační řečí):** provádí se tehdy, pokud pacient neslyší šepot ani z malé vzdálenosti (příp. ad concham — přímo u boltce). Zapisuje se vzdálenost v metrech, ze které pacient spolehlivě opakuje slova (např. *Vs 6 m / Vm > 6 m*).\n\n**Metodické zásady:** pacient stojí k vyšetřujícímu bokem (aby nemohl **odezírat ze rtů**), nevyšetřované ucho se musí spolehlivě **ohlušit (maskovat)** — např. přerušovaným třením prstu v protilehlém zvukovodu (tragus) nebo Bárányho ohlušovačem — aby nedošlo k přeslechu lepším uchem."
+    },
+    {
+      "id": "aud-seg-9",
+      "type": "segment",
+      "heading": "Ladičkové zkoušky: Weberova, Rinneho a Schwabachova zkouška",
+      "body": "**Ladičkové zkoušky** jsou rychlou orientační metodou k **rozlišení převodní a percepční (senzorineurální) poruchy sluchu**. Používá se kalibrovaná lékařská ladička o frekvenci obvykle **$256\\,\\mathrm{Hz}$** nebo **$512\\,\\mathrm{Hz}$** (nižší frekvence vyvolávají spíše vibrační hmatový vjem než sluchový, vyšší rychle doznějí).\n\n- **Weberova zkouška (lateralizace kostního vedení):** rozechvěná ladička se přiloží na **střed temene hlavy** (příp. čelo či kořen nosu) a sleduje se, ve kterém uchu pacient tón slyší hlasitěji:\n  - *Norma / symetrický sluch:* tón slyší uprostřed hlavy (**nelateralizuje**).\n  - *Jednostranná převodní porucha:* **lateralizuje do nemocného (hůře slyšícího) ucha!** Důvodem je absence maskujícího okolního hluku přicházejícího vzduchem a tzv. **okluzní efekt** (energie z kostního vedení neuniká ven zvukovodem, ale vrací se zpět do kochley).\n  - *Jednostranná percepční porucha:* **lateralizuje do zdravého (lépe slyšícího) ucha**, protože poškozená kochlea či nerv na nemocné straně signál hůře vnímá.\n- **Rinneho zkouška (srovnání AC a BC téhož ucha):** ladička se nejprve přiloží na **processus mastoideus** (BC); jakmile pacient tón přestane slyšet, přesune se před zvukovod (AC):\n  - *Rinne pozitivní ($\\mathrm{AC > BC}$):* pacient tón před zvukovodem ještě slyší — fyziologický nález u **normálního sluchu** a také u **percepční poruchy** (obě vedení jsou zhoršena stejně, ale středoušní zesílení zůstává zachováno).\n  - *Rinne negativní ($\\mathrm{BC \\ge AC}$):* tón před zvukovodem neslyší (kostní vedení převažuje) — typický znak **převodní poruchy** (ztráta středoušního zesílení).\n- **Schwabachova zkouška:** porovnává délku **kostního vedení pacienta s normálně slyšícím vyšetřujícím** na mastoidu. U percepční poruchy je **zkrácený** (pacient přestane slyšet dříve než lékař), u převodní poruchy může být normální nebo **prodloužený**."
+    },
+    {
+      "id": "aud-quiz-4",
+      "type": "quiz",
+      "question": "Pacient má jednostrannou převodní poruchu sluchu pravého ucha (např. při otoskleróze). Jaký typický výsledek vykáží ladičkové zkoušky?",
+      "options": [
+        "Weberova zkouška lateralizuje do levého (zdravého) ucha a Rinneho zkouška vpravo je pozitivní.",
+        "Weberova zkouška nelateralizuje do žádné strany a Schwabachova zkouška vpravo je výrazně zkrácena.",
+        "Weberova zkouška lateralizuje do levého ucha a Rinneho zkouška na pravém uchu je negativní.",
+        "Weberova zkouška lateralizuje do pravého (nemocného) ucha a Rinneho zkouška vpravo je negativní."
+      ],
+      "correctIndex": 3,
+      "explanation": "U jednostranné převodní poruchy lateralizuje Weberova zkouška paradoxně do nemocného ucha (chybí maskování okolním hlukem ze vzduchu a uplatňuje se okluzní efekt). Rinneho zkouška je na postiženém uchu negativní (BC > AC), protože převodní aparát nezesiluje vzdušné vedení."
+    },
+    {
+      "id": "aud-seg-10",
+      "type": "segment",
+      "heading": "Tympanometrie: fyzikální princip a konstrukce 3kanálové sondy",
+      "body": "**Tympanometrie** je klíčová **objektivní** metoda impedanční audiometrie, která často předchází samotné audiometrii. Zásadní zkouškové pravidlo zní: **tympanometrie nevyšetřuje sluch (citlivost slyšení)**, ale hodnotí **akustickou impedanci, resp. poddajnost (compliance / admitanci)** bubínku a převodního systému středního ucha a průchodnost Eustachovy trubice.\n\nVyšetření probíhá pomocí měkké **těsnicí sondy** zavedené do zevního zvukovodu, která obsahuje **tři nezávislé kanály**:\n\n- **1. Kanál — miniaturní reproduktor (vysílač):** generuje kontinuální měřicí tón o nízké frekvenci **$226\\,\\mathrm{Hz}$** (hladina cca $85\\,\\mathrm{dB\\,SPL}$; u novorozenců a kojenců do 6 měsíců se pro vysokou poddajnost stěn zvukovodu používá vysokofrekvenční tón **$1000\\,\\mathrm{Hz}$**).\n- **2. Kanál — měřicí mikrofon:** snímá akustický tlak v uzavřeném zvukovodu — tedy část zvukové energie, která se **odrazila od bubínku zpět**. Čím je středoušní systém tužší (např. při tekutině nebo otoskleróze), tím více energie se odráží a tím menší je naměřená **poddajnost (compliance)**.\n- **3. Kanál — vzduchová pumpa s manometrem:** plynule mění statický tlak vzduchu v utěsněném zvukovodu v rozsahu přibližně od **$+200\\,\\mathrm{daPa}$** (přetlak) až po **$-400\\,\\mathrm{daPa}$** (podtlak; $1\\,\\mathrm{daPa} = 10\\,\\mathrm{Pa} \\approx 1\\,\\mathrm{mm\\,H_2O}$).\n\n**Fyzikální princip měření:** Při extrémním přetlaku či podtlaku je bubínek napjatý, tuhý a odráží většinu zvuku. **Maximum přenosu energie (vrchol tympanogramu)** nastává přesně v okamžiku, kdy se tlak vytvořený pumpou ve zvukovodu **rovná tlaku ve středoušní dutině** — tehdy je bubínek zcela uvolněný a má nejvyšší poddajnost."
+    },
+    {
+      "id": "aud-seg-11",
+      "type": "segment",
+      "heading": "Jergerova klasifikace tympanogramů a vyšetření stapediálního reflexu",
+      "body": "Grafickým výstupem tympanometrie je **tympanogram** — závislost poddajnosti (compliance v $\\mathrm{ml}$ ekvivalentního objemu vzduchu nebo $\\mathrm{mmho}$) na tlaku ve zvukovodu ($\\mathrm{daPa}$). Klinicky se křivky dělí podle **Jergerovy klasifikace** do pěti základních typů:\n\n- **Typ A (normální):** ostrý symetrický vrchol v normálním pásmu tlaku kolem **$0\\,\\mathrm{daPa}$** (tolerance cca $-100$ až $+50\\,\\mathrm{daPa}$) a s normální amplitudou compliance ($0{,}3\\text{–}1{,}6\\,\\mathrm{ml}$). Svědčí pro zdravou mechaniku středouší.\n- **Typ $A_s$ (shallow — nízký vrchol):** vrchol je u $0\\,\\mathrm{daPa}$, ale má výrazně **sníženou poddajnost** (zvýšenou tuhost převodního aparátu). Typický nález u **otosklerózy** (fixace třmínku) nebo tympanosklerózy.\n- **Typ $A_d$ (deep — extrémně vysoký vrchol):** vrchol u $0\\,\\mathrm{daPa}$ s nadměrnou **hypermobilitou** bubínku. Svědčí pro **přerušení řetězce sluchových kůstek** nebo jizevnatě ztenčený (atrofický) bubínek.\n- **Typ B (plochá křivka bez vrcholu):** poddajnost se s tlakem nemění. Příčinou je buď **tekutina (výpotek) ve středouší** (otitis media secretorica — normální objem zvukovodu ECV), nebo **perforace bubínku / funkční ventilační trubička** (rozliší se podle výrazně **zvětšeného ekvivalentního objemu zvukovodu ECV**, protože sonda měří zvukovod i středoušní dutinu dohromady).\n- **Typ C (posun vrcholu do podtlaku):** vrchol normální výšky je posunut pod **$-100\\,\\mathrm{daPa}$** (často $-200$ až $-300\\,\\mathrm{daPa}$). Signalizuje **podtlak ve středouší při dysfunkci Eustachovy trubice**.\n\n**Vyšetření stapediálního (akustického) reflexu:** provádí se stejnou sondou. Silný zvukový podnět (typicky **$70\\text{–}95\\,\\mathrm{dB\\,HL}$** nad prahem) vyvolá oboustranný reflexní stah třmínkového svalu (*m. stapedius*), což krátkodobě ztuhne řetězec kůstek a projeví se skokovým poklesem poddajnosti. Měří se **ipsilaterálně** i **kontralaterálně**; reflex bývá vyhaslý u převodních poruch, při lézi n. VII/VIII a jeho nízký odstup od prahu ($< 60\\,\\mathrm{dB\\,SL}$, tzv. **Metzův test**) potvrzuje kochleární recruitment.",
+      "image": {
+        "src": "images/aud-tympanometrie-krivky.svg",
+        "alt": "Schéma 3kanálové tympanometrické sondy a graf srovnávající Jergerovy křivky A, As, Ad, B a C",
+        "caption": "Obr. 2. A) Tříkanálová tympanometrická sonda (226 Hz vysílač, mikrofon, tlaková pumpa); B) Jergerova klasifikace křivek (poddajnost v závislosti na tlaku v daPa)."
+      }
+    },
+    {
+      "id": "aud-quiz-5",
+      "type": "quiz",
+      "question": "Jaký nález na tympanogramu podle Jergerovy klasifikace nejpravděpodobněji odpovídá dysfunkci Eustachovy trubice s podtlakem ve středouší?",
+      "options": [
+        "Plochá křivka typu B bez patrného vrcholu s výrazně zvětšeným objemem zvukovodu.",
+        "Křivka typu C s normální výškou vrcholu posunutým výrazně do záporných tlaků pod −100 daPa.",
+        "Křivka typu As s vrcholem přesně u 0 daPa a výrazně sníženou amplitudou poddajnosti.",
+        "Křivka typu Ad s vrcholem kolem 0 daPa a nadměrně vysokou špičkou poddajnosti bubínku."
+      ],
+      "correctIndex": 1,
+      "explanation": "Křivka typu C má vrchol posunutý do záporných tlaků (< −100 daPa), protože maximum poddajnosti nastává až tehdy, když pumpa vytvoří ve zvukovodu stejný podtlak, jaký panuje ve středouší při neprůchodné Eustachově trubici. Typ B odpovídá výpotku či perforaci, As ztuhnutí (otoskleróze) a Ad hypermobilitě (přerušení kůstek)."
+    },
+    {
+      "id": "aud-quiz-6",
+      "type": "quiz",
+      "question": "Jaká veličina je bezprostředně měřena mikrofonem tympanometrické sondy a co platí pro interpretaci křivky typu B?",
+      "options": [
+        "Snímá hladinu odraženého tónu 226 Hz; typ B s velkým objemem zvukovodu svědčí spíše pro perforaci než výpotek.",
+        "Snímá otoakustické emise z kochley; typ B jednoznačně prokazuje ztrátu vnějších vláskových buněk bez účasti bubínku.",
+        "Snímá elektrický potenciál lícního nervu; typ B znamená normální středouší s vyhaslým stapediálním reflexem.",
+        "Snímá absolutní citlivost sluchu v dB HL; typ B určuje přesný práh kostního vedení při uzavřeném zvukovodu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tympanometr vysílá měřicí tón (standardně 226 Hz) a mikrofonem měří jeho odraz od bubínku, z něhož určuje poddajnost (compliance) a ekvivalentní objem zvukovodu (ECV). Plochá křivka typu B s normálním ECV ukazuje na tekutinu za intaktním bubínkem, zatímco výrazně velký ECV znamená perforaci bubínku (měří se i objem středouší)."
+    },
+    {
+      "id": "aud-seg-12",
+      "type": "segment",
+      "heading": "Přístrojová technika a bloková struktura audiometru",
+      "body": "**Audiometr** je přesný elektroakustický diagnostický přístroj generující definované čisté tóny, maskovací šumy a řečové signály s kalibrovanou frekvencí a intenzitou. Jeho technická architektura zahrnuje pět základních funkčních bloků:\n\n- **Generátor signálu (oscilátor / DSP syntezátor):** vytváří čisté harmonické (sinusové) tóny bez harmonického zkreslení v klasickém rozsahu **$125\\,\\mathrm{Hz}\\text{–}8\\,\\mathrm{kHz}$** (oktávové a půloktávové kroky: $125, 250, 500, 750, 1000, 1500, 2000, 3000, 4000, 6000, 8000\\,\\mathrm{Hz}$); u **vysokofrekvenčních audiometrů** sahá rozsah až do **$16\\text{–}20\\,\\mathrm{kHz}$** (např. monitorování ototoxicity cytostatik). Dále přehrává digitalizované nahrávky mluveného slova.\n- **Generátor maskovacího šumu:** vytváří definované maskovací signály — především **úzkopásmový šum** (*narrow-band noise*, filtrovaný kolem testované frekvence pro efektivní maskování bez zbytečné zátěže), **bílý šum** nebo **řečově modulovaný šum** pro slovní audiometrii.\n- **Přesný atenuátor (zeslabovač):** elektronický či odporový dělič regulující výstupní hladinu standardně v krocích po **$5\\,\\mathrm{dB}$** (u klinických přístrojů přepínatelně i po $1\\,\\mathrm{dB}$ nebo $2\\,\\mathrm{dB}$) v rozsahu typicky od **$-10\\,\\mathrm{dB\\,HL}$** do **$120\\,\\mathrm{dB\\,HL}$** (pro vzdušné vedení; pro kostní vedení je maximum nižší, cca $60\\text{–}80\\,\\mathrm{dB\\,HL}$ z důvodu zkreslení vibrátoru).\n- **Přerušovač (spínač signálu):** umožňuje prezentovat tón trvale, pulzně nebo s frekvenční modulací (*warble tone*). Musí zajišťovat tzv. **click-free spínání** s definovaným časem náběhu a doběhu (typicky $20\\text{–}50\\,\\mathrm{ms}$), aby při sepnutí nevznikaly širokopásmové akustické lupance zkreslující měření.\n- **Výstupní zesilovač a přepínač cest:** směruje signál do pravého/levého sluchátka, kostního vibrátoru či reproduktorů a současně aplikuje korekční tabulky **RETSPL/RETFL** pro konkrétní měnič."
+    },
+    {
+      "id": "aud-seg-13",
+      "type": "segment",
+      "heading": "Rozdělení audiometrů podle klinického určení",
+      "body": "Podle rozsahu funkcí, počtu kanálů a určení v klinické praxi (v souladu s normou IEC 60645) se audiometry dělí do tří základních kategorií:\n\n- **Screeningový audiometr:** kompaktní, často přenosný přístroj určený pro **preventivní prohlídky**, školní a pracovní lékařství. Umožňuje měřit **pouze vzdušné vedení (AC)** v omezeném rozsahu frekvencí a intenzit (např. do $80\\text{–}90\\,\\mathrm{dB\\,HL}$) a zpravidla **nemá generátor maskovacího šumu** ani kostní vibrátor.\n- **Diagnostický audiometr:** standardní vybavení **ORL ambulancí a foniatrie**. Disponuje vzdušným i **kostním vedením (AC + BC)**, integrovaným **generátorem maskovacího šumu** a často podporuje i základní **slovní audiometrii**.\n- **Klinický audiometr:** špičkový vícefunkční přístroj pro **specializovaná audiologická centra a fakultní nemocnice**. Má **dva zcela nezávislé kanály** (současné generování různých signálů pro obě uši), rozšířený **vysokofrekvenční rozsah** (až $16\\text{–}20\\,\\mathrm{kHz}$), plnou podporu slovní audiometrie i **nadprahových testů** (např. SISI, Fowlerův ABLB, Stengerův test na simulaci), měření ve volném poli a obousměrné propojení s PC a databází pacienta."
+    },
+    {
+      "id": "aud-seg-14",
+      "type": "segment",
+      "heading": "Akustické převodníky: sluchátka, kostní vibrátor a volné zvukové pole",
+      "body": "Elektrický signál z výstupu audiometru převádějí na mechanické akustické vlnění přesně kalibrované měniče:\n\n- **Supraaurální sluchátka (nasedající na boltec):** klasický audiometrický standard (např. **Telephonics TDH-39, TDH-49**). Mají přesně definovaný přítlak hlavového mostu. Nevýhodou je nižší tlumení okolního hluku, nižší interaurální útlum (cca $40\\,\\mathrm{dB}$) a riziko **kolapsu zvukovodu** u starších pacientů s povolenou chrupavkou.\n- **Insertní (nitrozvukovodová) sluchátka:** jednorázové měkké pěnové koncovky zaváděné přímo do zvukovodu (např. **Etymotic ER-3A**). Nabízejí zásadní klinické výhody: **výrazně vyšší interaurální útlum** (cca $60\\text{–}70\\,\\mathrm{dB}$, menší nutnost maskování), lepší izolaci okolního hluku, vysokou hygienu a **eliminaci kolapsu zvukovodu**.\n- **Cirkumaurální sluchátka (obklopující celý boltec):** používají se při **vysokofrekvenční audiometrii** ($8\\text{–}20\\,\\mathrm{kHz}$, např. **Sennheiser HDA 200/300**) a v méně odhlučněném prostředí díky lepšímu pasivnímu útlumu okolního hluku.\n- **Kostní vibrátor (oscilátor):** elektromechanický měnič (např. **Radioear B-71** či modernější **B-81** s nižším harmonickým zkreslením) přikládaný pružnou čelenkou definovanou silou ($\\sim 5{,}4\\,\\mathrm{N}$) na **bradavkový výběžek (processus mastoideus)** za uchem. Rozkmitává lebeční kosti a stimuluje přímo vnitřní ucho.\n- **Reproduktory (volné zvukové pole):** slouží k vyšetření malých dětí (behaviorální audiometrie) a k ověření funkčního zisku u pacientů se **sluchadly či kochleárními implantáty**."
+    },
+    {
+      "id": "aud-quiz-7",
+      "type": "quiz",
+      "question": "Jakou hlavní výhodu přinášejí insertní sluchátka (např. ER-3A) oproti klasickým supraaurálním sluchátkům (TDH-39/49)?",
+      "options": [
+        "Umožňují přímo měřit kostní vedení bez nutnosti přikládat vibrátor na processus mastoideus.",
+        "Nevyžadují periodickou metrologickou kalibraci a lze je libovolně zaměňovat mezi různými audiometry.",
+        "Mají podstatně vyšší interaurální útlum a zamezují falešné ztrátě způsobené kolapsem zvukovodu.",
+        "Generují vysokofrekvenční tóny až do 20 kHz bez nutnosti používat maskovací šum u jakékoli asymetrie."
+      ],
+      "correctIndex": 2,
+      "explanation": "Insertní sluchátka zmenšují kontaktní plochu s lebkou, čímž zvyšují interaurální útlum ze ~40 dB na ~60–70 dB, lépe tlumí okolní hluk a pěnová vložka udržuje zvukovod otevřený (eliminuje kolaps zvukovodu). Stejně jako každé jiné měniče však vyžadují přísnou kalibraci."
+    },
+    {
+      "id": "aud-seg-15",
+      "type": "segment",
+      "heading": "Provozní a metrologické požadavky: audiometrická kabina a kalibrace",
+      "body": "Přesnost audiometrického vyšetření na nízkých intenzitách kolem $0\\,\\mathrm{dB\\,HL}$ vyžaduje přísné dodržení akustických a metrologických standardů:\n\n- **Audiometrická kabina (zvukotěsná komora):** tichá odhlučněná místnost se zvukově pohltivým obkladem a těsnicími dveřmi, která snižuje hluk pozadí pod limity stanovené normou **ISO 8253**. Okolní hluk by jinak maskoval slabé tóny (zejména v nízkých frekvencích, kde mají sluchátka malý pasivní útlum) a uměle zhoršoval naměřené prahy.\n- **Nedílnost sestavy audiometr + měniče:** každý audiometr tvoří **jediný kalibrovaný celek se svými konkrétními sluchátky a kostním vibrátorem** (párováno sériovými čísly). Sluchátka ani vibrátor **nelze libovolně zaměnit** z jiného přístroje bez nové elektroakustické kalibrace!\n- **Pravidelná metrologická kontrola:** audiometr podléhá v praxi každodenní biologické kontrole (poslechová zkouška bez šumů a výpadků) a **pravidelné roční objektivní kalibraci** akreditovanou laboratoří podle normy **ČSN EN ISO 389** (*Referenční nula pro kalibraci audiometrických přístrojů*):\n  - **Umělé ucho (akustická vazební dutina / ear simulator):** kalibrovaná dutina ($6\\,\\mathrm{cm^3}$ pro supraaurální nebo $2\\,\\mathrm{cm^3}$ pro insertní sluchátka) s měřicím mikrofonem a zvukoměrem ověřuje hladiny **RETSPL**, frekvenci a harmonické zkreslení.\n  - **Umělý mastoid (mechanical coupler):** přístroj simulující mechanickou impedanci lidské kůže a lebeční kosti měří výstupní sílu kostního vibrátoru (**RETFL** — *Reference Equivalent Threshold Force Level*)."
+    },
+    {
+      "id": "aud-quiz-8",
+      "type": "quiz",
+      "question": "Jakým způsobem se provádí periodická objektivní metrologická kalibrace audiometru a jaká zásada platí pro jeho měniče?",
+      "options": [
+        "Kalibruje se porovnáním se zdravým vyšetřujícím; sluchátka stejného typu lze volně prohazovat mezi přístroji.",
+        "Kalibruje se pouze elektronický atenuátor bez měničů; sluchátka a vibrátor nepodléhají kontrole podle ISO 389.",
+        "Kalibruje se jednou při výrobě pomocí tympanometru; v provozu se kontroluje jen přítlak hlavového mostu.",
+        "Kalibruje se ročně pomocí umělého ucha a umělého mastoidu; audiometr tvoří s konkrétními měniči nedílný celek."
+      ],
+      "correctIndex": 3,
+      "explanation": "Podle normy ČSN EN ISO 389 se audiometr pravidelně (zpravidla ročně) kalibruje pomocí umělého ucha (pro sluchátka, RETSPL) a umělého mastoidu (pro kostní vibrátor, RETFL). Každý přístroj je zkalibrován s konkrétními měniči a nelze je bez rekalibrace zaměňovat."
+    },
+    {
+      "id": "aud-seg-16",
+      "type": "segment",
+      "heading": "Tónová audiometrie: metodika měření vzdušného a kostního vedení",
+      "body": "**Prahová tónová audiometrie** je základní subjektivní metoda určující pro každé ucho zvlášť **sluchový práh** — nejnižší hladinu intenzity čistého tónu [dB HL], kterou pacient spolehlivě (alespoň v $50\\,\\%$ podání) zaznamená. Odpovídá na tři klíčové klinické otázky: *jak silná je porucha*, *kde je lokalizována* a *zda je výsledek věrohodný*.\n\nVyšetření porovnává dvě odlišné cesty přenosu zvuku:\n\n- **Vzdušné vedení (AC — Air Conduction):** měří se sluchátky v rozsahu **$125\\text{–}8000\\,\\mathrm{Hz}$** (klinicky rozhodující řečové frekvence jsou $500, 1000, 2000$ a $4000\\,\\mathrm{Hz}$). Testuje **celý sluchový systém** — vnější ucho, střední ucho, kochleu i centrální dráhu.\n- **Kostní vedení (BC — Bone Conduction):** měří se kostním vibrátorem na mastoidu v rozsahu **$250\\text{–}4000\\,\\mathrm{Hz}$**. **Obchází vnější a střední ucho** a hodnotí primárně funkční rezervu vnitřního ucha (kochley) a nervové dráhy.\n\n**Zásadní biofyzikální pravidlo:** kostní práh musí být vždy **stejně dobrý nebo lepší než vzdušný** ($\\mathrm{BC \\le AC}$ v dB HL, tj. na grafu výše nebo stejně; drobný rozdíl $5\\,\\mathrm{dB}$ ve prospěch AC je v rámci tolerance chyby měření). Pokud vychází AC výrazně lepší než BC, jedná se o **chybu metodiky, kalibrace nebo přiložení vibrátoru**.\n\nPři hledání prahu se standardně používá **modifikovaná metoda Hughson–Westlake (vzestupná metoda „dolů 10, nahoru 5“)**: po slyšeném tónu se intenzita sníží o $10\\,\\mathrm{dB}$, po neslyšeném zvýší o $5\\,\\mathrm{dB}$; jako práh se zapíše nejnižší hladina se 2–3 shodnými vzestupnými odpověďmi."
+    },
+    {
+      "id": "aud-seg-17",
+      "type": "segment",
+      "heading": "Standardizované značení audiogramu a průměrný sluchový práh (PTA)",
+      "body": "Výsledkem tónové audiometrie je **audiogram** — graf, v němž se na vodorovnou osu vynáší **frekvence $f$ [Hz]** v logaritmickém (oktávovém) měřítku a na svislou osu směrem **dolů** ztráta sluchu v **$[\\mathrm{dB\\,HL}]$** (od $-10$ do $120\\,\\mathrm{dB\\,HL}$). Čím níže křivka leží, tím horší je sluch.\n\nPro jednoznačnou mezinárodní čitelnost se používá **standardizované barevné a symbolické značení**:\n\n- **Pravé ucho (vždy červená barva):** vzdušné vedení nemaskované **kroužek `O`** (maskované trojúhelník $\\triangle$), body se spojují **plnou čarou**. Kostní vedení nemaskované **`<`** (špičkou doleva), maskované hranatá závorka **`[`**, body se spojují **přerušovanou čarou**.\n- **Levé ucho (vždy modrá barva):** vzdušné vedení nemaskované **křížek `X`** (maskované čtvereček $\\square$), spojeno **plnou čarou**. Kostní vedení nemaskované **`>`** (špičkou doprava), maskované **`]`**, spojeno **přerušovanou čarou**.\n- **Šipka směrem dolů u značky:** znamená **žádnou odpověď** ani na maximálním výstupu audiometru (ztráta mimo měřicí rozsah).\n\nPro číselné vyjádření praktické ztráty sluchu (např. klasifikace WHO či posudkové lékařství) se počítá **průměrný sluchový práh (PTA — Pure-Tone Average)** jako aritmetický průměr vzdušných prahů na klíčových řečových frekvencích (standardně $\\mathrm{PTA_4}$ pro **$500, 1000, 2000$ a $4000\\,\\mathrm{Hz}$**):\n\n$$\\mathrm{PTA_4} = \\frac{L_{500} + L_{1000} + L_{2000} + L_{4000}}{4}\\,[\\mathrm{dB\\,HL}]$$"
+    },
+    {
+      "id": "aud-seg-18",
+      "type": "segment",
+      "heading": "Maskování při tónové audiometrii a interaurální útlum",
+      "body": "Při výrazné **pravolevé asymetrii sluchu** hrozí závažná chyba zvaná **přeslech (cross-hearing)**: silný tón přivedený do hůře slyšícího ucha se přenese lebečními kostmi na druhou stranu hlavy a pacient jej ve skutečnosti uslyší **druhým, lépe slyšícím uchem**. Vzniká tak falešná „stínová křivka“ (*shadow curve*), která zakryje skutečnou těžkou ztrátu či hluchotu testovaného ucha.\n\nRozhodujícím fyzikálním parametrem je **interaurální útlum (IA — Interaural Attenuation)** — ztráta intenzity zvuku při průchodu z jednoho ucha do druhého:\n\n- **Vzdušné vedení — supraaurální sluchátka:** $\\mathrm{IA} \\approx \\mathbf{40\\,\\mathrm{dB}}$ (konzervativní minimum pro bezpečnost měření).\n- **Vzdušné vedení — insertní sluchátka:** $\\mathrm{IA} \\approx \\mathbf{60\\text{–}70\\,\\mathrm{dB}}$ (díky menšímu kontaktu s lebkou).\n- **Kostní vedení (BC):** $\\mathrm{IA} \\approx \\mathbf{0\\,\\mathrm{dB}}$! Protože lebka kmitá jako celek, kostní vibrátor stimuluje téměř stejně silně **obě kochley současně**.\n\n**Pravidla, kdy je nutné maskovat** (ohlušit nevyšetřované ucho kalibrovaným **úzkopásmovým šumem**):\n\n- **U vzdušného vedení (AC):** kdykoli rozdíl mezi AC testovaného ucha a BC netestovaného ucha dosáhne nebo překročí interaurální útlum (pro supraaurální sluchátka $\\mathrm{AC_{test} - BC_{netest} \\ge 40\\,\\mathrm{dB}}$).\n- **U kostního vedení (BC):** kdykoli je na testovaném uchu patrný **Air-Bone Gap $> 10\\,\\mathrm{dB}$** (aby bylo jisté, že naměřený dobrý kostní práh skutečně patří testovanému uchu, nikoli protilehlé zdravé kochlei).\n\nPři nastavování intenzity šumu (tzv. **Hoodova plató metoda**) je nutné vyhnout se **přemaskování (overmasking)** — stavu, kdy je maskovací šum tak silný, že sám přeslechne do testovaného ucha a uměle zhorší jeho práh."
+    },
+    {
+      "id": "aud-quiz-9",
+      "type": "quiz",
+      "question": "Proč je u kostního vedení nutné používat maskování netestovaného ucha mnohem častěji než u vzdušného vedení?",
+      "options": [
+        "Kostní vibrátor má interaurální útlum kolem 60 dB, takže bez šumu nedokáže stimulovat ani blízkou kochleu.",
+        "Kostní vedení má interaurální útlum přibližně 0 dB, protože vibrace lebky stimulují obě kochley téměř stejně.",
+        "Kostní vibrátor generuje širokopásmový šum, který se musí na protilehlém uchu kompenzovat čistým tónem.",
+        "Kostní vedení se měří mimo audiometrickou kabinu, proto musí šum vyrovnat hluk pozadí na druhém uchu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Lebeční kosti přenášejí vibrace z kostního vibrátoru s minimálním útlumem (IA ≈ 0 dB), takže stimulují téměř shodně obě vnitřní uši najednou. Jakmile se objeví Air-Bone Gap (> 10 dB), je nutné netestované ucho maskovat úzkopásmovým šumem, aby se vyloučil přeslech."
+    },
+    {
+      "id": "aud-seg-19",
+      "type": "segment",
+      "heading": "Klinická interpretace tónového audiogramu: typy sluchových poruch",
+      "body": "Vzájemná poloha křivek **vzdušného vedení (AC)** a **kostního vedení (BC)** na audiogramu umožňuje jednoznačně určit **typ (topickou lokalizaci) poruchy sluchu**:\n\n- **Normální sluch:** obě křivky (AC i BC) leží v normálním pásmu (typicky $\\le 20\\,\\mathrm{dB\\,HL}$) a jsou těsně u sebe bez rozestupu.\n- **Převodní porucha (CHL — Conductive Hearing Loss):** **kostní vedení (BC) je v normě** (vnitřní ucho je zdravé), zatímco **vzdušné vedení (AC) je zhoršené** (leží níže). Mezi křivkami BC a AC vzniká výrazný vertikální rozestup zvaný **Air-Bone Gap (ABG)** $\\ge 10\\text{–}15\\,\\mathrm{dB}$ (maximálně však kolem $60\\,\\mathrm{dB}$, protože při vyšší ztrátě se zvuk dostává do kochley přímo kostně). Porucha leží ve vnějším nebo středním uchu.\n- **Senzorineurální / percepční porucha (SNHL — Sensorineural Hearing Loss):** **obě křivky (AC i BC) jsou zhoršené současně a kopírují se** — **Air-Bone Gap chybí** ($\\mathrm{ABG} < 10\\,\\mathrm{dB}$). Převodní systém je v pořádku, ale je poškozena kochlea (vláskové buňky) nebo sluchový nerv a centrální dráha.\n- **Smíšená porucha (Mixed Hearing Loss):** kombinace obou mechanismů — **kostní vedení (BC) je již zhoršené** mimo normu (percepční složka) a **vzdušné vedení (AC) leží ještě výrazně níže** s přítomným **Air-Bone Gap** (převodní složka). Příkladem je starší pacient s presbyakuzí, který má zároveň zánět středního ucha nebo pokročilou otosklerózu.",
+      "image": {
+        "src": "images/aud-audiogramy-poruchy.svg",
+        "alt": "Čtyřpanelové srovnání tónových audiogramů: norma, převodní porucha s ABG, senzorineurální porucha se zářezem na 4 kHz a smíšená porucha",
+        "caption": "Obr. 3. Základní typy tónových audiogramů (pravé ucho): 1) norma, 2) převodní porucha s Air-Bone Gap, 3) senzorineurální porucha s hlukovým zářezem na 4 kHz, 4) smíšená porucha."
+      }
+    },
+    {
+      "id": "aud-seg-20",
+      "type": "segment",
+      "heading": "Typické tvary audiometrických křivek a stupně sluchové ztráty (WHO)",
+      "body": "Kromě určení typu poruchy napovídá konkrétní etiologii také **charakteristický tvar křivky** na audiogramu:\n\n- **Presbyakuze (stařecká nedoslýchavost):** oboustranný, symetrický, postupně klesající senzorineurální pokles ve **vysokých frekvencích** ($2\\text{–}8\\,\\mathrm{kHz}$), způsobený degenerací vláskových buněk u báze kochley (obvykle po 50. roce). Protože neznělé souhlásky a sykavky (*s, š, c, č, f, t, p, k*) nesou energii právě kolem **$2\\text{–}4\\,\\mathrm{kHz}$**, pacient „slyší hlasitost a melodii řeči“ (hluboké samohlásky), ale **ztrácí ostrost a porozumění**.\n- **Hlukem indukovaná porucha sluchu (noise notch):** typický V-tvarovaný senzorineurální **zářez s maximem propadu na $4\\,\\mathrm{kHz}$** (částečné zotavení na $8\\,\\mathrm{kHz}$), vznikající rezonancí zvukovodu a mechanickým přetížením báze kochley. Podle **WHO** představuje dlouhodobá expozice nad **$85\\,\\mathrm{dB}$** významné riziko trvalého poškození sluchu.\n- **Carhartův zářez (Carhart notch):** specifický zdánlivý pokles křivky **kostního vedení (BC) kolem $2\\,\\mathrm{kHz}$** (o $10\\text{–}20\\,\\mathrm{dB}$) u **otosklerózy**. Nejde o skutečné poškození kochley, ale o mechanický artefakt fixovaného třmínku, který po úspěšné operaci (stapedoplastice) vymizí.\n\n**Klasifikace stupně sluchové ztráty podle WHO** (podle $\\mathrm{PTA_4}$ na lepším uchu): **normální sluch** ($< 20\\,\\mathrm{dB}$), **lehká ztráta** ($20\\text{–}34\\,\\mathrm{dB}$), **střední ztráta** ($35\\text{–}49\\,\\mathrm{dB}$), **středně těžká ztráta** ($50\\text{–}64\\,\\mathrm{dB}$), **těžká ztráta** ($65\\text{–}79\\,\\mathrm{dB}$), **velmi těžká ztráta** ($80\\text{–}94\\,\\mathrm{dB}$) a **úplná hluchota** ($\\ge 95\\,\\mathrm{dB}$)."
+    },
+    {
+      "id": "aud-quiz-10",
+      "type": "quiz",
+      "question": "Jaký je na tónovém audiogramu jednoznačný rozdíl mezi čistě převodní a smíšenou poruchou sluchu?",
+      "options": [
+        "U převodní poruchy je kostní vedení v normě, zatímco u smíšené poruchy je zhoršené kostní vedení a navíc přítomen ABG.",
+        "U převodní poruchy chybí Air-Bone Gap, zatímco u smíšené poruchy leží křivka kostního vedení vždy pod vzdušným vedením.",
+        "U převodní poruchy jsou postiženy výhradně vysoké frekvence nad 4 kHz, zatímco u smíšené poruchy klesá jen 250 Hz.",
+        "U převodní poruchy se na audiogramu kreslí jen vzdušné vedení, zatímco u smíšené poruchy se měří jen kostní vedení."
+      ],
+      "correctIndex": 0,
+      "explanation": "U čistě převodní poruchy je vnitřní ucho intaktní, takže křivka BC zůstává v normě (≤ 20 dB HL) a pokles vykazuje jen AC (vzniká ABG). U smíšené poruchy je již poškozena i kochlea/nerv (BC je mimo normu) a k tomu se přidává převodní složka (AC je ještě níže než BC → přítomen ABG)."
+    },
+    {
+      "id": "aud-quiz-11",
+      "type": "quiz",
+      "question": "Který typický nález na tónovém audiogramu je charakteristický pro chronické poškození sluchu nadměrným hlukem?",
+      "options": [
+        "Izolovaný převodní Air-Bone Gap v nízkých frekvencích 125–500 Hz při zcela normálním kostním vedení.",
+        "Zdánlivý pokles křivky kostního vedení na 2 kHz (Carhartův zářez) mizící po operaci středoušních kůstek.",
+        "Senzorineurální zářez (noise notch) s maximálním propadem AC i BC kolem 4 kHz a lepším prahem na 8 kHz.",
+        "Symetrický pokles prahů výhradně na 250 Hz při zcela zachovaném prahu v celém pásmu 2–8 kHz."
+      ],
+      "correctIndex": 2,
+      "explanation": "Chronická expozice hluku (nad 85 dB) typicky poškozuje oblast báze kochley odpovídající frekvenci 4 kHz (tzv. noise notch — senzorineurální zářez v AC i BC s částečným návratem křivky na 8 kHz). Carhartův zářez na 2 kHz v BC je naproti tomu typický pro otosklerózu."
+    },
+    {
+      "id": "aud-seg-21",
+      "type": "segment",
+      "heading": "Etiologie, subjektivní projevy poruch sluchu, recruitment a tinnitus",
+      "body": "Převodní a percepční poruchy se zásadně liší nejen příčinami, ale i tím, jak pacient subjektivně vnímá zvuk a jak reaguje na korekci sluchadlem:\n\n- **Převodní porucha:** nejčastější příčiny zahrnují **mazovou zátku**, perforaci bubínku, akutní či chronický **zánět středního ucha (otitis media)**, dysfunkci Eustachovy trubice, poranění kůstek a **otosklerózu**. Ztráta bývá rovnoměrná nebo větší v hlubších tónech. Pacient vnímá nadprahové zvuky proporcionálně tišeji (bez zkreslení) a svůj vlastní hlas slyší dunivě (**autofonie**). Sluchadla i chirurgická léčba (kofochirurgie) mají obvykle výborný efekt.\n- **Senzorineurální (percepční) porucha:** příčinou jsou vrozené genetické vady, infekce (viry, bakterie), ototoxické léky, hluk, cévní poruchy (náhlá ztráta sluchu), presbyakuze nebo **vestibulární schwannom (neurinom akustiku)** způsobující jednostrannou poruchu. Typickým projevem kochleární léze je **recruitment fenomén** — poškozená kochlea má zúžený dynamický rozsah, takže zvuky nad sluchovým prahem vnímá **neúměrně rychle jako příliš hlasité až nepříjemné**. To komplikuje nastavení sluchadel (nutnost nelineární komprese zesílení).\n- **Tinnitus:** subjektivní vjem pískání, hučení nebo zvonění bez vnějšího akustického zdroje. Vzniká jako patologická neurální aktivita v centrálním sluchovém systému (často v reakci na periferní poškození kochley); terapie se zaměřuje na snížení jeho vědomého vnímání (zvukové generátory, habituace, léčba základní poruchy)."
+    },
+    {
+      "id": "aud-seg-22",
+      "type": "segment",
+      "heading": "Metodická úskalí a zdroje chyb v tónové audiometrii",
+      "body": "Protože je tónová audiometrie subjektivní vyšetření závislé na technice měření i poctivé spolupráci pacienta, musí klinik i biomedicínský inženýr aktivně rozpoznávat typické zdroje chyb:\n\n- **Opomenuté maskování při asymetrii:** pokud vyšetřující nemaskuje lépe slyšící ucho při rozdílu $\\ge 40\\,\\mathrm{dB}$ (AC) nebo při ABG (BC), objeví se na audiogramu **stínová křivka (shadow curve)** — hluché ucho se jeví jako středně nedoslýchavé s falešným převodním nálezem.\n- **Kolaps zvukovodu:** silný přítlak supraaurálních sluchátek může u starších pacientů nebo malých dětí stlačit chrupavčitou část zvukovodu a mechanicky jej uzavřít. Na audiogramu vzniká **falešný Air-Bone Gap zejména ve vysokých frekvencích ($2\\text{–}8\\,\\mathrm{kHz}$)**; řešením je použití **insertních sluchátek** nebo vložení krátké opěrné trubičky.\n- **Simulace a agravace (neorganická ztráta sluchu):** pacient vědomě předstírá ztrátu sluchu nebo ji zveličuje (např. z posudkových důvodů). Varovnými signály jsou extrémní výkyvy prahů při opakovaném měření, rozpor s běžnou komunikací v ordinaci a neshoda s objektivními metodami (OAE, BERA) či se speciálním **Stengerovým testem**.\n- **Technické a provozní chyby:** nevhodně umístěný kostní vibrátor (dotyk s boltcem), nedostatečně odhlučněná místnost (falešný pokles v hlubokých tónech), unavený pacient nebo nepozorované rytmické podávání tónů (pacient reaguje na rytmus, nikoli na zvuk)."
+    },
+    {
+      "id": "aud-quiz-12",
+      "type": "quiz",
+      "question": "U staršího pacienta vyšetřovaného supraaurálními sluchátky se na audiogramu objevil nečekaný Air-Bone Gap 20 dB na frekvencích 4–8 kHz, ale tympanogram je zcela normální (typ A). Jaká je nejpravděpodobnější metodická příčina?",
+      "options": [
+        "Recruitment fenomén vnitřních vláskových buněk způsobující přecitlivělost na hluboké tóny.",
+        "Přítomnost spontánních otoakustických emisí rušících měřicí tón nad 4 kHz.",
+        "Nedostatečný přítlak kostního vibrátoru vedoucí ke zlepšení prahu vzdušného vedení.",
+        "Kolaps zevního zvukovodu tlakem sluchátek, který lze ověřit a odstranit insertními sluchátky."
+      ],
+      "correctIndex": 3,
+      "explanation": "Supraaurální sluchátka mohou u pacientů s povolenou chrupavkou stlačit a uzavřít zvukovod (kolaps zvukovodu), což vytváří falešný převodní Air-Bone Gap typicky ve vysokých frekvencích (2–8 kHz) při normálním tympanogramu. Opakování měření s insertními sluchátky chybu spolehlivě odstraní."
+    },
+    {
+      "id": "aud-seg-23",
+      "type": "segment",
+      "heading": "Slovní audiometrie: princip, indikace a klíčové parametry",
+      "body": "**Slovní (řečová) audiometrie** hodnotí schopnost pacienta reálně **rozumět mluvenému slovu** v tichu (příp. na pozadí šumu). Na rozdíl od čistých tónů představuje řeč komplexní, časově proměnný akustický signál. V České republice se používá standardizovaný soubor **Česká slovní audiometrie (ČSA, Hložek 1994)** sestávající z foneticky vyvážených desítkových sad jednoslabičných až víceslabičných slov; vyšetřuje se standardně **pouze vzdušným vedením**.\n\n**Hlavní indikace:** zhodnocení skutečného komunikačního handicapu (pacient s presbyakuzí často tvrdí, že „slyší, ale nerozumí“), volba a **ověřování efektu sluchadel, kochleárních implantátů a kofochirurgie**, a diferenciální diagnostika kochleárních vs. retrokochleárních lézí.\n\nZ křivky závislosti procenta správně zopakovaných slov na intenzitě [dB HL] se odečítají klíčové parametry:\n\n- **SDT (Speech Detection Threshold — práh detekce řeči):** nejnižší intenzita [dB], při níž pacient zaznamená přítomnost řeči, ale slovům ještě nerozumí (začátek křivky, odpovídá nejlepšímu tónovému prahu).\n- **SRT (Speech Reception / Recognition Threshold — práh porozumění):** hladina intenzity [dB], při které pacient správně zopakuje **$50\\,\\%$ slov** (měla by přibližně odpovídat $\\mathrm{PTA}$).\n- **MDS / WRS (Maximum Discrimination Score / Word Recognition Score):** nejvyšší dosažené procento porozumění bez ohledu na intenzitu. Z něj se počítá **ztráta rozumění (DL — Discrimination Loss):** $\\mathrm{DL} = 100 - \\mathrm{MDS}\\,[\\%]$.\n- **SDS (Speech Discrimination Score — skóre rozumění na konverzační hladině):** procento porozumění při **$60\\,\\mathrm{dB}$** (užitečný ukazatel praktické komunikace a efektu léčby)."
+    },
+    {
+      "id": "aud-seg-24",
+      "type": "segment",
+      "heading": "Tvary slovních audiogramů a rollover fenomén",
+      "body": "Tvar a poloha křivky slovní audiometrie zásadně přispívají k rozlišení místa poškození sluchové dráhy:\n\n- **Normální sluch:** strmá S-křivka začínající kolem $10\\,\\mathrm{dB}$ (SDT), dosahující $50\\,\\%$ (SRT) přibližně kolem $20\\text{–}25\\,\\mathrm{dB}$ a **$100\\,\\%$ porozumění** kolem $40\\text{–}50\\,\\mathrm{dB}$.\n- **Převodní porucha:** křivka má normální strmý tvar a **dosahuje plných $100\\,\\%$ porozumění ($\\mathrm{MDS} = 100\\,\\%$)**, je pouze **paralelně posunuta doprava** o hodnotu převodní ztráty. Jakmile řeč dostatečně zesílíme, zdravá kochlea ji bezchybně dekóduje.\n- **Kochleární (senzorineurální) porucha:** křivka je posunuta doprava, má plošší sklon a dosahuje **plató pod $100\\,\\%$** ($\\mathrm{MDS} < 100\\,\\%$, nenulová ztráta rozumění $\\mathrm{DL}$). Dalším zesilováním řeči se porozumění již nezlepšuje, protože poškozené vláskové buňky zkreslují frekvenční spektrum hlásek.\n- **Retrokochleární porucha (např. neurinom akustiku):** křivka vykazuje typický **rollover fenomén** — po dosažení určitého maxima porozumění při **dalším zvyšování intenzity řeči porozumění prudce klesá** (zvonovitý tvar křivky). Příčinou je desynchronizace a vyčerpání poškozených vláken sluchového nervu při vysoké intenzitě podnětu.\n\n**Úskalí slovní audiometrie:** závislost na jazykové vybavenosti, kognitivních schopnostech pacienta, únavě a dodržení akustických podmínek (u dětí vyžaduje speciální dětské sady slov či obrázkové testy).",
+      "image": {
+        "src": "images/aud-slovni-audiogram.svg",
+        "alt": "Graf typických křivek slovní audiometrie pro normu, převodní, kochleární a retrokochleární poruchu (rollover) s vyznačením SDT, SRT a SDS",
+        "caption": "Obr. 4. Typické křivky slovní audiometrie: norma (zelená), převodní porucha (posun doprava na 100 %), kochleární porucha (plató < 100 %) a retrokochleární porucha s rollover poklesem."
+      }
+    },
+    {
+      "id": "aud-quiz-13",
+      "type": "quiz",
+      "question": "Co je na křivce slovní audiometrie charakteristickým znakem tzv. rollover fenoménu a na jakou lokalizaci léze ukazuje?",
+      "options": [
+        "Křivka je pouze paralelně posunuta doprava a spolehlivě dosahuje 100 % porozumění; ukazuje na převodní vadu.",
+        "Křivka začíná až nad 60 dB, ale od 80 dB drží stabilní plató na 90 %; ukazuje na otosklerózu třmínku.",
+        "Po dosažení maxima porozumění křivka při dalším zvyšování intenzity klesá; ukazuje na retrokochleární lézi.",
+        "Hodnota SDT je totožná s hodnotou SRT na 50 % bez jakéhokoli náběhu křivky; ukazuje na simulaci pacienta."
+      ],
+      "correctIndex": 2,
+      "explanation": "Rollover fenomén znamená paradoxní pokles porozumění řeči při dalším zvyšování intenzity signálu nad dosažené maximum. Je silným klinickým indikátorem retrokochleární léze (např. vestibulárního schwannomu na n. VIII) a vyžaduje další vyšetření (BERA, MRI)."
+    },
+    {
+      "id": "aud-seg-25",
+      "type": "segment",
+      "heading": "Otoakustické emise (OAE): biofyzikální podstata a princip snímání",
+      "body": "**Otoakustické emise (OAE)**, objevené britským fyzikem prof. **Davidem Kempem v roce 1978**, jsou extrémně slabé akustické signály generované přímo uvnitř zdravého vnitřního ucha. Jedná se o **objektivní, neinvazivní a rychlou** metodu nevyžadující žádnou aktivní spolupráci pacienta.\n\n**Biofyzikální mechanismus:** OAE vznikají jako vedlejší mechanický produkt činnosti **vnějších vláskových buněk (OHC)** — aktivního kochleárního zesilovače. Elektromotilní kmity OHC se šíří zpětně tekutinou kochley k oválnému okénku, rozkmitají řetězec středoušních kůstek i bubínek a vyzáří se jako velmi tichý zvuk do zevního zvukovodu.\n\n**Technické provedení:** do zevního zvukovodu se vloží malá měkká **OAE sonda** obsahující:\n\n- **1–2 miniaturní reproduktory** (vysílají akustický stimul — klik nebo dva čisté tóny),\n- **vysoce citlivý nízkošumový mikrofon** (zachycuje zpětnou odezvu řádu $-10$ až $+20\\,\\mathrm{dB\\,SPL}$).\n\nAby přístroj odlišil slabou OAE od okolního a fyziologického šumu (dýchání, cévní pulzace), používá **časové oknování** a **synchronní průměrování** stovek odezev. **Zásadní klinické omezení:** pro zachycení OAE musí být v pořádku nejen OHC v kochlei, ale také **průchodné vnější a střední ucho** (mazová zátka či výpotek ve středouší zablokují průchod stimulu i návrat emise). Navíc OAE **nevyšetřují sluchový nerv ani mozek** (u sluchové neuropatie mohou být OAE přítomné při těžké hluchotě) a mizí již při ztrátě sluchu nad **$\\sim 30\\,\\mathrm{dB\\,HL}$**."
+    },
+    {
+      "id": "aud-seg-26",
+      "type": "segment",
+      "heading": "Typy otoakustických emisí (SOAE, TEOAE, DPOAE) a novorozenecký screening",
+      "body": "Podle způsobu vzniku a použité akustické stimulace rozlišujeme tři základní typy otoakustických emisí:\n\n- **SOAE (Spontaneous OAE — spontánní):** úzkopásmové tonální zvuky (obvykle v pásmu **$1\\text{–}2\\,\\mathrm{kHz}$**), které zdravá kochlea vydává nepřetržitě i **bez jakéhokoli vnějšího podnětu**. Vyskytují se přibližně u **$70\\,\\%$ osob s normálním sluchem** (častěji u žen a na pravém uchu), dotyčný je sám neslyší. Protože chybějí i u části zdravých lidí, nevyužívají se rutinně ke screeningu.\n- **TEOAE (Transient-Evoked OAE — tranzientní):** evokovaná odpověď na **krátký širokopásmový akustický klik** (trvání cca $80\\,\\mathrm{\\mu s}$). Snímají se v časovém okně cca $2{,}5\\text{–}20\\,\\mathrm{ms}$ po kliku a pokrývají pásmo přibližně **$500\\text{–}6000\\,\\mathrm{Hz}$**. Jsou přítomny prakticky u všech zdravých uší (do ztráty cca $30\\,\\mathrm{dB\\,HL}$) a představují **hlavní metodu plošného novorozeneckého screeningu sluchu v porodnicích**.\n- **DPOAE (Distortion-Product OAE — distorzní produkt):** vznikají v důsledku **nelineárního intermodulačního zkreslení** v kochlei při současné stimulaci **dvěma čistými tóny** o blízkých frekvencích $f_1$ a $f_2$ (optimální poměr $f_2 / f_1 \\approx 1{,}22$). Nejsilnější a klinicky měřená komponenta leží na kubické distorzní frekvenci:\n\n$$f_{\\mathrm{DP}} = 2f_1 - f_2$$\n\nHladina DPOAE bývá o **$50\\text{–}60\\,\\mathrm{dB}$** níže než hladina budicích tónů. Oproti TEOAE umožňují DPOAE **detailní frekvenčně specifické mapování stavu OHC** (tzv. DP-gram) až do vysokých frekvencí ($8\\text{–}10\\,\\mathrm{kHz}$), což je cenné při sledování ototoxicity a poškození hlukem."
+    },
+    {
+      "id": "aud-quiz-14",
+      "type": "quiz",
+      "question": "Jaký je princip vzniku distorzních otoakustických emisí (DPOAE) a na jaké frekvenci se nejčastěji měří nejsilnější odezva?",
+      "options": [
+        "Vznikají nelineární intermodulací dvou současných tónů f1 a f2 na vnějších vláskových buňkách; měří se na 2f1 − f2.",
+        "Vznikají jako odezva na jediný širokopásmový klik na vnitřních vláskových buňkách; měří se vždy pevně na 226 Hz.",
+        "Vznikají spontánně bez jakéhokoli akustického stimulu v mozkovém kmeni; měří se v okně 2–10 ms na 4 kHz.",
+        "Vznikají mechanickým odrazem tónu od ušního bubínku při změně tlaku; měří se na součtové frekvenci f1 + f2."
+      ],
+      "correctIndex": 0,
+      "explanation": "DPOAE vznikají nelineární intermodulací dvou primárních tónů f1 a f2 (f2/f1 ≈ 1,22) v aktivním kochleárním zesilovači (vnější vláskové buňky). Nejvýraznější a klinicky vyhodnocovaný distorzní produkt leží na frekvenci 2f1 − f2."
+    },
+    {
+      "id": "aud-seg-27",
+      "type": "segment",
+      "heading": "Sluchové evokované potenciály (AEP): synchronní průměrování a dělení podle latence",
+      "body": "**Sluchové evokované potenciály (AEP — Auditory Evoked Potentials / ERA)** představují objektivní registraci **bioelektrické odezvy** jednotlivých etáží sluchové dráhy (od kochley přes sluchový nerv a mozkový kmen až po sluchovou kůru) po prezentaci definovaného akustického stimulu.\n\n**Technická výzva zpracování signálu:** AEP se snímají povrchovými EEG elektrodami z hlavy (typicky vertex/čelo proti mastoidu nebo ušnímu lalůčku). Jejich amplituda je však extrémně nízká (u kmenových potenciálů jen **$0{,}1\\text{–}0{,}5\\,\\mathrm{\\mu V}$**), takže jsou zcela zanořené v mnohonásobně silnějším spontánním EEG ($20\\text{–}100\\,\\mathrm{\\mu V}$) a svalovém EMG šumu. Extrakci umožňuje **synchronní průměrování (averaging)** $N$ časově vázaných úseků (typicky $N = 1000\\text{–}4000$ kliků): zatímco náhodný šum se průměrováním vyruší, časově konstantní evokovaná odpověď se zachová a poměr signál/šum (**SNR**) vzroste úměrně **$\\sqrt{N}$**.\n\nPodle doby od vyslání stimulu (**latenčního okna**), jež přímo odpovídá anatomické úrovni sluchové dráhy, dělíme AEP do tří skupin:\n\n- **Časné potenciály (0–10 ms):**\n  - **Elektrokochleografie (ECochG, $0\\text{–}4\\,\\mathrm{ms}$):** snímá aktivitu samotné kochley (mikrofonní a sumační potenciál) a distálního konce n. VIII.\n  - **Kmenové potenciály (BERA / ABR / BAEP, $2\\text{–}10\\,\\mathrm{ms}$):** odpověď sluchového nervu a jader mozkového kmene.\n- **Potenciály středních latencí (AMLR / MERA, $15\\text{–}50\\,\\mathrm{ms}$):** generovány v thalamu a primární sluchové kůře.\n- **Pozdní / kortikální potenciály (CAEP / LLAEP / CERA, $50\\text{–}500\\,\\mathrm{ms}$ i více):** odrážejí vyšší korové zpracování zvuku a kognitivní funkce (např. vlna P300); na rozdíl od BERA jsou silně ovlivněny spánkem, pozorností a sedací."
+    },
+    {
+      "id": "aud-seg-28",
+      "type": "segment",
+      "heading": "Kmenové potenciály BERA / ABR / BAEP: vlny I–V a klinické aplikace",
+      "body": "**BERA** (*Brainstem Evoked Response Audiometry* — užíváno foniatry), **ABR** (*Auditory Brainstem Response* — současný mezinárodní standard) a **BAEP** (*Brainstem Auditory Evoked Potentials* — neurologické označení) jsou tři synonyma pro nejčastěji používané objektivní elektrofyziologické vyšetření sluchu. Zásadní výhodou je, že kmenové potenciály **nejsou ovlivněny spánkem ani celkovou anestezií**, takže je lze spolehlivě měřit u spících novorozenců i na operačním sále.\n\nV časovém okně $0\\text{–}10\\,\\mathrm{ms}$ po akustickém kliku lze identifikovat až 7 vln, z nichž klinicky klíčových je prvních **pět vln (I–V)** a jejich hlavní anatomické generátory:\n\n- **Vlna I (~1,5 ms):** distální část *n. cochlearis* (vstupní bod do sluchového nervu).\n- **Vlna II (~2,6 ms):** proximální *n. cochlearis* a kochleární jádra.\n- **Vlna III (~3,7 ms):** horní olivární komplex (most).\n- **Vlna IV (~4,8 ms):** *lemniscus lateralis*.\n- **Vlna V (~5,7 ms):** *colliculus inferior* (střední mozek). **Vlna V je nejvýraznější a nejstálejší** — při postupném snižování intenzity kliku přetrvává nejdéle a její práh vymizení slouží k **objektivnímu odhadu sluchového prahu** (s přesností cca $\\pm 10\\,\\mathrm{dB}$ v pásmu $2\\text{–}4\\,\\mathrm{kHz}$).\n\n**Dvě hlavní klinické aplikace BERA/ABR:**\n\n- **Audiologická (prahová):** objektivní určení prahu sluchu u **novorozenců, malých dětí, mentálně postižených, pacientů v kómatu či při podezření na simulaci**.\n- **Neurologická / otoneurologická:** měření absolutních latencí a **mezivlnových intervalů** (zejména **interval I–V**, norma cca $4{,}0\\,\\mathrm{ms}$). Jednostranné prodloužení intervalu I–V (a pravolevý rozdíl latence vlny V $> 0{,}2\\text{–}0{,}4\\,\\mathrm{ms}$) je citlivým příznakem **retrokochleární léze** (typicky **neurinomu akustiku / vestibulárního schwannomu**). Speciální aplikací je **peroperační neurofyziologický monitoring** při operacích mostomozečkového koutu.",
+      "image": {
+        "src": "images/aud-oae-bera.svg",
+        "alt": "Vlevo princip otoakustických emisí (OAE sonda a vnější vláskové buňky), vpravo typická křivka kmenových potenciálů BERA/ABR s vlnami I–V v okně 0–10 ms",
+        "caption": "Obr. 5. A) Schéma měření OAE (TEOAE, DPOAE, SOAE) z vnějších vláskových buněk; B) typická křivka BERA/ABR s vlnami I–V, klíčovou vlnou V a mezivlnovým intervalem I–V."
+      }
+    },
+    {
+      "id": "aud-quiz-15",
+      "type": "quiz",
+      "question": "Která vlna kmenových evokovaných potenciálů BERA/ABR je nejstálejší pro objektivní odhad sluchového prahu a jaký nález budí podezření na neurinom akustiku?",
+      "options": [
+        "Nejstálejší je vlna I (n. cochlearis); na neurinom akustiku ukazuje její zkrácení pod 1 ms na obou uších.",
+        "Nejstálejší je vlna V (colliculus inferior); na neurinom akustiku ukazuje prodloužení intervalu I–V na postižené straně.",
+        "Nejstálejší je kortikální vlna P300 (300 ms); na neurinom akustiku ukazuje vymizení odezvy během spánku.",
+        "Nejstálejší je vlna III (horní oliva); na neurinom akustiku ukazuje zkrácení latence vlny V při tichých klicích."
+      ],
+      "correctIndex": 1,
+      "explanation": "Vlna V (generovaná v colliculus inferior kolem 5,5–5,8 ms) má nejvyšší stabilitu a přetrvává až těsně k prahu sluchu, proto slouží k objektivnímu odhadu prahu. Retrokochleární léze (např. vestibulární schwannom / neurinom akustiku) zpomalují vedení sluchovým nervem, což prodlouží mezivlnový interval I–V a absolutní latenci vlny V na postižené straně."
+    },
+    {
+      "id": "aud-seg-29",
+      "type": "segment",
+      "heading": "ASSR (Auditory Steady-State Response) a srovnání s klikovou BERA",
+      "body": "**ASSR (Auditory Steady-State Response — sluchové stacionární evokované odpovědi)** je moderní objektivní elektrofyziologická metoda, která zásadně doplňuje klasickou klikovou BERA.\n\n**Princip metody:** Namísto krátkých širokopásmových kliků (které u BERA budí především oblast $2\\text{–}4\\,\\mathrm{kHz}$ a nedávají přesnou informaci o hlubokých tónech) stimuluje ASSR ucho **kontinuálními čistými tóny** (nosné frekvence **$500, 1000, 2000$ a $4000\\,\\mathrm{Hz}$**), jež jsou periodicky **amplitudově a/nebo frekvenčně modulovány (AM/FM)** modulační frekvencí typicky **$80\\text{–}100\\,\\mathrm{Hz}$** (pro spící kojence a dospělé, méně citlivé na spánek) nebo $40\\,\\mathrm{Hz}$ (pro bdělé dospělé). Snímaný EEG signál se nehodnotí vizuálně v časové oblasti, ale **automatizovanou statistickou spektrální analýzou (FFT)** — přístroj testuje, zda se ve spektru EEG objevila statisticky významná fáze a amplituda přesně na modulační frekvenci.\n\n**Klíčové výhody ASSR oproti klasické BERA:**\n\n- **Vysoká frekvenční specifičnost:** umožňuje sestavit **objektivní odhadovaný audiogram** zvlášť na $500, 1000, 2000$ a $4000\\,\\mathrm{Hz}$, což je nezbytné pro přesné nastavení sluchadel u kojenců.\n- **Vyšší maximální intenzita stimulace:** kontinuální tóny lze bezpečně prezentovat až do **$110\\text{–}120\\,\\mathrm{dB\\,HL}$** (kliková BERA končí kolem $90\\text{–}100\\,\\mathrm{dB\\,nHL}$), takže ASSR rozliší zbytky sluchu u těžkých ztrát a slouží k **indikaci kochleárního implantátu**.\n- **Paralelní měření (dichotické a multifrekvenční):** díky odlišným modulačním frekvencím lze měřit **obě uši a 4 frekvence současně**, což výrazně zkracuje čas vyšetření.\n\nNaopak pro **neurologickou diagnostiku vedení kmenem** (latence vln I–V u neurinomu akustiku) zůstává nenahraditelným standardem **BERA/ABR**."
+    },
+    {
+      "id": "aud-quiz-16",
+      "type": "quiz",
+      "question": "Jakou zásadní diagnostickou výhodu poskytuje metoda ASSR oproti klasickému vyšetření klikovou BERA při nastavování sluchadel u kojenců?",
+      "options": [
+        "Dokáže nahradit tympanometrii a přímo zobrazit křivky Jergerovy klasifikace pro středoušní výpotek.",
+        "Přesněji měří mezivlnový interval I–V v časové oblasti pro vyloučení neurinomu sluchového nervu.",
+        "Nevyžaduje povrchové EEG elektrody, protože snímá pouze zpětný akustický signál mikrofonem ve zvukovodu.",
+        "Poskytuje frekvenčně specifický objektivní odhad prahu (500–4000 Hz) až do velmi těžkých ztrát sluchu."
+      ],
+      "correctIndex": 3,
+      "explanation": "Klasický klik u BERA odráží hlavně oblast 2–4 kHz a končí kolem 90–100 dB. ASSR využívá kontinuální AM/FM modulované tóny na 500, 1000, 2000 a 4000 Hz (až do ~110–120 dB HL) se statistickou detekcí ve frekvenční oblasti, takže poskytuje objektivní frekvenčně specifický audiogram pro nastavení sluchadel i indikaci kochleárního implantátu."
+    },
+    {
+      "id": "aud-seg-30",
+      "type": "segment",
+      "heading": "Systém screeningu sluchu a princip křížové kontroly (cross-check) v praxi",
+      "body": "Včasný záchyt vrozených i získaných poruch sluchu je zcela zásadní pro správný vývoj řeči, kognice a sociálního začlenění. V České republice je proto zaveden vícestupňový **systém screeningu sluchu**:\n\n- **1. Novorozenecký screening v porodnici (2.–4. den života):** plošné vyšetření pomocí **TEOAE** (u rizikových novorozenců z JIP se pro riziko sluchové neuropatie doplňuje automatizované **aABR**). Při nevýbavném výsledku následuje **rescreening** a při přetrvávajícím podezření komplexní foniatrická diagnostika (**tympanometrie, BERA, ASSR**).\n- **2. Preventivní prohlídky u praktického lékaře pro děti a dorost:** orientační zkoušky reakcí na zvuk a šepot.\n- **3. Screening sluchu v 5 letech věku:** povinné preventivní vyšetření **prahovou tónovou audiometrií** na ORL/foniatrii před nástupem do základní školy k odhalení pozdně manifestních či středoušních vad.\n\n**Princip křížové kontroly (cross-check principle):** žádný jednotlivý audiologický test by neměl stát osamoceně. Výsledky subjektivních a objektivních metod se musí vzájemně potvrzovat:\n\n- **Převodní porucha:** na tónovém audiogramu ABG, Rinne negativní, Weber do nemocného ucha, tympanogram typ B/C/$A_s$, nevýbavné OAE a stapediální reflexy, slovní audiogram dosahuje $100\\,\\%$.\n- **Kochleární porucha:** AC = BC bez ABG, Rinne pozitivní, Weber do zdravého ucha, tympanogram typ A, OAE vymizelé (nad 30 dB), slovní audiogram plató $< 100\\,\\%$, BERA ukazuje zvýšený práh vlny V s normálním intervalem I–V.\n- **Retrokochleární porucha:** jednostranný pokles AC = BC, slovní audiogram s **rollover fenoménem**, vyhaslý stapediální reflex, **prodloužený interval I–V na BERA**, přičemž OAE mohou zůstat překvapivě zachovány (funkční OHC při poškozeném nervu)."
+    },
+    {
+      "id": "aud-quiz-17",
+      "type": "quiz",
+      "question": "U pacienta s jednostranným nálezem vpravo zjistíme: tympanogram typu A, přítomné OAE, výrazný rollover na slovním audiogramu a prodloužení intervalu I–V na BERA. Kde je porucha nejpravděpodobněji lokalizována?",
+      "options": [
+        "Ve zevním zvukovodu v důsledku kolapsu chrupavky nebo obturující mazové zátky.",
+        "Ve středním uchu při sekretorické otitidě s výpotkem blokujícím pohyb bubínku.",
+        "V retrokochleární oblasti (sluchový nerv n. VIII či kmen), např. u vestibulárního schwannomu.",
+        "Izolovaně ve vnějších vláskových buňkách báze kochley v důsledku chronické hlukové zátěže."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tympanogram typu A vylučuje středoušní patologii a zachované OAE potvrzují funkční vnější vláskové buňky v kochlei. Kombinace rollover fenoménu ve slovní audiometrii a prodloužení mezivlnového intervalu I–V na BERA je klasickým obrazem retrokochleární léze (n. VIII / neurinom akustiku)."
+    }
+  ]
+}

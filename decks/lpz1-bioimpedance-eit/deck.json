@@ -1,0 +1,407 @@
+{
+  "id": "lpz1-bioimpedance-eit",
+  "title": "LPZ I: Bioimpedanční metody (BEI) a EIT",
+  "items": [
+    {
+      "id": "eit-seg-1",
+      "type": "segment",
+      "heading": "Pasivní elektrické vlastnosti tkání: odpor, rezistivita, konduktivita, permitivita a admitance",
+      "body": "**Pasivní elektrické vlastnosti biologických tkání** popisují, jak tkáň reaguje na vnější elektrické pole či přivedený elektrický proud, aniž by sama generovala akční potenciály. Tvoří fyzikální základ všech **bioimpedančních metod (BEI)** a **elektrické impedanční tomografie (EIT)**.\n\nZákladní skalární a materiálové veličiny definujeme následovně:\n\n- **Elektrický odpor ($R$ — rezistance):** poměr napětí $U$ a stejnosměrného proudu $I$ podle Ohmova zákona: $$R = \\frac{U}{I} \\quad [\\Omega]$$\n- **Elektrická vodivost ($G$ — konduktance):** schopnost součástky či tkáně vést proud, převrácená hodnota odporu: $G = \\frac{1}{R}\\,[\\mathrm{S}]$ (siemens).\n- **Měrný elektrický odpor (rezistivita $\\rho$):** materiálová konstanta udávající odpor vodiče jednotkové délky $l$ a jednotkového průřezu $S$: $$\\rho = R \\cdot \\frac{S}{l} \\quad [\\Omega\\cdot\\mathrm{m}]$$\n- **Měrná elektrická vodivost (konduktivita $\\sigma$):** převrácená hodnota rezistivity: $$\\sigma = \\frac{1}{\\rho} \\quad [\\mathrm{S\\cdot m^{-1}} = \\Omega^{-1}\\cdot\\mathrm{m^{-1}}]$$\n- **Elektrická permitivita ($\\varepsilon$):** míra polarizovatelnosti (rozdělení elektrického náboje) uvnitř látky vlivem vnějšího elektrického pole; vyjadřuje míru zeslabení elektrické síly prostředím ($\\varepsilon = \\varepsilon_0 \\cdot \\varepsilon_r$) a přímo určuje **kapacitu ($C$)** buněčných struktur.\n- **Admitance ($Y$):** převrácená hodnota komplexní impedance pro střídavý proud: $Y = \\frac{1}{Z} = G + jB\\,[\\mathrm{S}]$, kde $B$ je susceptance."
+    },
+    {
+      "id": "eit-seg-2",
+      "type": "segment",
+      "heading": "Komplexní impedance Z, kapacitní reaktance X_C a fázový posun φ",
+      "body": "Při průchodu **střídavého harmonického proudu** o úhlové frekvenci $\\omega = 2\\pi f$ nestačí popisovat biologickou tkáň pouze čistým odporem $R$, protože buněčné membrány vykazují výrazné **kapacitní vlastnosti**. Celkový zdánlivý odpor prostředí a vzájemný časový posun mezi napětím a proudem popisuje **komplexní elektrická impedance ($Z$)**:\n\n$$Z = \\frac{\\mathbf{U}}{\\mathbf{I}} = R + jX = |Z|\\,e^{j\\varphi} = |Z|(\\cos\\varphi + j\\sin\\varphi) \\quad [\\Omega]$$\n\nkde reálná část $R$ je **rezistance** (odporová složka způsobující disipaci energie na teplo) a imaginární část $X$ je **reaktance** (jalová složka spojená s akumulací energie v elektrickém nebo magnetickém poli). Velikost (modul) impedance a **fázový úhel ($\\varphi$)** jsou dány vztahy:\n\n$$|Z| = \\sqrt{R^2 + X^2}, \\qquad \\varphi = \\operatorname{arctg}\\left(\\frac{X}{R}\\right)$$\n\nChování základních pasivních prvků v obvodu střídavého proudu:\n\n- **Rezistor ($Z_R = R$):** proud a napětí jsou ve fázi ($\\varphi = 0$), nezávisí na frekvenci.\n- **Cívka / induktance ($Z_L = j\\omega L$, $X_L = \\omega L$):** proud se za napětím **zpožďuje** o $\\pi/2$ ($+90^\\circ$ pro impedanci). Indukční vlastnosti jsou v biologických tkáních zanedbatelné.\n- **Kondenzátor / kapacitance ($Z_C = \\frac{1}{j\\omega C} = -j\\frac{1}{\\omega C}$):** kapacitní reaktance je záporná ($X_C = -\\frac{1}{\\omega C} = -\\frac{1}{2\\pi f C}$) a klesá s rostoucí frekvencí. **Proud předbíhá napětí** až o $\\pi/2$ ($90^\\circ$).\n\nBiologická tkáň má z elektrického hlediska charakter **RC článku** — její reaktance je kapacitní ($X < 0$), impedance leží ve 4. kvadrantu komplexní roviny a **střídavý proud v tkáni předbíhá napětí** o fázový úhel $\\varphi$ (v klinické praxi se úhel často udává jako kladná velikost fázového úhlu $|\\varphi|$ v rozsahu $2^\\circ\\text{–}10^\\circ$)."
+    },
+    {
+      "id": "eit-quiz-1",
+      "type": "quiz",
+      "question": "Jaký je charakter komplexní impedance $Z = R + jX$ biologické tkáně při průchodu střídavého proudu a jaký je vzájemný fázový vztah mezi proudem a napětím?",
+      "options": [
+        "Tkáň má charakter RL článku s převládající indukční reaktancí $X_L = \\omega L$, takže střídavý proud se za napětím fázově zpožďuje.",
+        "Tkáň má charakter RC článku s kapacitní reaktancí $X_C = -\\frac{1}{\\omega C}$, takže střídavý proud napětí fázově předbíhá.",
+        "Tkáň se chová jako čistě ohmický vodič s nulovou reaktancí $X = 0$, takže proud a napětí zůstávají v přesné fázové shodě.",
+        "Tkáň má při nízkých frekvencích indukční a při vysokých frekvencích rezistivní charakter, takže fázový posun mění své znaménko."
+      ],
+      "correctIndex": 1,
+      "explanation": "Buněčné membrány tvořené fosfolipidovou dvojvrstvou fungují jako dielektrikum kondenzátoru, zatímco intra- a extracelulární tekutiny jako rezistory. Biologická tkáň má proto charakter RC článku s kapacitní reaktancí $X_C = -1/(\\omega C)$ (indukčnost tkání je zanedbatelná) a proud v ní předbíhá napětí."
+    },
+    {
+      "id": "eit-seg-3",
+      "type": "segment",
+      "heading": "Biologická tkáň jako vodič druhého řádu: elektrolyty, membrány, nehomogenita a anizotropie",
+      "body": "Na rozdíl od kovů (vodiče prvního řádu, kde náboj přenášejí volné elektrony) jsou biologické tkáně **vodiče druhého řádu (elektrolyty)** — elektrický proud v nich přenášejí kladné a záporné **ionty** ($\\mathrm{Na}^+$, $\\mathrm{K}^+$, $\\mathrm{Cl}^-$, $\\mathrm{HCO}_3^-$) rozpuštěné v extracelulární a intracelulární tekutině.\n\nElektrické chování tkáně určují dvě kontrastní složky:\n\n- **Tkáňové tekutiny (elektrolyty):** extracelulární i intracelulární tekutina obsahují vodu, elektrolyty a bílkoviny a vykazují poměrně **vysokou měrnou vodivost** (přibližně **$0{,}2\\text{–}1{,}0\\,\\mathrm{S\\cdot m^{-1}}$**). Jejich odpor je prakticky frekvenčně nezávislý.\n- **Buněčné (plazmatické) membrány:** tvořené dvojvrstvou fosfolipidů působí jako **dielektrikum (izolant)** s extrémně nízkou měrnou vodivostí (asi **$10^{-6}\\text{–}10^{-8}\\,\\mathrm{S\\cdot m^{-1}}$**) a vysokou měrnou kapacitou (přibližně **$1\\,\\mu\\mathrm{F\\cdot cm^{-2}}$**). Membrána odděluje dva vodivé elektrolyty, a funguje proto jako **kondenzátor**, resp. jako **filtr typu horní propust**.\n\nOd jednoduchých roztoků se živá tkáň zásadně liší svou **nehomogenitou** (skládá se z různých typů buněk, cév, tuku a vaziva) a **anizotropií** — její elektrická vodivost závisí na směru šíření proudu vzhledem k orientaci buněk. Například v kosterním svalu a myokardu je vodivost **podél svalových vláken** několikanásobně vyšší než **kolmo na vlákna**, kde musí proud překonávat hustou řadu buněčných membrán."
+    },
+    {
+      "id": "eit-seg-4",
+      "type": "segment",
+      "heading": "Coleův (Fricke–Morseův) náhradní elektrický model biologické tkáně",
+      "body": "Protože biologická tkáň představuje mikroskopickou síť buněk obklopených mezibuněčnou tekutinou, zavádí se pro její kvantitativní analýzu zjednodušený **Coleův (též Fricke–Morseův) náhradní elektrický obvod**. V základním tříprvkovém (resp. čtyřprvkovém) zapojení jej tvoří dvě paralelní větve:\n\n- **Extracelulární větev ($R_e$):** čistě odporová cesta představující odpor mezibuněčné (extracelulární) tekutiny. Proud tudy může protékat při jakékoli frekvenci včetně stejnosměrného proudu.\n- **Intracelulární větev ($R_i$ v sérii s $C_m$):** odpor nitrobuněčné tekutiny $R_i$ zapojený sériově s kapacitou buněčných membrán $C_m$. V přesnějším čtyřprvkovém modelu je paralelně k $C_m$ připojen ještě velmi vysoký odpor samotné membrány $R_m$ (odpovídající iontovým kanálům a pumpám; pro praktické výpočty v pásmu kHz bývá $R_m \\gg |X_{C_m}|$ a zanedbává se).\n\nLimitní chování Coleova modelu vysvětluje frekvenční průběh bioimpedance:\n\n- **Pro velmi nízké frekvence ($f \\to 0\\,\\mathrm{Hz}$):** reaktance membrány $|X_{C_m}| = \\frac{1}{2\\pi f C_m} \\to \\infty$, intracelulární větev je rozpojená a proud teče **pouze extracelulární tekutinou**: $$R_0 = \\lim_{f \\to 0} Z(f) = R_e$$\n- **Pro velmi vysoké frekvence ($f \\to \\infty$):** reaktance membrány $|X_{C_m}| \\to 0$, kapacita membrány se „zkratuje“ a proud prochází **paralelně extracelulárním i intracelulárním prostorem**: $$R_\\infty = \\lim_{f \\to \\infty} Z(f) = \\frac{R_e \\cdot R_i}{R_e + R_i}$$\n\nProtože živá tkáň obsahuje buňky různých velikostí a tvarů (distribuce časových konstant), popisuje se reálná tkáň **Coleovou rovnicí** s empirickým parametrem $\\alpha \\in (0, 1)$ (tzv. CPE — *Constant Phase Element*): $Z(\\omega) = R_\\infty + \\frac{R_0 - R_\\infty}{1 + (j\\omega\\tau)^{1-\\alpha}}$, jejímž obrazem v komplexní rovině je **stlačený půlkruh (Cole–Coleův oblouk)**.",
+      "image": {
+        "src": "images/bei-cole-model-frekvence.svg",
+        "alt": "Coleův náhradní elektrický model tkáně (Re, Ri, Cm), frekvenční dráhy proudu kolem buněk a skrz buňky a Cole-Coleův graf v komplexní rovině",
+        "caption": "Obr. 1. Coleův model biologické tkáně (vlevo nahoře), průchod proudu při nízké vs. vysoké frekvenci (vlevo dole) a Cole–Coleův oblouk v komplexní rovině (vpravo)."
+      }
+    },
+    {
+      "id": "eit-quiz-2",
+      "type": "quiz",
+      "question": "Jak se v Coleově náhradním modelu biologické tkáně ($R_e$ paralelně se sériovou větví $R_i$ a $C_m$) mění průchod střídavého proudu při přechodu z nízké frekvence ($< 5\\,\\mathrm{kHz}$) na vysokou frekvenci ($> 100\\,\\mathrm{kHz}$)?",
+      "options": [
+        "Při nízkých frekvencích proud prochází přímo přes kapacitu membrány $C_m$, zatímco při vysokých frekvencích se omezuje pouze na extracelulární odpor $R_e$.",
+        "Při obou frekvencích teče proud rovnoměrně oběma větvemi, ale s rostoucí frekvencí se výrazně zvyšuje celková impedance tkáně vlivem skinefektu.",
+        "Při nízkých frekvencích kapacita $C_m$ blokuje vstup do buněk ($Z \\approx R_e$), při vysokých se zkratuje a proud teče i intracelulárně ($R_e \\parallel R_i$).",
+        "Při nízkých frekvencích dominuje odpor iontových kanálů $R_m$ v membráně, zatímco při vysokých frekvencích se intracelulární odpor $R_i$ odpojuje."
+      ],
+      "correctIndex": 2,
+      "explanation": "Kapacitní reaktance membrány $X_C = -1/(2\\pi f C_m)$ je při nízkých frekvencích velmi velká, takže membrána funguje jako izolant a proud obtéká buňky extracelulárně ($Z \\approx R_e$). S rostoucí frekvencí $|X_C|$ klesá k nule, proud prochází přes membránu i do cytoplazmy a celková impedance klesá k paralelní kombinaci $R_e \\parallel R_i$."
+    },
+    {
+      "id": "eit-seg-5",
+      "type": "segment",
+      "heading": "Frekvenční závislost bioimpedance a dielektrické disperze (α, β, γ)",
+      "body": "V širokém frekvenčním spektru od jednotek hertzů až po gigahertze neklesá impedance a relativní permitivita $\\varepsilon_r$ biologické tkáně plynule, ale ve **třech charakteristických schodech**, které označujeme jako **dielektrické disperze** (Schwan, 1957):\n\n- **$\\alpha$-disperze (nízké frekvence, $\\sim 10\\,\\mathrm{Hz}\\text{–}10\\,\\mathrm{kHz}$):** souvisí s difuzí a polarizací iontových dvojvrstev na povrchu buněčných membrán, s aktivitou sarkoplazmatického retikula a s přechodovými jevy na rozhraní elektroda–elektrolyt. V tomto pásmu je permitivita extrémně vysoká ($\\varepsilon_r \\sim 10^6$).\n- **$\\beta$-disperze (střední / radiofrekvenční pásmo, $\\sim 10\\,\\mathrm{kHz}\\text{–}10\\,\\mathrm{MHz}$):** klíčové pásmo pro **bioimpedanční metody (BIA, BIS, ICG) i EIT**. Je způsobena **Maxwellovým–Wagnerovým (mezifázovým) efektem** — nabíjením a vybíjením kapacitních buněčných membrán. Právě zde klesá odpor membrán s rostoucí frekvencí; kapacitní složka reaktance $-X_C$ dosahuje svého **maxima kolem charakteristické frekvence $f_c \\approx 50\\,\\mathrm{kHz}$**, a nad $100\\,\\mathrm{kHz}$ proud proniká buňkami téměř bez omezení.\n- **$\\gamma$-disperze (mikrovlnné pásmo, $> 1\\,\\mathrm{GHz}$, maximum kolem $18\\text{–}20\\,\\mathrm{GHz}$):** je dána dipólovou relaxací samotných **molekul volné vody** (podobně jako ohřev v mikrovlnné troubě) a polárních skupin proteinů.\n\nV klinické praxi bioimpedance tedy pracujeme cíleně v oblasti **$\\beta$-disperze**, protože právě v ní elektrické pole nejcitlivěji rozlišuje buněčnou strukturu, integritu membrán a poměr mezi extracelulární a intracelulární tekutinou."
+    },
+    {
+      "id": "eit-seg-6",
+      "type": "segment",
+      "heading": "Srovnání měrného elektrického odporu (rezistivity) lidských tkání",
+      "body": "Elektrická rezistivita $\\rho$ (a k ní převrácená konduktivita $\\sigma$) se mezi jednotlivými tkáněmi lidského těla liší o více než dva řády. Rozhodující je především **obsah vody a volných elektrolytů**, buněčná hustota a u plic množství nevodivého vzduchu. Přehled typických hodnot rezistivity při frekvencích kolem $50\\,\\mathrm{kHz}$ (od nejvodivějších po nejodporovější tkáně):\n\n- **Mozkomíšní mok (likvor) a tělní tekutiny:** nejnižší odpor, $\\rho \\approx \\mathbf{0{,}65\\,\\Omega\\cdot\\mathrm{m}}$ ($\\sigma \\approx 1{,}5\\,\\mathrm{S\\cdot m^{-1}}$) — chovají se jako téměř čistý elektrolyt.\n- **Krev:** velmi nízký odpor, $\\rho \\approx \\mathbf{1{,}3\\text{–}1{,}6\\,\\Omega\\cdot\\mathrm{m}}$ (závisí silně na **hematokritu** — čím více erytrocytů, tím vyšší odpor; dále klesá při proudění v důsledku orientace erytrocytů).\n- **Kosterní sval a myokard:** nízký až střední odpor s výraznou anizotropií — podél vláken $\\rho \\approx \\mathbf{1{,}5\\text{–}2{,}5\\,\\Omega\\cdot\\mathrm{m}}$, kolmo na vlákna až $\\mathbf{5\\text{–}8\\,\\Omega\\cdot\\mathrm{m}}$.\n- **Plicní tkáň:** **vysoce proměnlivá rezistivita** podle stupně provzdušnění! Při výdechu (více tkáně a krve, méně vzduchu) činí $\\rho \\approx \\mathbf{7\\text{–}10\\,\\Omega\\cdot\\mathrm{m}}$, zatímco při hlubokém nádechu stoupá až na **$\\mathbf{20\\text{–}25\\,\\Omega\\cdot\\mathrm{m}}$**. Tato obrovská změna vodivosti (až o $200\\text{–}300\\,\\%$) je fyzikálním základem plicní EIT.\n- **Tuková tkáň:** vysoký odpor, $\\rho \\approx \\mathbf{15\\text{–}25\\,\\Omega\\cdot\\mathrm{m}}$ (nízký obsah vody a elektrolytů).\n- **Kortikální kost a suchá rohová vrstva kůže (*stratum corneum*):** nejvyšší odpor, $\\rho > \\mathbf{100\\text{–}160\\,\\Omega\\cdot\\mathrm{m}}$ (prakticky izolanty; u kůže se odpor snižuje vodivým gelem)."
+    },
+    {
+      "id": "eit-quiz-3",
+      "type": "quiz",
+      "question": "Která z dielektrických disperzí biologické tkáně je primárně způsobena nabíjením kapacitních buněčných membrán (Maxwell–Wagnerův efekt) a představuje hlavní pracovní pásmo pro BIA, BIS a EIT?",
+      "options": [
+        "$\\beta$-disperze v pásmu $10\\,\\mathrm{kHz}\\text{–}10\\,\\mathrm{MHz}$, kde kapacitní reaktance membrán vrcholí kolem $50\\,\\mathrm{kHz}$.",
+        "$\\alpha$-disperze v pásmu přibližně $10\\,\\mathrm{Hz}\\text{–}10\\,\\mathrm{kHz}$, která je vyvolána orientační relaxací dipólů molekul volné vody v cytoplazmě.",
+        "$\\gamma$-disperze v pásmu nad $1\\,\\mathrm{GHz}$, kde dochází k selektivnímu přenosu iontů napěťově řízenými kanály přes buněčnou membránu.",
+        "$\\alpha$-disperze v pásmu kolem $50\\,\\mathrm{kHz}$, při níž se buněčné membrány stávají plně nepropustnými i pro vysokofrekvenční střídavé proudy."
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\beta$-disperze ($\\sim 10\\,\\mathrm{kHz}\\text{–}10\\,\\mathrm{MHz}$) je vyvolána kapacitním chováním buněčných membrán (Maxwell–Wagnerův efekt). $\\alpha$-disperze ($10\\,\\mathrm{Hz}\\text{–}10\\,\\mathrm{kHz}$) souvisí s povrchovou polarizací iontových dvojvrstev, zatímco $\\gamma$-disperze ($>1\\,\\mathrm{GHz}$) je způsobena relaxací molekul vody."
+    },
+    {
+      "id": "eit-seg-7",
+      "type": "segment",
+      "heading": "Volba měřicího proudu a bezpečnostní limity v bioimpedanci (proč AC 50–100 kHz, nikoli DC)",
+      "body": "Všechny bioimpedanční metody (BIA, ICG, EIT) aplikují do lidského těla **střídavý proud (AC)** o malé amplitudě a frekvenci v řádu desítek až stovek kilohertzů — typicky **$f = 50\\text{–}100\\,\\mathrm{kHz}$** a amplitudě **$I = 0{,}1\\text{–}4\\,\\mathrm{mA}$** (u EIT často $0{,}1\\text{–}5\\,\\mathrm{mA}$). Tato volba je dána přísnými fyzikálními a bezpečnostními důvody (norma **IEC 60601-1**):\n\n- **Proč se nepoužívá stejnosměrný proud (DC):** průchod DC proudu vyvolává na rozhraní kovové elektrody a elektrolytu kůže **elektrochemickou polarizaci** (tvorbu polarizační vrstvy s vysokým přechodovým odporem a napětím), která zcela maskuje a zkresluje měřený signál. Dále způsobuje elektrolýzu a lokální chemické poškození tkáně.\n- **Proč se nepoužívají nízké frekvence ($< 1\\,\\mathrm{kHz}$, zejména $50/60\\,\\mathrm{Hz}$):** nervové a srdeční buňky jsou v tomto pásmu nejcitlivější k elektrické stimulaci — hrozí **depolarizace membrán**, svalové záškuby a v nejhorším případě **fibrilace komor** (práh makrošoku i mikrošoku je nejnižší právě kolem $50\\,\\mathrm{Hz}$). S rostoucí frekvencí nad $1\\,\\mathrm{kHz}$ stoupá práh dráždivosti excitačních tkání téměř lineárně, takže při $50\\text{–}100\\,\\mathrm{kHz}$ je proud řádu jednotek $\\mathrm{mA}$ hluboko pod prahem stimulace a pacient jej vůbec necítí.\n- **Proč se neaplikují příliš vysoké intenzity proudu:** při nadměrné hustotě vysokofrekvenčního proudu převládnou **tepelné účinky (Jouleovo teplo)** a dochází k nežádoucímu zahřívání či popálení tkáně (princip elektrochirurgie). Navíc nad jednotky MHz rostou parazitní kapacity kabelů a přívodů.\n\nAby zdroj proudu dodal do pacienta přesně známou a konstantní amplitudu $I$ bez ohledu na změny odporu kůže či tkáně, musí mít pro všechny pracovní frekvence **velmi vysokou výstupní impedanci** (ideálně $Z_{\\text{out}} \\to \\infty$, tzv. proudový zdroj typu Howlandovy proudové pumpy)."
+    },
+    {
+      "id": "eit-quiz-4",
+      "type": "quiz",
+      "question": "Proč bioimpedanční a EIT systémy injektují do těla pacienta střídavý proud o frekvenci typicky $50\\text{–}100\\,\\mathrm{kHz}$ a amplitudě $0{,}5\\text{–}4\\,\\mathrm{mA}$, a nikoli proud stejnosměrný (DC) nebo síťový ($50\\,\\mathrm{Hz}$)?",
+      "options": [
+        "Protože stejnosměrný proud prochází přednostně intracelulárním prostorem a zásadně zkresluje měření extracelulární rezistivity $R_e$.",
+        "Protože při frekvenci $50\\text{–}100\\,\\mathrm{kHz}$ se minimalizuje Jouleovo zahřívání tkáně a současně klesá práh stimulace myokardu pod $1\\,\\mathrm{mA}$.",
+        "Protože síťový proud $50\\,\\mathrm{Hz}$ vyvolává silnou $\\gamma$-disperzi molekul vody, která zcela znemožňuje rekonstrukci obrazu v EIT.",
+        "Protože DC působí polarizaci elektrod a nízké frekvence dráždí nervy a srdce, zatímco při $50\\text{–}100\\,\\mathrm{kHz}$ je práh stimulace vysoký."
+      ],
+      "correctIndex": 3,
+      "explanation": "DC proud vytváří na rozhraní elektroda–kůže silnou polarizační vrstvu a elektrolytické změny. Nízkofrekvenční AC proud (zejména $50\\,\\mathrm{Hz}$) snadno depolarizuje vzrušivé membrány s rizikem arytmií. Při $50\\text{–}100\\,\\mathrm{kHz}$ je práh stimulace vysoký, nevzniká polarizace a nízká amplituda (mA) nezpůsobuje tepelné poškození."
+    },
+    {
+      "id": "eit-seg-8",
+      "type": "segment",
+      "heading": "Dvoulelektrodové (bipolární) vs. čtyřelektrodové (tetrapolární) měření bioimpedance",
+      "body": "Při měření bioimpedance na lidském těle představuje jeden z největších technických problémů **přechodová impedance rozhraní elektroda–kůže ($Z_{\\text{el}}$)**, která bývá řádově vyšší (často stovky $\\Omega$ až jednotky $\\mathrm{k}\\Omega$) a výrazně nestabilnější než samotná impedance měřené hluboké tkáně ($Z_{\\text{tkáň}}$, typicky desítky až stovky $\\Omega$).\n\nRozlišujeme dvě základní zapojení:\n\n- **Dvoulelektrodové (bipolární) měření:** tatáž dvojice elektrod slouží současně pro **injekci proudu** i **snímání napětí**. Měřicí proud $I$ protéká přes obě přechodové impedance elektrod, takže voltmetr změří součet úbytků napětí na tkáni i na obou rozhraních: $$Z_{\\text{měř}} = \\frac{U}{I} = Z_{\\text{el,1}} + Z_{\\text{tkáň}} + Z_{\\text{el,2}}$$ Jakékoli pocení, vysychání gelu nebo pohyb elektrody dramaticky zkreslí výsledek. Bipolární zapojení se proto hodí jen pro orientační nebo lokální měření (např. impedance kůže).\n- **Čtyřelektrodové (tetrapolární / Kelvinovo) měření:** zlatý standard v BIA, BIS, ICG i EIT. Funkce jsou přísně **odděleny**: **vnější pár elektrod** (proudové / budicí) injektuje do tkáně konstantní střídavý proud $I$, zatímco **vnitřní pár elektrod** (napěťové / snímací) měří výsledný rozdíl potenciálů $U$ pomocí **přístrojového zesilovače / voltmetru s velmi vysokou vstupní impedancí ($Z_{\\text{in}} \\to \\infty$, řádu $\\mathrm{M}\\Omega$)**. Protože napěťovými elektrodami prakticky **neprotéká žádný proud** ($I_V \\approx 0$), nevzniká na jejich přechodové impedanci $Z_{\\text{el}}$ žádný úbytek napětí ($U_{\\text{el}} = I_V \\cdot Z_{\\text{el}} \\approx 0$). Měřicí přístroj tak zachytí výhradně čistou impedanci hluboké tkáně mezi vnitřními elektrodami: $Z_{\\text{tkáň}} = U / I$."
+    },
+    {
+      "id": "eit-quiz-5",
+      "type": "quiz",
+      "question": "Jakým fyzikálním mechanismem eliminuje čtyřelektrodové (tetrapolární) měření bioimpedance chybu způsobenou přechodovou impedancí rozhraní elektroda–kůže?",
+      "options": [
+        "Vnitřní pár elektrod injektuje kompenzační stejnosměrný proud, který vyrovnává polarizační napětí na vnějším páru kožních elektrod.",
+        "Vnější pár přivádí konstantní AC proud, vnitřní pár měří napětí voltmetrem s velmi vysokou vstupní impedancí ($I_V \\approx 0$).",
+        "Čtyři elektrody jsou zapojeny do Wheatstoneova můstku, který automaticky odečítá kapacitní složku kůže od celkové impedance tkáně.",
+        "Zdvojnásobení kontaktní plochy elektrod snižuje hustotu proudu v rohové vrstvě kůže pod úroveň, kdy přechodový odpor zcela mizí."
+      ],
+      "correctIndex": 1,
+      "explanation": "U tetrapolárního měření teče měřicí proud pouze vnějším párem elektrod. Vnitřní (napěťový) pár je připojen ke vstupu voltmetru s extrémně vysokou vstupní impedancí ($Z_{\\text{in}} \\to \\infty$), takže jím téměř neteče proud ($I_V \\approx 0$) a na jeho přechodovém odporu nevzniká měřitelný úbytek napětí."
+    },
+    {
+      "id": "eit-seg-9",
+      "type": "segment",
+      "heading": "Impedanční pletysmografie: princip, detekce žilních trombů a monitorace apnoe",
+      "body": "**Impedanční pletysmografie** je bioimpedanční metoda sledující **změny objemu orgánu či segmentu těla ($\\Delta V$)** na základě malých dynamických změn elektrické impedance ($\\Delta Z$). Protože krev má velmi nízkou rezistivitu ($\\rho \\approx 1{,}5\\,\\Omega\\cdot\\mathrm{m}$), vede přítok krve do vyšetřovaného segmentu k **poklesu impedance**; naopak naplnění plic nevodivým vzduchem při nádechu způsobuje **nárůst impedance**. Pro válcový segment délky $L$ platí Nyboerův vztah: $\\Delta V \\approx -\\rho \\frac{L^2}{Z_0^2} \\Delta Z$.\n\nKromě srdce se impedanční pletysmografie klinicky uplatňuje v těchto oblastech:\n\n- **Venózní okluzní pletysmografie (detekce hluboké žilní trombózy — HŽT):** na stehno se přiloží manžeta nafouknutá nad žilní tlak (typicky **$40\\text{–}50\\,\\mathrm{mmHg}$**), která zastaví žilní odtok, ale propouští tepenný přítok. Na lýtku se tetrapolárně měří změna impedance. Z prvních **3–5 tepů po nafouknutí** se určí arteriální přítok, z maximální změny poddajnost žil a z prvních **3–5 sekund po rychlém vypuštění manžety** rychlost žilního odtoku (při trombóze je žilní odtok výrazně zpomalen). Alternativou je *strain-gauge* (silikonová trubička s vodivou kapalinou); zlatým standardem je venografie či duplexní ultrazvuk.\n- **Monitorace dýchání a apnoe (u dospělých na JIP i u novorozenců):** měření transtorakální impedance přes standardní EKG elektrody (typicky $f \\approx 50\\text{–}100\\,\\mathrm{kHz}$). Jeden normální nádech vyvolá změnu impedance asi **$1\\text{–}2\\,\\Omega$** (mnohem více než srdeční tep, $\\approx 0{,}1\\text{–}0{,}2\\,\\Omega$). Při **apnoi** (zástavě dechu) chybí pohybové artefakty a impedanční signál je plochý, což spolehlivě spustí alarm; u neklidného pacienta je však metoda citlivá na pohybové artefakty a při obstrukční apnoi může zachycovat i neefektivní dechové pohyby hrudníku."
+    },
+    {
+      "id": "eit-seg-10",
+      "type": "segment",
+      "heading": "Impedanční kardiografie (ICG): zapojení, základní impedance Z₀ a derivace −dZ/dt",
+      "body": "**Impedanční kardiografie (ICG — Impedance Cardiography)** je neinvazivní metoda pro kontinuální monitorování srdeční hemodynamiky (tep po tepu) založená na měření pulzních změn transtorakální elektrické impedance během srdečního cyklu.\n\nPro měření se využívá **tetrapolární zapojení** pomocí 4 páskových (nebo 4 párů bodových) elektrod umístěných na **krku** (krk má relativně vysokou a homogenní vodivost) a v oblasti **dolního hrudníku** (úroveň *processus xiphoideus*):\n\n- **Vnější elektrody** (horní část krku a pod dolním okrajem hrudníku) aplikují konstantní vysokofrekvenční AC proud (typicky $f \\approx 50\\text{–}100\\,\\mathrm{kHz}$, $I \\approx 1\\text{–}4\\,\\mathrm{mA}$).\n- **Vnitřní elektrody** (báze krku a úroveň xifoideu, vzdálenost $L$) snímají napětí, ze kterého se vyhodnocují tři klíčové signály synchronně s **EKG**:\n  - **Základní hrudní impedance ($Z_0$):** pomalu se měnící statická složka (typicky $20\\text{–}35\\,\\Omega$), nepřímo úměrná obsahu tekutin v hrudníku.\n  - **Pulzní změna impedance ($\\Delta Z(t)$):** malý pokles impedance o **$0{,}1\\text{–}0{,}2\\,\\Omega$ na jeden tep**, vyvolaný především **systolickou náplní aorty** (zvětšení jejího objemu) a **rychlostí toku krve** (erytrocyty se při proudění orientují podélně, čímž snižují rezistivitu krve).\n  - **První časová derivace ($-dZ/dt$):** obrácená křivka rychlosti změny impedance, na níž se odečítají charakteristické body: bod **B** (otevření aortální chlopně — začátek ejekce), vrchol **C** (**$(-dZ/dt)_{\\max}$** — maximální rychlost poklesu impedance úměrná vrcholové rychlosti a akceleraci krve v aortě) a bod **X** (uzavření aortální chlopně). Časový interval $B\\text{–}X$ představuje **dobu ejekce levé komory ($LVET$)**.",
+      "image": {
+        "src": "images/bei-tetrapolarni-icg.svg",
+        "alt": "Tetrapolární zapojení elektrod na krku a hrudníku pro impedanční kardiografii (ICG) a synchronizované křivky EKG, -Delta Z a -dZ/dt s vyznačením bodů B, C, X a LVET",
+        "caption": "Obr. 2. Tetrapolární zapojení při impedanční kardiografii (vlevo) a synchronní záznam EKG, pulzní změny −ΔZ(t) a derivace −dZ/dt (vpravo)."
+      }
+    },
+    {
+      "id": "eit-seg-11",
+      "type": "segment",
+      "heading": "Výpočet tepového objemu v ICG: Kubicekova a Sramek–Bernsteinova rovnice, TFC a limitace",
+      "body": "Ze zjištěných parametrů křivky ICG lze neinvazivně vypočítat **tepový objem ($SV$)**, **srdeční výdej ($CO = SV \\cdot HR$)** a při kombinaci s neinvazivním měřením středního arteriálního tlaku ($MAP$) a odhadu $CVP$ i **systémovou cévní rezistenci ($SVR$)**. Pro výpočet $SV$ se používají dvě klíčové rovnice:\n\n- **Kubicekova rovnice (1966):** modeluje hrudník jako **homogenní válec** délky $L$ s měrným odporem krve $\\rho$ ($\\approx 135\\text{–}150\\,\\Omega\\cdot\\mathrm{cm}$): $$SV = \\rho \\cdot \\frac{L^2}{Z_0^2} \\cdot \\left(-\\frac{dZ}{dt}\\right)_{\\max} \\cdot LVET$$\n- **Sramek–Bernsteinova rovnice (1986):** zpřesňuje geometrii — hrudník modeluje jako **komolý kužel** (odstraňuje parametr $\\rho$ a nahrazuje $L^2$ objemem elektricky participující tkáně **$VEPT = \\frac{(0{,}17 \\cdot H)^3}{4{,}25}$** odvozeným z výšky pacienta $H$ a korigovaným faktorem tělesné hmotnosti $\\delta$): $$SV = \\delta \\cdot \\frac{(0{,}17 \\cdot H)^3}{4{,}25} \\cdot \\frac{(-dZ/dt)_{\\max}}{Z_0} \\cdot LVET$$\n\nDůležitým klinickým parametrem ICG je **index obsahu hrudní tekutiny ($TFC$ — Thoracic Fluid Content)** definovaný jako $TFC = \\frac{1000}{Z_0}\\,[\\mathrm{k}\\Omega^{-1}]$. Jeho nárůst upozorňuje na retenci tekutin a hrozící plicní edém.\n\n**Klinické limitace ICG:** u zdravých osob a stabilních pacientů dosahuje korelace $CO$ s termodilucí **$0{,}8\\text{–}0{,}9$**, avšak u kriticky nemocných a kardiaků často **klesá pod $0{,}6$**. Přesnost zásadně zhoršují **plicní edém a pleurální výpotek** (tekutina zkratuje měřicí proud a snižuje $Z_0$), **těžké arytmie** (fibrilace síní znemožňuje stabilní detekci bodů B–C–X), **aortální regurgitace**, **sepse** (nízké $SVR$), pohybové artefakty a extrémní obezita."
+    },
+    {
+      "id": "eit-quiz-6",
+      "type": "quiz",
+      "question": "Jak se v impedanční kardiografii (ICG) projeví rozvoj těžkého plicního edému nebo pleurálního výpotku na měřených veličinách a spolehlivosti výpočtu srdečního výdeje?",
+      "options": [
+        "Základní hrudní impedance $Z_0$ výrazně stoupne, index $TFC$ klesne a přesnost výpočtu tepového objemu se zvýší díky lepší homogenitě hrudníku.",
+        "Základní impedance $Z_0$ zůstane konstantní, ale prodlouží se ejekční čas $LVET$, což vyžaduje přepnutí z tetrapolárního na bipolární režim.",
+        "Základní impedance $Z_0$ klesne (index $TFC$ stoupne) a nahromaděná vodivá tekutina zkratuje proud, čímž výrazně klesá spolehlivost odhadu $CO$.",
+        "Pulzní derivace $(-dZ/dt)_{\\max}$ se zdvojnásobí vlivem vyšší rezistivity edémové tekutiny a korelace s termodilucí stoupne nad $0{,}9$."
+      ],
+      "correctIndex": 2,
+      "explanation": "Edémová tekutina i výpotek jsou vodivé elektrolyty, takže jejich nahromadění v hrudníku snižuje základní impedanci $Z_0$ a zvyšuje index $TFC = 1000/Z_0$. Současně tekutina vytváří paralelní vodivou cestu (zkrat) mimo aortu, což deformuje signál $\\Delta Z$ a snižuje korelaci ICG s termodilucí pod $0{,}6$."
+    },
+    {
+      "id": "eit-seg-12",
+      "type": "segment",
+      "heading": "Bioimpedanční analýza (BIA) vs. bioimpedanční spektroskopie (BIS) a Cole–Coleův graf",
+      "body": "**Bioimpedanční analýza (BIA)** a **bioimpedanční spektroskopie (BIS)** slouží k neinvazivnímu stanovení složení těla a stavu hydratace. Standardně se provádějí v **tetrapolárním zapojení** (např. 2 elektrody na ruce/zápěstí a 2 elektrody na noze/kotníku — metoda *hand-to-foot*, případně 8-elektrodové segmentální systémy hodnotící odděleně trup a jednotlivé končetiny).\n\nRozlišujeme dva hlavní přístupy:\n\n- **Jednofrekvenční BIA (SF-BIA, $50\\,\\mathrm{kHz}$):** měří impedanci $Z$ (případně odděleně $R$ a $X_C$) na jediné frekvenci **$50\\,\\mathrm{kHz}$**, kde bývá reaktance buněčných membrán maximální. Proud při $50\\,\\mathrm{kHz}$ prochází především extracelulární a jen částečně intracelulární tekutinou. Pro výpočet objemů vody a tuku proto SF-BIA vyžaduje **populačně specifické regresní rovnice** (zahrnující výšku $H$, hmotnost, věk a pohlaví; klíčový je impedanční index $H^2/R$).\n- **Multifrekvenční BIA (MF-BIA) a bioimpedanční spektroskopie (BIS):** měří komplexní impedanci na mnoha frekvencích (typicky **50 a více frekvencí** v rozsahu **$5\\text{–}1000\\,\\mathrm{kHz}$**). Naměřené body $(R(f), -X_C(f))$ se vynesou do komplexní roviny a proloží **Cole–Coleovým obloukem**. Matematickou extrapolací oblouku k nulové a nekonečné frekvenci přístroj přímo získá **$R_0 = R_e$** (odpor extracelulární vody) a **$R_\\infty = R_e \\parallel R_i$** (odpor celkové tělesné vody), z nichž pak bez nutnosti regresních rovnic vypočítá i čistý intracelulární odpor $R_i = \\frac{R_0 \\cdot R_\\infty}{R_0 - R_\\infty}$."
+    },
+    {
+      "id": "eit-seg-13",
+      "type": "segment",
+      "heading": "Odhad složení těla (TBW, ECW, ICW, tuk) a klinický význam fázového úhlu (PhA)",
+      "body": "Na základě biofyzikálního modelu (Hanaiova směšovací teorie v BIS či regresní rovnice v BIA) lze ze změřených hodnot $R_e$ a $R_i$ kvantifikovat jednotlivé tělesné kompartmenty:\n\n- **Extracelulární voda ($ECW$):** odvozuje se z nízkofrekvenčního odporu $R_e$ ($f \\to 0$).\n- **Intracelulární voda ($ICW$):** odvozuje se z intracelulárního odporu $R_i$ (získaného z rozdílu $R_0$ a $R_\\infty$).\n- **Celková tělesná voda ($TBW = ECW + ICW$):** odpovídá vysokofrekvenčnímu odporu $R_\\infty$.\n- **Beztuková hmota ($FFM$ — Fat-Free Mass) a tuková tkáň ($FM$):** za předpokladu konstantní hydratace beztukové hmoty ($\\approx 73{,}2\\,\\%$) platí $FFM = TBW / 0{,}732$ a hmotnost tuku $FM = \\text{celková hmotnost} - FFM$. Při poruchách hydratace (otoky, dialýza, dehydratace) tento předpoklad selhává — zde má zásadní výhodu BIS, která dokáže odlišit nadbytek extracelulární tekutiny (*overhydration*).\n\nMimořádně cenným nezávislým parametrem (bez nutnosti znát výšku či hmotnost pacienta) je **fázový úhel ($PhA$ — Phase Angle)** měřený nejčastěji při $50\\,\\mathrm{kHz}$:\n\n$$PhA = \\operatorname{arctg}\\left(\\frac{|X_C|}{R}\\right) \\cdot \\frac{180^\\circ}{\\pi}$$\n\nFázový úhel přímo odráží **integritu buněčných membrán**, jejich kapacitu a množství aktivní buněčné hmoty (poměr $ICW/ECW$). U zdravých dospělých činí typicky **$5^\\circ\\text{–}8^\\circ$** (u sportovců i více). **Nízký fázový úhel** ($< 4{,}5^\\circ$) signalizuje poškození membrán, ztrátu buněčné hmoty, malnutrici, chronický zánět nebo nepříznivou prognózu u onkologických a intenzivních pacientů."
+    },
+    {
+      "id": "eit-quiz-7",
+      "type": "quiz",
+      "question": "Co vyjadřuje fázový úhel ($PhA = \\operatorname{arctg}(|X_C|/R)$) v bioimpedanční analýze při $50\\,\\mathrm{kHz}$ a jak se jeho hodnota typicky mění při poškození buněčných membrán a malnutrici?",
+      "options": [
+        "Odráží integritu buněčných membrán a množství buněčné hmoty; při poškození membrán a malnutrici fázový úhel klesá.",
+        "Odráží podíl tukové tkáně k celkové hmotnosti; při ztrátě svalové hmoty a otoku extracelulárního prostoru fázový úhel stoupá.",
+        "Odráží čistý odpor extracelulární tekutiny $R_e$ bez vlivu membrán; při malnutrici se jeho hodnota nemění.",
+        "Odráží přechodovou impedanci rozhraní elektroda–kůže; při dehydrataci kůže klesá směrem k nulovým hodnotám."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fázový úhel závisí na kapacitní reaktanci $X_C$ zdravých buněčných membrán vůči odporu $R$. Zdravé, dobře vyživené buňky s intaktními membránami mají vysoké $|X_C|$ a vyšší $PhA$ ($5^\\circ\\text{–}8^\\circ$). Při malnutrici, nekróze či poruše membrán klesá kapacitní složka a roste podíl $ECW$, takže fázový úhel klesá."
+    },
+    {
+      "id": "eit-seg-14",
+      "type": "segment",
+      "heading": "Konduktanční (PV) katétr: měření intraventrikulárního tlaku a objemu v reálném čase",
+      "body": "Bioimpedanční princip se využívá také **invazivně přímo uvnitř srdečních komor** v podobě tzv. **konduktančního tlakově-objemového (PV — Pressure–Volume) katétru** (Baanův katétr). Jde o referenční metodu v experimentální a intervenční kardiologii pro získání **tlakově-objemových smyček (PV loops)** levé nebo pravé komory v reálném čase.\n\nKonstrukce a princip měření:\n\n- Katétr se zavádí podél dlouhé osy srdeční komory (od aortální chlopně až ke hrotu komory) a kombinuje **miniaturní mikromanometr** (měří okamžitý tlak $p(t)$) s řadou **kruhových elektrod** (typicky 8–12 elektrod v rovnoměrných rozestupech).\n- **Krajní (nejvzdálenější) dvojice elektrod** generuje uvnitř komory slabé vysokofrekvenční elektrické pole (střídavý proud typicky $20\\,\\mathrm{kHz}$, desítky $\\mu\\mathrm{A}$).\n- **Vnitřní páry elektrod** rozdělují komoru na 5–7 válcových segmentů a měří lokální napětí, z něhož se pro každý segment vypočte časově proměnná **elektrická vodivost (konduktance) $G_i(t)$**. Celkový objem krve v komoře je součtem segmentálních objemů: $$V(t) = \\frac{1}{\\alpha} \\cdot \\rho \\cdot L^2 \\cdot \\sum_i G_i(t) - V_p$$\n\nkde $V_p$ je tzv. **paralelní objem (paralelní konduktance)** — parazitní podíl proudu, který uniká do okolního myokardu a pravé komory (kalibruje se např. bolusem hypertonického $\\mathrm{NaCl}$ nebo moderní **admitanční metodou** využívající měření fázového úhlu, protože krev je čistě rezistivní, zatímco myokard má kapacitní složku)."
+    },
+    {
+      "id": "eit-seg-15",
+      "type": "segment",
+      "heading": "Elektroanatomické mapování srdce (EAM — EnSite NavX): 3D impedanční lokalizace katétrů",
+      "body": "Při **elektrofyziologickém vyšetření (EP)** a **radiofrekvenční ablaci (RFA)** srdečních arytmií (např. AV reentry tachykardie, WPW syndrom, fibrilace či flutter síní, komorové tachykardie) je nutné přesně lokalizovat ložisko vzniku či šíření arytmie a bezpečně navigovat ablační katétr bez nadměrné dávky rentgenového záření z fluoroskopie.\n\nJedním ze dvou hlavních světových systémů **3D elektroanatomického mapování (EAM)** je impedanční systém **EnSite NavX (Abbott)** (druhým je magnetický systém CARTO):\n\n- **Princip 3D lokalizace:** na hrudník a tělo pacienta se nalepí **3 ortogonální páry povrchových elektrod** (v osách $X$ — vpravo/vlevo, $Y$ — krk/stehno, $Z$ — hrudník/záda). Mezi jednotlivými páry se aplikuje slabý střídavý proud o frekvenci přibližně **$8\\,\\mathrm{kHz}$** (moderní verze používají mírně odlišné frekvence pro každou osu), čímž se v hrudníku vytvoří tři vzájemně kolmé napěťové gradienty.\n- **Triangulace katétrů:** každá elektroda na intrakardiálních katétrech uvnitř srdce snímá lokální potenciál (napětí a impedanci) vůči referenční elektrodě. Z velikosti napětí podél os $X, Y, Z$ systém v reálném čase vypočítá přesnou **3D prostorovou polohu** všech elektrod (dokáže současně zobrazit více katétrů různých výrobců).\n- **Tvorba 3D mapy:** postupným pohybem mapovacího katétru po povrchu endokardu se nejprve vymodeluje **3D anatomická geometrie** srdeční dutiny a na ni se barevně promítají elektrické aktivační a voltážové mapy (rozlišení jizvy vs. zdravého myokardu) i místa provedených ablačních lézí.\n\nHlavním klinickým přínosem EAM je **dramatické zkrácení doby fluoroskopie**, snížení radiační zátěže pacienta i personálu (až „zero-fluoroscopy“ výkony) a přesná kontrola úspěšnosti ablace."
+    },
+    {
+      "id": "eit-quiz-8",
+      "type": "quiz",
+      "question": "Jakým způsobem určuje elektroanatomický mapovací systém EnSite NavX trojrozměrnou polohu katétrů uvnitř srdečních dutin během radiofrekvenční ablace?",
+      "options": [
+        "Měří dobu letu ultrazvukových pulzů vysílaných ze tří povrchových sond na hrudníku k piezoelektrickým senzorům na hrotu katétru.",
+        "Detekuje změny statického magnetického pole generovaného cívkami umístěnými pod vyšetřovacím stolem pomocí miniaturních Hallových senzorů.",
+        "Rekonstruuje 3D polohu katétru z kontinuální dvourovinné rentgenové fluoroskopie synchronizované s povrchovým EKG signálem pacienta.",
+        "Aplikuje proud ~8 kHz přes tři ortogonální páry kožních elektrod a trianguluje polohu z napětí snímaného elektrodami katétrů."
+      ],
+      "correctIndex": 3,
+      "explanation": "EnSite NavX je impedanční lokalizační systém: tři kolmé (ortogonální) páry povrchových elektrod na těle vytvářejí slabé střídavé elektrické pole (~8 kHz) ve třech osách $X, Y, Z$. Elektrody na katétrech snímají lokální napětí v těchto gradientech vůči referenci, z čehož se vypočítá jejich 3D poloha."
+    },
+    {
+      "id": "eit-seg-16",
+      "type": "segment",
+      "heading": "Elektrická impedanční tomografie (EIT): princip, výhody u lůžka a rozlišení",
+      "body": "**Elektrická impedanční tomografie (EIT)** je **neinvazivní, bezradiační zobrazovací metoda**, která v reálném čase rekonstruuje rozložení (resp. časové změny) elektrické vodivosti či impedance uvnitř příčného řezu těla na základě povrchových měření napětí při aplikaci slabých střídavých proudů.\n\nZ pohledu biomedicínského inženýrství má EIT zcela unikátní profil vlastností ve srovnání s CT či MRI:\n\n- **Bez ionizujícího záření a neinvazivní:** využívá bezpečný AC proud (typicky $50\\text{–}100\\,\\mathrm{kHz}$, $0{,}1\\text{–}5\\,\\mathrm{mA}$), umožňuje tedy **dlouhodobé kontinuální monitorování přímo u lůžka pacienta** na JIP bez nutnosti riskantního transportu pacienta na CT pracoviště.\n- **Extrémně vysoké časové rozlišení:** moderní klinické systémy pořizují **$20\\text{–}50\\,\\text{snímků za sekundu}$** (snímková frekvence až **$50\\,\\mathrm{Hz}$**), díky čemuž dokážou detailně zachytit dynamiku každého jednotlivého nádechu, výdechu i rychlé děje typu srdeční pulzatilitiy či *pendelluft*.\n- **Nízké prostorové rozlišení:** prostorové rozlišení EIT je omezené (typicky řádu $10\\text{–}20\\,\\%$ průměru hrudníku, matice např. $32 \\times 32$ pixelů) a obraz je přirozeně neostrý. **EIT proto neslouží pro detailní anatomickou/morfologickou diagnostiku**, ale je špičkovým nástrojem pro **funkční zobrazování** (zejména regionální distribuce ventilace plic).\n- **Ekonomická dostupnost a kompaktnost:** přístroj je přenosný, relativně levný a nevyžaduje speciálně stíněnou místnost."
+    },
+    {
+      "id": "eit-seg-17",
+      "type": "segment",
+      "heading": "Elektrodový pás EIT a umístění na hrudníku (16 elektrod, 4.–6. mezižebří)",
+      "body": "Kvalita a reprodukovatelnost EIT záznamu kriticky závisí na přesné geometrii a elektrickém kontaktu elektrodového systému. Pro monitorování plic se používá **prstenec (pás) povrchových $\\mathrm{Ag/AgCl}$ elektrod** obepínající hrudník (ve výzkumu se používá $8\\text{–}256$ elektrod, v klinické praxi dominuje **16 elektrod**, případně 32 u novějších systémů).\n\nKlíčové praktické zásady umístění elektrodového pásu:\n\n- **Anatomická rovina:** pás se přikládá kolmo na dlouhou osu těla na úrovni **4. až 6. mezižebří** (v parasternální čáře), tedy nad bránicí a játry. Pokud se pás umístí příliš nízko (pod 6. mezižebří), vstupuje při nádechu a výdechu do snímané roviny bránice, játra či žaludek a výrazně zkreslují plicní impedanci.\n- **Referenční elektroda:** samostatná referenční (zemnicí) elektroda se lepí mimo rovinu pásu, typicky na **břicho** (u novorozenců na dolní končetinu).\n- **Široká tomografická rovina (3D efekt):** elektrické proudy se v objemovém vodiči nešíří jen ve 2D rovině pásu, ale rozbíhají se i kraniálně a kaudálně. Výsledný EIT obraz tak reprezentuje **tlustou tomografickou vrstvu o šířce přibližně $10\\text{–}20\\,\\mathrm{cm}$** (čočkovitý profil nejtlustší uprostřed hrudníku).\n- **Přechodový kontakt:** elektrody (často integrované do silikonových pásů či vest) vyžadují nízký a rovnoměrný přechodový odpor (použití vodivého gelu či speciálního spreje). Systém kontinuálně kontroluje kontakt každé elektrody; moderní přístroje dokážou matematicky kompenzovat výpadek jedné elektrody za cenu lokálního snížení rozlišení."
+    },
+    {
+      "id": "eit-seg-18",
+      "type": "segment",
+      "heading": "Schémata injekce proudu v EIT: metoda sousedních párů (Neighboring) a 208 měření",
+      "body": "Všechny elektrody v EIT pásu mají **dvojí funkci** — elektronický multiplexor je vysokou rychlostí přepíná mezi rolí **proudové (vysílací)** a **napěťové (měřicí)** elektrody. Existuje několik strategií buzení: *Neighboring* (sousední), *Opposite* (protilehlé), *Cross* (křížové) a *Adaptive* (optimální proudové vzory na všech elektrodách současně).\n\nV klinických 16-elektrodových systémech (např. Dräger PulmoVista 500) je nejrozšířenější **metoda sousedních párů (*Neighboring / Adjacent drive*)**:\n\n- **1. Injekce proudu:** zdroj konstantního AC proudu ($50\\text{–}100\\,\\mathrm{kHz}$, mA) přivede proud mezi první dvojici **sousedních elektrod** (např. E1–E2). Uvnitř hrudníku se vytvoří rozložení elektrického potenciálu s **ekvipotenciálními (izopotenciálními) hladinami**, které jsou vždy **kolmé na směr proudových čar**.\n- **2. Měření napětí:** na všech zbývajících **13 sousedních párech** elektrod, které nenesou měřicí proud (E3–E4, E4–E5, …, E15–E16), se změří rozdíly potenciálů. Páry obsahující proudové elektrody (E1–E2, E2–E3, E16–E1) se z měření napětí **vylučují**, aby se eliminoval vliv přechodové impedance elektrod (tetrapolární princip!).\n- **3. Rotace po obvodu:** proudový zdroj se postupně přepne na další sousední pár (E2–E3, E3–E4, …, E16–E1) — celkem 16 poloh.\n\nCelkový počet naměřených napěťových profilů pro jeden kompletní EIT snímek u $N$-elektrodového systému činí:\n\n$$M = N \\cdot (N - 3) = 16 \\cdot 13 = \\mathbf{208\\text{ měření}}$$\n\nPodle **věty o elektrické reciprocitě** (záměna proudového a napěťového páru dává v lineárním vodiči totéž napětí) však polovina těchto měření nese duplicitní informaci — skutečně **nezávislých měření** je tedy $\\frac{N(N-3)}{2} = \\mathbf{104}$ (redundance se v praxi využívá k potlačení šumu a kontrole kvality kontaktu). Nevýhodou sousední metody je nerovnoměrná citlivost: napětí je nejvyšší u elektrod těsně sousedících s injekčním párem, zatímco na **protilehlé straně hrudníku klesá až na $\\approx 2{,}5\\,\\%$** maximální hodnoty (nižší citlivost ve středu hrudníku).",
+      "image": {
+        "src": "images/eit-16-elektrod-208.svg",
+        "alt": "Průřez hrudníkem se 16 elektrodami EIT: injekce proudu mezi E1 a E2, proudové a ekvipotenciální čáry, měření napětí na 13 zbývajících párech a výpočet 208 měření",
+        "caption": "Obr. 3. Schéma 16-elektrodového EIT systému s metodou sousedních párů (Neighboring): 16 injekčních poloh × 13 měřicích párů = 208 měření na snímek."
+      }
+    },
+    {
+      "id": "eit-quiz-9",
+      "type": "quiz",
+      "question": "Kolik napěťových měření (a kolik z nich je dle věty o reciprocitě nezávislých) získá 16-elektrodový EIT systém během jednoho cyklu metodou sousedních párů (Neighboring), a proč se neměří napětí na proudových elektrodách?",
+      "options": [
+        "Získá $16 \\times 15 = 240$ měření (120 nezávislých); napětí se neměří na proudových elektrodách kvůli překročení rozsahu A/D převodníku.",
+        "Získá $16 \\times 13 = 208$ měření (104 nezávislých); vyloučení proudových elektrod eliminuje chybu z přechodové impedance elektroda–kůže.",
+        "Získá $16 \\times 14 = 224$ měření (112 nezávislých); proudové elektrody jsou během měření odpojeny, aby nedocházelo ke stimulaci srdce.",
+        "Získá $16 \\times 12 = 192$ měření (96 nezávislých); vyloučení proudových elektrod zabraňuje vzniku zpětné vazby v proudové pumpě."
+      ],
+      "correctIndex": 1,
+      "explanation": "Pro každou ze 16 poloh injekčního páru se vyloučí 3 sousední páry obsahující budicí elektrody (aby se dodržel tetrapolární princip bez vlivu přechodové impedance), takže zbývá $N - 3 = 13$ měřicích párů. Celkem je to $16 \\times 13 = 208$ měření, z toho díky reciprocitě $208 / 2 = 104$ nezávislých."
+    },
+    {
+      "id": "eit-seg-19",
+      "type": "segment",
+      "heading": "Dopředná a inverzní úloha v EIT: Laplaceova rovnice, nelinearita a špatná podmíněnost (ill-posed)",
+      "body": "Matematický základ rekonstrukce EIT obrazu vychází z Maxwellových rovnic v kvazistatickém přiblížení, Ohmova zákona a Kirchhoffových zákonů. Uvnitř vodivého tělesa bez vnitřních zdrojů proudu platí zobecněná **Laplaceova (vodivostní) rovnice**:\n\n$$\\nabla \\cdot (\\sigma \\nabla \\phi) = 0$$\n\nkde $\\sigma(x,y,z)$ je prostorové rozložení měrné elektrické vodivosti uvnitř tkáně a $\\phi(x,y,z)$ je elektrický potenciál.\n\nV EIT rozlišujeme dvě matematické úlohy:\n\n- **Dopředná úloha (*forward problem*):** známe geometrii hrudníku, polohu elektrod, rozložení vodivosti $\\sigma$ uvnitř a injektovaný proud $I$; počítáme výsledné potenciály $\\phi$ na povrchu. Tato úloha je dobře podmíněná a řeší se numericky (typicky **metodou konečných prvků — FEM**).\n- **Inverzní úloha (*inverse problem*):** známe pouze povrchové proudy a naměřená povrchová napětí a hledáme neznámé vnitřní rozložení vodivosti $\\sigma$. Tato úloha je v EIT mimořádně obtížná, protože je **nelineární** a **silně špatně podmíněná (*severely ill-posed*)**.\n\n**Fyzikální příčina špatné podmíněnosti (zásadní rozdíl oproti CT):** rentgenové paprsky v CT se šíří po **přímkách** bez ohledu na hustotu tkáně. Naproti tomu **elektrické proudy v EIT se nešíří po přímkách** — proud si hledá cestu nejmenšího odporu a **proudové dráhy se ohýbají a mění v závislosti na samotném rozložení vodivosti $\\sigma$**, které teprve hledáme (nelinearita). Dále platí, že velká změna vodivosti hluboko uvnitř hrudníku vyvolá jen nepatrnou změnu povrchového napětí, takže i drobný šum nebo chyba polohy elektrod může způsobit obrovské chyby v rekonstrukci. K řešení je proto nezbytná **matematická regularizace** (přidání *a priori* informace o hladkosti obrazu)."
+    },
+    {
+      "id": "eit-quiz-10",
+      "type": "quiz",
+      "question": "Proč je inverzní úloha rekonstrukce obrazu v elektrické impedanční tomografii (EIT) na rozdíl od výpočetní tomografie (CT) nelineární a silně špatně podmíněná (*ill-posed*)?",
+      "options": [
+        "Protože střídavé proudy o frekvenci $50\\text{–}100\\,\\mathrm{kHz}$ podléhají v plicní tkáni silné difrakci a odrazům na rozhraní alveolů a kostí.",
+        "Protože časová frekvence snímkování $50\\,\\mathrm{Hz}$ neumožňuje nasbírat dostatek napěťových vzorků během jednoho dechového cyklu.",
+        "Protože elektrické proudy nepostupují po přímkách, ale ohýbají se podle hledané vodivosti, a hluboké změny mají malý vliv na povrchové napětí.",
+        "Protože Maxwellovy rovnice pro objemový vodič nemají v kvazistatickém přiblížení žádné numerické řešení pro dopřednou úlohu."
+      ],
+      "correctIndex": 2,
+      "explanation": "Na rozdíl od přímočarých RTG paprsků v CT se elektrické proudy šíří celým 3D objemem po zakřivených drahách, jejichž tvar závisí na samotném neznámém rozložení vodivosti $\\sigma$ (nelinearita). Současně jsou povrchová napětí málo citlivá na hluboké změny a extrémně citlivá na šum a tvar hranice (špatná podmíněnost)."
+    },
+    {
+      "id": "eit-seg-20",
+      "type": "segment",
+      "heading": "Absolutní (statická) vs. relativní (diferenční / časově rozdílová) EIT",
+      "body": "Kvůli špatné podmíněnosti inverzní úlohy rozlišujeme dva fundamentálně odlišné režimy rekonstrukce EIT obrazu:\n\n- **Absolutní (statická) EIT:** jejím cílem je vytvořit mapu **skutečných fyzikálních hodnot** elektrické vodivosti $\\sigma\\,[\\mathrm{S\\cdot m^{-1}}]$ nebo rezistivity $\\rho\\,[\\Omega\\cdot\\mathrm{m}]$ z jediného souboru napěťových měření. Vyžaduje však extrémně přesnou znalost skutečného 3D tvaru hrudníku, milimetrově přesné polohy všech elektrod a nulovou chybu jejich přechodového odporu. Jakákoli drobná odchylka geometrie způsobí masivní artefakty, proto **absolutní EIT zatím zůstává převážně v oblasti výzkumu**.\n- **Relativní (diferenční / časově rozdílová — *time-difference*) EIT:** dominuje **prakticky ve všech klinických přístrojích**. Nerekonstruuje absolutní vodivost, ale **změnu impedance $\\Delta Z$ mezi aktuálním měřením a referenčním snímkem (*baseline*, typicky na konci výdechu)** v bezrozměrných (relativních) jednotkách **$AU$ (*Arbitrary Units*)** nebo procentech:\n\n$$\\Delta Z_{\\text{rel}} = \\frac{Z(t) - Z_{\\text{ref}}}{Z_{\\text{ref}}}$$\n\nZásadní výhodou diferenční EIT je potlačení společných systematických chyb (analogie **CMRR**): nepřesnosti tvaru hrudníku, drobné odchylky rozestupu elektrod i statické přechodové odpory jsou v obou časových okamžicích téměř stejné a při odečtení se **vzájemně vyruší**. Tím lze problém navíc **linearizovat** kolem referenčního stavu, což umožňuje velmi rychlou rekonstrukci v reálném čase ($50\\,\\mathrm{Hz}$). Nevýhodou je, že nelze přímo srovnávat absolutní čísla mezi různými pacienty a měření ukazuje jen to, co se v čase mění (např. ventilované oblasti, nikoli statický výpotek, pokud nemění objem)."
+    },
+    {
+      "id": "eit-seg-21",
+      "type": "segment",
+      "heading": "Rekonstrukční algoritmy v EIT: zpětná projekce, iterativní metody a GREIT",
+      "body": "Převod naměřeného vektoru 208 povrchových napětí na 2D matici (obraz) regionálních změn impedance zajišťují specializované rekonstrukční algoritmy:\n\n- **Filtrovaná zpětná projekce (*Sheffield Back-Projection*, Barber & Brown):** historicky první klinicky použitý algoritmus (analogie k CT), který promítá změny napětí zpět podél zakřivených **ekvipotenciálních linií** homogenního kruhového modelu. Je výpočetně velmi rychlý, ale předpokládá kruhový průřez a vytváří výrazné zkreslení polohy a amplitudy struktur.\n- **Linearizované jedno-krokové metody (Tichonovova regularizace / NOSER):** řeší linearizovaný vztah $\\Delta \\mathbf{u} = \\mathbf{J} \\cdot \\Delta \\boldsymbol{\\sigma}$ pomocí matice citlivosti (Jakobiánu $\\mathbf{J}$) a regularizační matice $\\mathbf{R}$: $\\Delta \\boldsymbol{\\sigma} = (\\mathbf{J}^T \\mathbf{J} + \\lambda^2 \\mathbf{R})^{-1} \\mathbf{J}^T \\Delta \\mathbf{u}$. Rekonstrukční matici lze předpočítat předem, takže rekonstrukce jednoho snímku trvá jen milisekundy.\n- **Algoritmus GREIT (*Graz Consensus Reconstruction Algorithm for EIT*):** moderní mezinárodní standard pro klinickou plicní EIT. Optimalizuje lineární rekonstrukční matici na základě realistického FEM modelu lidského hrudníku tak, aby výsledný obraz splňoval přísná klinická kritéria: **jednotnou amplitudovou odezvu** po celém průřezu plic, minimální posun polohy, nízké kroužkování (*ringing*) a vysokou odolnost vůči šumu a posunu elektrod.\n- **Iterativní (nelineární) metody (např. Gauss–Newtonův algoritmus):** opakovaně přepočítávají dopřednou úlohu a Jakobián v každém kroku. Jsou nutné pro absolutní EIT nebo velké změny vodivosti, ale pro svou výpočetní náročnost se méně hodí pro 50 Hz zobrazení u lůžka."
+    },
+    {
+      "id": "eit-quiz-11",
+      "type": "quiz",
+      "question": "Proč naprostá většina klinických EIT přístrojů používá diferenční (časově rozdílovou) EIT místo absolutní EIT?",
+      "options": [
+        "Rozdíl vůči referenci potlačí chyby geometrie hrudníku i polohy elektrod a umožní linearizaci pro real-time výpočet.",
+        "Diferenční EIT vyžaduje poloviční počet elektrod na hrudníku a umožňuje měřit skutečnou absolutní rezistivitu plic v $\\Omega\\cdot\\mathrm{m}$.",
+        "Absolutní EIT nemůže používat střídavý proud v pásmu $\\beta$-disperze a funguje spolehlivě pouze se stejnosměrným budicím signálem.",
+        "Diferenční EIT zcela odstraňuje potřebu regularizace inverzní úlohy a dosahuje prostorového rozlišení srovnatelného s HRCT plic."
+      ],
+      "correctIndex": 0,
+      "explanation": "V diferenční (relativní) EIT se porovnává aktuální stav s referencí (*baseline*). Statické chyby tvaru těla, přesné polohy elektrod a přechodových odporů se při rozdílu vyruší, úloha se linearizuje a lze rekonstruovat 20–50 snímků/s v reálném čase (v relativních jednotkách AU)."
+    },
+    {
+      "id": "eit-quiz-12",
+      "type": "quiz",
+      "question": "Jakou hlavní přednost přináší moderní rekonstrukční algoritmus GREIT oproti klasické filtrované zpětné projekci v plicní EIT?",
+      "options": [
+        "Umožňuje přímou rekonstrukci ostrých anatomických hranic cév a bronchů v plicním parenchymu bez nutnosti regularizace.",
+        "Nahrazuje měření povrchových napětí měřením magnetického pole kolem hrudníku, čímž eliminuje vliv kožního odporu.",
+        "Provádí nelineární iterativní rekonstrukci absolutní vodivosti tkáně při vysoké snímkové frekvenci přes $200\\,\\mathrm{Hz}$.",
+        "Optimalizuje lineární matici na FEM modelu hrudníku pro jednotnou amplitudovou odezvu a potlačení artefaktů."
+      ],
+      "correctIndex": 3,
+      "explanation": "GREIT (*Graz Consensus Reconstruction Algorithm for EIT*) je konsenzuální lineární algoritmus natrénovaný na anatomickém FEM modelu hrudníku tak, aby poskytoval rovnoměrnou amplitudovou odezvu v celém řezu, minimální polohovou chybu, malé *ringing* artefakty a stabilitu při šumu."
+    },
+    {
+      "id": "eit-seg-22",
+      "type": "segment",
+      "heading": "Klinické zobrazení regionální ventilace: ROI, centrum ventilace (CoV) a tiché prostory",
+      "body": "Největší klinické uplatnění má EIT na jednotkách intenzivní péče (JIP/ARO) u pacientů na **umělé plicní ventilaci (UPV)**, zejména při **ARDS**. Zatímco samotný ventilátor podává pouze **globální údaje** o celkovém dechovém objemu ($V_T$) a tlaku, EIT odhaluje **regionální distribuci ventilace** v reálném čase.\n\nPříčný EIT obraz plic (standardně zobrazovaný v orientaci **od nohou pacienta jako na CT** — levá strana obrazu je pravá plíce pacienta, nahoře je ventrální/přední a dole dorzální/zadní část) se dělí do **zájmových oblastí (ROI — Regions of Interest)**:\n\n- **4 horizontální vrstvy (ventrální → dorzální)** nebo **4 kvadranty** (ventrální pravá/levá, dorzální pravá/levá). Pro každou ROI přístroj zobrazuje procentuální podíl na celkové ventilaci i samostatnou časovou křivku $\\Delta Z(t)$.\n- **Centrum ventilace ($CoV$ — Center of Ventilation):** kvantitativní index vyjadřující těžiště ventilace na ose ventrální ($0\\,\\%$) až dorzální ($100\\,\\%$). Při symetrické ventilaci leží kolem **$48\\text{–}50\\,\\%$**; při dorzálním kolapsu (atelektáze) se posouvá ventrálně ($< 45\\,\\%$), po úspěšném otevření plíce se vrací dorzálně.\n- **Tiché prostory (*Silent Spaces*):** oblasti uvnitř anatomické kontury plic, které vykazují minimální nebo nulovou dechovou změnu impedance ($< 10\\,\\%$ maxima). V dorzálních (závislých) partiích typicky značí **atelektázu (kolaps)**, ve ventrálních partiích mohou signalizovat **hyperinflaci (overdistenzi)** nebo **pneumotorax**.\n- **End-exspirační plicní impedance ($EELI$):** sleduje změny funkční reziduální kapacity ($FRC$) — její vzestup značí nárůst provzdušnění (např. při zvýšení PEEP), její pokles ztrátu objemu (kolaps, odsávání z dýchacích cest).",
+      "image": {
+        "src": "images/eit-rekonstrukce-roi.svg",
+        "alt": "Diferenční EIT obraz ventilace plic v příčném řezu rozdělený do 4 ROI kvadrantů: srovnání symetrické ventilace a dorzální atelektázy s tichými prostory",
+        "caption": "Obr. 4. Diferenční EIT mapa ventilace rozdělená do 4 ROI (ventrální/dorzální, P/L): fyziologická symetrická ventilace (vlevo) vs. dorzální atelektáza s ventrálním posunem CoV (vpravo)."
+      }
+    },
+    {
+      "id": "eit-seg-23",
+      "type": "segment",
+      "heading": "PEEP titrace pomocí EIT: rovnováha mezi kolapsem (atelektázou) a overdistenzí",
+      "body": "Jedním z nejvýznamnějších klinických přínosů EIT u pacientů na UPV je **individualizovaná optimalizace pozitivního tlaku na konci výdechu (PEEP — Positive End-Expiratory Pressure)**. Plíce pacienta s ARDS jsou silně heterogenní — v poloze na zádech působí hydrostatický tlak na dorzální (závislé) partie, zatímco ventrální (nezávislé) partie zůstávají otevřené:\n\n- **Příliš nízký PEEP:** způsobuje opakované kolabování a otevírání alveolů v dorzálních partiích (**atelektáza** a **atelektrauma**), zhoršuje oxygenaci a zvyšuje pravolevý zkrat.\n- **Příliš vysoký PEEP:** sice udrží dorzální partie otevřené, ale současně nadměrně roztahuje již otevřené ventrální alveoly (**overdistenze / hyperinflace**), což vede k **volutraumatu / barotraumatu**, snížení poddajnosti (compliance) a zhoršení žilního návratu k srdci.\n\n**Princip dekrementální PEEP titrace řízené EIT (metoda Costa et al.):** po krátkém náborovém (recruitment) manévru se PEEP postupně snižuje po krocích (např. po $2\\,\\mathrm{cmH_2O}$ z $20$ na $6\\,\\mathrm{cmH_2O}$). EIT pro každý pixel a každý krok PEEP spočítá **lokální poddajnost (compliance)** jako poměr lokální změny impedance k hnacímu tlaku ($\\Delta Z / \\Delta P$):\n\n- Pokud lokální compliance klesá při **zvyšování PEEP**, jde o **overdistenzi** (přepětí).\n- Pokud lokální compliance klesá při **snižování PEEP**, jde o **alveolární kolaps**.\n\nVýsledkem je přehledný graf dvou protichůdných křivek — **klesající křivky kolapsu** a **rostoucí křivky overdistenze**. Jejich **průsečík** (bod minimálního současného kolapsu i overdistenze) definuje **optimální individualizovaný PEEP** pro konkrétního pacienta.",
+      "image": {
+        "src": "images/eit-peep-titrace.svg",
+        "alt": "Graf dekrementální PEEP titrace pomocí EIT: klesající křivka dorzálního kolapsu a rostoucí křivka ventrální overdistenze s vyznačením průsečíku optimálního PEEP",
+        "caption": "Obr. 5. Optimalizace PEEP pomocí EIT (Costa et al.): průsečík křivky alveolárního kolapsu a křivky overdistenze určuje optimální individuální PEEP."
+      }
+    },
+    {
+      "id": "eit-quiz-13",
+      "type": "quiz",
+      "question": "Jak se v metodě dekrementální PEEP titrace řízené pomocí EIT (Costa et al.) stanovuje optimální hodnota PEEP pro pacienta na UPV?",
+      "options": [
+        "Volí se nejvyšší hodnota PEEP, při níž procento alveolárního kolapsu v dorzálních partiích klesne přesně na $0\\,\\%$ bez ohledu na ventrální oblasti.",
+        "Volí se hodnota PEEP odpovídající průsečíku klesající křivky alveolárního kolapsu a rostoucí křivky overdistenze (nejlepší kompromis).",
+        "Volí se nejnižší hodnota PEEP, při níž se centrum ventilace ($CoV$) přesune pod $35\\,\\%$ směrem k ventrálním partiím hrudníku.",
+        "Volí se hodnota PEEP, při které základní end-exspirační impedance ($EELI$) dosáhne nejnižší možné hodnoty během celého měření."
+      ],
+      "correctIndex": 1,
+      "explanation": "Optimální PEEP představuje kompromis minimalizující současně dorzální kolaps (atelektrauma) i ventrální overdistenzi (barotrauma/volutrauma). V EIT PEEP titraci tento bod odpovídá průsečíku křivky kolapsu a křivky overdistenze."
+    },
+    {
+      "id": "eit-seg-24",
+      "type": "segment",
+      "heading": "Recruitment manévr a polohování pacienta (pronační poloha / ALT) pod kontrolou EIT",
+      "body": "EIT umožňuje v reálném čase přímo u lůžka ověřit, zda terapeutické zásahy na JIP skutečně otevřely zkolabovanou plicní tkáň, nebo zda pouze zbytečně přepínají zdravé části plic:\n\n- **Hodnocení recruitment manévru (RM):** náborový manévr spočívá v přechodném zvýšení tlaku v dýchacích cestách (PEEP a inspiračního tlaku) s cílem otevřít zkolabované alveoly. Při **úspěšném RM** EIT okamžitě ukáže výrazný **nárůst ventilace v dorzálních (závislých) ROI**, vzestup end-exspirační impedance ($EELI$, tj. nárůst $FRC$) a posun centra ventilace $CoV$ směrem k $50\\,\\%$. Při **neúspěšném RM** (tzv. *non-recruitable lung*) se dorzální oblasti neotevřou a zvýšený tlak pouze zvětší hyperinflaci ventrálních zón — EIT tak zabrání zbytečnému poškození plic.\n- **Polohování pacienta (pronační poloha a laterální terapie — ALT):** u pacientů s těžkým ARDS vede otočení na břicho (**pronační poloha**) nebo cílená **automatizovaná laterální terapie (ALT)** k redistribuci transpulmonálního tlaku a odlehčení dorzálních partií. EIT přesně v reálném čase zobrazí regionální **zvýšení dechového objemu ($\\uparrow V_T$) v závislé plíci** a **nárůst funkční reziduální kapacity ($\\uparrow FRC$) v nezávislé plíci**, což umožňuje šetrně homogenizovat ventilaci a snížit celkovou distenzi plicního parenchymu."
+    },
+    {
+      "id": "eit-seg-25",
+      "type": "segment",
+      "heading": "Detekce akutních komplikací UPV: pneumotorax, jednostranná intubace a fenomén pendelluft",
+      "body": "Díky kontinuálnímu sledování s vysokou snímkovou frekvencí ($50\\,\\mathrm{Hz}$) dokáže EIT odhalit život ohrožující komplikace dříve než krevní plyny nebo RTG snímek hrudníku:\n\n- **Pneumotorax (PNO):** vniknutí vzduchu do pleurální dutiny způsobí okamžitý **prudký skokový nárůst základní impedance ($EELI$)** v postižené polovině hrudníku (vzduch je izolant) spojený se **ztrátou nebo výrazným poklesem cyklické dechové ventilace ($\\Delta Z$)** v dané oblasti (vznik neventilovaného „tichého prostoru“ při současném nárůstu statické impedance).\n- **Jednostranná (endobronchiální) intubace:** pokud endotracheální kanyla sklouzne příliš hluboko (nejčastěji do pravého hlavního bronchu), **ventilátor nemusí při objemově řízené ventilaci zaznamenat pokles celkového $V_T$** — celý objem se však vtlačuje jen do jedné plíce! EIT okamžitě odhalí **úplné vymizení ventilace v levé plíci** (0 % v levých ROI) a nebezpečnou hyperventilaci pravé plíce.\n- **Fenomén pendelluft (vnitřní přelévání vzduchu):** u spontánně dýchajících nebo asistovaně ventilovaných pacientů s heterogenním postižením plic může na začátku silného nádechového úsilí dojít k tomu, že vzduch proudí **uvnitř plic z ventrálních (nezávislých) partií do dorzálních (závislých) partií** ještě předtím, než ventilátor dodá hlavní objem. Tento skrytý přesun objemu způsobuje lokální přepětí dorzálních alveolů (*occult overstretch*), na křivkách ventilátoru je zcela neviditelný a zachytí jej jedině rychlá fázová analýza v EIT."
+    },
+    {
+      "id": "eit-quiz-14",
+      "type": "quiz",
+      "question": "Jaký je charakteristický obraz **fenoménu pendelluft** a **jednostranné (endobronchiální) intubace** při kontinuálním monitorování plic pomocí EIT?",
+      "options": [
+        "Pendelluft se projeví symetrickým poklesem impedance v obou plicích, zatímco jednostranná intubace zvýší ventilaci v dorzálních ROI obou stran.",
+        "Pendelluft je detekovatelný přímo ze změny globálního dechového objemu na ventilátoru, zatímco jednostranná intubace vyžaduje kontrastní bolus NaCl.",
+        "Pendelluft je fázové přelévání plynu z ventrálních do dorzálních zón na začátku nádechu; jednostranná intubace vyřadí ventilaci celé jedné plíce.",
+        "Pendelluft značí náhlý nárůst end-exspirační impedance při pneumotoraxu, zatímco jednostranná intubace se projeví jen zpomalením srdeční pulzatilitiy."
+      ],
+      "correctIndex": 2,
+      "explanation": "Pendelluft je skryté nitroplicní přelévání plynu z nezávislých (ventrálních) do závislých (dorzálních) oblastí v časné fázi nádechu (patrné jen z vysokofrekvenční fázové analýzy EIT). Jednostranná intubace (např. do pravého bronchu) vyřadí z ventilace celou druhou plíci, což EIT okamžitě zobrazí jako jednostrannou ztrátu $\\Delta Z$."
+    },
+    {
+      "id": "eit-seg-26",
+      "type": "segment",
+      "heading": "Monitorování plicní perfuze a poměru ventilace/perfuze (V/Q) pomocí EIT",
+      "body": "Kromě ventilace dokáže moderní EIT u lůžka hodnotit také **regionální plicní perfuzi (prokrvení)** a jejím překrytím s mapou ventilace vytvářet funkční **mapy poměru ventilace/perfuze ($V/Q$)** — identifikovat tak oblasti **mrtvého prostoru** (ventilované, ale neprokrvené — např. plicní embolie) a **pravolevého zkratu / shuntu** (prokrvené, ale neventilované — např. atelektáza).\n\nVyužívají se dva odlišné principy detekce plicní perfuze:\n\n- **1. Kontrastní metoda pomocí bolusu hypertonického $\\mathrm{NaCl}$ (zlatý standard v EIT perfuzi):** během krátké apnoické pauzy (zadržení dechu na $10\\text{–}15\\,\\mathrm{s}$, aby se vyloučily velké ventilační změny $\\Delta Z$) se centrálním žilním katétrem rychle vstříkne malý bolus **hypertonického roztoku chloridu sodného** (typicky $10\\,\\mathrm{mL}$ $5\\text{–}10\\,\\%$ $\\mathrm{NaCl}$). Vysoká koncentrace iontů $\\mathrm{Na}^+$ a $\\mathrm{Cl}^-$ má mimořádně vysokou elektrickou vodivost, takže při prvním průtoku plicním řečištěm vyvolá výrazný, snadno měřitelný **pokles impedance** pouze v prokrvených částech plic. V oblastech za embolickým uzávěrem nedojde k žádnému poklesu impedance.\n- **2. Nekontrastní metoda z kardiogenní pulzatilitiy:** filtrace (pásmová propust na srdeční frekvenci nebo EKG-gated průměrování) malých pulzních změn impedance v hrudníku vyvolaných srdeční akcí. Nevýhodou je velmi malá amplituda kardiogenního signálu (pouze **$\\sim 1\\text{–}3\\,\\%$** oproti dechovým změnám, které dosahují až $300\\,\\%$) a silná kontaminace samotným pohybem srdečních stěn a velkých cév."
+    },
+    {
+      "id": "eit-quiz-15",
+      "type": "quiz",
+      "question": "Jaký je fyzikální princip kontrastního monitorování regionální plicní perfuze pomocí bolusu hypertonického roztoku $\\mathrm{NaCl}$ v elektrické impedanční tomografii?",
+      "options": [
+        "Vysoce vodivý bolus $\\mathrm{NaCl}$ vyvolá během krátké apnoe výrazný přechodný pokles impedance pouze v prokrvených zónách plic.",
+        "Hypertonický $\\mathrm{NaCl}$ dočasně zvyšuje měrný odpor krve nad úroveň alveolárního vzduchu, čímž zesiluje amplitudu dechových změn impedance.",
+        "Hypertonický $\\mathrm{NaCl}$ vyvolává lokální depolarizaci buněčných membrán erytrocytů a mění frekvenční pásmo z $\\beta$-disperze do $\\gamma$-disperze.",
+        "Hypertonický $\\mathrm{NaCl}$ se podává inhalačně do dýchacích cest, kde označuje neprokrvené oblasti mrtvého prostoru výrazným nárůstem impedance."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bolus koncentrovaného (hypertonického) $\\mathrm{NaCl}$ podaný do centrální žíly působí jako vysoce vodivý intravaskulární kontrast. Během krátké apnoe (eliminace dechového signálu) jeho průchod kapilárním řečištěm způsobí výrazný přechodný pokles impedance v perfundovaných oblastech, zatímco neperfundované zóny (např. při embolii) zůstávají beze změny."
+    },
+    {
+      "id": "eit-seg-27",
+      "type": "segment",
+      "heading": "Komerční systémy EIT (Dräger PulmoVista 500, Timpel Enlight) a mimoplicní aplikace",
+      "body": "V klinické praxi intenzivní medicíny se prosadilo několik certifikovaných komerčních EIT monitorů, z nichž nejznámější jsou:\n\n- **Dräger PulmoVista 500:** celosvětově nejrozšířenější klinický EIT systém. Používá silikonový elektrodový pás se **16 elektrodami** (+ 1 referenční), pracuje se snímkovou frekvencí až **$50\\,\\mathrm{Hz}$**, integruje přímé propojení s ventilátory Dräger a nabízí přehledné zobrazení 2D mapy ventilace, regionálních křivek pro 4 ROI, trendů $EELI$ i vestavěný **PEEP titration tool** (automatické vyhodnocení ztráty a zisku compliance).\n- **Timpel Enlight (1800 / 2100):** pokročilý klinický systém s **32 elektrodami** integrovanými v jednorázovém pásu, který kombinuje monitorování regionální ventilace, PEEP titraci i přímé nástroje pro **hodnocení plicní perfuze** a mapování $V/Q$ pomocí bolusu hypertonického $\\mathrm{NaCl}$ (dalšími systémy na trhu jsou např. **Sentec LuMon** vhodný i pro neonatologii).\n\n**Mimoplicní a výzkumné aplikace EIT:** princip zobrazování změn vodivosti se zkoumá i v řadě dalších medicínských oborů — **urologie** (neinvazivní monitorování náplně močového měchýře), **neurologie** (sledování mozkové perfuze, edému či krvácení), **gastroenterologie** (vyprazdňování žaludku a pohyb tekutin ve střevě), **angiologie** (periferní perfuze u diabetické nohy, lymfedém, žilní trombóza), **ORL / logopedie** (funkce hrtanu a polykání) a **mamografie** (2D pole elektrod pro detekci nádorové tkáně prsu s odlišnou vodivostí a kapacitou)."
+    },
+    {
+      "id": "eit-seg-28",
+      "type": "segment",
+      "heading": "Kontraindikace, artefakty a metodická úskalí EIT v klinické praxi",
+      "body": "Přestože je EIT bezpečná a neinvazivní metoda, má v klinickém provozu jasně definované **kontraindikace** a **zdroje chyb**, které musí biomedicínský inženýr i klinický personál znát:\n\n- **Kontraindikace a bezpečnostní omezení:** absolutní nebo přísnou kontraindikací jsou **aktivní implantabilní kardiologické přístroje — kardiostimulátory (KS) a implantabilní kardioverter-defibrilátory (ICD)**, protože měřicí AC proud EIT může interferovat se snímacími obvody implantátu (riziko inhibice stimulace nebo falešného výboje). Dále nelze EIT používat současně s **vysokofrekvenční elektrochirurgií (ESU)** (silné elektromagnetické rušení a riziko popálení pod elektrodami), při **defibrilaci** (nutno zohlednit ochranu vstupů) a na porušené kůži (popáleniny, otevřené rány, hrudní drény v dráze pásu).\n- **Zdroje chyb a obrazových artefaktů:**\n  - **Poloha a posun elektrodového pásu:** rotace pásu, asymetrie vůči sternu, posun při manipulaci s pacientem nebo nesprávná výška (vliv bránice/jater či prsní tkáně).\n  - **Špatný kontakt elektroda–kůže:** vyschnutí gelu či odlepení elektrody prudce mění přechodový odpor.\n  - **Pohybové artefakty a změny polohy těla:** mění tvar hrudní stěny a relativní polohu orgánů vůči referenčnímu snímku (*baseline*).\n  - **Tělesná konstituce a chirurgické faktory:** u **morbidně obézních pacientů** silná vrstva vysokoimpedančního podkožního tuku výrazně zkresluje proudové dráhy a obraz; podobně při **laparoskopii** posouvá kapnoperitoneum bránici kraniálně do roviny pásu.\n  - **Absence absolutní kalibrace:** diferenční data nelze přímo srovnávat mezi různými pacienty (vždy sledujeme **individuální trendy** u téhož pacienta) a v praxi dosud chybí jednotný zlatý standard pro všechny odvozené indexy."
+    },
+    {
+      "id": "eit-quiz-16",
+      "type": "quiz",
+      "question": "Která z následujících situací představuje závažnou kontraindikaci nebo zásadní technickou překážku pro použití plicní elektrické impedanční tomografie (EIT) u pacienta?",
+      "options": [
+        "Pacient je připojen k umělé plicní ventilaci v režimu tlakově řízené ventilace s vysokou hodnotou PEEP na JIP.",
+        "Pacient má zaveden centrální žilní katétr pro podávání infuzí a kontinuální monitorování centrálního žilního tlaku.",
+        "Pacient leží v pronační poloze na břiše v rámci léčby těžkého syndromu akutní dechové tísně (ARDS) na ARO.",
+        "Pacient má implantovaný kardiostimulátor či ICD nebo u něj probíhá výkon s elektrochirurgií (ESU)."
+      ],
+      "correctIndex": 3,
+      "explanation": "Aplikovaný střídavý proud EIT může interferovat se snímacími obvody kardiostimulátorů (KS) a defibrilátorů (ICD), proto jsou tyto aktivní implantáty kontraindikací. Současné použití elektrochirurgie (ESU) způsobuje extrémní elektromagnetické rušení a bezpečnostní riziko pod elektrodami. Naopak UPV, CŽK ani pronační poloha nepředstavují kontraindikaci — právě u těchto pacientů má EIT největší klinický přínos."
+    }
+  ]
+}

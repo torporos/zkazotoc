@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360">
+  <defs>
+    <marker id="arrowInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="360" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="358" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Panel Divider -->
+  <line x1="365" y1="42" x2="365" y2="342" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="4,4" />
+
+  <!-- Titles -->
+  <text x="182" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1D1A16">Einthovenův trojúhelník a Wilsonova svorka</text>
+  <text x="542" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1D1A16">Hexaxiální (Cabrerův) systém</text>
+
+  <!-- LEFT PANEL: Einthoven Triangle + Wilson Central Terminal -->
+  <!-- Vertices: RA=(76, 86), LA=(288, 86), LL=(182, 270) -->
+  <polygon points="76,86 288,86 182,270" fill="#EFEAE0" opacity="0.55" />
+
+  <!-- Lead I (RA -> LA) -->
+  <line x1="88" y1="86" x2="274" y2="86" stroke="#1D1A16" stroke-width="2" marker-end="url(#arrowInk)" />
+  <text x="182" y="75" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#1D1A16">Svod I (φL − φR)</text>
+  <text x="98" y="79" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#5A5449">−</text>
+  <text x="262" y="79" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#8D4B3F">+</text>
+
+  <!-- Lead II (RA -> LL) -->
+  <line x1="82" y1="96" x2="175" y2="258" stroke="#1D1A16" stroke-width="2" marker-end="url(#arrowInk)" />
+  <text x="96" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#1D1A16" transform="rotate(60, 96, 192)">Svod II (φF − φR)</text>
+
+  <!-- Lead III (LA -> LL) -->
+  <line x1="282" y1="96" x2="189" y2="258" stroke="#1D1A16" stroke-width="2" marker-end="url(#arrowInk)" />
+  <text x="268" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#1D1A16" transform="rotate(-60, 268, 192)">Svod III (φF − φL)</text>
+
+  <!-- Wilson Central Terminal (center = 182, 148) with resistors -->
+  <line x1="76" y1="86" x2="182" y2="148" stroke="#3A5A78" stroke-width="1.4" stroke-dasharray="4,3" />
+  <line x1="288" y1="86" x2="182" y2="148" stroke="#3A5A78" stroke-width="1.4" stroke-dasharray="4,3" />
+  <line x1="182" y1="270" x2="182" y2="148" stroke="#3A5A78" stroke-width="1.4" stroke-dasharray="4,3" />
+
+  <!-- Resistor symbols along the three Wilson branches -->
+  <rect x="116" y="109" width="24" height="10" rx="1" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.3" transform="rotate(30, 128, 114)" />
+  <rect x="224" y="109" width="24" height="10" rx="1" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.3" transform="rotate(-30, 236, 114)" />
+  <rect x="177" y="198" width="10" height="24" rx="1" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.3" />
+
+  <!-- Resistor value labels -->
+  <text x="140" y="105" font-family="Georgia, serif" font-size="10" fill="#3A5A78">5 kΩ</text>
+  <text x="206" y="105" font-family="Georgia, serif" font-size="10" fill="#3A5A78">5 kΩ</text>
+  <text x="193" y="214" font-family="Georgia, serif" font-size="10" fill="#3A5A78">5 kΩ</text>
+
+  <!-- WCT central node -->
+  <circle cx="182" cy="148" r="14" fill="#F4EFE6" stroke="#3A5A78" stroke-width="1.8" />
+  <text x="182" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#3A5A78">WCT</text>
+
+  <!-- Electrode nodes (IEC colors: R=red, L=yellow, F=green) -->
+  <circle cx="76" cy="86" r="11" fill="#8D4B3F" stroke="#1D1A16" stroke-width="1.4" />
+  <text x="76" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#FBF9F4">R</text>
+  <text x="48" y="83" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">pravá</text>
+  <text x="48" y="95" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">ruka</text>
+
+  <circle cx="288" cy="86" r="11" fill="#D9A84E" stroke="#1D1A16" stroke-width="1.4" />
+  <text x="288" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">L</text>
+  <text x="318" y="83" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">levá</text>
+  <text x="318" y="95" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">ruka</text>
+
+  <circle cx="182" cy="270" r="11" fill="#556B4D" stroke="#1D1A16" stroke-width="1.4" />
+  <text x="182" y="274" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#FBF9F4">F</text>
+  <text x="182" y="295" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">levá noha (φF)</text>
+
+  <!-- Formulas at bottom left -->
+  <rect x="24" y="306" width="322" height="42" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="185" y="323" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Einthovenův zákon:  I + III = II</text>
+  <text x="185" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#3A5A78">φW = (φR + φL + φF) / 3    |    aVx = 1,5 · Vx</text>
+
+  <!-- RIGHT PANEL: Hexaxial (Cabrera) Reference System -->
+  <!-- Center = (542, 184), radius = 104 -->
+  <!-- Normal axis sector: -30° to +90° (in SVG angles: -30° is up-right, +90° is straight down) -->
+  <!-- -30°: x = 542 + 104*cos(-30°) = 632.1, y = 184 + 104*sin(-30°) = 132 -->
+  <!-- +90°: x = 542, y = 288 -->
+  <path d="M 542 184 L 632 132 A 104 104 0 0 1 542 288 Z" fill="#556B4D" opacity="0.18" />
+
+  <!-- Outer circle -->
+  <circle cx="542" cy="184" r="104" fill="none" stroke="#D4CEC0" stroke-width="1.2" />
+
+  <!-- Bipolar leads (solid dark lines, arrows at positive pole) -->
+  <!-- Lead I: 0° (left to right) -->
+  <line x1="438" y1="184" x2="646" y2="184" stroke="#1D1A16" stroke-width="1.8" marker-end="url(#arrowInk)" />
+  <!-- Lead II: +60° (from -120° to +60°): (-52, -90) to (+52, +90) -->
+  <line x1="490" y1="94" x2="594" y2="274" stroke="#1D1A16" stroke-width="1.8" marker-end="url(#arrowInk)" />
+  <!-- Lead III: +120° (from -60° to +120°): (+52, -90) to (-52, +90) -->
+  <line x1="594" y1="94" x2="490" y2="274" stroke="#1D1A16" stroke-width="1.8" marker-end="url(#arrowInk)" />
+
+  <!-- Goldberger augmented leads (dashed red lines, arrows at positive pole) -->
+  <!-- aVF: +90° (top to bottom) -->
+  <line x1="542" y1="80" x2="542" y2="288" stroke="#8D4B3F" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arrowRed)" />
+  <!-- aVL: -30° (from +150° to -30°): (-90, +52) to (+90, -52) -->
+  <line x1="452" y1="236" x2="632" y2="132" stroke="#8D4B3F" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arrowRed)" />
+  <!-- aVR: -150° (from +30° to -150°): (+90, +52) to (-90, -52) -->
+  <line x1="632" y1="236" x2="452" y2="132" stroke="#8D4B3F" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arrowRed)" />
+
+  <!-- Center dot -->
+  <circle cx="542" cy="184" r="3.5" fill="#1D1A16" />
+
+  <!-- Positive pole labels around circle -->
+  <g font-family="Georgia, serif" font-size="11.5" font-weight="700">
+    <!-- I (0°) -->
+    <text x="656" y="180" fill="#1D1A16">I</text>
+    <text x="656" y="194" font-size="10" font-weight="400" fill="#5A5449">0°</text>
+
+    <!-- II (+60°) -->
+    <text x="602" y="286" fill="#1D1A16">II</text>
+    <text x="602" y="299" font-size="10" font-weight="400" fill="#5A5449">+60°</text>
+
+    <!-- III (+120°) -->
+    <text x="480" y="286" text-anchor="end" fill="#1D1A16">III</text>
+    <text x="480" y="299" text-anchor="end" font-size="10" font-weight="400" fill="#5A5449">+120°</text>
+
+    <!-- aVF (+90°) -->
+    <text x="542" y="304" text-anchor="middle" fill="#8D4B3F">aVF (+90°)</text>
+
+    <!-- aVL (-30°) -->
+    <text x="642" y="124" fill="#8D4B3F">aVL</text>
+    <text x="642" y="137" font-size="10" font-weight="400" fill="#5A5449">−30°</text>
+
+    <!-- aVR (-150°) -->
+    <text x="442" y="124" text-anchor="end" fill="#8D4B3F">aVR</text>
+    <text x="442" y="137" text-anchor="end" font-size="10" font-weight="400" fill="#5A5449">−150°</text>
+
+    <!-- -90° reference -->
+    <text x="542" y="72" text-anchor="middle" font-size="10" font-weight="400" fill="#787063">−90°</text>
+    <text x="428" y="188" text-anchor="end" font-size="10" font-weight="400" fill="#787063">±180°</text>
+  </g>
+
+  <!-- Normal axis legend -->
+  <rect x="394" y="316" width="296" height="32" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <rect x="406" y="326" width="12" height="12" fill="#556B4D" opacity="0.35" stroke="#556B4D" stroke-width="1" />
+  <text x="426" y="336" font-family="Georgia, serif" font-size="11" fill="#1D1A16">Fyziologická osa srdeční (−30° až +90°)</text>
+</svg>

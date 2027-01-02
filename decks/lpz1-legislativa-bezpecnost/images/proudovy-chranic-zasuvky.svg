@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <rect width="720" height="340" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="338" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Header -->
+  <text x="195" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1D1A16">Proudový chránič (RCD, požadavek P4)</text>
+  <text x="548" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1D1A16">Barevné značení zásuvek</text>
+  <line x1="20" y1="36" x2="700" y2="36" stroke="#D4CEC0" stroke-width="1" />
+  <line x1="382" y1="12" x2="382" y2="328" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="4,3" />
+
+  <!-- LEFT: RCD Diagram -->
+  <!-- L and N lines -->
+  <text x="26" y="88" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#8D4B3F">L</text>
+  <text x="26" y="142" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#3A5A78">N</text>
+
+  <!-- Breaker contacts -->
+  <line x1="44" y1="84" x2="78" y2="84" stroke="#8D4B3F" stroke-width="2" />
+  <line x1="78" y1="84" x2="104" y2="74" stroke="#1D1A16" stroke-width="2" />
+  <line x1="104" y1="84" x2="292" y2="84" stroke="#8D4B3F" stroke-width="2" />
+
+  <line x1="44" y1="138" x2="78" y2="138" stroke="#3A5A78" stroke-width="2" />
+  <line x1="78" y1="138" x2="104" y2="128" stroke="#1D1A16" stroke-width="2" />
+  <line x1="104" y1="138" x2="292" y2="138" stroke="#3A5A78" stroke-width="2" />
+
+  <!-- Mechanical linkage dashed -->
+  <line x1="91" y1="79" x2="91" y2="188" stroke="#1D1A16" stroke-width="1.2" stroke-dasharray="3,2" />
+
+  <!-- Toroidal Summing Transformer -->
+  <ellipse cx="182" cy="111" rx="22" ry="44" fill="none" stroke="#1D1A16" stroke-width="4" />
+  <ellipse cx="182" cy="111" rx="22" ry="44" fill="none" stroke="#EFEAE0" stroke-width="1.5" />
+  <text x="182" y="57" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">Součtový transformátor</text>
+
+  <!-- Current arrows -->
+  <text x="234" y="76" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#8D4B3F">I_L →</text>
+  <text x="234" y="154" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#3A5A78">← I_N</text>
+
+  <!-- Sensing coil to Trip Relay -->
+  <path d="M 174,154 L 174,188 L 132,188" fill="none" stroke="#9A6B2F" stroke-width="1.6" />
+  <path d="M 190,154 L 190,204 L 132,204" fill="none" stroke="#9A6B2F" stroke-width="1.6" />
+  <rect x="52" y="176" width="80" height="40" rx="4" fill="#EFEAE0" stroke="#9A6B2F" stroke-width="1.4" />
+  <text x="92" y="194" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">Vypínací</text>
+  <text x="92" y="209" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">relé</text>
+
+  <!-- Load & Fault to Earth -->
+  <rect x="292" y="72" width="70" height="80" rx="4" fill="#F4EFE6" stroke="#1D1A16" stroke-width="1.5" />
+  <text x="327" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Přístroj</text>
+  <text x="327" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">(zátěž)</text>
+
+  <!-- Fault current I_delta -->
+  <line x1="327" y1="152" x2="327" y2="206" stroke="#8D4B3F" stroke-width="2" stroke-dasharray="4,2" />
+  <polygon points="327,212 322,202 332,202" fill="#8D4B3F" />
+  <text x="278" y="184" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#8D4B3F">I_Δ (únik)</text>
+  <!-- Ground -->
+  <line x1="315" y1="214" x2="339" y2="214" stroke="#556B4D" stroke-width="1.8" />
+  <line x1="319" y1="219" x2="335" y2="219" stroke="#556B4D" stroke-width="1.8" />
+  <line x1="323" y1="224" x2="331" y2="224" stroke="#556B4D" stroke-width="1.8" />
+
+  <!-- RCD Principle summary box -->
+  <rect x="20" y="238" width="346" height="86" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <g font-family="Georgia, serif" font-size="11" fill="#1D1A16">
+    <text x="32" y="257" font-weight="700">Normální stav: I_L = I_N (ΔI = 0) → chránič drží.</text>
+    <text x="32" y="275" fill="#8D4B3F" font-weight="700">Porucha: I_Δ = I_L − I_N ≥ 30 mA → odpojí (&lt; 40 ms).</text>
+    <text x="32" y="295" fill="#5A5449">Pozor: Nevhodné pro hlavní napájení přístrojů podpory</text>
+    <text x="32" y="311" fill="#5A5449">života (náhlý výpadek by ohrozil pacienta → nutná IT síť).</text>
+  </g>
+
+  <!-- RIGHT: Socket Color Coding (5 rows) -->
+  <!-- Row 1: Orange -->
+  <rect x="398" y="48" width="302" height="48" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <rect x="408" y="57" width="30" height="30" rx="4" fill="#D96B27" stroke="#1D1A16" stroke-width="1.2" />
+  <circle cx="418" cy="72" r="2.2" fill="#FBF9F4" />
+  <circle cx="428" cy="72" r="2.2" fill="#FBF9F4" />
+  <text x="450" y="69" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">Oranžová — okamžitá záloha (UPS)</text>
+  <text x="450" y="85" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">Vitální funkce (&lt; 0,5 s): ventilátory, monitory</text>
+
+  <!-- Row 2: Yellow -->
+  <rect x="398" y="104" width="302" height="48" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <rect x="408" y="113" width="30" height="30" rx="4" fill="#E0B63B" stroke="#1D1A16" stroke-width="1.2" />
+  <circle cx="418" cy="128" r="2.2" fill="#1D1A16" />
+  <circle cx="428" cy="128" r="2.2" fill="#1D1A16" />
+  <text x="450" y="125" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">Žlutá — IT soustava, záloha</text>
+  <text x="450" y="141" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">Ostatní ZP u pacienta: infuzní pumpy, inkubátory</text>
+
+  <!-- Row 3: Brown -->
+  <rect x="398" y="160" width="302" height="48" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <rect x="408" y="169" width="30" height="30" rx="4" fill="#7A5033" stroke="#1D1A16" stroke-width="1.2" />
+  <circle cx="418" cy="184" r="2.2" fill="#FBF9F4" />
+  <circle cx="428" cy="184" r="2.2" fill="#FBF9F4" />
+  <text x="450" y="181" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">Hnědá — vyhrazené pro RTG</text>
+  <text x="450" y="197" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">Pojízdné rentgeny a přístroje s příkonem &gt; 5 kVA</text>
+
+  <!-- Row 4: Green -->
+  <rect x="398" y="216" width="302" height="48" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <rect x="408" y="225" width="30" height="30" rx="4" fill="#556B4D" stroke="#1D1A16" stroke-width="1.2" />
+  <circle cx="418" cy="240" r="2.2" fill="#FBF9F4" />
+  <circle cx="428" cy="240" r="2.2" fill="#FBF9F4" />
+  <text x="450" y="237" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">Zelená — méně důležité obvody</text>
+  <text x="450" y="253" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">Záložní zdroj (dieselagregát): nezdravotnické ZP</text>
+
+  <!-- Row 5: White -->
+  <rect x="398" y="272" width="302" height="52" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <rect x="408" y="283" width="30" height="30" rx="4" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.4" />
+  <circle cx="418" cy="298" r="2.2" fill="#1D1A16" />
+  <circle cx="428" cy="298" r="2.2" fill="#1D1A16" />
+  <text x="450" y="294" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">Bílá — běžné obvody bez zálohy</text>
+  <text x="450" y="310" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">Úklidová a běžná nezdravotnická technika</text>
+</svg>

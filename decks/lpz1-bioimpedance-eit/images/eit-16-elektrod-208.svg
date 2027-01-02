@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+    <marker id="arrBlu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="390" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="388" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">EIT se 16 elektrodami: metoda sousedních párů (Neighboring) a 208 měření</text>
+
+  <!-- LEFT PANEL: Cross-section of Thorax with 16 Electrodes -->
+  <rect x="16" y="40" width="374" height="334" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="203" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Příčný řez hrudníkem (4.–6. mezižebří)</text>
+
+  <!-- Thorax Ellipse (Center 203, 206; rx=132, ry=104) -->
+  <ellipse cx="203" cy="206" rx="132" ry="104" fill="#FBF9F4" stroke="#787063" stroke-width="2" />
+
+  <!-- Anatomical hints inside thorax: Right & Left Lung, Heart, Spine -->
+  <ellipse cx="145" cy="208" rx="42" ry="56" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1.2" />
+  <ellipse cx="261" cy="208" rx="42" ry="56" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1.2" />
+  <ellipse cx="212" cy="182" rx="22" ry="20" fill="#8D4B3F" fill-opacity="0.12" stroke="#8D4B3F" stroke-width="1" stroke-dasharray="3,2" />
+  <circle cx="203" cy="284" r="10" fill="#D4CEC0" stroke="#787063" stroke-width="1" />
+  <text x="145" y="211" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#787063">Pravá plíce</text>
+  <text x="261" y="211" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#787063">Levá plíce</text>
+
+  <!-- Equipotential & Current Lines from E1 (top) & E2 (top-right) -->
+  <!-- E1 at angle -90 deg: (203, 102); E2 at angle -67.5 deg: (253.5, 110) -->
+  <path d="M 203 106 Q 228 134 251 114" fill="none" stroke="#8D4B3F" stroke-width="2.0" />
+  <path d="M 203 106 Q 222 178 251 114" fill="none" stroke="#8D4B3F" stroke-width="1.5" stroke-opacity="0.75" />
+  <path d="M 203 106 Q 204 235 251 114" fill="none" stroke="#8D4B3F" stroke-width="1.2" stroke-opacity="0.50" />
+  <!-- Equipotential dashed curves -->
+  <path d="M 152 110 C 175 156, 172 224, 152 302" fill="none" stroke="#3A5A78" stroke-width="1.2" stroke-dasharray="4,3" stroke-opacity="0.65" />
+  <path d="M 296 132 C 260 164, 240 218, 254 302" fill="none" stroke="#3A5A78" stroke-width="1.2" stroke-dasharray="4,3" stroke-opacity="0.65" />
+  <path d="M 110 132 C 154 166, 158 232, 110 280" fill="none" stroke="#3A5A78" stroke-width="1.1" stroke-dasharray="4,3" stroke-opacity="0.45" />
+
+  <!-- 16 Electrodes positioned around ellipse (cx=203, cy=206, rx=132, ry=104) -->
+  <!-- E1 (-90°): 203, 102 (INJECTING - Red) -->
+  <circle cx="203" cy="102" r="6" fill="#8D4B3F" stroke="#1D1A16" stroke-width="1" />
+  <text x="203" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">E1</text>
+  <!-- E2 (-67.5°): 254, 110 (INJECTING - Red) -->
+  <circle cx="254" cy="110" r="6" fill="#8D4B3F" stroke="#1D1A16" stroke-width="1" />
+  <text x="260" y="98" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">E2</text>
+  <!-- E3 (-45°): 296, 132 -->
+  <circle cx="296" cy="132" r="5" fill="#3A5A78" />
+  <text x="310" y="128" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E3</text>
+  <!-- E4 (-22.5°): 325, 166 -->
+  <circle cx="325" cy="166" r="5" fill="#3A5A78" />
+  <text x="339" y="167" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E4</text>
+  <!-- E5 (0°): 335, 206 -->
+  <circle cx="335" cy="206" r="5" fill="#3A5A78" />
+  <text x="348" y="209" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E5</text>
+  <!-- E6 (22.5°): 325, 246 -->
+  <circle cx="325" cy="246" r="5" fill="#3A5A78" />
+  <text x="339" y="250" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E6</text>
+  <!-- E7 (45°): 296, 280 -->
+  <circle cx="296" cy="280" r="5" fill="#3A5A78" />
+  <text x="309" y="288" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E7</text>
+  <!-- E8 (67.5°): 254, 302 -->
+  <circle cx="254" cy="302" r="5" fill="#3A5A78" />
+  <text x="260" y="317" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E8</text>
+  <!-- E9 (90°): 203, 310 -->
+  <circle cx="203" cy="310" r="5" fill="#3A5A78" />
+  <text x="203" y="325" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E9</text>
+  <!-- E10 (112.5°): 152, 302 -->
+  <circle cx="152" cy="302" r="5" fill="#3A5A78" />
+  <text x="146" y="317" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E10</text>
+  <!-- E11 (135°): 110, 280 -->
+  <circle cx="110" cy="280" r="5" fill="#3A5A78" />
+  <text x="95" y="288" text-anchor="end" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E11</text>
+  <!-- E12 (157.5°): 81, 246 -->
+  <circle cx="81" cy="246" r="5" fill="#3A5A78" />
+  <text x="67" y="250" text-anchor="end" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E12</text>
+  <!-- E13 (180°): 71, 206 -->
+  <circle cx="71" cy="206" r="5" fill="#3A5A78" />
+  <text x="58" y="209" text-anchor="end" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E13</text>
+  <!-- E14 (202.5°): 81, 166 -->
+  <circle cx="81" cy="166" r="5" fill="#3A5A78" />
+  <text x="67" y="167" text-anchor="end" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E14</text>
+  <!-- E15 (225°): 110, 132 -->
+  <circle cx="110" cy="132" r="5" fill="#3A5A78" />
+  <text x="96" y="128" text-anchor="end" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E15</text>
+  <!-- E16 (247.5°): 152, 110 -->
+  <circle cx="152" cy="110" r="5" fill="#3A5A78" />
+  <text x="144" y="98" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78">E16</text>
+
+  <!-- Current Injection Arc between E1 & E2 -->
+  <path d="M 203 80 Q 228 66 254 88" fill="none" stroke="#8D4B3F" stroke-width="1.6" marker-end="url(#arrRed)" />
+  <text x="234" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#8D4B3F">I_AC (50–100 kHz)</text>
+
+  <!-- Voltage Measurement Callout on E4-E5 -->
+  <path d="M 332 169 Q 350 186 341 203" fill="none" stroke="#3A5A78" stroke-width="1.4" />
+  <text x="364" y="189" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#3A5A78">U₁</text>
+
+  <!-- Orientation Labels -->
+  <text x="38" y="84" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#5A5449">Ventrální</text>
+  <text x="38" y="356" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#5A5449">Dorzální</text>
+  <text x="366" y="356" text-anchor="end" font-family="Georgia, serif" font-size="8.5" fill="#787063">Pohled od nohou (jako CT)</text>
+
+  <!-- RIGHT PANEL: Measurement Cycle & Math -->
+  <rect x="404" y="40" width="300" height="334" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="554" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Cyklus akvizice jednoho snímku</text>
+
+  <!-- Step 1 box -->
+  <rect x="420" y="72" width="268" height="62" rx="5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.2" />
+  <text x="432" y="90" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">1. Injekce proudu (sousední pár)</text>
+  <text x="432" y="106" font-family="Georgia, serif" font-size="9.2" fill="#1D1A16">Pár E1–E2 injektuje sinusový proud</text>
+  <text x="432" y="121" font-family="Georgia, serif" font-size="9.2" fill="#5A5449">I ≈ 0,1–5 mA, f = 50–100 kHz (vysoké Z_out).</text>
+
+  <!-- Step 2 box -->
+  <rect x="420" y="144" width="268" height="66" rx="5" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.2" />
+  <text x="432" y="162" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">2. Měření napětí (13 párů)</text>
+  <text x="432" y="178" font-family="Georgia, serif" font-size="9.2" fill="#1D1A16">Snímá se ΔU na zbývajících sousedních</text>
+  <text x="432" y="193" font-family="Georgia, serif" font-size="9.2" fill="#5A5449">párech (E3–E4 až E15–E16) ⇒ 13 hodnot.</text>
+  <text x="432" y="205" font-family="Georgia, serif" font-size="8.6" font-style="italic" fill="#787063">Na protilehlých elektrodách jen ~2,5 % U_max.</text>
+
+  <!-- Step 3 box -->
+  <rect x="420" y="220" width="268" height="58" rx="5" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.2" />
+  <text x="432" y="238" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#556B4D">3. Rotace po celém obvodu</text>
+  <text x="432" y="254" font-family="Georgia, serif" font-size="9.2" fill="#1D1A16">Zdroj se postupně přepne na všech 16 párů</text>
+  <text x="432" y="269" font-family="Georgia, serif" font-size="9.2" fill="#5A5449">(E1–E2, E2–E3, …, E16–E1) až 50×/s.</text>
+
+  <!-- Summary Math Box -->
+  <rect x="420" y="288" width="268" height="74" rx="5" fill="#EFEAE0" stroke="#9A6B2F" stroke-width="1.4" />
+  <text x="554" y="308" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">N · (N − 3) = 16 · 13 = 208 měření</text>
+  <text x="554" y="325" text-anchor="middle" font-family="Georgia, serif" font-size="9.3" fill="#5A5449">Dle věty o reciprocitě: 208 / 2 = 104 nezávislých</text>
+  <text x="554" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="9.3" fill="#5A5449">Snímková frekvence: 20–50 Hz (vysoké časové)</text>
+  <text x="554" y="354" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-style="italic" fill="#8D4B3F">Proudy se šíří v celém 3D objemu (šířka ~15–20 cm)</text>
+</svg>

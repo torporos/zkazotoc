@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+    <marker id="arrBlu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="380" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="378" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Konstrukce SpO₂ senzorů (transmisní vs. reflexní) a časové multiplexování LED</text>
+
+  <!-- ==================== LEFT PANEL: SENSORS ==================== -->
+  <rect x="16" y="38" width="332" height="326" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="182" y="57" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#8D4B3F">A) Transmisní vs. reflexní geometrie</text>
+
+  <!-- TOP SUB-BOX: Transmissive Sensor -->
+  <rect x="28" y="68" width="308" height="134" rx="5" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="182" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#1D1A16">1. Transmisní senzor (prst, ušní lalůček)</text>
+
+  <!-- LEDs top -->
+  <rect x="134" y="92" width="44" height="18" rx="3" fill="#8D4B3F" />
+  <text x="156" y="104" text-anchor="middle" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#FBF9F4">660 nm</text>
+  <rect x="186" y="92" width="44" height="18" rx="3" fill="#3A5A78" />
+  <text x="208" y="104" text-anchor="middle" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#FBF9F4">940 nm</text>
+
+  <!-- Finger cross-section -->
+  <rect x="78" y="118" width="208" height="44" rx="22" fill="#EFEAE0" stroke="#9A6B2F" stroke-width="1.4" />
+  <ellipse cx="182" cy="140" rx="18" ry="10" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1.2" />
+  <text x="182" y="143" text-anchor="middle" font-family="Georgia, serif" font-size="7.5" fill="#5A5449">kost</text>
+  <text x="112" y="143" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A5449">tkáň + cévy</text>
+  <text x="252" y="143" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A5449">tkáň + cévy</text>
+
+  <!-- Light paths through finger -->
+  <line x1="156" y1="110" x2="156" y2="167" stroke="#8D4B3F" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#arrRed)" />
+  <line x1="208" y1="110" x2="208" y2="167" stroke="#3A5A78" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#arrBlu)" />
+
+  <!-- Photodiode bottom -->
+  <rect x="134" y="170" width="96" height="20" rx="3" fill="#556B4D" />
+  <text x="182" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#FBF9F4">Širokopásmová PD</text>
+
+  <!-- BOTTOM SUB-BOX: Reflective Sensor -->
+  <rect x="28" y="212" width="308" height="140" rx="5" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="182" y="228" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#1D1A16">2. Reflexní senzor (čelo, hrudník, novorozenec)</text>
+
+  <!-- LEDs and PD on same side (top) -->
+  <rect x="86" y="238" width="44" height="18" rx="3" fill="#8D4B3F" />
+  <text x="108" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#FBF9F4">660 nm</text>
+  <rect x="134" y="238" width="44" height="18" rx="3" fill="#3A5A78" />
+  <text x="156" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#FBF9F4">940 nm</text>
+  <!-- Optical barrier -->
+  <rect x="184" y="236" width="8" height="26" fill="#1D1A16" />
+  <text x="188" y="271" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#1D1A16">clona</text>
+  <rect x="198" y="238" width="82" height="18" rx="3" fill="#556B4D" />
+  <text x="239" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" font-weight="700" fill="#FBF9F4">Fotodioda (PD)</text>
+
+  <!-- Skin / Tissue / Skull layer -->
+  <rect x="44" y="260" width="276" height="58" rx="4" fill="#EFEAE0" stroke="#9A6B2F" stroke-width="1.2" />
+  <rect x="44" y="318" width="276" height="22" rx="3" fill="#D4CEC0" fill-opacity="0.55" stroke="#787063" stroke-width="1" />
+  <text x="182" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#5A5449">Kost (čelo) — zpětný rozptyl a odraz</text>
+
+  <!-- Curved reflective paths -->
+  <path d="M 108 256 C 108 312, 232 312, 232 259" fill="none" stroke="#8D4B3F" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#arrRed)" />
+  <path d="M 156 256 C 156 302, 246 302, 246 259" fill="none" stroke="#3A5A78" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#arrBlu)" />
+  <text x="108" y="310" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">kapilární řečiště</text>
+
+  <!-- ==================== RIGHT PANEL: TIME MULTIPLEXING ==================== -->
+  <rect x="362" y="38" width="342" height="326" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="533" y="57" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#3A5A78">B) Časové multiplexování (1 PD, 2 LED)</text>
+
+  <!-- Timing plot container -->
+  <rect x="376" y="68" width="314" height="224" rx="5" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Vertical time slot dividers (4 slots: R, Dark, IR, Dark, then repeat) -->
+  <!-- x=418..674 (w=256 => 8 slots of 32px each, 2 full cycles) -->
+  <line x1="450" y1="78" x2="450" y2="278" stroke="#EFEAE0" stroke-width="1" stroke-dasharray="2,2" />
+  <line x1="482" y1="78" x2="482" y2="278" stroke="#EFEAE0" stroke-width="1" stroke-dasharray="2,2" />
+  <line x1="514" y1="78" x2="514" y2="278" stroke="#EFEAE0" stroke-width="1" stroke-dasharray="2,2" />
+  <line x1="546" y1="78" x2="546" y2="278" stroke="#D4CEC0" stroke-width="1.2" stroke-dasharray="3,2" />
+  <line x1="578" y1="78" x2="578" y2="278" stroke="#EFEAE0" stroke-width="1" stroke-dasharray="2,2" />
+  <line x1="610" y1="78" x2="610" y2="278" stroke="#EFEAE0" stroke-width="1" stroke-dasharray="2,2" />
+  <line x1="642" y1="78" x2="642" y2="278" stroke="#EFEAE0" stroke-width="1" stroke-dasharray="2,2" />
+
+  <!-- Track 1: LED RED (660 nm) -->
+  <text x="412" y="108" text-anchor="end" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#8D4B3F">LED R</text>
+  <text x="412" y="119" text-anchor="end" font-family="Georgia, serif" font-size="7.5" fill="#5A5449">660 nm</text>
+  <path d="M 418 122 L 420 122 L 420 90 L 448 90 L 448 122 L 548 122 L 548 90 L 576 90 L 576 122 L 674 122" fill="none" stroke="#8D4B3F" stroke-width="2.2" />
+  <rect x="420" y="90" width="28" height="32" fill="#8D4B3F" fill-opacity="0.16" />
+  <rect x="548" y="90" width="28" height="32" fill="#8D4B3F" fill-opacity="0.16" />
+
+  <!-- Track 2: LED IR (940 nm) -->
+  <text x="412" y="164" text-anchor="end" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#3A5A78">LED IR</text>
+  <text x="412" y="175" text-anchor="end" font-family="Georgia, serif" font-size="7.5" fill="#5A5449">940 nm</text>
+  <path d="M 418 178 L 484 178 L 484 146 L 512 146 L 512 178 L 612 178 L 612 146 L 640 146 L 640 178 L 674 178" fill="none" stroke="#3A5A78" stroke-width="2.2" />
+  <rect x="484" y="146" width="28" height="32" fill="#3A5A78" fill-opacity="0.16" />
+  <rect x="612" y="146" width="28" height="32" fill="#3A5A78" fill-opacity="0.16" />
+
+  <!-- Track 3: Photodiode Signal (PD) with Ambient baseline -->
+  <text x="412" y="230" text-anchor="end" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#556B4D">Signál</text>
+  <text x="412" y="241" text-anchor="end" font-family="Georgia, serif" font-size="7.5" fill="#5A5449">PD (I)</text>
+
+  <!-- Zero line & Ambient level -->
+  <line x1="418" y1="268" x2="678" y2="268" stroke="#1D1A16" stroke-width="1.2" marker-end="url(#arrBlk)" />
+  <rect x="418" y="252" width="256" height="16" fill="#9A6B2F" fill-opacity="0.18" />
+  <line x1="418" y1="252" x2="674" y2="252" stroke="#9A6B2F" stroke-width="1.2" stroke-dasharray="3,2" />
+
+  <!-- PD waveform -->
+  <path d="M 418 252 L 420 252 L 420 212 L 448 212 L 448 252 L 484 252 L 484 202 L 512 202 L 512 252 L 548 252 L 548 215 L 576 215 L 576 252 L 612 252 L 612 205 L 640 205 L 640 252 L 674 252" fill="none" stroke="#556B4D" stroke-width="2.2" />
+
+  <!-- Phase Labels along bottom -->
+  <text x="434" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#8D4B3F">R+ok.</text>
+  <text x="466" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#9A6B2F">TMA</text>
+  <text x="498" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#3A5A78">IR+ok.</text>
+  <text x="530" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#9A6B2F">TMA</text>
+  <text x="562" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#8D4B3F">R+ok.</text>
+  <text x="594" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#9A6B2F">TMA</text>
+  <text x="626" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#3A5A78">IR+ok.</text>
+  <text x="658" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#9A6B2F">TMA</text>
+
+  <!-- Cycle indicator -->
+  <path d="M 418 82 L 418 76 L 546 76 L 546 82" fill="none" stroke="#1D1A16" stroke-width="1" />
+  <text x="482" y="74" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#1D1A16">1 cyklus (~400–1000 Hz)</text>
+  <text x="668" y="263" text-anchor="end" font-family="Georgia, serif" font-size="7.4" font-weight="700" fill="#9A6B2F">okolní světlo</text>
+
+  <!-- Explanation Box Right Bottom -->
+  <rect x="376" y="302" width="314" height="50" rx="4" fill="#EFEAE0" stroke="#556B4D" stroke-width="1.2" />
+  <text x="533" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#1D1A16">I_čisté(R) = I(R + okolí) − I(TMA)</text>
+  <text x="533" y="336" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#5A5449">Rychlé přepínání eliminuje okolní světlo (50/60 Hz) a využívá jedinou PD</text>
+</svg>

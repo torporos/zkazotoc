@@ -1,0 +1,407 @@
+{
+  "id": "lpz1-eeg",
+  "title": "LPZ I: Elektroencefalografie (EEG)",
+  "items": [
+    {
+      "id": "eeg-seg-1",
+      "type": "segment",
+      "heading": "Definice elektroencefalografie a základní pojmy",
+      "body": "**Elektroencefalografie (EEG)** je neinvazivní elektrofyziologická diagnostická metoda, která snímá a registruje časový průběh elektrické aktivity mozku z povrchu vlasaté pokožky hlavy (skalpu). Výsledný grafický záznam se nazývá elektroencefalogram a přístroj **elektroencefalograf**.\n\nPro technický popis měřicího řetězce se používají standardizované pojmy:\n\n- **Elektroda:** vodič přiložený k povrchu pokožky hlavy (nebo zavedený intrakraniálně) určený ke snímání mozkových biopotenciálů ve spojení s další elektrodou.\n- **Kanál (svod):** kompletní měřicí řetězec pro zesílení, filtraci a záznam rozdílu elektrických potenciálů mezi dvojicí nebo kombinací elektrod.\n- **Neutrální (uzemňovací / DRL) elektroda:** elektroda sloužící k definici společného potenciálu těla a k potlačení souhlasného vnějšího rušení.\n\nZásadní výhodou EEG oproti zobrazovacím metodám, jako je MRI nebo CT, je **extrémně vysoké časové rozlišení** (řádově milisekundy), díky němuž lze sledovat dynamiku mozkové činnosti v reálném čase — například i k detekci skrytého vědomí u pacientů v minimálně vědomém stavu, kdy motorická kůra reaguje na mentální představu pohybu."
+    },
+    {
+      "id": "eeg-seg-2",
+      "type": "segment",
+      "heading": "Historické milníky vývoje EEG",
+      "body": "Vývoj elektroencefalografie navázal na objevy živočišné elektřiny a měření bioelektrických jevů nervové soustavy:\n\n- **Luigi Galvani (1780s):** prokázal souvislost elektrického podnětu se stahy žabích svalů.\n- **Emil du Bois-Reymond (1840s):** změřil elektrické změny při podráždění nervů a svalů a popsal akční potenciál.\n- **Richard Caton (1875):** jako první zaznamenal galvanometrem slabé elektrické proudy z povrchu mozku králíků a opic a všiml si jejich změn při senzorické stimulaci.\n- **Adolf Beck (1890s):** popsal spontánní rytmické oscilace u psů a králíků, jejich vymizení při anestezii a reakci na světlo.\n- **V. V. Pravdich-Neminsky (1912):** pořídil první fotografický záznam EEG a evokovaných potenciálů savce (psa).\n- **Hans Berger (1924):** pořídil první neinvazivní lidský EEG záznam (s kalibrační sinusovkou $10\\,\\mathrm{Hz}$), zavedl termín elektroencefalogram a popsal rytmy **alfa** a **beta**.\n\nNásledoval rychlý klinický rozvoj: **Fisher a Lowenback (1934)** popsali epileptiformní křivky, **W. G. Walter (1950)** zavedl EEG topografii, **Aserinsky a Kleitman (1953)** popsali REM spánek, 60. léta přinesla rozvoj evokovaných potenciálů a 90. léta éru digitálního EEG a počítačové spektrální analýzy."
+    },
+    {
+      "id": "eeg-quiz-1",
+      "type": "quiz",
+      "question": "Který badatel pořídil v roce 1924 první neinvazivní EEG záznam u člověka a popsal základní rytmy alfa a beta?",
+      "options": [
+        "Richard Caton pomocí zrcátkového galvanometru na senzorické kůře savců.",
+        "Adolf Beck při studiu vymizení mozkových oscilací během celkové anestezie.",
+        "Hans Berger, který zavedl pojem elektroencefalogram a 10 Hz kalibraci.",
+        "William Grey Walter při vývoji prvního mnohakánálového topografického mapování."
+      ],
+      "correctIndex": 2,
+      "explanation": "První neinvazivní lidské EEG zaznamenal německý psychiatr Hans Berger v roce 1924 (publikováno 1929), kdy také definoval alfa a beta rytmus. Caton (1875) a Beck (1890s) prováděli pokusy na zvířatech a W. G. Walter rozvinul topografii až kolem roku 1950."
+    },
+    {
+      "id": "eeg-seg-3",
+      "type": "segment",
+      "heading": "Neurofyziologická geneze EEG signálu",
+      "body": "Skalpové EEG **nezachycuje jednotlivé akční potenciály (AP)** axonů, ale **prostorovou a časovou sumaci postsynaptických potenciálů (PSP)** — tedy excitačních (**EPSP**) a inhibičních (**IPSP**) — velkých populací kortikálních neuronů.\n\nRozhodující roli hrají **pyramidové buňky mozkové kůry**, jejichž apikální dendrity jsou uspořádány paralelně a **kolmo k povrchu kůry**. Při synaptické aktivaci vzniká mezi dendritickým stromem a tělem (somou) neuronu rozdělení náboje, takže každý neuron funguje jako elementární **proudový dipól**. Řetězec vzniku signálu lze shrnout následovně:\n\n$$\\text{Neuron} \\rightarrow \\text{EPSP / IPSP} \\rightarrow \\text{proudový dipól} \\rightarrow \\text{synchronní sumace } (10^4\\text{–}10^7\\text{ buněk}) \\rightarrow \\text{objemové vedení} \\rightarrow \\text{elektroda}$$\n\nProč se v povrchovém EEG neuplatňují akční potenciály? Akční potenciál trvá pouze $\\approx 1\\,\\mathrm{ms}$, šíří se po různě orientovaných axonech a pravděpodobnost časového překryvu (synchronizace) u milionů neuronů je minimální. Naproti tomu postsynaptické potenciály trvají **$10\\text{–}100\\,\\mathrm{ms}$** (i déle), takže se při synchronní aktivitě korové plochy o velikosti několika $\\mathrm{cm}^2$ efektivně sčítají do měřitelného makroskopického pole."
+    },
+    {
+      "id": "eeg-seg-4",
+      "type": "segment",
+      "heading": "Objemové vedení a základní parametry skalpového EEG",
+      "body": "Elektrické proudy generované korovými dipóly se k povrchovým elektrodám šíří přes tzv. **objemový vodič**, který tvoří několik tkáňových vrstev s velmi rozdílnou elektrickou vodivostí:\n\n- **Mozkomíšní mok (likvor) a mozková tkáň:** relativně dobře vodivé prostředí.\n- **Lebka (lebeční kost):** má **největší měrný elektrický odpor** (řádově $10\\times$ až $80\\times$ vyšší než mozková tkáň); působí silný útlum a zároveň jako prostorový dolnopropustný filtr, který „rozmazává“ lokalizaci zdroje.\n- **Kůže hlavy (skalp):** tenká povrchová vrstva s přechodovým odporem rozhraní elektroda–kůže.\n\nV důsledku útlumu v objemovém vodiči má skalpové EEG **velmi nízkou amplitudu** řádově **$1\\text{–}100\\,\\mu\\mathrm{V}$** (typicky $10\\text{–}100\\,\\mu\\mathrm{V}$, oproti řádově $\\mathrm{mV}$ u EKG) a **omezené prostorové rozlišení** (jednotky centimetrů). Klinicky nejvýznamnější frekvenční spektrum leží v pásmu **$0{,}5\\text{–}70\\,\\mathrm{Hz}$** (širší laboratorní pásmo až $0\\text{–}150\\,\\mathrm{Hz}$). Z hlediska teorie signálů je EEG **stochastický (náhodný) signál**, nikoli čistá periodická sinusovka — jednotlivé rytmy představují frekvenční pásma se zvýšenou spektrální energií."
+    },
+    {
+      "id": "eeg-quiz-2",
+      "type": "quiz",
+      "question": "Proč povrchové skalpové EEG zachycuje především postsynaptické potenciály pyramidových buněk a nikoli jednotlivé akční potenciály?",
+      "options": [
+        "Postsynaptické potenciály trvají desítky milisekund a na kolmých pyramidových buňkách se synchronně sumují.",
+        "Akční potenciály jsou v mozkové kůře čistě chemické povahy a nevytvářejí v extracelulárním prostoru žádné elektrické pole.",
+        "Lebeční kost propouští pouze střídavé složky pod 15 Hz, takže rychlé akční potenciály jsou zcela odfiltrovány kapacitou kosti.",
+        "Pyramidové buňky v mozkové kůře netvoří axony a komunikují s okolními vrstvami výhradně pomocí pomalých synaptických gradientů."
+      ],
+      "correctIndex": 0,
+      "explanation": "Akční potenciály jsou velmi krátké (~1 ms) a prostorově lokální na různě orientovaných axonech, takže se časově nesumují. Naopak EPSP/IPSP trvají 10–100 ms na paralelně orientovaných dendritech pyramidových buněk, což umožňuje jejich makroskopickou sumaci."
+    },
+    {
+      "id": "eeg-seg-5",
+      "type": "segment",
+      "heading": "Typy EEG elektrod a způsoby jejich upevnění",
+      "body": "Vzhledem k mikrovoltovým amplitudám EEG hraje klíčovou roli konstrukce a elektrochemická stabilita snímacích elektrod:\n\n- **Miskové (diskové) Ag/AgCl elektrody:** klinický zlatý standard; chloridované stříbro tvoří **nepolarizovatelnou elektrodu** s velmi nízkým a stabilním polovičním potenciálem a minimálním nízkofrekvenčním šumem. Připevňují se vodivou pastou nebo kolodiem (u dlouhodobého video-EEG).\n- **EEG čepice (cap):** elastická čepice se zaintegrovanými elektrodami v pozicích systému 10–20 nebo 10–10; urychluje aplikaci a zajišťuje reprodukovatelnou geometrii, do otvorů se vstřikuje vodivý gel.\n- **Suché elektrody (pinové, textilní, kapacitní):** nevyžadují gel, hodí se pro rychlé nasazení a nositelná (wearable) či bezdrátová BCI zařízení, mají však výrazně vyšší přechodovou impedanci a citlivost na pohyb.\n- **Aktivní elektrody:** obsahují miniaturní předzesilovač (sledovač napětí s vysokým vstupním odporem) přímo v těle elektrody — snižují výstupní impedanci vedení a výrazně omezují náchylnost kabelu k síťovému rušení.\n- **Jehlové (vpichové / subdermální) elektrody:** používají se jen výjimečně (např. na JIP nebo peroperačně u pacientů v bezvědomí) pro rychlý a stabilní kontakt."
+    },
+    {
+      "id": "eeg-seg-6",
+      "type": "segment",
+      "heading": "Příprava pokožky a požadavek na impedanci elektrod",
+      "body": "Kvalitní záznam EEG vyžaduje pečlivou přípravu pokožky hlavy (odmaštění a jemnou abrazi zrohovatělé vrstvy *stratum corneum*) a aplikaci vodivého gelu či pasty pro spolehlivé galvanické spojení.\n\nPro klinické EEG platí dva zásadní požadavky na přechodovou impedanci rozhraní elektroda–kůže:\n\n- **Nízká absolutní impedance:** standardně **$Z < 5\\,\\mathrm{k}\\Omega$** (v praxi se u gelových Ag/AgCl elektrod cílí na hodnoty kolem $2\\text{–}3\\,\\mathrm{k}\\Omega$).\n- **Symetrie (vyváženost) impedancí mezi elektrodami:** rozdíl impedancí mezi oběma vstupy diferenciálního zesilovače by měl být co nejmenší (typicky $< 1\\text{–}2\\,\\mathrm{k}\\Omega$).\n\nFyzikálním důvodem požadavku na symetrii je **potenciálový děličový efekt (degradace CMRR)**: pokud mají dvě elektrody rozdílné přechodové odpory $Z_{e1} \\neq Z_{e2}$, přemění se souhlasné rušivé napětí $u_{\\mathrm{cm}}$ (zejména síťový brum $50\\,\\mathrm{Hz}$) na rozdílový rušivý signál na vstupu zesilovače, který už nelze potlačit ani vysokým vlastním CMRR zesilovače. Moderní přístroje proto obsahují obvod **měření přechodového odporu** pomocí slabého střídavého proudu (např. $f = 10\\,\\mathrm{Hz}$, aby nedocházelo k polarizaci elektrod)."
+    },
+    {
+      "id": "eeg-quiz-3",
+      "type": "quiz",
+      "question": "Jaký je hlavní elektrotechnický důsledek výrazné asymetrie přechodových impedancí mezi dvěma EEG elektrodami připojenými k diferenciálnímu zesilovači?",
+      "options": [
+        "Dojde k posunu dominantního alfa rytmu o několik hertzů směrem do pásma theta.",
+        "Zvýší se zisk vstupního zesilovače natolik, že dojde k trvalé polarizaci A/D převodníku.",
+        "Sníží se vzorkovací frekvence přístroje, protože převodník vyžaduje delší ustálení.",
+        "Souhlasné rušivé napětí se přemění na rozdílový signál a prudce se zhorší efektivní CMRR."
+      ],
+      "correctIndex": 3,
+      "explanation": "Rozdílné přechodové impedance elektrod tvoří nesymetrický dělič se vstupními impedancemi a parazitními kapacitami zesilovače. Souhlasný brum 50 Hz se tak převede na diferenční rušivé napětí, které se zesílí spolu s EEG signálem (degradace efektivního CMRR)."
+    },
+    {
+      "id": "eeg-seg-7",
+      "type": "segment",
+      "heading": "Mezinárodní systém 10–20: anatomické orientační body",
+      "body": "Aby byly EEG záznamy mezi různými pacienty a pracovišti plně srovnatelné bez ohledu na velikost a tvar hlavy, standardizoval Herbert H. Jasper v 50. letech **mezinárodní systém 10–20**.\n\nPozice elektrod se neurčují v absolutních centimetrech, ale jako **procentuální podíly ($10\\,\\%$ a $20\\,\\%$)** celkových vzdáleností mezi čtyřmi definovanými kostními orientačními body lebky:\n\n- **Nasion:** kořen nosu (vkleslina mezi čelem a nosem na rozhraní čelní a nosní kosti).\n- **Inion:** hmatný zevní týlní hrbol (*protuberantia occipitalis externa*) v zadní dolní části lebky.\n- **Levý a pravý preaurikulární bod:** prohlubně bezprostředně před ušním boltcem (u kořene jařmového oblouku před tragem).\n\nPodél střední sagitální čáry (nasion–inion) a příčné koronální čáry (mezi preaurikulárními body) leží krajní elektrody ve vzdálenosti **$10\\,\\%$** od orientačních bodů a všechny sousední elektrody jsou od sebe vzdáleny vždy **$20\\,\\%$**. Nejčastější standardní klinická konfigurace zahrnuje **19 aktivních skalpových elektrod** doplněných o **2 referenční elektrody** (ušní lalůčky A1, A2) a 1 zemnicí / DRL elektrodu."
+    },
+    {
+      "id": "eeg-seg-8",
+      "type": "segment",
+      "heading": "Značení elektrod v systému 10–20 a hustší systémy 10–10",
+      "body": "Každá elektroda v systému 10–20 má jednoznačný alfanumerický kód složený z písmenné značky korové oblasti a číselného nebo písmenného indexu:\n\n- **Písmena (anatomická oblast):** **Fp** (frontopolární), **F** (frontální), **C** (centrální), **T** (temporální), **P** (parietální), **O** (okcipitální) a **A** (aurikulární — ušní lalůček).\n- **Číslování (lateralizace):** **lichá čísla** ($1, 3, 5, 7$) označují **levou hemisféru**, **sudá čísla** ($2, 4, 6, 8$) **pravou hemisféru** a index **z** (*zero*) značí **střední sagitální čáru** (Fz, Cz, Pz). Čím vyšší je číslo, tím dále od střední čáry elektroda leží.\n\nPro výzkum, zdrojovou lokalizaci a předoperační diagnostiku se používají hustší rozšíření s kroky $10\\,\\%$ (**systém 10–10**, přes 70 elektrod — např. novější značení T7/T8 místo T3/T4 a P7/P8 místo T5/T6) nebo $5\\,\\%$ (**systém 10–5** a *high-density EEG* až s $128\\text{–}256$ kanály).",
+      "image": {
+        "src": "images/eeg-system-10-20.svg",
+        "alt": "Pohled shora na rozmístění elektrod v mezinárodním systému 10-20 včetně nasionu, inionu a legendy",
+        "caption": "Obr. 1. Mezinárodní systém 10–20: standardní pozice 19 aktivních elektrod, referencí A1/A2 a procentuálních kroků 10 % a 20 %."
+      }
+    },
+    {
+      "id": "eeg-quiz-4",
+      "type": "quiz",
+      "question": "Kterou oblast a hemisféru hlavy označuje v mezinárodním systému 10–20 elektroda **P4**?",
+      "options": [
+        "Temenní (parietální) oblast nad levou mozkovou hemisférou.",
+        "Temenní (parietální) oblast nad pravou mozkovou hemisférou.",
+        "Týlní (okcipitální) oblast v těsné blízkosti střední sagitální čáry.",
+        "Přední čelní (frontopolární) oblast nad pravou mozkovou hemisférou."
+      ],
+      "correctIndex": 1,
+      "explanation": "Písmeno P znamená parietální (temenní) oblast a sudé číslo 4 označuje pravou hemisféru (lichá čísla patří levé hemisféře, index z střední čáře)."
+    },
+    {
+      "id": "eeg-seg-9",
+      "type": "segment",
+      "heading": "EEG montáže: unipolární (referenční) zapojení",
+      "body": "**Montáž** definuje způsob propojení jednotlivých elektrod na invertující a neinvertující vstupy diferenciálních zesilovačů (tradičně označované G1 a G2). V klinické elektroencefalografii platí konvence polarity, že **negativní potenciál na vstupu G1 vůči G2 ($u_{G1} - u_{G2} < 0$) vychyluje křivku směrem nahoru**.\n\nV **unipolární (referenční) montáži** je každý kanál zapojen mezi jednu aktivní skalpovou elektrodu a společnou, ideálně elektricky neaktivní (indiferentní) referenční elektrodu — nejčastěji **ušní lalůček (A1 nebo A2)**, propojené oba lalůčky, bradavkový výběžek (**mastoid**) nebo centrální elektrodu **Cz**.\n\n- **Výhody:** zachovává skutečný tvar a relativní amplitudu vln pod každou elektrodou; ložisko se projeví nejvyšší amplitudou v příslušném kanálu.\n- **Nevýhody:** žádná reference na hlavě není absolutně nulová — je-li referenční elektroda zasažena mozkovou aktivitou (např. temporální výboj u A1) nebo artefaktem (EKG, pohyb ucha), promítne se tento signál do všech kanálů.\n\nVelkou výhodou digitálního EEG je, že se signály zaznamenávají vůči jedné společné hardwarové referenci a **libovolnou montáž lze přepočítávat a přepínat až zpětně při vyhodnocování**."
+    },
+    {
+      "id": "eeg-seg-10",
+      "type": "segment",
+      "heading": "Bipolární montáže a princip fázové reverze",
+      "body": "V **bipolární montáži** měří každý kanál rozdíl potenciálů mezi dvěma sousedními aktivními elektrodami uspořádanými do řetězců — nejčastěji **longitudinálních** (předozadních, tzv. *double banana*, např. $\\text{Fp1–F3}, \\text{F3–C3}, \\text{C3–P3}, \\text{P3–O1}$) nebo **transverzálních** (příčných zleva doprava).\n\nBipolární zapojení účinně potlačuje vzdálené souhlasné rušení a je klíčové v epileptologii pro přesnou lokalizaci fokálního ložiska pomocí **principu fázové reverze**:\n\n- Leží-li negativní epileptické ložisko přesně pod společnou elektrodou dvou sousedních kanálů (např. pod **C3** v řetězci $\\text{F3–C3}$ a $\\text{C3–P3}$), je v prvním kanálu potenciál na G2 negativnější než na G1 ($u_{\\mathrm{F3}} - u_{\\mathrm{C3}} > 0 \\Rightarrow$ výchylka **dolů**).\n- Ve druhém kanálu je negativnější vstup G1 ($u_{\\mathrm{C3}} - u_{\\mathrm{P3}} < 0 \\Rightarrow$ výchylka **nahoru**).\n\nDvě **protichůdné výchylky směřující proti sobě** (zrcadlový obraz) tedy jednoznačně lokalizují maximum elektrického pole pod sdílenou elektrodou (C3).",
+      "image": {
+        "src": "images/eeg-montaze.svg",
+        "alt": "Porovnání unipolární a bipolární montáže se schématem fázové reverze nad ložiskem pod elektrodou C3",
+        "caption": "Obr. 2. Srovnání unipolární montáže (maximum amplitudy v kanálu C3–A1) a bipolární montáže s fázovou reverzí v kanálech F3–C3 a C3–P3."
+      }
+    },
+    {
+      "id": "eeg-seg-11",
+      "type": "segment",
+      "heading": "Průměrná reference (Goldman–Offner) a Laplacianova derivace",
+      "body": "Vedle klasického unipolárního a bipolárního zapojení se v moderním EEG využívají dvě speciální prostorové montáže:\n\n- **Průměrná reference (Common Average Reference, Goldmanova–Offnerova svorka):** virtuální referenční bod vzniká zprůměrováním potenciálů všech $N$ aktivních skalpových elektrod (analogově pomocí hvězdicové odporové sítě, digitálně výpočtem):\n\n$$u_{\\mathrm{ref}}(t) = \\frac{1}{N} \\sum_{i=1}^{N} u_i(t)$$\n\nFunguje výborně pro lokální aktivity při dostatečném počtu rovnoměrně rozmístěných elektrod. Její slabinou je, že **rozsáhlá synchronní aktivita nebo silný artefakt** (např. mrkání ve frontálních svodech) posune samotný průměr a uměle se s opačnou polaritou promítne i do ostatních kanálů.\n\n- **Zdrojová (Laplacianova) derivace:** od potenciálu každé elektrody odečítá vážený průměr jejích bezprostředních sousedů (aproximace druhé prostorové derivace potenciálu). Působí jako **prostorová horní propust**, která potlačuje vzdálené rozmazané zdroje a ostře zvýrazňuje lokální radiální proudy těsně pod elektrodou."
+    },
+    {
+      "id": "eeg-quiz-5",
+      "type": "quiz",
+      "question": "V longitudinální bipolární montáži vidíte ostrý výboj vychýlený dolů v kanálu **F3–C3** a současně vychýlený nahoru v kanálu **C3–P3**. Co tento obraz fázové reverze signalizuje?",
+      "options": [
+        "Závadu na referenční ušní elektrodě A1, která zarušila oba sousední diferenciální kanály.",
+        "Rozsáhlý generalizovaný výboj se stejným potenciálem na všech elektrodách levé hemisféry.",
+        "Maximum negativního fokálního potenciálu lokalizované přímo pod sdílenou elektrodou C3.",
+        "Silný svalový artefakt z temporálního svalu šířící se rovnoměrně z oblasti Fp1 až k O1."
+      ],
+      "correctIndex": 2,
+      "explanation": "V konvenci EEG znamená výchylka dolů v F3–C3, že C3 je negativnější než F3, a výchylka nahoru v C3–P3, že C3 je negativnější než P3. Protichůdné výchylky (fázová reverze) tak přesně lokalizují negativní ložisko pod společnou elektrodou C3."
+    },
+    {
+      "id": "eeg-seg-12",
+      "type": "segment",
+      "heading": "Základní EEG rytmy I: pomalé vlny Delta a Theta",
+      "body": "Spontánní elektrická aktivita mozku se rozděluje do pěti základních frekvenčních pásem, z nichž nejpomalejší jsou rytmy **delta** a **theta**:\n\n- **Delta rytmus ($\\delta$):** frekvence **$0{,}5\\text{–}4\\,\\mathrm{Hz}$**, nejvyšší fyziologická amplituda (typicky do **$100\\,\\mu\\mathrm{V}$**, u hlubokého spánku a patologií i přes $200\\text{–}500\\,\\mu\\mathrm{V}$). Je zcela normální složkou EEG u novorozenců a malých dětí a u dospělých dominuje v **hlubokém spánku (NREM N3)**. Výskyt výrazné delta aktivity u bdělého dospělého je závažným **patologickým znakem** (fokální léze, nádor, ischemie, těžká encefalopatie nebo hluboká anestezie).\n- **Theta rytmus ($\\theta$):** frekvence **$4\\text{–}8\\,\\mathrm{Hz}$**, běžná amplituda **$\\le 30\\,\\mu\\mathrm{V}$**. Je fyziologický u dětí a u dospělých se objevuje při **ospalosti (usínání — stadium N1)**, v lehkém spánku, hluboké relaxaci nebo při zvýšené zátěži pracovní paměti. Výrazná theta aktivita u bdělého dospělého (např. s dvojnásobnou amplitudou oproti alfa rytmu) bývá projevem korové dysfunkce."
+    },
+    {
+      "id": "eeg-seg-13",
+      "type": "segment",
+      "heading": "Základní EEG rytmy II: Alfa, Beta, Gama a rolandický mí-rytmus",
+      "body": "Rychlejší pásma charakterizují bdělý stav a aktivní kognitivní zpracování:\n\n- **Alfa rytmus ($\\alpha$):** frekvence **$8\\text{–}13\\,\\mathrm{Hz}$**, amplituda **$5\\text{–}100\\,\\mu\\mathrm{V}$** (typicky $\\approx 50\\,\\mu\\mathrm{V}$). Hlavní rytmus bdělého dospělého v klidu se **zavřenýma očima**, s maximem v **okcipitální a parieto-okcipitální oblasti**. Otevření očí nebo náhlá duševní činnost vede k okamžitému útlumu alfa rytmu a jeho nahrazení rychlou beta aktivitou — tento jev se nazývá **Bergerův efekt** (zástava / desynchronizace alfa). U osob slepých od narození alfa rytmus chybí.\n- **Beta rytmus ($\\beta$):** frekvence **$13\\text{–}30\\,\\mathrm{Hz}$**, nižší amplituda **$10\\text{–}30\\,\\mu\\mathrm{V}$**, maximum **frontálně a centrálně**. Doprovází bdělé soustředění, logicko-analytické myšlení, zpracování vnějších podnětů, stres nebo užívání benzodiazepinů a barbiturátů.\n- **Gama rytmus ($\\gamma$):** frekvence **$> 30\\,\\mathrm{Hz}$** (často $30\\text{–}80\\,\\mathrm{Hz}$), velmi malá skalpová amplituda ($< 10\\,\\mu\\mathrm{V}$). Souvisí s integrací smyslových vjemů, pozorností a vyššími kognitivními funkcemi.\n- **Mí-rytmus ($\\mu$, rolandický):** obloukovitá aktivita **$7\\text{–}11\\,\\mathrm{Hz}$** nad senzomotorickou kůrou (**C3, C4**). Na rozdíl od alfa rytmu nereaguje na otevření očí, ale tlumí se při **kontralaterálním pohybu končetiny nebo pouhé představě pohybu**.",
+      "image": {
+        "src": "images/eeg-rytmy.svg",
+        "alt": "Vizuální porovnání pěti základních EEG rytmů Delta, Theta, Alfa, Beta a Gama v okně 1 sekundy",
+        "caption": "Obr. 3. Přehled pěti základních frekvenčních pásem EEG s charakteristickou frekvencí, relativní amplitudou a fyziologickým výskytem."
+      }
+    },
+    {
+      "id": "eeg-quiz-6",
+      "type": "quiz",
+      "question": "Co přesně v klinické elektroencefalografii označuje pojem **Bergerův efekt**?",
+      "options": [
+        "Útlum okcipitálního alfa rytmu (8–13 Hz) a nástup beta aktivity při otevření očí či námaze.",
+        "Náhlý nárůst generalizovaných delta vln (0,5–4 Hz) v reakci na tříminutovou hyperventilaci u dětí.",
+        "Blokádu centro-parietálního mí-rytmu nad senzomotorickou kůrou při představě pohybu opačné ruky.",
+        "Vznik periodických komplexů hrot–vlna o frekvenci 3 Hz během intermitentní fotostimulace."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bergerův efekt (zástava alfa rytmu) je fyziologická desynchronizace okcipitálního alfa rytmu (8–13 Hz) při otevření očí nebo aktivním mentálním soustředění, kdy jej nahrazuje nízkoamplitudová rychlá beta aktivita."
+    },
+    {
+      "id": "eeg-seg-14",
+      "type": "segment",
+      "heading": "Spánková stadia a polysomnografie (PSG)",
+      "body": "Během noci mozek prochází pravidelnými spánkovými cykly (cca $90\\,\\mathrm{min}$), ve kterých se střídají stadia **NREM** (Non-REM) a **REM** spánku, rozlišovaná podle charakteristických EEG vzorců:\n\n- **N1 (usínání, lehký spánek):** rozpad alfa rytmu a nástup nízkoamplitudové smíšené aktivity s převahou **theta** ($4\\text{–}8\\,\\mathrm{Hz}$), pomalé valivé pohyby očí, vertexové ostré vlny.\n- **N2 (stabilní lehký spánek, ~50 % noci):** na pozadí theta aktivity se objevují dva patognomické grafoelementy — **spánková vřeténka** (*sleep spindles*, rytmické salvy $12\\text{–}14\\,\\mathrm{Hz}$ trvající $\\ge 0{,}5\\,\\mathrm{s}$) a **K-komplexy** (velké bifázické ostré vlny s vysokou amplitudou).\n- **N3 (hluboký spánek s pomalými vlnami, SWS):** více než $20\\,\\%$ epochy tvoří vysokoamplitudové pomalé **delta vlny** ($0{,}5\\text{–}2\\,\\mathrm{Hz}$, $> 75\\,\\mu\\mathrm{V}$).\n- **REM (paradoxní spánek):** EEG je desynchronizované, nízkoamplitudové se smíšenými frekvencemi (připomíná bdělost či N1, pilovité vlny), ale současně jsou přítomny **rychlé pohyby očí (EOG)** a hluboká **svalová atonie** (EMG brady téměř na nule).\n\nKomplexní vyšetření ve spánkové laboratoři se nazývá **polysomnografie (PSG)** a kombinuje vícekanálové EEG, EOG, EMG (brada a dolní končetiny), EKG, záznam dechového proudu, pohybů hrudníku a pulzní oxymetrii."
+    },
+    {
+      "id": "eeg-quiz-7",
+      "type": "quiz",
+      "question": "Pro které spánkové stadium jsou v polysomnografickém EEG záznamu typická **spánková vřeténka (12–14 Hz)** a **K-komplexy**?",
+      "options": [
+        "Stadium N1 charakterizované ústupem alfa aktivity a pomalými pohyby očí.",
+        "Stadium N2 tvořící nejdelší část fyziologického spánkového cyklu.",
+        "Stadium N3 definované výraznou převahou pomalých delta vln nad 75 μV.",
+        "REM spánek doprovázený svalovou atonií a rychlými očními pohyby."
+      ],
+      "correctIndex": 1,
+      "explanation": "Spánková vřeténka (12–14 Hz) a bifázické K-komplexy jsou definičními znaky stadia NREM N2. Stadium N3 je charakterizováno delta vlnami a REM spánek desynchronizovaným EEG s rychlými pohyby očí a svalovou atonií."
+    },
+    {
+      "id": "eeg-seg-15",
+      "type": "segment",
+      "heading": "Patologické epileptiformní grafoelementy",
+      "body": "V diagnostice epilepsie hledá neurolog na EEG tzv. **epileptiformní grafoelementy** — náhlé přechodné vlny ostře vystupující z okolního pozadí, které odrážejí patologickou hypersynchronní depolarizaci korových neuronů:\n\n- **Hrot (spike):** velmi ostrá, strmá vlna trvající **$20\\text{–}70\\,\\mathrm{ms}$**.\n- **Ostrá vlna (sharp wave):** špičatý grafoelement s poněkud delším trváním **$70\\text{–}200\\,\\mathrm{ms}$** (často pochází z hlubšího nebo vzdálenějšího zdroje než hrot).\n- **Komplex hrot–vlna (spike-and-wave):** hrot bezprostředně následovaný pomalou vlnou (odrážející následnou inhibici). Klasickým diagnostickým obrazem typických **generalizovaných absencí** (dříve *petit mal*) jsou oboustranně synchronní a symetrické salvy **komplexů hrot–vlna o frekvenci $3\\,\\mathrm{Hz}$**.\n- **Polyhroty (polyspikes):** shluk více hrotů těsně za sebou (např. u myoklonických epilepsií).\n\nKlinicky rozlišujeme **interiktální aktivitu** (ojedinělé výboje v mezizáchvatovém období) a **iktální vzorec** (rytmicky se vyvíjející výboj přímo během klinického záchvatu), přičemž výboje mohou být buď **fokální** (omezené na jednu oblast), nebo **generalizované** (současně nad oběma hemisférami)."
+    },
+    {
+      "id": "eeg-seg-16",
+      "type": "segment",
+      "heading": "Aktivační metody v klinické elektroencefalografii",
+      "body": "Protože u značné části pacientů s epilepsií může být klidový dvacetiminutový EEG záznam normální, zařazují se standardně **aktivační (provokační) metody**, které bezpečně zvyšují dráždivost kůry a odhalují skrytou epileptiformní aktivitu:\n\n- **Hyperventilace (HV):** hluboké a pravidelné dýchání po dobu $3\\text{–}5\\,\\mathrm{min}$. Vede k poklesu $p\\mathrm{CO}_2$ v krvi (respirační alkalóza) a následné mozkové vazokonstrikci s mírnou hypoxií. Fyziologicky způsobuje přechodné zpomalení EEG (zejména u dětí), patologicky velmi spolehlivě provokuje **$3\\,\\mathrm{Hz}$ komplexy hrot–vlna u absencí**.\n- **Intermitentní fotostimulace (IFS):** stimulace stroboskopickými záblesky o postupně měněné frekvenci ($1\\text{–}30\\,\\mathrm{Hz}$). Fyziologicky vyvolává okcipitální *photic driving* (vázání rytmu na frekvenci záblesků); patologicky může provokovat **fotoparoxysmální odpověď** (u fotosenzitivní epilepsie).\n- **Spánková deprivace:** vyšetření po probdělé noci (nebo se zkráceným spánkem) usnadňuje usnutí během vyšetření a výrazně zvyšuje záchyt interiktálních výbojů.\n\nV odborné literatuře se vedle těchto fyzikálních a fyziologických metod uvádějí také aktivace chemické (farmakologické) a psychologické."
+    },
+    {
+      "id": "eeg-quiz-8",
+      "type": "quiz",
+      "question": "Který patologický EEG vzorec a aktivační metoda k sobě v klinické praxi nejtypičtěji patří u pacienta s podezřením na generalizované absence?",
+      "options": [
+        "Jednostranné pomalé delta vlny v temporální oblasti vyvolané otevřením a zavřením očí.",
+        "Trvalá asymetrie beta aktivity nad frontální kůrou zesílená při hlubokém spánku N3.",
+        "Izolované K-komplexy s vysokou amplitudou aktivované elektrickou stimulací periferního nervu.",
+        "Oboustranně synchronní komplexy hrot–vlna o frekvenci 3 Hz silně provokované hyperventilací."
+      ],
+      "correctIndex": 3,
+      "explanation": "Pro typické generalizované absence jsou patognomické generalizované 3 Hz komplexy hrot–vlna, které lze velmi efektivně vyprovokovat tří- až pětiminutovou hyperventilací."
+    },
+    {
+      "id": "eeg-seg-17",
+      "type": "segment",
+      "heading": "Technické požadavky na EEG zesilovač a přístroj",
+      "body": "Snímání mikrovoltového EEG signálu v prostředí plném silného elektromagnetického rušení (řádově desítky až stovky $\\mathrm{mV}$ na těle pacienta) klade extrémní nároky na analogový vstupní stupeň elektroencefalografu:\n\n- **Vysoké napěťové zesílení:** **$A = 10^4\\text{–}10^5$** (tj. $80\\text{–}100\\,\\mathrm{dB}$), aby bylo možné převést signál $10\\text{–}100\\,\\mu\\mathrm{V}$ na úroveň jednotek voltů pro A/D převodník.\n- **Vysoký činitel potlačení souhlasného signálu (CMRR):** minimálně **$10^4\\text{–}10^5$**, tj. **$\\mathrm{CMRR} \\ge 80\\text{–}100\\,\\mathrm{dB}$** (u moderních přístrojů i $> 110\\,\\mathrm{dB}$), kde $\\mathrm{CMRR} = 20\\log_{10}(A_d / A_{\\mathrm{cm}})$.\n- **Vysoká vstupní impedance zesilovače:** **$R_{\\mathrm{in}} > 10\\text{–}100\\,\\mathrm{M}\\Omega$** (moderní přístrojové zesilovače až v řádu $\\mathrm{G}\\Omega$), aby nedocházelo k napěťovému dělení s přechodovým odporem elektrod ($\\sim 5\\,\\mathrm{k}\\Omega$).\n- **Velmi nízký vlastní šum vstupu:** typicky **$< 1\\text{–}2\\,\\mu\\mathrm{V}_{\\mathrm{pp}}$** v užitečném pásmu, aby vlastní šum elektroniky nepřekryl slabou kortikální aktivitu.\n- **Elektrická bezpečnost:** plné **galvanické oddělení** pacientské části (třída BF, u intrakraniálních elektrod CF) omezující unikající proudy na mikroampéry."
+    },
+    {
+      "id": "eeg-seg-18",
+      "type": "segment",
+      "heading": "Filtrace, časová konstanta a digitalizace EEG signálu",
+      "body": "Zesílený EEG signál se tvaruje filtry, které oddělují užitečné mozkové pásmo ($0{,}5\\text{–}70\\,\\mathrm{Hz}$) od stejnosměrných posunů a vysokofrekvenčního rušení:\n\n- **Horní propust (HPF):** mezní frekvence typicky **$0{,}1\\text{–}0{,}5\\,\\mathrm{Hz}$**; potlačuje stejnosměrný elektrodový poloviční potenciál (stovky $\\mathrm{mV}$) a pomalý drift (např. pocení). V elektroencefalografii se často nastavuje pomocí **časové konstanty $\\tau$** prvního řádu RC článku:\n\n$$\\tau = R \\cdot C = \\frac{1}{2\\pi f_c}$$\n\nNapříklad časová konstanta $\\tau = 0{,}3\\,\\mathrm{s}$ odpovídá dolní mezní frekvenci $f_c \\approx 0{,}53\\,\\mathrm{Hz}$ (příliš krátká $\\tau$ by zkreslovala pomalé delta vlny).\n\n- **Dolní propust (LPF):** mezní frekvence standardně **$70\\,\\mathrm{Hz}$** (resp. $80\\text{–}100\\,\\mathrm{Hz}$); omezuje vysokofrekvenční svalové artefakty (EMG) a slouží jako **antialiasingový filtr** před vzorkováním.\n- **Pásmová zádrž (notch filtr):** úzkopásmový filtr na **$50\\,\\mathrm{Hz}$** (v USA $60\\,\\mathrm{Hz}$) pro nouzové potlačení síťového brumu (používá se uvážlivě, aby nezkresloval ostré hroty).\n- **Digitalizace (A/D převod):** podle Nyquistova–Shannonova teorému ($f_s > 2 f_{\\max}$) se klinické EEG vzorkuje frekvencí **$\\ge 256\\,\\mathrm{Hz}$** (často $500\\text{–}1000\\,\\mathrm{Hz}$ pro přesné zobrazení hrotů) s rozlišením **$16\\text{–}24\\,\\mathrm{bitů}$**."
+    },
+    {
+      "id": "eeg-quiz-9",
+      "type": "quiz",
+      "question": "Jaká dolní mezní frekvence horní propusti (HPF) přibližně odpovídá časové konstantě EEG zesilovače $\\tau = 0{,}3\\,\\mathrm{s}$?",
+      "options": [
+        "Přibližně $0{,}53\\,\\mathrm{Hz}$, protože platí vztah $f_c = 1 / (2\\pi\\tau)$.",
+        "Přibližně $3{,}33\\,\\mathrm{Hz}$, protože mezní frekvence je přímo rovna $1 / \\tau$.",
+        "Přibližně $1{,}88\\,\\mathrm{Hz}$, protože platí lineární vztah $f_c = 2\\pi \\cdot \\tau$.",
+        "Přibližně $0{,}05\\,\\mathrm{Hz}$, protože mezní frekvence je dána vztahem $1 / (20\\pi\\tau)$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Pro horní propust 1. řádu (RC článek) platí $\\tau = RC = 1 / (2\\pi f_c)$, z čehož plyne $f_c = 1 / (2\\pi \\cdot 0{,}3) \\approx 0{,}53\\,\\mathrm{Hz}$. Tato hodnota odstraňuje DC posun a zachovává pomalé delta vlny."
+    },
+    {
+      "id": "eeg-seg-19",
+      "type": "segment",
+      "heading": "Blokové schéma EEG přístroje a pomocné obvody",
+      "body": "Moderní digitální elektroencefalograf integruje analogovou pacientskou část, galvanickou izolaci a digitální řídicí jednotku:\n\n- **Vstupní blok a přepínač montáží:** pacientský kabel s přepěťovou ochranou (ochrana proti elektrostatickému výboji a defibrilaci) a programovatelnou maticí pro volbu svodů.\n- **Měřič přechodového odporu:** vpouští přes elektrody slabý střídavý testovací proud ($\\approx 10\\,\\mathrm{Hz}$) a ověřuje kvalitu a symetrii kontaktu ($< 5\\,\\mathrm{k}\\Omega$).\n- **Kalibrační generátor:** přivádí na vstup přesně definovaný obdélníkový impulz (řádově **$10\\text{–}1000\\,\\mu\\mathrm{V}$**), kterým se kontroluje shoda citlivosti všech kanálů a správné nastavení časové konstanty.\n- **Přístrojový diferenciální zesilovač + obvod DRL (*Driven Right Leg*):** zajišťuje vysoký zisk a aktivně vrací invertovaný souhlasný rušivý signál do těla pacienta přes neutrální elektrodu, čímž zásadně snižuje síťový brum.\n- **Galvanická izolace, atenuátor, filtry a A/D převodník:** bezpečný přenos dat do řídicí jednotky.\n- **Řídicí jednotka (DSP):** „mozek“ přístroje — provádí autotest, generuje **časové značky** (obvykle po $1\\,\\mathrm{s}$), řídí synchronizovaný **fotostimulátor**, digitální filtraci, spektrální analýzu (FFT) a archivaci záznamu.",
+      "image": {
+        "src": "images/eeg-blokove-schema.svg",
+        "alt": "Blokové schéma digitálního EEG přístroje od elektrod přes zesilovač s DRL a galvanickou izolaci po DSP a fotostimulátor",
+        "caption": "Obr. 4. Blokové schéma moderního EEG přístroje s oddělenou pacientskou částí, měřičem impedance, kalibrací a DSP řízením."
+      }
+    },
+    {
+      "id": "eeg-quiz-10",
+      "type": "quiz",
+      "question": "Jakou hlavní funkci plní v blokovém schématu EEG přístroje **kalibrační obdélníkový impulz** přiváděný na vstup zesilovacích kanálů?",
+      "options": [
+        "Snižuje přechodový odpor mezi stříbrnou elektrodou a zrohovatělou vrstvou pokožky.",
+        "Synchronizuje záblesky externího stroboskopu s dýchacím cyklem vyšetřovaného pacienta.",
+        "Ověřuje shodný zisk, polaritu a odezvu časové konstanty všech záznamových kanálů.",
+        "Zajišťuje galvanické oddělení pacientského kabelu od napájecího zdroje řídicí jednotky."
+      ],
+      "correctIndex": 2,
+      "explanation": "Přivedením známého obdélníkového napětí (např. 50 μV) na všechny kanály současně lze zkontrolovat, že každý kanál má přesnou a shodnou citlivost (zesílení), správnou polaritu a stejný exponenciální pokles daný časovou konstantou HPF."
+    },
+    {
+      "id": "eeg-seg-20",
+      "type": "segment",
+      "heading": "Fyziologické (endogenní) artefakty v EEG",
+      "body": "V reálném záznamu má rušení často mnohem vyšší amplitudu než samotná mozková aktivita. **Fyziologické (endogenní) artefakty** pocházejí přímo z těla pacienta:\n\n- **Oční artefakty (EOG — mrkání a pohyby bulbů):** oko funguje jako silný elektrický dipól (rohovka je kladná vůči sítnici). Při mrknutí se bulbus stáčí vzhůru (*Bellův fenomén*), což vyvolá výraznou pomalou vlnu s maximem ve **frontopolárních svodech (Fp1, Fp2)**, snadno zaměnitelnou za frontální delta aktivitu.\n- **Svalové artefakty (EMG):** aktivita žvýkacích, spánkových a čelních svalů (zatnutí zubů, mračení, polykání). Mají **vysokou frekvenci** ($> 20\\text{–}30\\,\\mathrm{Hz}$ až stovky Hz) a velkou amplitudu; na záznamu vypadají jako husté „chlupaté“ zčernání křivky.\n- **Srdeční artefakt (EKG) a pulzní vlna:** ostré **periodické komplexy QRS** (nejčastěji v referenčních ušních svodech u osob s krátkým krkem; odliší se simultánním EKG kanálem) nebo rytmické pomalé vlny způsobené **pulzující tepénkou** přímo pod elektrodou.\n- **Pocení a dýchání:** pot mění přechodový odpor a elektrolytický potenciál elektrody, což vyvolává velmi pomalé zvlnění základní linie (*sweat artifact*)."
+    },
+    {
+      "id": "eeg-seg-21",
+      "type": "segment",
+      "heading": "Technické (exogenní) artefakty a jejich potlačení",
+      "body": "**Nefyziologické (exogenní / technické) artefakty** vznikají mimo organismus pacienta — v měřicím řetězci nebo okolním prostředí:\n\n- **Síťový brum ($50\\,\\mathrm{Hz}$):** pravidelná sinusová interference z elektrických rozvodů a napájecích zdrojů v místnosti; proniká kapacitní nebo induktivní vazbou, zejména při **vysoké nebo asymetrické impedanci elektrod**.\n- **Elektrodové artefakty (*electrode pop*):** náhlý strmý skok potenciálu s následným exponenciálním návratem (daným časovou konstantou přístroje), omezený typicky na **jedinou elektrodu** (vyschlý gel, uvolněný kontakt, mikroskopický pohyb elektrody, porušený vodič).\n- **Vnější elektromagnetické zdroje:** vysokofrekvenční rušení z elektrochirurgických přístrojů (diatermie), jiskření komutátorových motorů, mobilních telefonů nebo pohybujících se osob v blízkosti nestíněných kabelů.\n\n**Zásady potlačení:** klíčová je prevence u zdroje (čistá pokožka, nízká a symetrická impedance $< 5\\,\\mathrm{k}\\Omega$, stíněné či kroucené kabely, obvod DRL, aktivní elektrody). Při digitálním zpracování se vedle frekvenční filtrace (HPF/LPF/notch) uplatňují pokročilé metody separace zdrojů, především **analýza nezávislých komponent (ICA)**, která dokáže čistě odstranit EOG či EKG bez poškození mozkových rytmů."
+    },
+    {
+      "id": "eeg-quiz-11",
+      "type": "quiz",
+      "question": "V záznamu EEG se náhle objeví velmi strmý izolovaný skok s exponenciálním dozněním výhradně na elektrodě T4, zatímco všechny okolní elektrody zůstávají klidné. O jaký jev jde nejpravděpodobněji?",
+      "options": [
+        "Fyziologický oční artefakt (EOG) vzniklý při rychlém mrknutí pacienta.",
+        "Generalizovaný epileptiformní hrot šířící se z hlubokých struktur mozkového kmene.",
+        "Srdeční artefakt (QRS komplex) přenášený přes společnou referenční elektrodu A1.",
+        "Elektrodový artefakt (electrode pop) způsobený uvolněným kontaktem elektrody T4."
+      ],
+      "correctIndex": 3,
+      "explanation": "Reálné mozkové pole se díky objemovému vedení vždy šíří s klesající amplitudou i na sousední elektrody. Náhlý strmý skok s exponenciálním návratem omezený výhradně na jedinou elektrodu je typickým znakem elektrodového artefaktu (electrode pop)."
+    },
+    {
+      "id": "eeg-seg-22",
+      "type": "segment",
+      "heading": "Spektrální analýza EEG a rychlá Fourierova transformace (FFT)",
+      "body": "Vizuální hodnocení surového EEG v časové oblasti se dnes běžně doplňuje o **kvantitativní spektrální analýzu**, která převádí časový průběh $u(t)$ do frekvenční oblasti pomocí **rychlé Fourierovy transformace (FFT)** a určuje **výkonovou spektrální hustotu (PSD)** (jednotka $\\mu\\mathrm{V}^2/\\mathrm{Hz}$).\n\nPři aplikaci FFT na EEG je nutné respektovat čtyři zásadní teoretická omezení:\n\n- **Lokální stacionarita:** EEG není dlouhodobě stacionární (jeho amplituda a frekvence se v čase mění). Podmínku přibližné stacionarity splňují jen krátké časové úseky (epochy) délky **$T \\approx 2\\text{–}5\\,\\mathrm{s}$**.\n- **Frekvenční rozlišení:** vzdálenost dvou sousedních spektrálních čar je nepřímo úměrná délce okna: $\\Delta f = 1 / T$. Vyšší frekvenční rozlišení tedy vyžaduje delší okno $T$, což však zhoršuje časovou lokalizaci změn.\n- **Periodické rozšíření a okénkování:** FFT předpokládá periodický signál. Neshoda hodnot na začátku a konci výřezu $T$ vytváří nespojitosti a zkreslení (spektrální prosakování), které se potlačuje násobením váhovým oknem (např. Hannovo nebo Hammingovo okno). Alternativou bez předpokladu periodicity mimo interval $T$ jsou **parametrické (autoregresní, AR) modely**.\n- **Antialiasing:** před vzorkováním musí být signál omezen dolní propustí $f_H < f_s / 2$, jinak se vyšší složky promítnou jako falešné spektrální čáry.",
+      "image": {
+        "src": "images/eeg-spektralni-analyza.svg",
+        "alt": "Převod časového EEG signálu při zavřených a otevřených očích přes FFT do výkonového spektra PSD",
+        "caption": "Obr. 5. Převod EEG z časové oblasti přes FFT do výkonového spektra (PSD) s vyznačenými pásmy a patrnou supresí alfa vrcholu při otevření očí."
+      }
+    },
+    {
+      "id": "eeg-seg-23",
+      "type": "segment",
+      "heading": "Kvantitativní EEG (qEEG), metoda CSA a Brain Mapping",
+      "body": "Na spektrální analýzu navazují pokročilé vizualizační metody **kvantitativního EEG (qEEG)**, které umožňují přehledně sledovat mnohahodinové záznamy a prostorové rozložení aktivity:\n\n- **CSA (Compressed Spectral Array — metoda zhuštěných spektrálních kulis) a spektrogram:** postupným výpočtem frekvenčních spekter z krátkých po sobě jdoucích úseků (např. $T = 2\\,\\mathrm{s}$) vzniká 3D projekce (nebo barevná časově-frekvenční mapa) zachycující **vývoj frekvence a výkonu v čase**. Využívá se k dlouhodobému trendovému monitorování na JIP, při celkové anestezii a ve spánkové laboratoři. Obecnou nevýhodou frekvenční transformace je ztráta přesné informace o okamžitém tvaru a fázi přechodných jevů (např. jednotlivých hrotů).\n- **Topografické mapování (Brain Mapping):** diskrétní hodnoty výkonu, amplitudy, dominantní frekvence, fáze nebo **koherence** (míry funkční propojenosti mezi dvěma oblastmi) ze všech elektrod se převedou do barevné stupnice a pro body mezi elektrodami se doplní **iterativní prostorovou interpolací** na 2D/3D model hlavy."
+    },
+    {
+      "id": "eeg-quiz-12",
+      "type": "quiz",
+      "question": "Jaký je vztah mezi délkou analyzovaného časového úseku $T$ a frekvenčním rozlišením $\\Delta f$ při výpočtu spektra EEG pomocí FFT?",
+      "options": [
+        "Zkrácením časového úseku $T$ se frekvenční rozlišení $\\Delta f$ zlepšuje, protože signál je lépe stacionární.",
+        "Vzdálenost sousedních spektrálních čar je $\\Delta f = 1/T$, takže jemnější rozlišení vyžaduje delší úsek $T$.",
+        "Frekvenční rozlišení $\\Delta f$ závisí výhradně na bitové hloubce A/D převodníku a na délce $T$ nezávisí.",
+        "Vzdálenost sousedních spektrálních čar je $\\Delta f = T / 2$, takže delší okno vede ke splynutí pásem alfa a beta."
+      ],
+      "correctIndex": 1,
+      "explanation": "Pro diskrétní Fourierovu transformaci (FFT) platí $\\Delta f = 1/T$. Požadavek na jemné frekvenční rozlišení (malé $\\Delta f$) tedy vyžaduje delší okno $T$, což je však v praxi omezeno lokální stacionaritou EEG (cca 2–5 s)."
+    },
+    {
+      "id": "eeg-seg-24",
+      "type": "segment",
+      "heading": "Monitorování hloubky anestezie pomocí zpracovaného EEG",
+      "body": "Celková anestezie vyvolává charakteristické, na dávce závislé změny korové aktivity: s prohlubováním bezvědomí se EEG postupně **zpomaluje a synchronizuje** (mizí beta, dominuje alfa a následně pomalé theta/delta vlny), při příliš hluboké anestezii se objevuje vzorec **burst-suppression** (střídání výbojů s úseky ploché linie) až úplná izoelektrická linie.\n\nPro kvantitativní monitorování na operačním sále se používají jedno- až dvoukanálové frontální senzory se zpracovaným EEG:\n\n- **Bispektrální index (BIS):** bezrozměrná škála **$0\\text{–}100$** kombinující spektrální výkon, fázovou vazbu (bispektrum) a podíl *burst-suppression*. Hodnota **$100$** znamená plnou bdělost, cílové rozmezí pro **chirurgickou anestezii je $40\\text{–}60$**, hodnoty pod $40$ značí nadměrně hlubokou anestezii a $0$ izoelektrické EEG.\n- **Spektrální entropie (SE a RE):** měří nepravidelnost (neuspořádanost) signálu — bdělý mozek je nepravidelný (vysoká entropie), anestezovaný je pravidelnější (nízká entropie). Rozlišuje se **stavová entropie (SE, $0{,}8\\text{–}32\\,\\mathrm{Hz}$)** odrážející čistě mozkové EEG a **reakční entropie (RE, $0{,}8\\text{–}47\\,\\mathrm{Hz}$)**, která zahrnuje i frontální EMG a rychleji reaguje na nedostatečnou analgezii či probouzení."
+    },
+    {
+      "id": "eeg-quiz-13",
+      "type": "quiz",
+      "question": "Jaké cílové rozmezí bezrozměrného **bispektrálního indexu (BIS)** standardně odpovídá adekvátní hloubce chirurgické celkové anestezie?",
+      "options": [
+        "Hodnoty 80–100 znamenající dominanci rychlého beta rytmu a plnou reaktivitu kůry.",
+        "Hodnoty 65–85 odpovídající lehké sedaci se zachovanou slovní odpovědí pacienta.",
+        "Hodnoty 40–60 zajišťující nízké riziko peroperačního bdění bez zbytečného předávkování.",
+        "Hodnoty 0–20 doprovázené trvalým vzorcem burst-suppression až izoelektrickou linií."
+      ],
+      "correctIndex": 2,
+      "explanation": "Optimální rozmezí BIS pro celkovou chirurgickou anestezii je 40–60. Hodnoty nad 60 zvyšují riziko peroperačního vědomí (awareness), zatímco hodnoty pod 40 znamenají zbytečně hlubokou anestezii se supresí korové aktivity."
+    },
+    {
+      "id": "eeg-seg-25",
+      "type": "segment",
+      "heading": "Evokované potenciály (EP) a princip synchronního průměrování",
+      "body": "**Evokované potenciály (EP)** jsou časově vázané elektrické odpovědi nervového systému na přesně definovaný vnější podnět. Hodnotí funkční integritu a rychlost vedení konkrétních senzorických nebo motorických drah (měří se především **latence** a **amplituda** charakteristických vln).\n\nProtože amplituda jednotlivého evokovaného potenciálu (typicky $0{,}1\\text{–}10\\,\\mu\\mathrm{V}$) je často **menší než spontánní EEG na pozadí**, extrahuje se pomocí **synchronního průměrování** $N$ po sobě jdoucích úseků přesně spouštěných okamžikem podnětu. Časově vázaná odpověď se koherentně sčítá, zatímco nekorelované spontánní EEG a šum se postupně vyruší, čímž se poměr signál/šum (**SNR**) zlepší úměrně **$\\sqrt{N}$**.\n\nZákladní klinické modality evokovaných potenciálů:\n\n- **VEP (zrakové):** reakce okcipitální kůry na střídání šachovnice na monitoru (*pattern-reversal*) nebo záblesky — klíčové např. u roztroušené sklerózy (prodloužení vlny P100).\n- **BAEP (sluchové kmenové):** odpověď sluchové dráhy a mozkového kmene na akustické kliky ve sluchátkách (vyžadují průměrování $1000\\text{–}2000$ podnětů).\n- **SEP (somatosenzorické):** elektrická stimulace periferních nervů končetin (např. *n. medianus*, *n. tibialis*), využívá se i k peroperačnímu monitorování míchy.\n- **MEP (motorické):** transkraniální magnetická či elektrická stimulace motorické kůry se záznamem svalové odpovědi."
+    },
+    {
+      "id": "eeg-quiz-14",
+      "type": "quiz",
+      "question": "Jakým způsobem se ze spontánního EEG pozadí extrahují nízkoamplitudové evokované potenciály (např. VEP či BAEP) a jak roste poměr signál/šum (SNR)?",
+      "options": [
+        "Synchronním průměrováním $N$ časově vázaných odpovědí na opakované podněty, kdy SNR roste s $\\sqrt{N}$.",
+        "Zvýšením zesílení vstupního zesilovače nad $10^7$ bez filtrace, kdy SNR roste lineárně se ziskem $A$.",
+        "Použitím úzkopásmového notch filtru na 10 Hz, který odstraní alfa rytmus a zvýší SNR úměrně $N^2$.",
+        "Přepnutím z unipolární na transverzální bipolární montáž, což potlačí spontánní EEG na nulu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Signál evokovaného potenciálu má pevnou časovou vazbu na stimul, zatímco spontánní EEG a šum jsou náhodné (nekorelované). Průměrováním N epoch se užitečný signál zachová a směrodatná odchylka šumu klesne s $1/\\sqrt{N}$, takže SNR roste s $\\sqrt{N}$."
+    },
+    {
+      "id": "eeg-seg-26",
+      "type": "segment",
+      "heading": "Klinické využití EEG: epilepsie, encefalopatie a smrt mozku",
+      "body": "Elektroencefalografie zůstává nenahraditelnou metodou v několika stěžejních oblastech neurologie a intenzivní medicíny:\n\n- **Epilepsie:** potvrzení diagnózy, odlišení fokálních a generalizovaných záchvatů, lokalizace epileptogenní zóny, hodnocení efektu antiepileptické léčby a dlouhodobé **video-EEG monitorování** (synchronizovaný záznam EEG a videa pacienta).\n- **Encefalopatie, záněty a poruchy vědomí:** metabolické a toxické encefalopatie (např. jaterní či uremická) se projevují difuzním zpomalením pozadí a typickými **trifázickými vlnami**; na JIP slouží kontinuální EEG k detekci nekonvulzivního *status epilepticus* a hodnocení kolapsových stavů.\n- **Posuzování smrti mozku (elektrocerebrální inaktivita — ECI):** EEG slouží jako pomocné potvrzovací vyšetření k průkazu úplného a nevratného vyhasnutí mozkové aktivity (izoelektrická linie — žádná mozková aktivita **$> 2\\,\\mu\\mathrm{V}$**). Vyžaduje přísný technický protokol: nejméně 8 skalpových elektrod se zvětšenou mezilektrodovou vzdáleností ($\\ge 10\\,\\mathrm{cm}$), maximální citlivost **$2\\,\\mu\\mathrm{V}/\\mathrm{mm}$**, impedance $0{,}1\\text{–}10\\,\\mathrm{k}\\Omega$, záznam alespoň $30\\,\\mathrm{min}$ a ověření absence reaktivity na bolestivé a akustické podněty (při vyloučení hypotermie a tlumivých léků)."
+    },
+    {
+      "id": "eeg-seg-27",
+      "type": "segment",
+      "heading": "Invazivní snímání mozkové aktivity: iEEG, ECoG a SEEG",
+      "body": "V situacích, kdy prostorové rozlišení a citlivost povrchového skalpového EEG nestačí — zejména při **předoperačním vyšetření pacientů s farmakorezistentní epilepsií** — se uplatňuje **intrakraniální EEG (iEEG)**, které vyžaduje neurochirurgický zákrok:\n\n- **Elektrokortikografie (ECoG):** subdurální proužkové (*strip*) nebo mřížkové (*grid*) elektrody uložené po kraniotomii přímo na povrchu mozkové kůry pod tvrdou plenou.\n- **Stereoelektroencefalografie (SEEG):** tenké mnohakontaktní hluboké elektrody zaváděné stereotakticky přes drobné návrty v lebce přímo do hlubokých struktur (např. hipokampus, amygdala, inzula).\n\nProtože elektrody obcházejí silně tlumicí lebeční kost i kožní rozhraní, poskytuje iEEG **řádově vyšší amplitudu signálu (stovky $\\mu\\mathrm{V}$ až jednotky $\\mathrm{mV}$)**, milimetrové prostorové rozlišení, minimální svalové artefakty a schopnost zachytit **vysokofrekvenční gama aktivitu a vysokofrekvenční oscilace (HFO, $> 80\\,\\mathrm{Hz}$)**, které jsou ze skalpu prakticky nečitelné. Umožňuje tak přesně vymezit epileptogenní zónu i mapovat funkčně kritické (elokventní) oblasti kůry před resekcí."
+    },
+    {
+      "id": "eeg-quiz-15",
+      "type": "quiz",
+      "question": "Jaká je hlavní fyzikální a diagnostická výhoda intrakraniálního snímání (**ECoG / SEEG**) oproti běžnému skalpovému EEG při předoperačním vyšetření epilepsie?",
+      "options": [
+        "Nevyžaduje použití diferenciálních zesilovačů ani galvanické izolace pacientské části.",
+        "Umožňuje vyšetřit pacienta bez jakéhokoli chirurgického zákroku během pěti minut.",
+        "Zcela odstraňuje potřebu měření v pásmu alfa a nahrazuje jej měřením krevního průtoku.",
+        "Obchází útlum lebky, čímž nabízí milimetrové rozlišení a záchyt vysokých frekvencí."
+      ],
+      "correctIndex": 3,
+      "explanation": "Lebeční kost působí silný útlum a prostorové rozmazání EEG pole. Umístěním elektrod přímo na kůru (ECoG) nebo do hlubokých struktur (SEEG) se dosahuje vysokého SNR, přesné lokalizace ložiska a záchytu vysokofrekvenční gama a HFO aktivity."
+    },
+    {
+      "id": "eeg-seg-28",
+      "type": "segment",
+      "heading": "Rozhraní mozek–počítač (BCI – Brain-Computer Interface)",
+      "body": "**Rozhraní mozek–počítač (BCI)** vytváří přímou komunikační a řídicí cestu mezi mozkovou aktivitou a externím zařízením (počítačem, komunikačním softwarem, invalidním vozíkem nebo robotickou protézou) bez zapojení periferních nervů a svalů.\n\nŘetězec BCI zahrnuje snímání signálu (neinvazivní EEG čepice/čelenky nebo invazivní kortikální implantáty), předzpracování, extrakci příznaků, klasifikaci algoritmy strojového učení a zpětnou vazbu uživateli. Neinvazivní EEG-BCI využívá nejčastěji tři neurofyziologická paradigmata:\n\n- **P300 (oddball paradigma):** pozitivní kognitivní evokovaný potenciál s latencí $\\approx 300\\,\\mathrm{ms}$, který vzniká při zaměření pozornosti na vzácný cílový podnět — využívá se např. v komunikátoru *P300 Speller* pro psaní textů.\n- **ERD / ERS (událostí vázaná desynchronizace / synchronizace):** záměrná **představa pohybu** (*motor imagery*, např. levé či pravé ruky) vyvolává pokles výkonu senzomotorického **$\\mu$- a $\\beta$-rytmu (ERD)** nad kontralaterální kůrou a následný vzestup po ukončení představy (**ERS**).\n- **SSVEP (*Steady-State Visual Evoked Potentials*):** sledování prvků blikajících na různých frekvencích vyvolává v okcipitálním EEG odpovídající frekvenční složky.\n\nKlinicky BCI přináší zásadní pomoc v neurorehabilitaci a asistivní medicíně pro pacienty s **amyotrofickou laterální sklerózou (ALS)**, po těžkých poraněních míchy nebo se syndromem uzamčení (*locked-in*)."
+    },
+    {
+      "id": "eeg-quiz-16",
+      "type": "quiz",
+      "question": "Jaký neurofyziologický princip využívá neinvazivní **BCI založené na představě pohybu (motor imagery)** k rozlišení povelu pro levou a pravou ruku?",
+      "options": [
+        "Vznik generalizovaného delta rytmu nad týlními elektrodami O1 a O2 při zavření očí.",
+        "Kontralaterální událostí vázanou desynchronizaci (ERD) senzomotorického mí- a beta rytmu.",
+        "Generování pozitivního evokovaného potenciálu P300 v reakci na náhodně blikající písmena.",
+        "Přímé snímání akčních potenciálů periferních motorických nervů předloktí přes kůži."
+      ],
+      "correctIndex": 1,
+      "explanation": "Představa pohybu (motor imagery) aktivuje kontralaterální senzomotorickou kůru (C3 pro pravou ruku, C4 pro levou ruku) a vyvolává lokální pokles výkonu (desynchronizaci — ERD) v pásmech mí (7–11 Hz) a beta (13–30 Hz), který klasifikátor převádí na řídicí povel."
+    }
+  ]
+}

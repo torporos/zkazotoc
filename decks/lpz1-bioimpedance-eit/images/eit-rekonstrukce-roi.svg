@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <!-- Background & Border -->
+  <rect width="720" height="380" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="378" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Diferenční EIT obraz ventilace plic: rozdělení do 4 ROI a patologie</text>
+
+  <!-- LEFT PANEL: Symmetrical Ventilation -->
+  <rect x="16" y="42" width="336" height="270" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="184" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#556B4D">1. Fyziologická symetrická ventilace</text>
+
+  <!-- EIT Reconstruction Circle / Matrix Left -->
+  <rect x="64" y="72" width="240" height="190" rx="6" fill="#1D1A16" />
+  <!-- Thorax contour inside dark EIT monitor -->
+  <ellipse cx="184" cy="167" rx="96" ry="76" fill="none" stroke="#5A5449" stroke-width="1.2" stroke-dasharray="3,3" />
+  <!-- Ventilated Left & Right Lungs (symmetric bright blue-teal glow) -->
+  <ellipse cx="142" cy="166" rx="34" ry="50" fill="#3A5A78" fill-opacity="0.72" />
+  <ellipse cx="142" cy="166" rx="22" ry="34" fill="#7CA5C8" fill-opacity="0.85" />
+  <ellipse cx="226" cy="166" rx="34" ry="50" fill="#3A5A78" fill-opacity="0.72" />
+  <ellipse cx="226" cy="166" rx="22" ry="34" fill="#7CA5C8" fill-opacity="0.85" />
+
+  <!-- 4 ROI Quadrant Lines -->
+  <line x1="64" y1="167" x2="304" y2="167" stroke="#FBF9F4" stroke-width="1" stroke-dasharray="4,3" stroke-opacity="0.7" />
+  <line x1="184" y1="72" x2="184" y2="262" stroke="#FBF9F4" stroke-width="1" stroke-dasharray="4,3" stroke-opacity="0.7" />
+
+  <!-- ROI Percentage Labels -->
+  <text x="76" y="90" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#FBF9F4">ROI 1 (V-P): 26 %</text>
+  <text x="292" y="90" text-anchor="end" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#FBF9F4">ROI 2 (V-L): 25 %</text>
+  <text x="76" y="252" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#FBF9F4">ROI 3 (D-P): 25 %</text>
+  <text x="292" y="252" text-anchor="end" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#FBF9F4">ROI 4 (D-L): 24 %</text>
+
+  <!-- Orientation markers -->
+  <text x="184" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#D4CEC0">Ventrální (V)</text>
+  <text x="184" y="257" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#D4CEC0">Dorzální (D)</text>
+  <text x="72" y="164" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#D4CEC0">P</text>
+  <text x="296" y="164" text-anchor="end" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#D4CEC0">L</text>
+
+  <!-- CoV readout -->
+  <rect x="34" y="272" width="300" height="30" rx="4" fill="#FBF9F4" stroke="#556B4D" stroke-width="1" />
+  <text x="184" y="291" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">Centrum ventilace (CoV) ≈ <tspan font-weight="700" fill="#556B4D">49 %</tspan> (rovnoměrné V/D)</text>
+
+  <!-- RIGHT PANEL: Dorsal Atelectasis & Ventral Overdistension -->
+  <rect x="368" y="42" width="336" height="270" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="536" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#8D4B3F">2. Dorzální atelektáza (kolaps) na UPV</text>
+
+  <!-- EIT Reconstruction Circle / Matrix Right -->
+  <rect x="416" y="72" width="240" height="190" rx="6" fill="#1D1A16" />
+  <ellipse cx="536" cy="167" rx="96" ry="76" fill="none" stroke="#5A5449" stroke-width="1.2" stroke-dasharray="3,3" />
+
+  <!-- Ventral Hyperventilation (shifted upward, bright) -->
+  <ellipse cx="494" cy="134" rx="34" ry="26" fill="#3A5A78" fill-opacity="0.82" />
+  <ellipse cx="494" cy="134" rx="22" ry="17" fill="#9CC4E4" fill-opacity="0.92" />
+  <ellipse cx="578" cy="134" rx="34" ry="26" fill="#3A5A78" fill-opacity="0.82" />
+  <ellipse cx="578" cy="134" rx="22" ry="17" fill="#9CC4E4" fill-opacity="0.92" />
+
+  <!-- Dorsal Silent Spaces (dark / collapsed zones outlined in terracotta) -->
+  <ellipse cx="494" cy="202" rx="28" ry="20" fill="#8D4B3F" fill-opacity="0.22" stroke="#8D4B3F" stroke-width="1.5" stroke-dasharray="3,2" />
+  <ellipse cx="578" cy="202" rx="28" ry="20" fill="#8D4B3F" fill-opacity="0.22" stroke="#8D4B3F" stroke-width="1.5" stroke-dasharray="3,2" />
+  <text x="536" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" font-weight="700" fill="#E39B8D">„tiché prostory“ (kolaps)</text>
+
+  <!-- 4 ROI Quadrant Lines -->
+  <line x1="416" y1="167" x2="656" y2="167" stroke="#FBF9F4" stroke-width="1" stroke-dasharray="4,3" stroke-opacity="0.7" />
+  <line x1="536" y1="72" x2="536" y2="262" stroke="#FBF9F4" stroke-width="1" stroke-dasharray="4,3" stroke-opacity="0.7" />
+
+  <!-- ROI Percentage Labels -->
+  <text x="428" y="90" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#FBF9F4">ROI 1 (V-P): 43 %</text>
+  <text x="644" y="90" text-anchor="end" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#FBF9F4">ROI 2 (V-L): 41 %</text>
+  <text x="428" y="252" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#E39B8D">ROI 3 (D-P): 9 %</text>
+  <text x="644" y="252" text-anchor="end" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#E39B8D">ROI 4 (D-L): 7 %</text>
+
+  <!-- CoV readout -->
+  <rect x="386" y="272" width="300" height="30" rx="4" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1" />
+  <text x="536" y="291" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">CoV posunuto ventrálně (<tspan font-weight="700" fill="#8D4B3F">34 %</tspan>) ⇒ indikace k PEEP / pronaci</text>
+
+  <!-- BOTTOM COLOR SCALE & SUMMARY BANNER -->
+  <rect x="16" y="324" width="688" height="44" rx="6" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1.2" />
+  <!-- Color Legend -->
+  <rect x="32" y="338" width="16" height="14" rx="2" fill="#1D1A16" />
+  <text x="54" y="349" font-family="Georgia, serif" font-size="9.2" fill="#1D1A16">ΔZ ≈ 0 (bez ventilace)</text>
+  <rect x="172" y="338" width="16" height="14" rx="2" fill="#3A5A78" />
+  <text x="194" y="349" font-family="Georgia, serif" font-size="9.2" fill="#1D1A16">střední ΔZ</text>
+  <rect x="260" y="338" width="16" height="14" rx="2" fill="#9CC4E4" stroke="#3A5A78" stroke-width="0.8" />
+  <text x="282" y="349" font-family="Georgia, serif" font-size="9.2" fill="#1D1A16">vysoké ΔZ (vzdušnění)</text>
+
+  <text x="690" y="349" text-anchor="end" font-family="Georgia, serif" font-size="9.2" font-style="italic" fill="#5A5449">Klinicky: ΔZ [AU] = lokální změna impedance vůči konci výdechu</text>
+</svg>

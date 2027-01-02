@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <rect width="720" height="340" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="338" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1D1A16">Motorická jednotka a vznik trifázického potenciálu MUAP</text>
+
+  <!-- Left panel: Motor Unit anatomy -->
+  <rect x="18" y="44" width="388" height="278" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="212" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#1D1A16">Anatomie motorické jednotky (MU)</text>
+
+  <!-- Spinal cord cross-section stylized -->
+  <ellipse cx="64" cy="148" rx="34" ry="44" fill="#EFEAE0" stroke="#787063" stroke-width="1.2" />
+  <path d="M 52,124 Q 64,136 76,124 Q 72,148 78,170 Q 64,160 50,170 Q 56,148 52,124 Z" fill="#D4CEC0" stroke="#787063" stroke-width="1" />
+  <text x="64" y="208" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#5A5449">přední roh</text>
+  <text x="64" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#5A5449">míšní</text>
+
+  <!-- Alpha motoneuron soma -->
+  <circle cx="72" cy="158" r="8" fill="#8D4B3F" stroke="#1D1A16" stroke-width="1.2" />
+  <text x="72" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">α-motoneuron</text>
+  <line x1="72" y1="105" x2="72" y2="148" stroke="#8D4B3F" stroke-width="1" stroke-dasharray="3,2" />
+
+  <!-- Myelinated axon -->
+  <line x1="80" y1="158" x2="215" y2="158" stroke="#1D1A16" stroke-width="2" />
+  <!-- Myelin sheaths -->
+  <rect x="96" y="152" width="28" height="12" rx="5" fill="#EFEAE0" stroke="#3A5A78" stroke-width="1.2" />
+  <rect x="130" y="152" width="28" height="12" rx="5" fill="#EFEAE0" stroke="#3A5A78" stroke-width="1.2" />
+  <rect x="164" y="152" width="28" height="12" rx="5" fill="#EFEAE0" stroke="#3A5A78" stroke-width="1.2" />
+  <text x="148" y="142" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#3A5A78">myelinizovaný axon</text>
+  <text x="148" y="182" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">(Ranvierovy zářezy)</text>
+
+  <!-- Axon terminal branches -->
+  <path d="M 215,158 C 238,158 242,102 270,102" fill="none" stroke="#1D1A16" stroke-width="1.6" />
+  <path d="M 215,158 C 238,158 242,158 270,158" fill="none" stroke="#1D1A16" stroke-width="1.6" />
+  <path d="M 215,158 C 238,158 242,214 270,214" fill="none" stroke="#1D1A16" stroke-width="1.6" />
+  <path d="M 215,158 C 236,158 244,258 270,258" fill="none" stroke="#1D1A16" stroke-width="1.6" />
+
+  <!-- Muscle fibers (with non-MU fiber in between to show diffuse distribution) -->
+  <!-- Fiber 1 (MU) -->
+  <rect x="266" y="92" width="124" height="20" rx="9" fill="#EFEAE0" stroke="#8D4B3F" stroke-width="1.5" />
+  <!-- Fiber 2 (other MU, dashed) -->
+  <rect x="266" y="120" width="124" height="18" rx="8" fill="#FBF9F4" stroke="#B8B0A0" stroke-width="1" stroke-dasharray="4,3" />
+  <!-- Fiber 3 (MU) -->
+  <rect x="266" y="148" width="124" height="20" rx="9" fill="#EFEAE0" stroke="#8D4B3F" stroke-width="1.5" />
+  <!-- Fiber 4 (other MU, dashed) -->
+  <rect x="266" y="176" width="124" height="18" rx="8" fill="#FBF9F4" stroke="#B8B0A0" stroke-width="1" stroke-dasharray="4,3" />
+  <!-- Fiber 5 (MU) -->
+  <rect x="266" y="204" width="124" height="20" rx="9" fill="#EFEAE0" stroke="#8D4B3F" stroke-width="1.5" />
+  <!-- Fiber 6 (MU) -->
+  <rect x="266" y="248" width="124" height="20" rx="9" fill="#EFEAE0" stroke="#8D4B3F" stroke-width="1.5" />
+
+  <!-- Neuromuscular junctions -->
+  <circle cx="276" cy="102" r="4.5" fill="#9A6B2F" stroke="#1D1A16" stroke-width="1" />
+  <circle cx="288" cy="158" r="4.5" fill="#9A6B2F" stroke="#1D1A16" stroke-width="1" />
+  <circle cx="280" cy="214" r="4.5" fill="#9A6B2F" stroke="#1D1A16" stroke-width="1" />
+  <circle cx="294" cy="258" r="4.5" fill="#9A6B2F" stroke="#1D1A16" stroke-width="1" />
+
+  <!-- Labels for right side of left panel -->
+  <text x="328" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">svalová vlákna téže MU</text>
+  <text x="328" y="286" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#9A6B2F">● nervosvalové ploténky (ACh)</text>
+  <text x="328" y="302" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">(difuzní proložení s jinými MU)</text>
+
+  <!-- Right panel: Summation into MUAP -->
+  <rect x="422" y="44" width="280" height="278" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="562" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#1D1A16">Časoprostorová sumace → MUAP</text>
+
+  <!-- Individual SFAP traces -->
+  <text x="436" y="88" font-family="Georgia, serif" font-size="11" fill="#5A5449">AP vlákna 1</text>
+  <line x1="510" y1="84" x2="684" y2="84" stroke="#D4CEC0" stroke-width="1" />
+  <path d="M 510,84 L 542,84 C 548,84 550,90 554,90 C 558,90 562,68 566,68 C 570,68 574,90 578,90 C 582,90 586,84 594,84 L 684,84" fill="none" stroke="#3A5A78" stroke-width="1.5" />
+
+  <text x="436" y="122" font-family="Georgia, serif" font-size="11" fill="#5A5449">AP vlákna 2</text>
+  <line x1="510" y1="118" x2="684" y2="118" stroke="#D4CEC0" stroke-width="1" />
+  <path d="M 510,118 L 552,118 C 558,118 560,124 564,124 C 568,124 572,102 576,102 C 580,102 584,124 588,124 C 592,124 596,118 604,118 L 684,118" fill="none" stroke="#556B4D" stroke-width="1.5" />
+
+  <text x="436" y="156" font-family="Georgia, serif" font-size="11" fill="#5A5449">AP vlákna 3</text>
+  <line x1="510" y1="152" x2="684" y2="152" stroke="#D4CEC0" stroke-width="1" />
+  <path d="M 510,152 L 560,152 C 566,152 568,158 572,158 C 576,158 580,136 584,136 C 588,136 592,158 596,158 C 600,158 604,152 612,152 L 684,152" fill="none" stroke="#9A6B2F" stroke-width="1.5" />
+
+  <!-- Sum arrow -->
+  <line x1="596" y1="168" x2="596" y2="188" stroke="#1D1A16" stroke-width="1.4" />
+  <polygon points="596,192 591,184 601,184" fill="#1D1A16" />
+  <text x="606" y="182" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#5A5449">Σ (objemový vodič)</text>
+
+  <!-- Resulting MUAP -->
+  <line x1="436" y1="246" x2="686" y2="246" stroke="#787063" stroke-width="1" stroke-dasharray="4,3" />
+  <path d="M 436,246 L 516,246 C 528,246 534,264 544,264 C 554,264 562,196 574,196 C 586,196 596,272 608,272 C 620,272 628,246 642,246 L 686,246" fill="none" stroke="#8D4B3F" stroke-width="2.4" />
+
+  <!-- MUAP phase and duration annotations -->
+  <text x="458" y="218" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#8D4B3F">MUAP</text>
+  <text x="458" y="233" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">trifázický</text>
+
+  <!-- Duration bracket -->
+  <line x1="522" y1="292" x2="636" y2="292" stroke="#1D1A16" stroke-width="1.2" />
+  <line x1="522" y1="286" x2="522" y2="298" stroke="#1D1A16" stroke-width="1.2" />
+  <line x1="636" y1="286" x2="636" y2="298" stroke="#1D1A16" stroke-width="1.2" />
+  <text x="579" y="309" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1D1A16">trvání: 5–15 ms</text>
+
+  <!-- Amplitude annotation -->
+  <line x1="664" y1="196" x2="664" y2="272" stroke="#1D1A16" stroke-width="1.1" />
+  <line x1="659" y1="196" x2="669" y2="196" stroke="#1D1A16" stroke-width="1.1" />
+  <line x1="659" y1="272" x2="669" y2="272" stroke="#1D1A16" stroke-width="1.1" />
+  <text x="674" y="230" font-family="Georgia, serif" font-size="10" fill="#1D1A16">0,1–2</text>
+  <text x="674" y="242" font-family="Georgia, serif" font-size="10" fill="#1D1A16">mV</text>
+</svg>

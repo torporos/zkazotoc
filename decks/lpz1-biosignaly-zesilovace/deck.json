@@ -1,0 +1,407 @@
+{
+  "id": "lpz1-biosignaly-zesilovace",
+  "title": "LPZ I: Biosignály a zesilovače biosignálů",
+  "items": [
+    {
+      "id": "bio-seg-1",
+      "type": "segment",
+      "heading": "Definice, původ a základní rozdělení biosignálů",
+      "body": "**Signál** je fyzikální, chemický či biologický jev nesoucí informaci o stavu systému, který jej generuje. Je-li zdrojem informace živý organismus, hovoříme o **biosignálu** — bez ohledu na fyzikální podstatu nosiče (elektrická, mechanická, akustická, optická či chemická).\n\nZ hlediska vzniku rozlišujeme biosignály **spontánní** (vlastní životní projev organismu, např. EKG nebo EEG) a **evokované** (vyvolané cíleným vnějším podnětem, např. zrakové či sluchové evokované potenciály). Podle počtu nezávislých proměnných se dělí na:\n\n- **Jednorozměrné (1D):** nejčastěji vyjadřují časovou závislost jedné veličiny $u(t)$ (EKG, EEG, EMG, tlaková křivka).\n- **Dvourozměrné (2D):** obrazové signály popisující prostorové rozložení veličiny $I(x, y)$ (RTG snímek, B-mód ultrazvuku).\n- **Vícerozměrné (3D/4D):** objemová data (CT, MRI) nebo časová dynamika 2D/3D obrazů (echokardiografie, funkční MRI).\n\nElektrické biosignály (biopotenciály) se vyznačují **velmi nízkým napětím** (jednotky $\\mu\\mathrm{V}$ až jednotky $\\mathrm{mV}$), **nízkými frekvencemi** (setiny $\\mathrm{Hz}$ až jednotky $\\mathrm{kHz}$) a **vysokou výstupní impedancí zdroje** (často desítky až stovky $\\mathrm{k\\Omega}$ v důsledku rozhraní elektroda–kůže)."
+    },
+    {
+      "id": "bio-seg-2",
+      "type": "segment",
+      "heading": "Obecné blokové schéma diagnostického lékařského přístroje",
+      "body": "Každý elektronický diagnostický přístroj převádí fyziologický jev z pacienta na čitelnou a archivovatelnou klinickou informaci. U **pasivních systémů** (např. EKG, EEG) pochází měřená energie přímo z organismu; u **aktivních systémů** (např. bioimpedanční měření, pulzní oxymetrie, ultrazvuk) působí na pacienta pomocný **budicí zdroj** a vyhodnocuje se odezva tkáně.\n\nTypický signálový řetězec zahrnuje tyto na sebe navazující bloky:\n\n- **Snímač (elektroda / senzor):** převádí iontové biopotenciály nebo neelektrickou veličinu (tlak, teplotu, průtok) na elektrický signál.\n- **Vstupní ochrana a biozesilovač:** chrání pacienta i elektroniku, zesiluje slabý signál a potlačuje soufázové rušení.\n- **Analogový filtr:** omezuje šířku pásma, odstraňuje stejnosměrnou složku a brání aliasingu před digitalizací.\n- **Galvanická izolační bariéra:** elektricky odděluje pacientskou část (*plovoucí zem*) od přístrojové části připojené k síti — oddělena musí být **signálová i napájecí cesta** (izolovaný DC/DC měnič) dle normy **IEC 60601-1**.\n- **A/D převodník a digitální zpracování (DSP):** vzorkuje, kvantuje a numericky filtruje či analyzuje data.\n- **Zobrazení a záznam:** vizualizace křivek a numerických parametrů na displeji a jejich ukládání (tisk, XML, PDF, nemocniční informační systém).",
+      "image": {
+        "src": "images/obecne-schema-pristroje.svg",
+        "alt": "Obecné blokové schéma diagnostického lékařského přístroje s galvanickou izolační bariérou",
+        "caption": "Obr. 1. Blokové schéma diagnostického přístroje: signálový řetězec od pacienta k výstupu včetně oddělené signálové i napájecí cesty přes galvanickou izolaci."
+      }
+    },
+    {
+      "id": "bio-quiz-1",
+      "type": "quiz",
+      "question": "Jakou zásadní podmínku musí splňovat galvanická izolační bariéra v diagnostickém lékařském přístroji podle normy IEC 60601-1?",
+      "options": [
+        "Musí oddělovat výhradně signálovou cestu za A/D převodníkem, zatímco napájení zůstává společné se sítí.",
+        "Musí elektricky oddělovat signálovou i napájecí cestu mezi pacientskou plovoucí částí a síťovou částí přístroje.",
+        "Musí propojit pacientskou část přímo s ochranným vodičem PE, aby se snížilo soufázové napětí.",
+        "Musí být umístěna až za blokem zobrazení a záznamu, aby nezkreslovala frekvenční spektrum biosignálu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Pokud by byla oddělena pouze signálová cesta a nikoli napájení vstupního zesilovače (pomocí izolovaného DC/DC měniče nebo baterií), vznikla by přes napájecí zem vodivá cesta pro unikající proud ze sítě do pacienta."
+    },
+    {
+      "id": "bio-seg-3",
+      "type": "segment",
+      "heading": "Přehled biopotenciálů: EKG, fetální EKG, EEG a ECoG",
+      "body": "Jednotlivé biopotenciály se výrazně liší svými typickými amplitudami i frekvenčními spektry, což přímo diktuje návrh vstupního zesilovače a výběr elektrod:\n\n- **Elektrokardiogram (EKG):** snímá elektrickou aktivitu myokardu z povrchu těla. Typická amplituda je **$0{,}5$ až $5\\,\\mathrm{mV}$** (špička QRS obvykle kolem $1\\,\\mathrm{mV}$), diagnostický frekvenční rozsah **$0{,}05$ až $150\\,\\mathrm{Hz}$** (u pozdních potenciálů až $500\\,\\mathrm{Hz}$). Používají se plošné, přísavné nebo jícnové elektrody.\n- **Fetální EKG (fEKG):** při neinvazivním snímání z břicha matky má velmi nízkou amplitudu řádu **$10$ až $100\\,\\mu\\mathrm{V}$** (pásmo do $150\\,\\mathrm{Hz}$) a je překryto řádově silnějším mateřským EKG; u intrauterinní skalpové elektrody je signál výrazně čistší.\n- **Elektroencefalogram (EEG):** představuje sumární postsynaptickou aktivitu neuronů mozkové kůry snímanou z povrchu lebky. Napětí činí pouhých **$10$ až $100\\,\\mu\\mathrm{V}$**, frekvenční rozsah **$0{,}5$ až $80\\,\\mathrm{Hz}$** (klinická pásma $\\delta < 4\\,\\mathrm{Hz}$, $\\theta\\ 4\\text{–}8\\,\\mathrm{Hz}$, $\\alpha\\ 8\\text{–}13\\,\\mathrm{Hz}$, $\\beta\\ 13\\text{–}30\\,\\mathrm{Hz}$, $\\gamma > 30\\,\\mathrm{Hz}$).\n- **Evokované potenciály (EP):** odezvy mozku na smyslový podnět dosahují jen **$1$ až $10\\,\\mu\\mathrm{V}$** (do $100\\,\\mathrm{Hz}$, u kmenových sluchových BAEP až $3\\,\\mathrm{kHz}$), proto se ze spontánního EEG extrahují synchronním průměrováním.\n- **Elektrokortikogram (ECoG):** invazivní záznam přímo z povrchu mozkové kůry dosahuje vyšších amplitud (do **$1\\,\\mathrm{mV}$**, pásmo do $100\\,\\mathrm{Hz}$), protože signál není tlumen lebkou."
+    },
+    {
+      "id": "bio-seg-4",
+      "type": "segment",
+      "heading": "Další biopotenciály: EMG, ENG, EOG, ERG a EGG",
+      "body": "Kromě srdečních a mozkových potenciálů se v klinické diagnostice běžně snímají elektrické projevy svalů, nervů, očí a trávicího traktu:\n\n- **Elektromyogram (EMG):** zaznamenává akční potenciály kosterních svalů. **Povrchové EMG** má amplitudu **$50\\,\\mu\\mathrm{V}$ až $5\\,\\mathrm{mV}$** a spektrum $10\\,\\mathrm{Hz}$ až $500\\,\\mathrm{Hz}$; **vpichové jehlové EMG** (jednotlivé motorické jednotky či svalová vlákna) dosahuje až **$10\\,\\mathrm{mV}$** a širokého pásma až do **$5\\text{–}10\\,\\mathrm{kHz}$**.\n- **Elektroneurogram (ENG):** akční potenciály periferních nervů ($10\\,\\mu\\mathrm{V}$ až $1\\,\\mathrm{mV}$, pásmo $100\\,\\mathrm{Hz}$ až $1\\,\\mathrm{kHz}$), snímané jehlovými nebo povrchovými stimulačně-snímacími elektrodami (měření rychlosti vedení nervem).\n- **Elektrookulogram (EOG):** využívá stálý korneoretinální dipól oka; napětí **$50\\,\\mu\\mathrm{V}$ až $3{,}5\\,\\mathrm{mV}$** v pásmu **DC ($0\\,\\mathrm{Hz}$) až $30\\text{–}50\\,\\mathrm{Hz}$**.\n- **Elektroretinogram (ERG):** odezva sítnice na světelný záblesk ($0{,}5\\,\\mu\\mathrm{V}$ až $1\\,\\mathrm{mV}$, pásmo $0{,}2$ až $200\\,\\mathrm{Hz}$).\n- **Elektrogastrogram (EGG):** pomalé vlny hladkého svalstva žaludku snímané transkutánně ($50$ až $500\\,\\mu\\mathrm{V}$, extrémně nízké frekvence **$0{,}02$ až $0{,}5\\,\\mathrm{Hz}$**, resp. do $2\\,\\mathrm{Hz}$).\n\nJak ukazuje logaritmická mapa biosignálů, frekvenční pásma i amplitudy se **navzájem výrazně překrývají** a uprostřed užitečného spektra mnoha signálů leží síťová frekvence **$50\\,\\mathrm{Hz}$**.",
+      "image": {
+        "src": "images/spektrum-biosignalu.svg",
+        "alt": "Logaritmický graf napěťových a frekvenčních rozsahů hlavních biosignálů",
+        "caption": "Obr. 2. Přehled napěťových a frekvenčních rozsahů vybraných biopotenciálů s vyznačením síťové rušivé frekvence 50 Hz."
+      }
+    },
+    {
+      "id": "bio-quiz-2",
+      "type": "quiz",
+      "question": "Která z následujících dvojic typických parametrů nejpřesněji vystihuje rozdíl mezi povrchovým EEG a jehlovým EMG?",
+      "options": [
+        "Povrchové EEG dosahuje amplitud kolem 10 mV do 5 kHz, zatímco jehlové EMG má 10–100 µV v pásmu 0,5–80 Hz.",
+        "Oba signály mají srovnatelnou amplitudu kolem 1 mV, ale liší se pouze přítomností stejnosměrné složky u EEG.",
+        "Povrchové EEG zaujímá nejširší frekvenční pásmo ze všech biosignálů, kdežto jehlové EMG leží pod hranicí 2 Hz.",
+        "Povrchové EEG má amplitudu řádu 10–100 µV v pásmu do 80 Hz, zatímco jehlové EMG dosahuje až jednotek mV a kHz."
+      ],
+      "correctIndex": 3,
+      "explanation": "Povrchové EEG je silně tlumeno lebkou a měkkými tkáněmi, proto má velmi nízkou amplitudu (10–100 µV) a nízké frekvence (0,5–80 Hz). Naproti tomu jehlové EMG snímá rychlé akční potenciály přímo ve svalu s amplitudou až několik mV a spektrem sahajícím do jednotek kHz."
+    },
+    {
+      "id": "bio-seg-5",
+      "type": "segment",
+      "heading": "Pět složek reálného biosignálu a klasifikace artefaktů",
+      "body": "Na vstupu reálného zesilovače nikdy není přítomen jen čistý fyziologický signál. Reálný snímaný biosignál se vždy skládá z **pěti složek**:\n\n- **1. Požadovaný biopotenciál:** samotná užitečná složka, kterou chceme změřit bez zkreslení.\n- **2. Rušivé biopotenciály:** elektrické projevy jiných částí organismu překrývající se amplitudově či spektrálně (např. svalový třes EMG v záznamu EKG, mrkání EOG v záznamu EEG nebo mateřské EKG při měření fEKG).\n- **3. Interference z elektrorozvodné sítě:** síťové rušení **$50\\,\\mathrm{Hz}$** (v USA $60\\,\\mathrm{Hz}$) a jeho vyšší harmonické složky vázané kapacitně i indukčně.\n- **4. Rušivé signály z rozhraní elektroda–tkáň:** stejnosměrné polarizační (polobuněčné) potenciály a pomalé pohybové artefakty měnící kontakt elektrody.\n- **5. Šum:** náhodný tepelný šum elektrod a rezistorů a vlastní elektronický šum polovodičových součástek zesilovače.\n\nJakákoli nežádoucí složka záznamu, která nemá původ ve vyšetřovaném fyziologickém procesu, se označuje jako **artefakt**. Artefakty dělíme na **technické** (síťové rušení 50 Hz, vysokofrekvenční rušení, elektrostatický náboj, šum elektroniky, vysychání gelu či špatný kontakt) a **biologické** (pohybové artefakty, dýchání, pocení, rušení jinými biosignály). Hlavním cílem biozesilovače je **potlačit vše kromě užitečného biopotenciálu**."
+    },
+    {
+      "id": "bio-quiz-3",
+      "type": "quiz",
+      "question": "Jak se v biomedicínské technice správně klasifikuje svalový třes (EMG) pronikající do záznamu EKG a vysychání vodivého gelu pod elektrodou?",
+      "options": [
+        "Svalový třes je biologický artefakt (rušivý biopotenciál), zatímco vysychání gelu představuje technický artefakt.",
+        "Oba jevy patří mezi technické artefakty, protože zvyšují šumové napětí na vstupu přístrojového zesilovače.",
+        "Svalový třes je technický artefakt způsobený kapacitní vazbou, zatímco vysychání gelu je biologický artefakt.",
+        "Oba jevy představují biologické artefakty, neboť vznikají přímo v bezprostředním kontaktu s povrchem těla."
+      ],
+      "correctIndex": 0,
+      "explanation": "Biologické artefakty mají původ v samotných životních projevech organismu mimo cílový orgán (zde kosterní svalstvo při snímání EKG). Vysychání elektrolytického gelu zhoršuje elektrický kontakt snímače a spadá do technických artefaktů."
+    },
+    {
+      "id": "bio-seg-6",
+      "type": "segment",
+      "heading": "Rozhraní elektroda–elektrolyt a vznik polobuněčného potenciálu",
+      "body": "V lidském těle je elektrický proud nesen **ionty** ($\\mathrm{Na}^+$, $\\mathrm{K}^+$, $\\mathrm{Cl}^-$) v intra- a extracelulární tekutině, zatímco v měřicích kabelech a elektronice je proud tvořen pohybem **volných elektronů**. Snímací elektroda proto funguje jako **elektrochemický měnič**, který na rozhraní kov–elektrolyt zajišťuje převod iontového proudu na elektronový.\n\nPo ponoření kovové elektrody do elektrolytu (tělesné tekutiny či vodivého gelu) dochází k oxidaci atomů kovu (přechod kationtů do roztoku za uvolnění elektronů v kovu) a zároveň k redukci iontů z roztoku zpět na kov:\n\n$$\\mathrm{M} \\rightleftharpoons \\mathrm{M}^{z+} + z\\,e^-$$\n\nDokud se rychlosti obou dějů nevyrovnají, hromadí se na povrchu kovu a v přilehlé vrstvě elektrolytu opačný náboj. Tím vzniká tzv. **elektrická dvojvrstva** (chovající se jako mikroskopický kondenzátor) a ustaví se rovnovážný potenciálový rozdíl nazývaný **polobuněčný (elektrodový) potenciál** $E_{hc}$."
+    },
+    {
+      "id": "bio-seg-7",
+      "type": "segment",
+      "heading": "Nernstova rovnice a problém stejnosměrného ofsetu",
+      "body": "Velikost rovnovážného elektrodového potenciálu $E$ (vůči standardní vodíkové elektrodě) popisuje **Nernstova rovnice**:\n\n$$E = E_0 + \\frac{RT}{zF} \\ln \\frac{a_{\\mathrm{ox}}}{a_{\\mathrm{red}}}$$\n\nkde jednotlivé veličiny znamenají:\n\n- **$E_0$:** tabelovaný standardní elektrodový potenciál daného materiálu (pro $\\mathrm{Ag/AgCl}$ činí $+0{,}223\\,\\mathrm{V}$, pro čisté $\\mathrm{Ag}$ $+0{,}799\\,\\mathrm{V}$, pro $\\mathrm{Zn}$ $-0{,}763\\,\\mathrm{V}$),\n- **$R = 8{,}314\\,\\mathrm{J\\cdot mol^{-1}\\cdot K^{-1}}$:** univerzální plynová konstanta,\n- **$T$:** termodynamická teplota v kelvinech ($\\mathrm{K}$),\n- **$F = 96\\,485\\,\\mathrm{C\\cdot mol^{-1}}$:** Faradayova konstanta,\n- **$z$:** nábojové číslo (počet vyměněných elektronů při reakci jednoho atomu),\n- **$a_{\\mathrm{ox}}, a_{\\mathrm{red}}$:** chemické aktivity (u zředěných roztoků přibližně koncentrace) oxidované a redukované formy.\n\nPři diferenčním měření dvěma elektrodami se ideálně stejné polobuněčné potenciály $E_{hc1}$ a $E_{hc2}$ odečtou. V praxi však drobné rozdíly ve složení povrchu, teplotě či koncentraci iontů (a zvláště kombinace dvou různých kovů) způsobí **rozdílový stejnosměrný ofsetový potenciál** $\\Delta E_{hc}$ řádu desítek až **$300\\,\\mathrm{mV}$** — tedy stonásobně větší než užitečný signál EKG!"
+    },
+    {
+      "id": "bio-quiz-4",
+      "type": "quiz",
+      "question": "Proč se při snímání biopotenciálů nesmějí v jednom měřicím páru kombinovat dvě elektrody vyrobené z odlišných kovů?",
+      "options": [
+        "Odlišné kovy mají rozdílnou mezní frekvenci a způsobují vznik aliasingu již na povrchu kůže.",
+        "Odlišné kovy znemožňují funkci galvanické izolace, protože vytvářejí přímou vodivou cestu k ochranné zemi.",
+        "Rozdíl jejich polobuněčných potenciálů vytvoří vysoké stejnosměrné ofsetové napětí, které zahltí zesilovač.",
+        "Odlišné kovy zcela blokují přenos střídavé složky biosignálu a propouštějí pouze stejnosměrný proud."
+      ],
+      "correctIndex": 2,
+      "explanation": "Každý kov má jiný standardní polobuněčný potenciál E₀. Jejich rozdíl ΔE_hc se na vstupu diferenčního zesilovače projeví jako velké stejnosměrné (DC) napětí řádu stovek mV, které po zesílení snadno přebudí (saturuje) vstupní stupeň."
+    },
+    {
+      "id": "bio-seg-8",
+      "type": "segment",
+      "heading": "Polarizovatelné a nepolarizovatelné elektrody (Ag/AgCl)",
+      "body": "Podle chování při průchodu malého elektrického proudu rozhraním rozdělujeme elektrody na dva mezní typy:\n\n- **Ideálně polarizovatelné elektrody** (např. platina, zlato, ušlechtilá ocel): přes rozhraní kov–elektrolyt prakticky neprochází žádný skutečný náboj (nedochází ke snadné redoxní výměně). Rozhraní se chová převážně jako **kondenzátor** (velký odpor přenosu náboje $R_d$). Jakýkoli pohyb narušující elektrickou dvojvrstvu vyvolá výrazné **pohybové artefakty** a nestabilní DC potenciál.\n- **Ideálně nepolarizovatelné elektrody** (nejvýznamnější je **stříbro–chlorid stříbrný, $\\mathrm{Ag/AgCl}$**): náboj prochází rozhraním volně díky rychlé a reverzibilní elektrochemické reakci s chloridovými ionty $\\mathrm{Cl}^-$ obsaženými v gelu i tělesných tekutinách:\n\n$$\\mathrm{Ag} + \\mathrm{Cl}^- \\rightleftharpoons \\mathrm{AgCl} + e^-$$\n\nElektrody **$\\mathrm{Ag/AgCl}$** jsou zlatým standardem v EKG, EEG i EMG, protože vykazují **velmi stabilní polobuněčný potenciál** (malý DC drift), **nízkou impedanci na nízkých frekvencích**, **minimální pohybové artefakty** a nízký vlastní elektrický šum. V praxi se vyrábějí buď elektrolytickým potažením stříbra, nebo jako mechanicky odolné **sintrované** pelety ze směsi práškového $\\mathrm{Ag}$ a $\\mathrm{AgCl}$."
+    },
+    {
+      "id": "bio-seg-9",
+      "type": "segment",
+      "heading": "Náhradní elektrický model rozhraní elektroda–gel–kůže",
+      "body": "Elektrické vlastnosti cesty signálu z podkožní tkáně až do přívodního vodiče popisuje **náhradní RC obvod** složený ze tří sériových oblastí:\n\n- **Rozhraní elektroda–gel:** zdroj polobuněčného potenciálu $E_{hc}$ v sérii s paralelní kombinací odporu přenosu náboje $R_d$ a kapacity elektrické dvojvrstvy $C_d$.\n- **Elektrolytický gel:** chová se čistě odporově jako malý sériový odpor $R_s$ (desítky až stovky $\\mathrm{\\Omega}$).\n- **Kůže (epidermis a dermis):** nejsvrchnější zrohovatělá vrstva pokožky (**stratum corneum**) představuje největší impedanční bariéru (epidermální potenciál $E_{se}$ a paralelní člen $R_e \\parallel C_e$, přičemž $R_e$ může dosahovat stovek $\\mathrm{k\\Omega}$ až $\\mathrm{M\\Omega}$), pod níž leží dobře vodivá dermis s malým odporem $R_u$.\n\nV důsledku paralelních kapacit $C_d$ a $C_e$ je celková impedance elektrody **frekvenčně závislá**: na nízkých frekvencích je vysoká ($R_d + R_s + R_e + R_u$) a s rostoucí frekvencí klesá k $R_s + R_u$. **Pohybové artefakty** vznikají mechanickým narušením dvojvrstvy (změna $E_{hc}$) a především deformací či natažením pokožky (změna epidermálního potenciálu $E_{se}$ o několik $\\mathrm{mV}$). Proto se před nalepením elektrod provádí **příprava kůže** (odmaštění alkoholem, jemná abraze *stratum corneum*) a aplikuje se chloridový gel.",
+      "image": {
+        "src": "images/elektroda-model.svg",
+        "alt": "Náhradní elektrický obvod rozhraní elektroda, gel a kůže",
+        "caption": "Obr. 3. Náhradní elektrický model rozhraní elektroda–gel–kůže: polobuněčný potenciál E_hc, dvojvrstva R_d ∥ C_d, odpor gelu R_s a vysoce odporové stratum corneum (E_se, R_e ∥ C_e)."
+      }
+    },
+    {
+      "id": "bio-quiz-5",
+      "type": "quiz",
+      "question": "Jaký je hlavní důvod použití nepolarizovatelných elektrod Ag/AgCl a jemné abraze pokožky před záznamem EKG či EEG?",
+      "options": [
+        "Zvýšení kapacity elektrické dvojvrstvy tak, aby elektroda blokovala síťové rušení 50 Hz již na povrchu kůže.",
+        "Stabilizace polobuněčného potenciálu, snížení impedance stratum corneum a omezení pohybových artefaktů.",
+        "Vytvoření vysokého sériového odporu mezi pokožkou a gelem, který chrání pacienta před defibrilačním pulzem.",
+        "Zvýšení epidermálního potenciálu E_se pro dosažení vyšší amplitudy užitečného biopotenciálu před zesílením."
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverzibilní reakce Ag/AgCl udržuje stabilní potenciál E_hc s nízkým šumem a odstranění části zrohovatělé vrstvy stratum corneum dramaticky snižuje kožní impedanci R_e i deformací vyvolané pohybové artefakty."
+    },
+    {
+      "id": "bio-seg-10",
+      "type": "segment",
+      "heading": "Základní požadavky na zesilovač biopotenciálů",
+      "body": "Zesilovač biopotenciálů (biozesilovač) pracuje v mimořádně náročných podmínkách — musí přesně zesílit signál řádu mikrovoltů v prostředí plném rušení řádu voltů, a přitom zaručit absolutní bezpečnost pacienta. Čtyři fundamentální požadavky znějí:\n\n- **Neovlivnění sledovaného fyziologického procesu:** zesilovač nesmí ze zdroje (tkáně a elektrod) odebírat proud, který by zkreslil měřený potenciál nebo polarizoval elektrody — vyžaduje extrémně vysokou vstupní impedanci.\n- **Věrné zesílení a separace složek:** signál musí být zesílen bez amplitudového a fázového zkreslení při maximálním potlačení soufázového rušení a šumu.\n- **Ochrana pacienta před úrazem elektrickým proudem:** zamezení vzniku **makrošoku** (průchod proudu povrchem těla) i **mikrošoku** (průchod proudu řádu desítek $\\mu\\mathrm{A}$ přímo k myokardu katétrem, hrozí fibrilace komor) pomocí galvanické izolace a omezení unikajících proudů.\n- **Ochrana vstupu před poškozením přepětím:** elektronika musí přežít zásah **defibrilačním impulzem** (až $5000\\,\\mathrm{V}$) i vysokofrekvenční energii **elektrochirurgických přístrojů (ESU)** a poté se rychle zotavit pro další monitoraci."
+    },
+    {
+      "id": "bio-seg-11",
+      "type": "segment",
+      "heading": "Typické technické parametry biozesilovače",
+      "body": "Pro kvalitní snímání klinického EKG a dalších biopotenciálů se u standardních biozesilovačů vyžadují tyto typické hodnoty parametrů:\n\n- **Rozdílový vstupní odpor:** $> 2 \\times 200\\,\\mathrm{M\\Omega}$ (u moderních přístrojů až $\\mathrm{G\\Omega}$).\n- **Soufázový vstupní odpor:** $> 400\\,\\mathrm{M\\Omega}$ (často $\\ge 1\\,\\mathrm{G\\Omega}$).\n- **Klidový vstupní proud (bias current):** $< 1\\,\\mathrm{nA}$ (brání polarizaci elektrod a tvorbě ofsetu na jejich odporu).\n- **Činitel potlačení soufázové složky (CMRR):** $> 100\\,\\mathrm{dB}$ (odpovídá poměru $> 10^5$; minimální hranice při $50\\,\\mathrm{Hz}$ bývá $> 20\\,000$, tj. $> 86\\,\\mathrm{dB}$).\n- **Napěťové zesílení:** běžně kolem **$1000$** ($60\\,\\mathrm{dB}$) pro EKG (u EEG až $10\\,000\\text{–}50\\,000$).\n- **Výstupní odpor:** $< 10\\,\\mathrm{\\Omega}$ (schopnost budit navazující stupeň či A/D převodník bez úbytku napětí).\n- **Šumové napětí vztažené ke vstupu:** $< 15\\,\\mu\\mathrm{V}_{pp}$ (u EEG přísněji $< 2\\,\\mu\\mathrm{V}_{pp}$).\n- **Kmitočtová charakteristika EKG:** **diagnostická $0{,}05\\text{–}120\\,\\mathrm{Hz}$** (resp. až $150\\,\\mathrm{Hz}$) pro věrné zachování tvaru úseku ST a vln; **monitorovací $0{,}5\\text{–}40\\,\\mathrm{Hz}$** pro stabilní sledování srdeční frekvence s menším vlivem pohybu a svalového třesu.\n- **Zotavovací doba při přebuzení:** $< 10\\,\\mathrm{s}$ (typicky $1\\text{–}5\\,\\mathrm{s}$ po defibrilaci) při **ochraně vstupu do $5000\\,\\mathrm{V}$**."
+    },
+    {
+      "id": "bio-quiz-6",
+      "type": "quiz",
+      "question": "Jaký klinický důsledek má přepnutí EKG přístroje z diagnostického pásma ($0{,}05\\text{–}150\\,\\mathrm{Hz}$) do monitorovacího pásma ($0{,}5\\text{–}40\\,\\mathrm{Hz}$)?",
+      "options": [
+        "Monitorovací pásmo zachová přesný tvar úseku ST, ale zcela znemožní detekci komplexu QRS a výpočet tepové frekvence.",
+        "Monitorovací pásmo zvýší citlivost na pomalý drift izolinie při dýchání i na vysokofrekvenční svalové artefakty.",
+        "Diagnostické pásmo slouží výhradně pro záznam fetálního EKG, zatímco monitorovací pásmo je povinné pro dospělé.",
+        "Monitorovací pásmo lépe potlačí drift izolinie a svalový třes, avšak zkreslí nízkofrekvenční úsek ST a ostré špičky QRS."
+      ],
+      "correctIndex": 3,
+      "explanation": "Vyšší dolní mezní frekvence (0,5 Hz místo 0,05 Hz) stabilizuje izolinii proti pohybu a dýchání, ale vnáší fázové zkreslení do pomalých vln a falešně elevuje či deprimuje úsek ST. Dolní propust 40 Hz omezí EMG a 50 Hz rušení za cenu mírného zaoblení špiček QRS."
+    },
+    {
+      "id": "bio-seg-12",
+      "type": "segment",
+      "heading": "Vstupní impedance a obvody vstupní ochrany",
+      "body": "Vysoká vstupní impedance zesilovače $Z_{in}$ je klíčová kvůli **efektu napěťového děliče**, který tvoří impedance elektrod $Z_{e1}, Z_{e2}$ se vstupní impedancí zesilovače. Napětí skutečně přivedené na vstup činí:\n\n$$V_{in} = V_{\\mathrm{bio}} \\cdot \\frac{Z_{in}}{Z_{in} + Z_{e1} + Z_{e2}}$$\n\nAby nedošlo k útlumu užitečného signálu ani k jeho zkreslení vlivem frekvenční závislosti $Z_e(f)$, musí platit podmínka **$Z_{in} \\gg Z_e$** (alespoň $100\\times$ až $1000\\times$ větší). Při kožní impedanci $50\\,\\mathrm{k\\Omega}$ tak potřebujeme $Z_{in}$ minimálně desítky až stovky $\\mathrm{M\\Omega}$.\n\n**Ochrana vstupu proti přepětím** (defibrilátor až $5\\,\\mathrm{kV}$, energie do $360\\,\\mathrm{J}$) se řeší kombinací prvků před samotným zesilovačem:\n\n- **Sériové omezovací rezistory** (typicky $10\\text{–}50\\,\\mathrm{k\\Omega}$ s vysokou napěťovou pevností): omezují proud tekoucí do ochranných prvků i zpět do pacienta (nesmějí však být příliš velké, aby nezvyšovaly tepelný šum).\n- **Přepěťové prvky k referenci:** plynové bleskojistky nebo neonové doutnavky (zapalují při cca $70\\text{–}100\\,\\mathrm{V}$ a svedou hlavní proud defibrilačního impulzu).\n- **Jemná ochrana polovodiči:** antiparalelní křemíkové diody nebo Zenerovy diody (omezí napětí přímo na pinech zesilovače pod bezpečnou mez napájení, např. $\\pm 0{,}7\\,\\mathrm{V}$ či $\\pm 5\\,\\mathrm{V}$).\n- **VF filtr (RC dolní propust):** odklání vysokofrekvenční rušení z elektrochirurgického nože ($300\\,\\mathrm{kHz}$ až několik $\\mathrm{MHz}$), které by se na nelineárních PN přechodech vstupu jinak demodulovalo do užitečného pásma."
+    },
+    {
+      "id": "bio-quiz-7",
+      "type": "quiz",
+      "question": "Jakou funkci plní kombinace sériových vysokonapěťových rezistorů a paralelně zapojených omezovacích prvků (doutnavek či diod) na vstupu EKG zesilovače?",
+      "options": [
+        "Svedou energii defibrilačního impulzu mimo citlivý vstup zesilovače a omezí napětí i proud na bezpečnou úroveň.",
+        "Zvyšují soufázový zisk zesilovače tak, aby se během defibrilace vyrovnaly rozdíly impedancí elektrod.",
+        "Slouží jako hlavní galvanická izolační bariéra oddělující pacientskou plovoucí zem od napájecí sítě 230 V.",
+        "Kompenzují stejnosměrný polobuněčný potenciál elektrod a nahrazují horní propust na vstupu přístroje."
+      ],
+      "correctIndex": 0,
+      "explanation": "Při výboji defibrilátoru (až 5 kV) se přepěťové prvky sepnou a svedou napětí k referenci, zatímco sériové rezistory omezí proud tak, aby nedošlo k destrukci omezovacích prvků ani vstupu biozesilovače."
+    },
+    {
+      "id": "bio-seg-13",
+      "type": "segment",
+      "heading": "Ideální a reálný operační zesilovač (OZ)",
+      "body": "Základním stavebním kamenem analogové úpravy biosignálů je **operační zesilovač (OZ)** — univerzální integrovaný diferenční zesilovač s velmi vysokým zesílením v otevřené smyčce. **Ideální OZ** má nekonečné napěťové zesílení ($A_0 \\to \\infty$), nekonečný vstupní odpor ($R_{in} \\to \\infty$), nulový výstupní odpor ($R_{out} = 0$), nekonečnou šířku pásma, nekonečné CMRR, nulové vstupní klidové proudy ($I_B = 0$) a nulovou vstupní napěťovou nesymetrii ($V_{os} = 0$).\n\nU **reálného OZ** v biomedicínských aplikacích musíme respektovat jeho nedokonalosti:\n\n- **Vstupní napěťová nesymetrie ($V_{os}$):** řádu $\\mu\\mathrm{V}$ až $\\mathrm{mV}$, přičítá se k užitečnému signálu a mění se s teplotou (teplotní drift).\n- **Vstupní klidový proud ($I_B$) a rozdílový proud ($I_{os}$):** u bipolárních OZ řádu $\\mathrm{nA}$, u FET/CMOS vstupů až $\\mathrm{pA}$ či $\\mathrm{fA}$ (ideální pro vysokoimpedanční elektrody).\n- **Součin zisku a šířky pásma (GBW)** a **rychlost přeběhu (slew rate):** omezují zesílení rychlých složek signálu.\n\nZe základních zapojení OZ se v bioelektronice uplatňuje zejména **napěťový sledovač** ($A_u = 1$, slouží k impedančnímu oddělení), **invertující zesilovač** ($A_u = -R_2/R_1$), **neinvertující zesilovač** ($A_u = 1 + R_2/R_1$) a **rozdílový (diferenční) zesilovač**."
+    },
+    {
+      "id": "bio-seg-14",
+      "type": "segment",
+      "heading": "Diferenční zesilovač s jedním OZ a jeho omezení",
+      "body": "Protože biopotenciály měříme vždy jako rozdíl napětí mezi dvěma body na těle a zároveň jsou oba vstupy zatíženy silným soufázovým rušením, potřebujeme **diferenční (rozdílový) zesilovač**. Klasické zapojení využívá jediný operační zesilovač a čtveřici rezistorů $R_1, R_2, R_3, R_4$. Při splnění podmínky přesné symetrie $R_1 = R_3$ a $R_2 = R_4$ platí pro výstupní napětí:\n\n$$V_{out} = \\frac{R_2}{R_1}\\,(V_2 - V_1)$$\n\nPro přímé připojení biologických elektrod má však tento jednoduchý jedno-OZ diferenční zesilovač **tři zásadní nevýhody**:\n\n- **Nízký a nesymetrický vstupní odpor:** vstupní odpor invertující větve je dán pouze $R_1$, zatímco u neinvertující větve činí $R_3 + R_4$. K dosažení vstupního odporu $> 100\\,\\mathrm{M\\Omega}$ by byly nutné extrémně velké a šumivé rezistory.\n- **Extrémní citlivost CMRR na toleranci rezistorů:** i drobná odchylka $\\Delta R / R$ od ideálního poměru $R_2/R_1 = R_4/R_3$ prudce degraduje potlačení soufázové složky (např. rezistory s tolerancí $1\\,\\%$ při jednotkovém zisku omezí CMRR na pouhých cca $34\\text{–}40\\,\\mathrm{dB}$).\n- **Obtížná změna zesílení:** pro úpravu zisku je nutné současně a dokonale shodně měnit dvojici rezistorů ($R_2$ a $R_4$)."
+    },
+    {
+      "id": "bio-quiz-8",
+      "type": "quiz",
+      "question": "Který soubor nedostatků brání přímému použití klasického diferenčního zesilovače s jedním OZ jako vstupního stupně EKG přístroje?",
+      "options": [
+        "Nemožnost pracovat se střídavými signály pod 50 Hz a příliš velký výstupní odpor znemožňující buzení filtru.",
+        "Absence záporné zpětné vazby, která způsobuje okamžitou saturaci zesilovače i při nulovém rozdílu napětí.",
+        "Nízký a nesymetrický vstupní odpor, silná citlivost CMRR na přesnost rezistorů a složitá změna zesílení.",
+        "Nevhodný invertující charakter přenosu, který znemožňuje správnou polaritu a detekci R-kmitu v EKG."
+      ],
+      "correctIndex": 2,
+      "explanation": "Jedno-OZ diferenční zesilovač má vstupní odpor určený rezistory R₁ a R₃+R₄ (tedy nízký a asymetrický vůči elektrodám), vyžaduje mimořádně přesné párování všech čtyř rezistorů pro dobré CMRR a nedovoluje ladit zisk jedním prvkem."
+    },
+    {
+      "id": "bio-seg-15",
+      "type": "segment",
+      "heading": "Činitel potlačení soufázového signálu (CMRR) — definice a výpočet",
+      "body": "Každý pár vstupních napětí $V_1, V_2$ lze rozložit na **rozdílovou (diferenční) složku** $V_d = V_2 - V_1$ (obsahující užitečný biosignál) a **soufázovou složku** $V_{cm} = \\frac{V_1 + V_2}{2}$ (typicky síťové rušení $50\\,\\mathrm{Hz}$ společné pro celé tělo). Výstupní napětí reálného diferenčního zesilovače je pak:\n\n$$V_{out} = A_d \\cdot V_d + A_{cm} \\cdot V_{cm}$$\n\nkde $A_d$ je diferenční zesílení a $A_{cm}$ nežádoucí soufázové zesílení. Kvalitu potlačení soufázové složky vyjadřuje **činitel potlačení soufázového signálu (CMRR — Common-Mode Rejection Ratio)**:\n\n$$\\mathrm{CMRR} = \\left|\\frac{A_d}{A_{cm}}\\right|, \\qquad \\mathrm{CMRR}_{\\mathrm{dB}} = 20\\,\\log_{10}\\left|\\frac{A_d}{A_{cm}}\\right|$$\n\nV katalogových listech se CMRR často vyjadřuje jako ekvivalentní **vstupní ofsetová chyba vztažená ke vstupu (RTI)** při změně soufázového napětí: $\\mathrm{CMRR} = \\Delta V_{cm} / \\Delta V_{os}$. Například pro operační zesilovač **OPA376** s minimálním $\\mathrm{CMRR} = 76\\,\\mathrm{dB}$ (tj. poměr $10^{76/20} \\approx 6310$) vyvolá změna soufázového napětí $\\Delta V_{cm} = 1\\,\\mathrm{V}$ zdánlivou chybu na vstupu:\n\n$$\\Delta V_{os} = \\frac{1\\,\\mathrm{V}}{6310} \\approx 158{,}5\\,\\mu\\mathrm{V}$$\n\nZatímco u EKG ($1\\,\\mathrm{mV}$) by taková chyba představovala přes $15\\,\\%$ signálu, u EEG ($50\\,\\mu\\mathrm{V}$) by užitečný signál zcela překryla. Proto biozesilovače vyžadují $\\mathrm{CMRR} > 100\\,\\mathrm{dB}$ ($> 10^5$)."
+    },
+    {
+      "id": "bio-seg-16",
+      "type": "segment",
+      "heading": "Efekt děliče napětí: vliv nesymetrie elektrodových impedancí",
+      "body": "Ani ideální přístrojový zesilovač s nekonečným vlastním $\\mathrm{CMRR}_{\\mathrm{amp}} \\to \\infty$ nedokáže v reálném měření dokonale potlačit soufázové rušení, pokud mají snímací elektrody **rozdílné přechodové impedance** ($Z_{e1} \\neq Z_{e2}$).\n\nSoufázové napětí $V_{cm}$ působící na pacienta prochází přes napěťové děliče tvořené impedancí každé elektrody a soufázovou vstupní impedancí zesilovače $Z_{cm}$. Protože se $Z_{e1}$ a $Z_{e2}$ liší, vzniknou na obou vstupech zesilovače **rozdílné úbytky napětí**. Část původně soufázového rušení se tak **přemění na nežádoucí diferenční signál** $V_{d,\\mathrm{err}}$, který zesilovač zesílí plným ziskem $A_d$:\n\n$$V_{d,\\mathrm{err}} \\approx V_{cm} \\cdot \\frac{|Z_{e1} - Z_{e2}|}{Z_{cm}}$$\n\nEfektivní CMRR celého systému (elektrody + zesilovač) je tedy shora omezeno poměrem $\\mathrm{CMRR}_{\\mathrm{el}} \\approx Z_{cm} / |Z_{e1} - Z_{e2}|$. Pokud je například nesymetrie elektrod $|Z_{e1} - Z_{e2}| = 10\\,\\mathrm{k\\Omega}$ a $Z_{cm} = 100\\,\\mathrm{M\\Omega}$, klesne celkové CMRR na pouhých $10^4$ ($80\\,\\mathrm{dB}$), ačkoli samotný čip zesilovače má $120\\,\\mathrm{dB}$. Řešením je kombinace **extrémně vysoké soufázové impedance $Z_{cm}$** (stovky $\\mathrm{M\\Omega}$ až $\\mathrm{G\\Omega}$), **nízké a vyrovnané impedance elektrod** a aktivního snížení $V_{cm}$ obvodem DRL."
+    },
+    {
+      "id": "bio-quiz-9",
+      "type": "quiz",
+      "question": "Zesilovač má diferenční zesílení $A_d = 1000$ a činitel potlačení soufázové složky $\\mathrm{CMRR} = 100\\,\\mathrm{dB}$. Jakou ekvivalentní rušivou složku vztaženou ke vstupu ($\\Delta V_{os}$) vyvolá soufázové síťové napětí $V_{cm} = 1\\,\\mathrm{V}$?",
+      "options": [
+        "Ekvivalentní vstupní chyba činí $100\\,\\mu\\mathrm{V}$, protože poměr zesílení odpovídá hodnotě $10^4$.",
+        "Ekvivalentní vstupní chyba činí $10\\,\\mu\\mathrm{V}$, protože $\\mathrm{CMRR} = 100\\,\\mathrm{dB}$ odpovídá poměru $10^5$.",
+        "Ekvivalentní vstupní chyba činí $1\\,\\mathrm{mV}$, protože soufázové napětí se dělí pouze diferenčním ziskem $A_d$.",
+        "Ekvivalentní vstupní chyba činí $1\\,\\mu\\mathrm{V}$, protože $\\mathrm{CMRR} = 100\\,\\mathrm{dB}$ odpovídá poměru $10^6$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ze vztahu CMRR_dB = 20·log10(CMRR) vyplývá pro 100 dB lineární poměr CMRR = 10^(100/20) = 10^5 = 100 000. Změna V_cm = 1 V tak vyvolá zdánlivý vstupní signál ΔV_os = 1 V / 10^5 = 10 µV (na výstupu při A_d = 1000 to je 10 mV)."
+    },
+    {
+      "id": "bio-quiz-10",
+      "type": "quiz",
+      "question": "Jakým fyzikálním mechanismem snižuje nesymetrie elektrodových impedancí ($Z_{e1} \\neq Z_{e2}$) celkové potlačení soufázového rušení měřicího řetězce?",
+      "options": [
+        "Zvyšuje vlastní šumové napětí operačního zesilovače a snižuje jeho součin zisku a šířky pásma.",
+        "Způsobuje fázový posun mezi napájecími větvemi zesilovače a snižuje izolační pevnost vstupního stupně.",
+        "Přenáší část diferenčního biopotenciálu do soufázové složky, která se následně ztrácí v obvodu DRL.",
+        "Vytváří nesymetrické napěťové děliče se soufázovou vstupní impedancí a mění soufázové napětí na diferenční chybu."
+      ],
+      "correctIndex": 3,
+      "explanation": "Nestejné impedance elektrod v sérii se soufázovou vstupní impedancí Z_cm způsobí rozdílné úbytky soufázového napětí V_cm na obou vstupech. Tím vznikne falešné diferenční napětí V_d,err ≈ V_cm · |Z_e1 − Z_e2| / Z_cm, které zesilovač nerozliší od biosignálu."
+    },
+    {
+      "id": "bio-seg-17",
+      "type": "segment",
+      "heading": "Přístrojový zesilovač (Instrumentation Amplifier, INA)",
+      "body": "Všechny nevýhody jednoduchého diferenčního zesilovače odstraňuje **přístrojový zesilovač (INA)** v klasické **3-OZ topologii**, která tvoří srdce téměř každého moderního biozesilovače. Skládá se ze dvou navazujících stupňů:\n\n- **1. stupeň (vyrovnávací a zesilovací):** dvojice neinvertujících operačních zesilovačů $A_1$ a $A_2$ propojených sdíleným nastavovacím rezistorem **$R_g$** a dvojicí zpětnovazebních rezistorů $R_1$. Oba signály $V_{in1}$ a $V_{in2}$ vstupují přímo do neinvertujících (`+`) vstupů OZ, což zaručuje **extrémně vysokou a symetrickou vstupní impedanci**.\n- **2. stupeň (diferenční):** klasický diferenční zesilovač $A_3$ s přesně párovanými (v integrovaných obvodech laserem trimovanými) rezistory $R_2, R_3$, který převádí diferenční výstup prvního stupně na nesymetrický výstup $V_{out}$ a odstraňuje soufázovou složku.\n\nCelkové diferenční napěťové zesílení přístrojového zesilovače je dáno vztahem:\n\n$$A_d = \\frac{V_{out}}{V_{in2} - V_{in1}} = \\left(1 + \\frac{2R_1}{R_g}\\right) \\cdot \\frac{R_3}{R_2}$$\n\nZásadní výhodou je, že **diferenční složka se v 1. stupni zesílí faktorem $(1 + 2R_1/R_g)$, zatímco soufázová složka projde 1. stupněm se ziskem přesně $1$** (protože na obou koncích $R_g$ je stejné soufázové napětí a neteče jím soufázový proud). Tím se celkové CMRR zlepšuje přímo úměrně zisku 1. stupně a zesílení lze plynule měnit **jediným externím rezistorem $R_g$** bez narušení symetrie.",
+      "image": {
+        "src": "images/pristrojovy-zesilovac.svg",
+        "alt": "Schéma tříoperačního přístrojového zesilovače s nastavovacím rezistorem Rg",
+        "caption": "Obr. 4. Tříoperační přístrojový zesilovač (INA): vstupní stupeň A1, A2 s jediným nastavovacím rezistorem R_g a výstupní diferenční stupeň A3."
+      }
+    },
+    {
+      "id": "bio-quiz-11",
+      "type": "quiz",
+      "question": "Přístrojový zesilovač v 3-OZ topologii má rezistory $R_1 = 25\\,\\mathrm{k\\Omega}$, $R_2 = R_3 = 10\\,\\mathrm{k\\Omega}$ a nastavovací rezistor $R_g = 2{,}5\\,\\mathrm{k\\Omega}$. Jaké je jeho celkové diferenční napěťové zesílení $A_d$?",
+      "options": [
+        "Celkové diferenční zesílení činí $A_d = 21$, protože $1 + (2 \\cdot 25\\,\\mathrm{k\\Omega}) / 2{,}5\\,\\mathrm{k\\Omega} = 21$ a poměr $R_3/R_2 = 1$.",
+        "Celkové diferenční zesílení činí $A_d = 11$, protože do výpočtu vstupuje pouze jeden rezistor $R_1$ vůči $R_g$.",
+        "Celkové diferenční zesílení činí $A_d = 20$, protože k poměru $2R_1/R_g$ se u přístrojového zesilovače jednička nepřičítá.",
+        "Celkové diferenční zesílení činí $A_d = 42$, protože oba vstupní zesilovače zdvojnásobují celkový přenos obou stupňů."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dosazením do vzorce A_d = (1 + 2R₁/R_g)·(R₃/R₂) dostaneme (1 + 50 kΩ / 2,5 kΩ)·(10 kΩ / 10 kΩ) = (1 + 20)·1 = 21."
+    },
+    {
+      "id": "bio-seg-18",
+      "type": "segment",
+      "heading": "Potlačení DC ofsetu, rozdělení zisku a problém saturace",
+      "body": "Na vstupu přístrojového zesilovače je k užitečnému signálu EKG ($\\sim 1\\,\\mathrm{mV}$) přičten stejnosměrný polobuněčný ofset elektrod $\\Delta E_{hc}$ o velikosti až **$\\pm 300\\,\\mathrm{mV}$** (norma IEC vyžaduje odolnost vůči $\\pm 300\\,\\mathrm{mV}$ DC). Pokud bychom celý požadovaný zisk $A_d = 1000$ realizovali přímo v prvním stupni INA, musel by výstup dodat napětí $\\pm 300\\,\\mathrm{V}$ — zesilovač by se okamžitě dostal do **saturace** (omezil by se na napájecí napětí $\\pm 5\\,\\mathrm{V}$ až $\\pm 15\\,\\mathrm{V}$) a užitečný signál by zcela zmizel.\n\nV praxi se proto celkové zesílení **rozděluje do více stupňů**:\n\n- **Vstupní přístrojový stupeň (INA):** nastavuje se na nízký zisk (typicky **$5$ až $20$**). Při zisku $10$ způsobí ofset $300\\,\\mathrm{mV}$ výstupní posun jen $3\\,\\mathrm{V}$, což je bezpečně uvnitř lineárního rozsahu.\n- **Odstranění DC složky (AC vazba):** za prvním stupněm následuje horní propust (HPF, např. $0{,}05\\,\\mathrm{Hz}$) nebo aktivní **DC servo smyčka** (integrátor zavedený do referenčního pinu INA), která stejnosměrný ofset vynuluje.\n- **Druhý (hlavní) zesilovací stupeň:** na již centrovaný signál bez DC složky aplikuje zbývající zesílení (např. $50\\times$ až $100\\times$).\n\nNevýhodou velmi nízké mezní frekvence HPF ($0{,}05\\,\\mathrm{Hz}$, časová konstanta $\\tau \\approx 3{,}2\\,\\mathrm{s}$) je pomalé vybíjení vazebního kondenzátoru po přebuzení defibrilátorem; pro splnění krátké **zotavovací doby** se proto kondenzátor při detekci saturace dočasně přemostí rychlým resetovacím spínačem."
+    },
+    {
+      "id": "bio-seg-19",
+      "type": "segment",
+      "heading": "Kapacitní a indukční vazba síťového rušení (50 Hz)",
+      "body": "Největším technickým nepřítelem měření biopotenciálů je elektrorozvodná síť **$230\\,\\mathrm{V} / 50\\,\\mathrm{Hz}$**, která se do měřicího obvodu dostává dvěma odlišnými fyzikálními cestami:\n\n- **Kapacitní (elektrická) vazba:** mezi fázovými vodiči v místnosti a tělem pacienta (případně přívodními kabely) existují parazitní kapacity $C_p$ (řádu jednotek $\\mathrm{pF}$) a mezi tělem a zemí kapacita $C_b$ (řádu stovek $\\mathrm{pF}$). Tělem pacienta tak protéká malý kapacitní proud $i_d$ (řádu $0{,}1\\text{–}1\\,\\mu\\mathrm{A}$), který na impedanci těla vůči zemi vytváří **soufázové rušivé napětí $V_{cm}$** o amplitudě až jednotek voltů. Potlačuje se **stíněním kabelů**, **aktivním stíněním (driven shield)**, vysokým CMRR a obvodem DRL.\n- **Indukční (magnetická) vazba:** střídavé magnetické pole $\\vec{B}(t)$ generované okolními transformátory, kabely a zářivkami proniká plochou $S$ smyčky tvořené pacientskými vodiči a tělem pacienta. Podle Faradayova zákona se přímo v diferenční smyčce indukuje rušivé napětí:\n\n$$u_i = -\\frac{\\mathrm{d}\\Phi}{\\mathrm{d}t} = -\\frac{\\mathrm{d}}{\\mathrm{d}t}\\int_S \\vec{B}\\cdot\\mathrm{d}\\vec{S}$$\n\nProtože indukční vazba vytváří přímo **diferenční rušení**, nepomůže proti ní ani nekonečné CMRR! Jedinou účinnou obranou je **minimalizace plochy smyčky $S$** — tedy **kroucení přívodních vodičů (twisted pair)** a jejich vedení těsně vedle sebe co nejdále od silových zdrojů."
+    },
+    {
+      "id": "bio-seg-20",
+      "type": "segment",
+      "heading": "Obvod Driven Right Leg (DRL) — aktivní potlačení soufázového rušení",
+      "body": "U starších tříelektrodových přístrojů byla třetí (referenční) elektroda na pravé noze pacienta (RL) připojena pasivně k referenční zemi zesilovače. Z důvodu nesymetrie a impedance $Z_{RL}$ však na pacientovi stále zůstávalo významné soufázové napětí $V_{cm} = i_d \\cdot Z_{RL}$.\n\nModerní biozesilovače proto používají **obvod aktivního buzení pravé nohy (DRL — Driven Right Leg)**, který pracuje na principu **záporné zpětné vazby**:\n\n- Z výstupu prvního stupně přístrojového zesilovače se přes dvojici přesných sčítacích rezistorů $R_a$ odebere průměrné **soufázové napětí $V_{cm}$** (bez užitečného diferenčního signálu).\n- Pomocný operační zesilovač DRL toto soufázové napětí **invertuje a zesílí** faktorem $-2R_f / R_a$ (typicky $20\\times$ až $100\\times$).\n- Invertované napětí se přes **ochranný sériový rezistor $R_o$** (typicky $100\\text{–}390\\,\\mathrm{k\\Omega}$) přivádí zpět do elektrody na pravé noze pacienta.\n\nTím se efektivní impedance mezi pacientem a referenční zemí zmenší faktorem $(1 + 2R_f/R_a)$ a soufázové napětí na těle pacienta $V_{cm}$ klesne o **$20$ až $40\\,\\mathrm{dB}$**. Rezistor **$R_o$** má klíčovou bezpečnostní roli: pokud by operační zesilovač DRL selhal a přivedl na svůj výstup plné napájecí napětí (např. $5\\,\\mathrm{V}$), omezí $R_o$ poruchový proud tekoucí do pacienta pod bezpečnou normovou hranici (řádově desítky $\\mu\\mathrm{A}$).",
+      "image": {
+        "src": "images/drl-vazby-ruseni.svg",
+        "alt": "Schéma kapacitní vazby síťového rušení 50 Hz a aktivního obvodu Driven Right Leg",
+        "caption": "Obr. 5. Kapacitní vazba síťového rušení 50 Hz na pacienta (C_p, C_b) a jeho aktivní potlačení zápornou zpětnou vazbou obvodu DRL přes ochranný rezistor R_o."
+      }
+    },
+    {
+      "id": "bio-quiz-12",
+      "type": "quiz",
+      "question": "Jak přesně pracuje obvod Driven Right Leg (DRL) a jaký význam má sériový rezistor $R_o$ na jeho výstupu?",
+      "options": [
+        "Zesiluje diferenční signál mezi končetinami a rezistor $R_o$ slouží k vyrovnání impedance pravé a levé ruky.",
+        "Odpojuje pacienta od referenční země při 50 Hz a rezistor $R_o$ tvoří s kůží rezonanční pásmovou zádrž.",
+        "Invertuje a zesiluje soufázové napětí zpět do pacienta pro potlačení $V_{cm}$, zatímco $R_o$ omezuje poruchový proud.",
+        "Vytváří galvanickou izolaci pravé nohy od sítě a rezistor $R_o$ vybíjí kondenzátory po zásahu defibrilátorem."
+      ],
+      "correctIndex": 2,
+      "explanation": "Obvod DRL odebírá soufázové napětí V_cm, invertuje jej, zesílí a zavede zpět do pravé nohy, čímž aktivně drží tělo blízko referenčního potenciálu. Bezpečnostní rezistor R_o (stovky kΩ) zaručuje, že při poruše či saturaci DRL zesilovače neproteče pacientem nebezpečný proud."
+    },
+    {
+      "id": "bio-quiz-13",
+      "type": "quiz",
+      "question": "Který postup nejúčinněji potlačuje indukční (magnetickou) vazbu síťového rušení 50 Hz do přívodních vodičů pacienta?",
+      "options": [
+        "Zvýšení činitele potlačení soufázového signálu (CMRR) přístrojového zesilovače nad hranici 120 dB.",
+        "Zkroucení přívodních vodičů těsně k sobě (twisted pair) pro minimalizaci plochy indukční smyčky.",
+        "Připojení pacienta k ochrannému vodiči PE přes nízkoodporovou zemnicí elektrodu na pravé noze.",
+        "Vložení velkých sériových rezistorů před vstupní zesilovač pro zvýšení jeho vstupní impedance."
+      ],
+      "correctIndex": 1,
+      "explanation": "Magnetické pole sítě indukuje napětí u_i = -dΦ/dt přímo v diferenční smyčce vodičů, takže jej nelze potlačit vysokým CMRR. Zkroucením vodičů se minimalizuje plocha smyčky S a indukovaná napětí v sousedních závitech se navzájem vyruší."
+    },
+    {
+      "id": "bio-seg-21",
+      "type": "segment",
+      "heading": "Filtrace biosignálů: horní propust (HPF) a dolní propust (LPF)",
+      "body": "Analogové i digitální filtry tvarují frekvenční charakteristiku přístroje tak, aby propustily pouze pásmo užitečného biosignálu a potlačily rušivé složky mimo toto pásmo. Základní kombinací je **pásmová propust** složená z horní a dolní propusti:\n\n- **Horní propust (HPF — High-Pass Filter):** potlačuje stejnosměrnou složku (polobuněčný ofset) a pomalý **drift izolinie** způsobený dýcháním či pohybem pacienta. Mezní frekvence $f_c = \\frac{1}{2\\pi RC}$ činí pro diagnostické EKG **$0{,}05\\,\\mathrm{Hz}$**, pro monitorovací EKG $0{,}5\\,\\mathrm{Hz}$ a pro povrchové EMG kolem $10\\text{–}20\\,\\mathrm{Hz}$.\n- **Dolní propust (LPF — Low-Pass Filter):** odstraňuje vysokofrekvenční šum, svalové artefakty (EMG v EKG), rušení z elektrochirurgie a plní zásadní roli **antialiasingového filtru** těsně před A/D převodníkem. Pro diagnostické EKG se volí $120\\text{–}150\\,\\mathrm{Hz}$, pro EEG kolem $70\\text{–}80\\,\\mathrm{Hz}$.\n\nStrmost útlumu filtru v nepropustném pásmu je určena jeho **řádem $n$** a dosahuje asymptoticky **$20n\\,\\mathrm{dB/dekádu}$** (filtr 1. řádu tlumí $20\\,\\mathrm{dB/dek}$, filtr 4. řádu $80\\,\\mathrm{dB/dek}$)."
+    },
+    {
+      "id": "bio-seg-22",
+      "type": "segment",
+      "heading": "Pásmová zádrž (Notch filtr 50 Hz) a fázové zkreslení",
+      "body": "Pokud ani po pečlivém stínění, vysokém CMRR a použití DRL nezmizí síťové rušení, nasazuje se **pásmová zádrž (Notch filtr)** naladěná přesně na **$50\\,\\mathrm{Hz}$** (v analogové podobě např. zapojení Twin-T, v moderních přístrojích digitální IIR/FIR či adaptivní filtr).\n\nPoužití úzkopásmového notch filtru a filtrů vysokých řádů má však v diagnostice dvě vážná rizika:\n\n- **Zvonění (ringing) a ztráta spektra:** příliš ostrý (vysokojakostní) notch filtr vyvolává tlumené kmity v odezvě na strmé hrany (např. ostrý komplex QRS) a zároveň odstraňuje reálnou fyziologickou energii biosignálu v okolí $50\\,\\mathrm{Hz}$ (zvláště citelné u EMG a vysokofrekvenčního EKG).\n- **Fázové zkreslení (nelineární fázová charakteristika):** pro zachování věrného **časového tvaru vln** nestačí plochá amplitudová charakteristika — všechny frekvenční složky musí projít filtrem se stejným časovým (skupinovým) zpožděním, tedy s **lineární fází** $\\varphi(\\omega) = -\\omega \\tau_g$. Filtry s prudkým poklesem (Čebyševův, eliptický, částečně i Butterworthův) mají kolem mezní frekvence silně nelineární fázi, což deformuje tvar úseku ST a vln T. Pro věrný tvar se proto v analogové doméně volí **Besselovy filtry** a v digitální doméně **symetrické FIR filtry** nebo **obousměrná (nulofázová) filtrace**."
+    },
+    {
+      "id": "bio-quiz-14",
+      "type": "quiz",
+      "question": "Proč může nevhodně navržený filtr vysokého řádu nebo ostrý 50 Hz notch filtr znehodnotit diagnostickou interpretaci křivky EKG?",
+      "options": [
+        "Snižuje vstupní impedanci elektrod a vyvolává přímé pronikání stejnosměrného ofsetu do A/D převodníku.",
+        "Zvyšuje vzorkovací frekvenci nad Nyquistovu mez, čímž způsobuje překlopení nízkých frekvencí do pásma 50 Hz.",
+        "Snižuje soufázové zesílení obvodu DRL a vyvolává přetížení izolačního transformátoru v napájecím zdroji.",
+        "Nelineární fázová charakteristika a zvonění deformují tvar úseku ST i ostré hrany komplexu QRS."
+      ],
+      "correctIndex": 3,
+      "explanation": "Nelineární fázová charakteristika zpožďuje různé frekvenční složky signálu odlišně, což mění morfologii EKG (např. falešná elevace či deprese úseku ST). Ostrý notch filtr navíc způsobuje kmity (ringing) za strmými hranami QRS."
+    },
+    {
+      "id": "bio-seg-23",
+      "type": "segment",
+      "heading": "Galvanická izolace a elektrická bezpečnost pacienta",
+      "body": "Hlavním smyslem **galvanické izolace** je přerušit jakoukoli přímou vodivou cestu mezi pacientem a elektrorozvodnou sítí $230\\,\\mathrm{V}$ (včetně jejího ochranného uzemnění). Kdyby byl pacient připojen k uzemněnému EKG a současně se dotkl vadného přístroje s poruchovým napětím na krytu, uzavřel by se jím nebezpečný proud do země.\n\nZ hlediska fyziologického účinku proudu ($50\\,\\mathrm{Hz}$) rozlišujeme:\n\n- **Makrošok:** proud prochází kůží (odpor cca $1\\text{–}100\\,\\mathrm{k\\Omega}$); práh fibrilace komor leží přibližně od **$50\\text{–}100\\,\\mathrm{mA}$** výše.\n- **Mikrošok:** proud je zaveden přímo k srdečnímu svalu (např. intrakardiálním katétrem či dočasnou stimulační elektrodou, kde odpadá ochranný odpor kůže); fibrilaci komor může vyvolat již proud **$50\\text{–}100\\,\\mu\\mathrm{A}$**!\n\nNorma **IEC 60601-1** proto definuje přísné limity pacientského unikajícího proudu — pro příložné části typu **CF** (určené k přímému kontaktu se srdcem) činí limit v normálním stavu pouhých **$10\\,\\mu\\mathrm{A}$** (v stavu jedné poruchy $50\\,\\mu\\mathrm{A}$). Celý vstupní biozesilovač proto pracuje na **plovoucí zemi (floating ground)** a je od zbytku přístroje oddělen izolačním zesilovačem a **izolovaným DC/DC měničem** s izolační pevností typicky **$2{,}5$ až $5\\,\\mathrm{kV}_{\\mathrm{rms}}$**."
+    },
+    {
+      "id": "bio-seg-24",
+      "type": "segment",
+      "heading": "Technologie izolačních zesilovačů: transformátorová, optická a kapacitní",
+      "body": "Přenos užitečného biosignálu (případně již digitalizovaných dat z ADC) přes galvanickou izolační bariéru se realizuje třemi hlavními technologiemi:\n\n- **Transformátorová (induktivní) izolace:** nízkofrekvenční biosignál se namoduluje na vysokofrekvenční nosnou (např. stovky $\\mathrm{kHz}$), přenese magnetickým polem přes miniaturní izolační transformátor a na sekundární straně se demoduluje. Vyniká **vysokou linearitou**, dlouhou životností a možností souběžného přenosu napájecí energie (izolovaný DC/DC), je však citlivější na silná vnější magnetická pole.\n- **Optická izolace (optokoplery):** využívá převod signálu na světlo v LED diodě a jeho snímání fotodiodou či fototranzistorem přes průhlednou izolační bariéru. Nabízí **úplnou imunitu vůči elektromagnetickému rušení**; pro potlačení nelinearity a teplotního driftu LED se u analogových izolačních zesilovačů používá **diferenciální dvojice fotodiod** (jedna ve zpětné vazbě na vstupu k linearizaci, druhá na výstupu).\n- **Kapacitní izolace:** přenáší signál (zpravidla digitálně kódovaný, např. PWM či $\\Sigma\\Delta$ bitstream, nebo vysokofrekvenčně modulovaný) přes dvojici miniaturních integrovaných vysokonapěťových kondenzátorů s dielektrikem $\\mathrm{SiO_2}$ (kapacita jen řádu $\\mathrm{pF}$, aby neprocházel síťový proud $50\\,\\mathrm{Hz}$). Nabízí vysokou rychlost, nízkou spotřebu a výbornou odolnost vůči magnetickým polím."
+    },
+    {
+      "id": "bio-quiz-15",
+      "type": "quiz",
+      "question": "Jak se u analogových optických izolačních zesilovačů nejčastěji eliminuje nelinearita a teplotní stárnutí světelného výkonu LED diody?",
+      "options": [
+        "Použitím diferenciální dvojice shodných fotodiod, kde jedna fotodioda uzavírá linearizační zpětnou vazbu na vstupní straně.",
+        "Připojením sériového vysokonapěťového kondenzátoru přímo na anodu LED, který udržuje konstantní pracovní proud.",
+        "Pravidelným přemosťováním optické bariéry mechanickým relé, které kalibruje stejnosměrný ofset mezi měřeními.",
+        "Nahrazením LED diody vysokofrekvenčním transformátorem, jenž opticky budí fototranzistor na přístrojové straně."
+      ],
+      "correctIndex": 0,
+      "explanation": "Jedna fotodioda na pacientské straně snímá skutečný světelný tok LED a ve zpětné vazbě operačního zesilovače přesně řídí proud LED tak, aby byl světelný tok lineární. Druhá identická fotodioda za izolační bariérou pak odebírá věrnou, lineární kopii signálu."
+    },
+    {
+      "id": "bio-seg-25",
+      "type": "segment",
+      "heading": "Šum v biozesilovačích a odstup signálu od šumu (SNR)",
+      "body": "Dolní hranici detekovatelné amplitudy biosignálu (zásadní zejména u EEG a evokovaných potenciálů v řádu $\\mu\\mathrm{V}$) určuje **šum**. Vstupní řetězec zatěžují tři hlavní typy fyzikálního šumu:\n\n- **Tepelný (Johnsonův–Nyquistův) šum:** vzniká náhodným tepelným pohybem nosičů náboje v každém odporu (elektrody, ochranné rezistory $R$). Jeho efektivní napětí v šířce pásma $\\Delta f$ je dáno vztahem:\n\n$$v_{n,\\mathrm{rms}} = \\sqrt{4 k_B T R \\Delta f}$$\n\nkde $k_B = 1{,}38 \\times 10^{-23}\\,\\mathrm{J\\cdot K^{-1}}$ je Boltzmannova konstanta a $T$ teplota v kelvinech. Proto nesmějí mít sériové ochranné rezistory na vstupu zbytečně vysokou hodnotu.\n- **Výstřelový (shot) šum:** souvisí s diskrétní povahou náboje elektronů přecházejících přes PN přechody polovodičů ($i_n = \\sqrt{2 q I \\Delta f}$).\n- **Blikavý ($1/f$) šum:** jeho výkonová spektrální hustota roste nepřímo úměrně klesající frekvenci; u nízkofrekvenčních biosignálů (EEG, EKG pod $10\\,\\mathrm{Hz}$) bývá dominantním zdrojem šumu (proto se používají nízkošumové JFET/chopper zesilovače).\n\nKvalitu signálu vyjadřuje **odstup signálu od šumu (SNR — Signal-to-Noise Ratio)**:\n\n$$\\mathrm{SNR}_{\\mathrm{dB}} = 20\\,\\log_{10}\\left(\\frac{V_{s,\\mathrm{rms}}}{V_{n,\\mathrm{rms}}}\\right)$$\n\nPodle **Friisova principu** rozhoduje o celkovém šumu celého řetězce především šum **prvního (vstupního) zesilovacího stupně**."
+    },
+    {
+      "id": "bio-seg-26",
+      "type": "segment",
+      "heading": "Vzorkování biosignálů: Nyquistův–Shannonův teorém a aliasing",
+      "body": "Aby bylo možné spojitý analogový biosignál dále zpracovávat v mikrokontroléru či počítači, musí projít **vzorkováním** (diskretizací v čase s periodou $T_s$ a vzorkovací frekvencí $f_s = 1/T_s$). Podmínku bezeztrátové rekonstrukce signálu s maximální frekvencí $f_{\\max}$ formuluje **Nyquistův–Shannonův vzorkovací teorém**:\n\n$$f_s > 2\\,f_{\\max}$$\n\nPolovina vzorkovací frekvence $f_N = f_s / 2$ se nazývá **Nyquistova frekvence**. Pokud signál před vzorkováním obsahuje složky s frekvencí $f > f_s/2$, dojde k nevratnému zkreslení zvanému **aliasing** — vysokofrekvenční složky se spektrálně „překlopí“ do užitečného nízkofrekvenčního pásma a nelze je dodatečně digitálně odfiltrovat.\n\nPro prevenci aliasingu platí dvě praktická pravidla:\n\n- Před A/D převodníkem musí být vždy zařazen **analogový antialiasingový filtr** (dolní propust LPF), který potlačí složky nad $f_s/2$ pod úroveň kvantizačního šumu.\n- V klinické praxi se volí výrazné převzorkování **$f_s \\ge 5\\text{ až }10\\,f_{\\max}$** (např. u diagnostického EKG s $f_{\\max} = 150\\,\\mathrm{Hz}$ se běžně vzorkuje na $500\\text{–}1000\\,\\mathrm{Hz}$), aby se usnadnil návrh antialiasingového filtru a zachovala se přesná časová poloha ostrých špiček QRS."
+    },
+    {
+      "id": "bio-seg-27",
+      "type": "segment",
+      "heading": "A/D převod, kvantizační rozlišení a dynamický rozsah",
+      "body": "Po vzorkování v čase následuje **kvantování amplitudy** v A/D převodníku s rozlišením $N$ bitů. Celý vstupní napěťový rozsah převodníku $V_{\\mathrm{FSR}}$ (Full-Scale Range) se rozdělí na $2^N$ diskrétních úrovní s **kvantizačním krokem** (LSB):\n\n$$q = \\frac{V_{\\mathrm{FSR}}}{2^N}$$\n\nZaokrouhlením spojité hodnoty na nejbližší úroveň vzniká **kvantizační chyba** v intervalu $\\pm q/2$ s efektivní hodnotou kvantizačního šumu $\\sigma_q = q / \\sqrt{12}$. Maximální teoretický odstup signálu od kvantizačního šumu (dynamický rozsah pro sinusový signál v plném rozsahu) činí:\n\n$$\\mathrm{SQNR}_{\\mathrm{dB}} \\approx 6{,}02\\,N + 1{,}76\\,\\mathrm{dB}$$\n\nKaždý přidaný bit rozlišení tedy zvyšuje dynamický rozsah přibližně o **$6\\,\\mathrm{dB}$** (zdvojnásobuje jemnost kroku):\n\n- **Klasické 12- až 16-bitové převodníky** (např. SAR ADC, dynamický rozsah $74\\text{–}98\\,\\mathrm{dB}$): vyžadují předřazený biozesilovač s vysokým ziskem (cca $1000$) a analogovou AC vazbou pro odstranění DC ofsetu.\n- **Moderní 24-bitové $\\Sigma\\Delta$ (sigma-delta) převodníky** (efektivní rozlišení ENOB typicky $19\\text{–}21\\,\\mathrm{bit}$, dynamický rozsah $> 115\\,\\mathrm{dB}$): mají natolik jemný krok $q$ (hluboko pod $1\\,\\mu\\mathrm{V}$), že dokážou převést celý signál **včetně $\\pm 300\\,\\mathrm{mV}$ DC ofsetu** při nízkém analogovém zisku (např. $6\\times$ až $12\\times$), přičemž horní propust a odstraňování ofsetu se provádí až přesně a bez zotavovací prodlevy v digitální doméně."
+    },
+    {
+      "id": "bio-quiz-16",
+      "type": "quiz",
+      "question": "Jaký je hlavní důvod pro zařazení analogové dolní propusti před A/D převodník a jak se změní dynamický rozsah převodníku při zvětšení rozlišení o 2 bity?",
+      "options": [
+        "Filtr odstraňuje stejnosměrný polobuněčný ofset elektrod a každé 2 bity zvýší dynamický rozsah přibližně o 2 dB.",
+        "Filtr snižuje kvantizační šum uvnitř převodníku a přidání 2 bitů zdvojnásobí maximální možnou vzorkovací frekvenci.",
+        "Filtr zabraňuje vzniku aliasingu potlačením složek nad $f_s/2$ a přidání 2 bitů zvýší dynamický rozsah přibližně o 12 dB.",
+        "Filtr eliminuje potřebu galvanické izolace na vstupu a přidání 2 bitů zmenší kvantizační krok $q$ přesně na polovinu."
+      ],
+      "correctIndex": 2,
+      "explanation": "Analogový antialiasingový LPF potlačuje frekvence nad Nyquistovou mezí f_s/2 ještě před vzorkováním, aby se nepřeklopily do užitečného pásma. Podle vztahu SQNR ≈ 6,02·N + 1,76 dB přináší každý bit ~6 dB, takže +2 bity zvýší dynamický rozsah asi o 12 dB (a zmenší krok q čtyřikrát)."
+    },
+    {
+      "id": "bio-seg-28",
+      "type": "segment",
+      "heading": "Moderní biopotenciálové front-endy a shrnutí celého řetězce",
+      "body": "Současná zdravotnická technika (EKG, holtery, EEG, pacientské monitory) integruje většinu tradičních analogových bloků do specializovaných integrovaných obvodů označovaných jako **analogový front-end (AFE)** (např. řada ADS129x). Tyto čipy na jediné křemíkové destičce kombinují:\n\n- vícekanálové programovatelné zesilovače (PGA) s vysokou vstupní impedancí a nízkým šumem,\n- simultánní 24-bitové $\\Sigma\\Delta$ A/D převodníky (díky nimž odpadá složitá analogová AC vazba a saturace při DC ofsetu),\n- integrovaný obvod **DRL** (s externím ochranným rezistorem $R_o$) a generátor kalibračního signálu,\n- automatickou **detekci odpadnutí elektrody (lead-off detection)** měřením kontaktní impedance drobným AC či DC proudem.\n\nCelková spolehlivost diagnostického měření však vždy zůstává řetězcem, jehož pevnost určuje nejslabší článek: od pečlivé **přípravy kůže a kvalitních $\\mathrm{Ag/AgCl}$ elektrod**, přes **vstupní ochranu, vysoké CMRR, kroucené kabely a DRL**, až po nekompromisní **galvanickou izolaci** a **korektní filtraci i digitalizaci** bez aliasingu a fázového zkreslení."
+    }
+  ]
+}

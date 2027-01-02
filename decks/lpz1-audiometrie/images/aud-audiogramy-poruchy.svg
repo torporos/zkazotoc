@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+  <!-- Background & Border -->
+  <rect width="720" height="430" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="428" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Main Title -->
+  <text x="360" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Klinická interpretace tónových audiogramů (pravé ucho: AC = O, BC = &lt;)</text>
+
+  <!-- Legend bar -->
+  <rect x="128" y="34" width="464" height="22" rx="4" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <circle cx="152" cy="45" r="4.5" fill="none" stroke="#8D4B3F" stroke-width="1.8" />
+  <line x1="142" y1="45" x2="147" y2="45" stroke="#8D4B3F" stroke-width="1.6" />
+  <line x1="157" y1="45" x2="162" y2="45" stroke="#8D4B3F" stroke-width="1.6" />
+  <text x="168" y="48.5" font-family="Georgia, serif" font-size="8.8" fill="#1D1A16">Vzdušné vedení (AC, pravé)</text>
+
+  <text x="322" y="49" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <line x1="333" y1="45" x2="352" y2="45" stroke="#8D4B3F" stroke-width="1.5" stroke-dasharray="3,2" />
+  <text x="357" y="48.5" font-family="Georgia, serif" font-size="8.8" fill="#1D1A16">Kostní vedení (BC)</text>
+
+  <rect x="466" y="40" width="14" height="10" fill="#9A6B2F" fill-opacity="0.24" stroke="#9A6B2F" stroke-width="1" />
+  <text x="486" y="48.5" font-family="Georgia, serif" font-size="8.8" fill="#1D1A16">Air-Bone Gap (ABG)</text>
+
+  <!-- PANEL 1: Normal hearing (Top-Left) -->
+  <rect x="16" y="66" width="336" height="168" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="184" y="83" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#556B4D">1) Normální sluch (AC i BC ≤ 20 dB HL)</text>
+  <rect x="52" y="92" width="286" height="118" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <!-- Normal band 0-20 dB (y=102 to y=126) -->
+  <rect x="52" y="102" width="286" height="24" fill="#556B4D" fill-opacity="0.1" />
+  <!-- Gridlines Y: 0=102, 20=126, 40=150, 60=174, 80=198 -->
+  <line x1="52" y1="102" x2="338" y2="102" stroke="#D4CEC0" stroke-width="0.9" />
+  <line x1="52" y1="126" x2="338" y2="126" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="52" y1="150" x2="338" y2="150" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="52" y1="174" x2="338" y2="174" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="52" y1="198" x2="338" y2="198" stroke="#EFEAE0" stroke-width="0.9" />
+  <!-- Y labels -->
+  <text x="47" y="105" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">0</text>
+  <text x="47" y="129" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">20</text>
+  <text x="47" y="153" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">40</text>
+  <text x="47" y="177" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">60</text>
+  <text x="47" y="201" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">80</text>
+  <text x="27" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A5449" transform="rotate(-90, 27, 152)">dB HL</text>
+  <!-- X labels: 250(78), 500(124), 1k(170), 2k(216), 4k(262), 8k(308) -->
+  <text x="78" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">250</text>
+  <text x="124" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">500</text>
+  <text x="170" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">1k</text>
+  <text x="216" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">2k</text>
+  <text x="262" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">4k</text>
+  <text x="308" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">8k Hz</text>
+  <!-- BC line (around 5 dB = y 108) -->
+  <polyline points="78,108 124,108 170,108 216,108 262,108" fill="none" stroke="#8D4B3F" stroke-width="1.4" stroke-dasharray="3,2" />
+  <!-- AC line (around 10 dB = y 114) -->
+  <polyline points="78,114 124,114 170,114 216,114 262,114 308,118" fill="none" stroke="#8D4B3F" stroke-width="1.8" />
+  <circle cx="78" cy="114" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="124" cy="114" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="170" cy="114" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="216" cy="114" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="262" cy="114" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="308" cy="118" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <text x="73" y="109" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <text x="165" y="109" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <text x="257" y="109" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+
+  <!-- PANEL 2: Conductive hearing loss (Top-Right) -->
+  <rect x="368" y="66" width="336" height="168" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="536" y="83" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#9A6B2F">2) Převodní porucha (BC norma, AC pokles → ABG)</text>
+  <rect x="404" y="92" width="286" height="118" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <!-- Gridlines -->
+  <line x1="404" y1="102" x2="690" y2="102" stroke="#D4CEC0" stroke-width="0.9" />
+  <line x1="404" y1="126" x2="690" y2="126" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="404" y1="150" x2="690" y2="150" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="404" y1="174" x2="690" y2="174" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="404" y1="198" x2="690" y2="198" stroke="#EFEAE0" stroke-width="0.9" />
+  <!-- Y labels -->
+  <text x="399" y="105" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">0</text>
+  <text x="399" y="129" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">20</text>
+  <text x="399" y="153" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">40</text>
+  <text x="399" y="177" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">60</text>
+  <text x="399" y="201" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">80</text>
+  <!-- X labels: 250(430), 500(476), 1k(522), 2k(568), 4k(614), 8k(660) -->
+  <text x="430" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">250</text>
+  <text x="476" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">500</text>
+  <text x="522" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">1k</text>
+  <text x="568" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">2k</text>
+  <text x="614" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">4k</text>
+  <text x="660" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">8k Hz</text>
+  <!-- ABG shaded polygon -->
+  <polygon points="430,110 476,110 522,112 568,112 614,114 614,154 568,158 522,162 476,166 430,170" fill="#9A6B2F" fill-opacity="0.22" />
+  <text x="522" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#9A6B2F">Air-Bone Gap (~40 dB)</text>
+  <!-- BC normal -->
+  <polyline points="430,110 476,110 522,112 568,112 614,114" fill="none" stroke="#8D4B3F" stroke-width="1.5" stroke-dasharray="3,2" />
+  <text x="425" y="112" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <text x="517" y="114" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <text x="609" y="116" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <!-- AC dropped -->
+  <polyline points="430,170 476,166 522,162 568,158 614,154 660,154" fill="none" stroke="#8D4B3F" stroke-width="1.8" />
+  <circle cx="430" cy="170" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="476" cy="166" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="522" cy="162" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="568" cy="158" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="614" cy="154" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="660" cy="154" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+
+  <!-- PANEL 3: Sensorineural hearing loss with 4 kHz noise notch (Bottom-Left) -->
+  <rect x="16" y="246" width="336" height="168" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="184" y="263" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">3) Senzorineurální porucha (AC = BC, bez ABG)</text>
+  <rect x="52" y="272" width="286" height="118" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <!-- Gridlines Y: 0=282, 20=306, 40=330, 60=354, 80=378 -->
+  <line x1="52" y1="282" x2="338" y2="282" stroke="#D4CEC0" stroke-width="0.9" />
+  <line x1="52" y1="306" x2="338" y2="306" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="52" y1="330" x2="338" y2="330" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="52" y1="354" x2="338" y2="354" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="52" y1="378" x2="338" y2="378" stroke="#EFEAE0" stroke-width="0.9" />
+  <!-- Y labels -->
+  <text x="47" y="285" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">0</text>
+  <text x="47" y="309" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">20</text>
+  <text x="47" y="333" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">40</text>
+  <text x="47" y="357" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">60</text>
+  <text x="47" y="381" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">80</text>
+  <text x="27" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A5449" transform="rotate(-90, 27, 332)">dB HL</text>
+  <!-- X labels -->
+  <text x="78" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">250</text>
+  <text x="124" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">500</text>
+  <text x="170" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">1k</text>
+  <text x="216" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">2k</text>
+  <text x="262" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#3A5A78">4k</text>
+  <text x="308" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">8k Hz</text>
+  <!-- SNHL with 4 kHz noise notch (AC and BC overlap) -->
+  <polyline points="78,292 124,294 170,298 216,316 262,360" fill="none" stroke="#8D4B3F" stroke-width="1.5" stroke-dasharray="3,2" />
+  <polyline points="78,296 124,298 170,302 216,320 262,364 308,334" fill="none" stroke="#8D4B3F" stroke-width="1.8" />
+  <circle cx="78" cy="296" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="124" cy="298" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="170" cy="302" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="216" cy="320" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="262" cy="364" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="308" cy="334" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <text x="73" y="293" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <text x="211" y="317" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <text x="257" y="361" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <text x="258" y="382" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" font-weight="700" fill="#3A5A78">zářez 4 kHz (hluk)</text>
+
+  <!-- PANEL 4: Mixed hearing loss (Bottom-Right) -->
+  <rect x="368" y="246" width="336" height="168" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="536" y="263" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">4) Smíšená porucha (pokles BC + ABG)</text>
+  <rect x="404" y="272" width="286" height="118" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <!-- Gridlines -->
+  <line x1="404" y1="282" x2="690" y2="282" stroke="#D4CEC0" stroke-width="0.9" />
+  <line x1="404" y1="306" x2="690" y2="306" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="404" y1="330" x2="690" y2="330" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="404" y1="354" x2="690" y2="354" stroke="#EFEAE0" stroke-width="0.9" />
+  <line x1="404" y1="378" x2="690" y2="378" stroke="#EFEAE0" stroke-width="0.9" />
+  <!-- Y labels -->
+  <text x="399" y="285" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">0</text>
+  <text x="399" y="309" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">20</text>
+  <text x="399" y="333" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">40</text>
+  <text x="399" y="357" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">60</text>
+  <text x="399" y="381" text-anchor="end" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">80</text>
+  <!-- X labels -->
+  <text x="430" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">250</text>
+  <text x="476" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">500</text>
+  <text x="522" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">1k</text>
+  <text x="568" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">2k</text>
+  <text x="614" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">4k</text>
+  <text x="660" y="402" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" fill="#5A5449">8k Hz</text>
+  <!-- ABG polygon between dropped BC and even lower AC -->
+  <polygon points="430,318 476,322 522,330 568,342 614,352 614,380 568,374 522,366 476,360 430,356" fill="#9A6B2F" fill-opacity="0.22" />
+  <text x="522" y="354" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#9A6B2F">ABG</text>
+  <!-- Dropped BC -->
+  <polyline points="430,318 476,322 522,330 568,342 614,352" fill="none" stroke="#8D4B3F" stroke-width="1.5" stroke-dasharray="3,2" />
+  <text x="425" y="320" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <text x="517" y="332" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <text x="609" y="354" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#8D4B3F">&lt;</text>
+  <!-- Even lower AC -->
+  <polyline points="430,356 476,360 522,366 568,374 614,380 660,382" fill="none" stroke="#8D4B3F" stroke-width="1.8" />
+  <circle cx="430" cy="356" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="476" cy="360" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="522" cy="366" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="568" cy="374" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="614" cy="380" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+  <circle cx="660" cy="382" r="3.5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.6" />
+</svg>

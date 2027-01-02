@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420">
+  <rect width="720" height="420" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="418" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1D1A16">Mezinárodní systém 10–20 (pohled shora)</text>
+  <text x="360" y="46" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#5A5449">Rozmístění 19 aktivních elektrod + 2 referenční ušní elektrody (A1, A2)</text>
+
+  <!-- Left diagram: Top view of head centered at (250, 232), radius 135 -->
+  <!-- Nose (Nasion) -->
+  <polygon points="236,98 250,74 264,98" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.5" />
+  <!-- Ears -->
+  <ellipse cx="110" cy="232" rx="10" ry="26" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.5" />
+  <ellipse cx="390" cy="232" rx="10" ry="26" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.5" />
+  <!-- Head circle -->
+  <circle cx="250" cy="232" r="135" fill="#F4EFE6" stroke="#1D1A16" stroke-width="2" />
+
+  <!-- Inner guide ring (80% circumference) -->
+  <circle cx="250" cy="232" r="108" fill="none" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="4,3" />
+
+  <!-- Sagittal (Nasion-Inion) and Coronal (A1-A2) axes -->
+  <line x1="250" y1="97" x2="250" y2="367" stroke="#787063" stroke-width="1.2" stroke-dasharray="4,3" />
+  <line x1="115" y1="232" x2="385" y2="232" stroke="#787063" stroke-width="1.2" stroke-dasharray="4,3" />
+
+  <!-- Curved guide arcs through parasagittal electrodes -->
+  <path d="M 216,129 Q 178,232 216,335" fill="none" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="3,3" />
+  <path d="M 284,129 Q 322,232 284,335" fill="none" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="3,3" />
+  <path d="M 162,169 Q 250,185 338,169" fill="none" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="3,3" />
+  <path d="M 162,295 Q 250,279 338,295" fill="none" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="3,3" />
+
+  <!-- Anatomical landmarks labels -->
+  <text x="250" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#8D4B3F">NASION</text>
+  <text x="250" y="388" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#8D4B3F">INION</text>
+  <text x="72" y="236" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#5A5449">Levá (lichá)</text>
+  <text x="428" y="236" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#5A5449">Pravá (sudá)</text>
+
+  <!-- Percentage markers along sagittal axis -->
+  <g font-family="Georgia, serif" font-size="9.5" fill="#787063">
+    <text x="261" y="114">10%</text>
+    <text x="261" y="156">20%</text>
+    <text x="261" y="206">20%</text>
+    <text x="261" y="264">20%</text>
+    <text x="261" y="314">20%</text>
+    <text x="261" y="356">10%</text>
+  </g>
+
+  <!-- Electrodes: Left hemisphere (odd, #3A5A78), Right hemisphere (even, #556B4D), Midline (z, #8D4B3F), Reference (A1/A2, #9A6B2F) -->
+  <!-- Midline: Fz, Cz, Pz -->
+  <g font-family="Georgia, serif" font-size="11" font-weight="700" text-anchor="middle">
+    <!-- Fz -->
+    <circle cx="250" cy="178" r="14" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.8" />
+    <text x="250" y="182" fill="#8D4B3F">Fz</text>
+    <!-- Cz -->
+    <circle cx="250" cy="232" r="14" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.8" />
+    <text x="250" y="236" fill="#8D4B3F">Cz</text>
+    <!-- Pz -->
+    <circle cx="250" cy="286" r="14" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.8" />
+    <text x="250" y="290" fill="#8D4B3F">Pz</text>
+
+    <!-- Left hemisphere (odd) -->
+    <!-- Fp1 -->
+    <circle cx="216" cy="129" r="14" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+    <text x="216" y="133" fill="#3A5A78">Fp1</text>
+    <!-- F7 -->
+    <circle cx="162" cy="169" r="14" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+    <text x="162" y="173" fill="#3A5A78">F7</text>
+    <!-- F3 -->
+    <circle cx="204" cy="178" r="14" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+    <text x="204" y="182" fill="#3A5A78">F3</text>
+    <!-- T3 -->
+    <circle cx="142" cy="232" r="14" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+    <text x="142" y="236" fill="#3A5A78">T3</text>
+    <!-- C3 -->
+    <circle cx="196" cy="232" r="14" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+    <text x="196" y="236" fill="#3A5A78">C3</text>
+    <!-- T5 -->
+    <circle cx="162" cy="295" r="14" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+    <text x="162" y="299" fill="#3A5A78">T5</text>
+    <!-- P3 -->
+    <circle cx="204" cy="286" r="14" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+    <text x="204" y="290" fill="#3A5A78">P3</text>
+    <!-- O1 -->
+    <circle cx="216" cy="335" r="14" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+    <text x="216" y="339" fill="#3A5A78">O1</text>
+
+    <!-- Right hemisphere (even) -->
+    <!-- Fp2 -->
+    <circle cx="284" cy="129" r="14" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.8" />
+    <text x="284" y="133" fill="#556B4D">Fp2</text>
+    <!-- F8 -->
+    <circle cx="338" cy="169" r="14" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.8" />
+    <text x="338" y="173" fill="#556B4D">F8</text>
+    <!-- F4 -->
+    <circle cx="296" cy="178" r="14" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.8" />
+    <text x="296" y="182" fill="#556B4D">F4</text>
+    <!-- T4 -->
+    <circle cx="358" cy="232" r="14" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.8" />
+    <text x="358" y="236" fill="#556B4D">T4</text>
+    <!-- C4 -->
+    <circle cx="304" cy="232" r="14" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.8" />
+    <text x="304" y="236" fill="#556B4D">C4</text>
+    <!-- T6 -->
+    <circle cx="338" cy="295" r="14" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.8" />
+    <text x="338" y="299" fill="#556B4D">T6</text>
+    <!-- P4 -->
+    <circle cx="296" cy="286" r="14" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.8" />
+    <text x="296" y="290" fill="#556B4D">P4</text>
+    <!-- O2 -->
+    <circle cx="284" cy="335" r="14" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.8" />
+    <text x="284" y="339" fill="#556B4D">O2</text>
+
+    <!-- Reference ear electrodes A1, A2 -->
+    <circle cx="106" cy="232" r="12" fill="#FBF9F4" stroke="#9A6B2F" stroke-width="1.8" />
+    <text x="106" y="236" font-size="10.5" fill="#9A6B2F">A1</text>
+    <circle cx="394" cy="232" r="12" fill="#FBF9F4" stroke="#9A6B2F" stroke-width="1.8" />
+    <text x="394" y="236" font-size="10.5" fill="#9A6B2F">A2</text>
+  </g>
+
+  <!-- Right side: Legend and Nomenclature box -->
+  <rect x="468" y="76" width="232" height="314" rx="4" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1.2" />
+  <text x="484" y="100" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#1D1A16">Značení oblastí</text>
+  <g font-family="Georgia, serif" font-size="11.5" fill="#1D1A16">
+    <text x="484" y="122"><tspan font-weight="700">Fp</tspan> – frontopolární</text>
+    <text x="484" y="140"><tspan font-weight="700">F</tspan>  – frontální (čelní)</text>
+    <text x="484" y="158"><tspan font-weight="700">C</tspan>  – centrální (střední)</text>
+    <text x="484" y="176"><tspan font-weight="700">T</tspan>  – temporální (spánková)</text>
+    <text x="484" y="194"><tspan font-weight="700">P</tspan>  – parietální (temenní)</text>
+    <text x="484" y="212"><tspan font-weight="700">O</tspan>  – okcipitální (týlní)</text>
+    <text x="484" y="230"><tspan font-weight="700">A</tspan>  – ušní lalůček (reference)</text>
+  </g>
+
+  <line x1="484" y1="244" x2="684" y2="244" stroke="#D4CEC0" stroke-width="1" />
+
+  <text x="484" y="266" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#1D1A16">Pravidla číslování</text>
+  <g font-family="Georgia, serif" font-size="11.5">
+    <circle cx="491" cy="285" r="5" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+    <text x="504" y="289" fill="#1D1A16">Lichá čísla: levá hemisféra</text>
+
+    <circle cx="491" cy="307" r="5" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.8" />
+    <text x="504" y="311" fill="#1D1A16">Sudá čísla: pravá hemisféra</text>
+
+    <circle cx="491" cy="329" r="5" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.8" />
+    <text x="504" y="333" fill="#1D1A16">Index z: střední čára (zero)</text>
+
+    <circle cx="491" cy="351" r="5" fill="#FBF9F4" stroke="#9A6B2F" stroke-width="1.8" />
+    <text x="504" y="355" fill="#1D1A16">A1, A2: referenční body</text>
+  </g>
+
+  <text x="484" y="379" font-family="Georgia, serif" font-size="10.5" font-style="italic" fill="#5A5449">Kroky 10 % a 20 % vzdáleností</text>
+</svg>

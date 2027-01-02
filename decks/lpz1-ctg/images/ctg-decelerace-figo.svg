@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+  <!-- Background & Border -->
+  <rect width="720" height="430" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="428" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Typické vzorce CTG záznamu podle klasifikace FIGO 2015</text>
+  <text x="360" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">Horní stopa: srdeční frekvence plodu FHR (tepů/min) • Dolní stopa: děložní kontrakce TOCO (rel. j.)</text>
+
+  <!-- ============ PANEL 1: TOP LEFT - Fyziologický záznam + akcelerace ============ -->
+  <rect x="18" y="54" width="334" height="172" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="185" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#556B4D">1. Fyziologický záznam s akcelerací</text>
+
+  <!-- FHR plot area -->
+  <rect x="44" y="80" width="294" height="72" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <!-- Normal baseline band 110-160 -->
+  <rect x="44" y="94" width="294" height="40" fill="#556B4D" opacity="0.1" />
+  <line x1="44" y1="94" x2="338" y2="94" stroke="#D4CEC0" stroke-width="0.8" stroke-dasharray="3,2" />
+  <line x1="44" y1="134" x2="338" y2="134" stroke="#D4CEC0" stroke-width="0.8" stroke-dasharray="3,2" />
+  <text x="40" y="97" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">160</text>
+  <text x="40" y="137" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">110</text>
+  <!-- FHR trace with normal variability (5-25) and acceleration -->
+  <path d="M 46 116 L 56 112 L 66 119 L 76 114 L 86 118 L 96 113 L 106 117 L 116 111 L 126 115 L 136 105 L 146 92 L 156 87 L 166 91 L 176 104 L 186 114 L 196 110 L 206 118 L 216 112 L 226 117 L 236 113 L 246 119 L 256 112 L 266 116 L 276 111 L 286 117 L 296 113 L 306 118 L 316 114 L 328 116" fill="none" stroke="#1D1A16" stroke-width="1.5" />
+  <text x="208" y="92" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#556B4D">akcelerace (+15 / 15 s)</text>
+
+  <!-- TOCO plot area -->
+  <rect x="44" y="158" width="294" height="44" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="40" y="182" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">TOCO</text>
+  <path d="M 46 196 L 115 196 Q 152 162, 190 196 L 336 196" fill="none" stroke="#9A6B2F" stroke-width="1.8" />
+  <text x="185" y="218" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">Bazální 110–160, variabilita 5–25 → dobrá oxygenace</text>
+
+  <!-- ============ PANEL 2: TOP RIGHT - Časná decelerace ============ -->
+  <rect x="368" y="54" width="334" height="172" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="535" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#3A5A78">2. Časná decelerace (zrcadlový obraz)</text>
+
+  <!-- FHR plot area -->
+  <rect x="394" y="80" width="294" height="72" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <rect x="394" y="94" width="294" height="40" fill="#556B4D" opacity="0.08" />
+  <text x="390" y="97" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">160</text>
+  <text x="390" y="137" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">110</text>
+  <!-- Alignment dashed line -->
+  <line x1="538" y1="82" x2="538" y2="202" stroke="#3A5A78" stroke-width="1.1" stroke-dasharray="3,2" />
+  <!-- FHR trace with early deceleration aligned with contraction peak -->
+  <path d="M 396 112 L 412 109 L 428 114 L 444 110 L 460 113 L 478 112 Q 508 118, 538 142 Q 568 118, 598 112 L 616 115 L 634 110 L 652 114 L 670 111 L 684 113" fill="none" stroke="#1D1A16" stroke-width="1.6" />
+  <text x="610" y="139" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#3A5A78">nadir = vrchol</text>
+
+  <!-- TOCO plot area -->
+  <rect x="394" y="158" width="294" height="44" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="390" y="182" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">TOCO</text>
+  <path d="M 396 196 L 478 196 Q 538 158, 598 196 L 686 196" fill="none" stroke="#9A6B2F" stroke-width="1.8" />
+  <text x="535" y="218" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">Komprese hlavičky → vagový reflex (neznamená hypoxii)</text>
+
+  <!-- ============ PANEL 3: BOTTOM LEFT - Pozdní decelerace ============ -->
+  <rect x="18" y="240" width="334" height="174" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="185" y="258" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">3. Pozdní decelerace (opožděná za kontrakcí)</text>
+
+  <!-- FHR plot area -->
+  <rect x="44" y="266" width="294" height="72" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <rect x="44" y="280" width="294" height="40" fill="#556B4D" opacity="0.08" />
+  <text x="40" y="283" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">160</text>
+  <text x="40" y="323" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">110</text>
+  <!-- Contraction peak line vs Delayed nadir line -->
+  <line x1="158" y1="268" x2="158" y2="388" stroke="#9A6B2F" stroke-width="1.1" stroke-dasharray="3,2" />
+  <line x1="210" y1="268" x2="210" y2="388" stroke="#8D4B3F" stroke-width="1.1" stroke-dasharray="3,2" />
+  <!-- Lag arrow -->
+  <line x1="158" y1="276" x2="210" y2="276" stroke="#8D4B3F" stroke-width="1.4" />
+  <text x="184" y="274" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" font-weight="700" fill="#8D4B3F">Δt &gt; 20 s</text>
+  <!-- FHR trace with late deceleration -->
+  <path d="M 46 298 L 154 298 Q 182 304, 210 330 Q 242 306, 272 298 L 334 298" fill="none" stroke="#8D4B3F" stroke-width="1.8" />
+
+  <!-- TOCO plot area -->
+  <rect x="44" y="344" width="294" height="44" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="40" y="368" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">TOCO</text>
+  <path d="M 46 382 L 100 382 Q 158 344, 216 382 L 336 382" fill="none" stroke="#9A6B2F" stroke-width="1.8" />
+  <text x="185" y="405" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#8D4B3F">Uteroplacentární insuficience → známka hypoxie plodu!</text>
+
+  <!-- ============ PANEL 4: BOTTOM RIGHT - Variabilní decelerace ============ -->
+  <rect x="368" y="240" width="334" height="174" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="535" y="258" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#9A6B2F">4. Variabilní decelerace (tvar „V“, proměnlivý čas)</text>
+
+  <!-- FHR plot area -->
+  <rect x="394" y="266" width="294" height="72" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <rect x="394" y="280" width="294" height="40" fill="#556B4D" opacity="0.08" />
+  <text x="390" y="283" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">160</text>
+  <text x="390" y="323" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">110</text>
+  <!-- FHR trace with sharp V-shaped variable decelerations -->
+  <path d="M 396 298 L 418 295 L 434 299 L 444 292 L 456 334 L 468 293 L 484 299 L 502 295 L 520 298 L 542 294 L 560 298 L 570 291 L 584 333 L 598 331 L 608 292 L 626 298 L 650 295 L 684 297" fill="none" stroke="#1D1A16" stroke-width="1.6" />
+  <text x="488" y="328" font-family="Georgia, serif" font-size="8.3" font-weight="700" fill="#9A6B2F">náhlý pokles</text>
+  <text x="616" y="328" font-family="Georgia, serif" font-size="8.3" font-weight="700" fill="#9A6B2F">různý tvar</text>
+
+  <!-- TOCO plot area -->
+  <rect x="394" y="344" width="294" height="44" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="390" y="368" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#787063">TOCO</text>
+  <path d="M 396 382 L 420 382 Q 465 348, 510 382 L 540 382 Q 585 348, 630 382 L 686 382" fill="none" stroke="#9A6B2F" stroke-width="1.8" />
+  <text x="535" y="405" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">Komprese pupečníku → baroreceptorový reflex</text>
+</svg>

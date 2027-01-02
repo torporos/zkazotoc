@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390">
+  <defs>
+    <marker id="axArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="390" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="388" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Dynamický spirogram — smyčka průtok–objem (Flow–Volume Loop)</text>
+  <text x="360" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-style="italic" fill="#5A5449">Porovnání normálního nálezu, obstrukční a restrikční ventilační poruchy</text>
+
+  <!-- LEFT PANEL: Flow-Volume Graph -->
+  <rect x="18" y="56" width="444" height="318" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Coordinate System:
+       Origin (V=0, Flow=0) at x=78, y=248
+       X-axis: V = 0 to 6 L => 60 px/L (0 L=78, 1=138, 2=198, 3=258, 4=318, 5=378, 6=438)
+       Y-axis: Flow = 0 at y=248; +10 L/s at y=88 (16 px per L/s); -6 L/s at y=344 -->
+  <!-- Gridlines -->
+  <g stroke="#D4CEC0" stroke-width="0.8" stroke-dasharray="3,3">
+    <line x1="78" y1="88" x2="438" y2="88" />
+    <line x1="78" y1="168" x2="438" y2="168" />
+    <line x1="78" y1="328" x2="438" y2="328" />
+    <line x1="198" y1="76" x2="198" y2="352" />
+    <line x1="318" y1="76" x2="318" y2="352" />
+    <line x1="378" y1="76" x2="378" y2="352" />
+  </g>
+
+  <!-- Axes -->
+  <line x1="78" y1="358" x2="78" y2="70" stroke="#1D1A16" stroke-width="1.5" marker-end="url(#axArr)" />
+  <line x1="68" y1="248" x2="448" y2="248" stroke="#1D1A16" stroke-width="1.5" marker-end="url(#axArr)" />
+
+  <!-- Axis Labels -->
+  <g font-family="Georgia, serif" font-size="9" fill="#5A5449">
+    <text x="72" y="91" text-anchor="end">+10</text>
+    <text x="72" y="171" text-anchor="end">+5</text>
+    <text x="72" y="251" text-anchor="end">0</text>
+    <text x="72" y="331" text-anchor="end">-5</text>
+    <text x="198" y="261" text-anchor="middle">2</text>
+    <text x="318" y="261" text-anchor="middle">4</text>
+    <text x="378" y="261" text-anchor="middle">5</text>
+    <text x="438" y="261" text-anchor="middle">6 L</text>
+  </g>
+  <text x="34" y="212" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#1D1A16" transform="rotate(-90, 34, 212)">Objemový průtok V̇ (L/s)</text>
+  <text x="422" y="239" text-anchor="end" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">Objem V (L)</text>
+  <text x="90" y="82" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#5A5449">VÝDECH (+)</text>
+  <text x="90" y="358" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#5A5449">NÁDECH (−)</text>
+
+  <!-- 1) NORMAL LOOP (Green #556B4D): FVC = 5.0 L (x=78 to 378), PEF = 9.5 L/s (y=96) -->
+  <!-- Expiration: sharp rise to (114, 96), linear-slightly convex descent to (378, 248) -->
+  <path d="M 78 248 C 84 185, 98 96, 118 96 C 142 96, 265 180, 378 248" fill="none" stroke="#556B4D" stroke-width="2.6" />
+  <!-- Inspiration: symmetric semi-ellipse below axis -->
+  <path d="M 378 248 C 350 328, 120 338, 78 248" fill="none" stroke="#556B4D" stroke-width="2.2" />
+
+  <!-- Normal key markers -->
+  <circle cx="118" cy="96" r="3.5" fill="#556B4D" />
+  <text x="126" y="92" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#556B4D">PEF (norma)</text>
+  <circle cx="228" cy="161" r="3" fill="#556B4D" />
+  <text x="236" y="156" font-family="Georgia, serif" font-size="8.5" fill="#556B4D">MEF₅₀</text>
+  <text x="228" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#556B4D">PIF</text>
+
+  <!-- 2) OBSTRUCTIVE LOOP (Red #8D4B3F): FVC ~4.5 L (x=78 to 348), PEF ~5.2 L/s (y=165), deep concave scoop! -->
+  <path d="M 78 248 C 84 210, 96 165, 114 165 C 138 165, 175 232, 348 248" fill="none" stroke="#8D4B3F" stroke-width="2.6" />
+  <path d="M 348 248 C 325 305, 125 312, 78 248" fill="none" stroke="#8D4B3F" stroke-width="1.8" stroke-dasharray="5,3" />
+  <!-- Concave annotation -->
+  <text x="218" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#8D4B3F">konkávní prohnutí</text>
+  <text x="218" y="231" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#8D4B3F">(kolaps malých DC)</text>
+
+  <!-- 3) RESTRICTIVE LOOP (Blue #3A5A78): FVC = 2.8 L (x=78 to 246), PEF ~7.2 L/s (y=133), tall narrow loop -->
+  <path d="M 78 248 C 84 195, 96 133, 112 133 C 134 133, 195 190, 246 248" fill="none" stroke="#3A5A78" stroke-width="2.6" />
+  <path d="M 246 248 C 228 302, 108 305, 78 248" fill="none" stroke="#3A5A78" stroke-width="1.8" stroke-dasharray="3,2" />
+  <text x="255" y="128" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#3A5A78">zúžená smyčka</text>
+  <line x1="252" y1="126" x2="150" y2="156" stroke="#3A5A78" stroke-width="1" />
+
+  <!-- RIGHT PANEL: Comparison Cards -->
+  <!-- Card 1: Normal -->
+  <rect x="476" y="56" width="226" height="92" rx="6" fill="#F4EFE6" stroke="#556B4D" stroke-width="1.4" />
+  <line x1="488" y1="74" x2="514" y2="74" stroke="#556B4D" stroke-width="3" />
+  <text x="522" y="78" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#556B4D">Normální křivka</text>
+  <text x="488" y="96" font-family="Georgia, serif" font-size="9.2" fill="#1D1A16">• FVC ≈ 100 %, FEV₁ ≈ 100 %</text>
+  <text x="488" y="111" font-family="Georgia, serif" font-size="9.2" fill="#1D1A16">• FEV₁/FVC ≥ 0,75–0,80</text>
+  <text x="488" y="126" font-family="Georgia, serif" font-size="9.2" fill="#5A5449">• Ostrý vrchol PEF, plynulý lineární</text>
+  <text x="495" y="138" font-family="Georgia, serif" font-size="9.2" fill="#5A5449">pokles bez prohnutí k ose V</text>
+
+  <!-- Card 2: Obstructive -->
+  <rect x="476" y="160" width="226" height="104" rx="6" fill="#F4EFE6" stroke="#8D4B3F" stroke-width="1.4" />
+  <line x1="488" y1="178" x2="514" y2="178" stroke="#8D4B3F" stroke-width="3" />
+  <text x="522" y="182" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">Obstrukční porucha</text>
+  <text x="488" y="200" font-family="Georgia, serif" font-size="9.2" fill="#1D1A16">• FEV₁ ↓↓, FVC normální či mírně ↓</text>
+  <text x="488" y="215" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#8D4B3F">• FEV₁/FVC &lt; 0,70 (&lt; 70 %)</text>
+  <text x="488" y="230" font-family="Georgia, serif" font-size="9.2" fill="#5A5449">• Snížený PEF, konkávní „lžičkovité“</text>
+  <text x="495" y="242" font-family="Georgia, serif" font-size="9.2" fill="#5A5449">prohnutí výdechové větve</text>
+  <text x="488" y="256" font-family="Georgia, serif" font-size="8.8" font-style="italic" fill="#787063">Příklady: astma, CHOPN, CF</text>
+
+  <!-- Card 3: Restrictive -->
+  <rect x="476" y="276" width="226" height="98" rx="6" fill="#F4EFE6" stroke="#3A5A78" stroke-width="1.4" />
+  <line x1="488" y1="294" x2="514" y2="294" stroke="#3A5A78" stroke-width="3" />
+  <text x="522" y="298" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#3A5A78">Restrikční porucha</text>
+  <text x="488" y="316" font-family="Georgia, serif" font-size="9.2" fill="#1D1A16">• FVC ↓↓, FEV₁ ↓, TLC ↓↓</text>
+  <text x="488" y="331" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#3A5A78">• FEV₁/FVC normální nebo zvýšený</text>
+  <text x="488" y="346" font-family="Georgia, serif" font-size="9.2" fill="#5A5449">• Zmenšená „úzká“ smyčka (malé FVC)</text>
+  <text x="488" y="362" font-family="Georgia, serif" font-size="8.8" font-style="italic" fill="#787063">Příklady: plicní fibróza, kyfoskolióza</text>
+</svg>

@@ -1,0 +1,420 @@
+{
+  "id": "lpz1-oxymetrie-opticke",
+  "title": "LPZ I: Pulsní oxymetrie (SpO₂), NIRS a optické metody",
+  "items": [
+    {
+      "id": "oxy-seg-1",
+      "type": "segment",
+      "heading": "Historie a klinický význam pulsní oxymetrie (Takuo Aoyagi 1974)",
+      "body": "**Pulsní oxymetrie** je neinvazivní, kontinuální optická metoda pro měření periferní saturace arteriálního hemoglobinu kyslíkem (**$SpO_2$**) a tepové frekvence (**$PR$**). Z pohledu anesteziologie, intenzivní medicíny a biomedicínského inženýrství představovala v 80. letech 20. století skutečný **„game changer“**, který dramaticky snížil perioperační mortalitu způsobenou nerozpoznanou hypoxií.\n\n- **Situace před rokem 1980:** lékaři neměli k dispozici kontinuální neinvazivní monitoraci okysličení krve. Pokles kyslíku u pacienta se často rozpoznal až při rozvoji **cyanózy** (modravého zbarvení kůže a sliznic), která však nastupuje příliš pozdě — vyžaduje koncentraci deoxyhemoglobinu v kapilární krvi alespoň $50\\,\\mathrm{g\\cdot L^{-1}}$, což u zdravého člověka odpovídá poklesu saturace pod $80\\text{–}85\\,\\%$ (u anemických pacientů se cyanóza nemusí objevit vůbec). Do té doby již hrozí ireverzibilní hypoxické poškození mozku.\n- **Průlom Takuo Aoyagiho (1974):** japonský elektroinženýr ve firmě Nihon Kohden původně zkoumal barvivovou diluci na ušním lalůčku pro měření srdečního výdeje. Všiml si, že pulzující arteriální krev ruší statický signál, ale uvědomil si, že právě **poměr pulzujících složek absorpce na dvou vlnových délkách** dokáže eliminovat proměnlivou tloušťku tkáně, pigment i žilní krev a přímo měřit arteriální saturaci. Komerční masové nasazení přišlo počátkem 80. let (přístroje Biox a Nellcor) a od roku 1986 se $SpO_2$ stalo povinným standardem monitorace při celkové anestezii.\n- **Klinický rozsah:** fyziologická hodnota $SpO_2$ u zdravého člověka činí **$97\\text{–}99\\,\\%$** (klinická norma $\\ge 95\\,\\%$) s typickou přesností měření **$\\pm 2\\,\\%$** v rozmezí $70\\text{–}100\\,\\%$. Metoda je dnes standardní součástí každého monitoru vitálních funkcí na ARO, JIP, operačních sálech, v urgentní medicíně, neonatologii, spánkové medicíně i domácí péči."
+    },
+    {
+      "id": "oxy-seg-2",
+      "type": "segment",
+      "heading": "Fyziologie transportu kyslíku: plazma vs. vazba na hemoglobin",
+      "body": "Tkáně lidského organismu potřebují nepřetržitou dodávku kyslíku pro **aerobní metabolismus** (oxidativní fosforylaci v mitochondriích). Bez kyslíku se zastaví tvorba **ATP**, na němž závisí aktivní transport iontů přes membrány ($\\mathrm{Na^+/K^+}$-ATPáza), činnost neuronů, kontrakce myokardu i syntéza bílkovin. V klinice je nutné rozlišovat **hypoxémii** (snížený parciální tlak nebo obsah kyslíku v arteriální krvi) od **hypoxie** (nedostatek kyslíku nebo neschopnost jeho využití přímo na úrovni tkání a buněk).\n\nKyslík je v krvi transportován ve dvou formách:\n\n- **Fyzikálně rozpuštěný v krevní plazmě (~1,5–2 % celkového $O_2$):** množství rozpuštěného kyslíku je podle **Henryho zákona** přímo úměrné parciálnímu tlaku kyslíku $pO_2$ ($0{,}03\\,\\mathrm{mL\\,O_2\\cdot L^{-1}\\cdot mmHg^{-1}}$). Normální arteriální $PaO_2$ je **$75\\text{–}108\\,\\mathrm{mmHg}$** ($10{,}0\\text{–}14{,}4\\,\\mathrm{kPa}$). Přestože rozpuštěná frakce tvoří jen necelá $2\\,\\%$ celkového obsahu, právě **$pO_2$ je klíčovou hnací silou difuze** kyslíku přes alveolokapilární membránu do krve a z kapilár do buněk.\n- **Chemicky vázaný na hemoglobin (~98–98,5 % celkového $O_2$):** každý erytrocyt obsahuje přibližně **$270\\text{ milionů}$ molekul hemoglobinu**. Molekula hemoglobinu je tetramer složený ze **4 globinových řetězců**, z nichž každý nese jednu hemovou skupinu s centrálním **dvojmocným železnatým iontem $\\mathrm{Fe}^{2+}$**. Každý iont $\\mathrm{Fe}^{2+}$ reverzibilně váže jednu molekulu $O_2$ (bez oxidace železa — jde o *oxygenaci*, nikoli oxidaci), takže jedna molekula Hb přenese až **$4$ molekuly $O_2$**.\n\nCelkový obsah kyslíku v arteriální krvi ($C_aO_2$) popisuje rovnice (Hüfnerovo číslo činí **$1{,}34\\,\\mathrm{mL\\,O_2\\cdot g^{-1}\\,Hb}$**, při průměrné koncentraci $c_{Hb} \\approx 150\\text{–}156\\,\\mathrm{g\\cdot L^{-1}}$):\n\n$$C_aO_2 = (1{,}34 \\cdot c_{Hb} \\cdot SaO_2) + (0{,}0031 \\cdot PaO_2)$$\n\nKyslík fyzikálně rozpuštěný v plazmě není součástí saturace $SpO_2$ — ta udává výhradně procento obsazení vazebných míst na hemoglobinu. Při těžké anémii může být $SpO_2$ zcela normální ($99\\,\\%$), přestože celková transportní kapacita krve $C_aO_2$ je kriticky snížená."
+    },
+    {
+      "id": "oxy-quiz-1",
+      "type": "quiz",
+      "question": "Jaký je hlavní fyziologický rozdíl mezi arteriálním parciálním tlakem kyslíku ($PaO_2$) a saturací hemoglobinu ($SpO_2$)?",
+      "options": [
+        "$PaO_2$ udává celkovou koncentraci hemoglobinu v erytrocytech, zatímco $SpO_2$ vyjadřuje množství kyslíku rozpuštěného přímo v krevní plazmě.",
+        "$PaO_2$ odráží fyzikálně rozpuštěný kyslík tvořící hnací sílu difuze, zatímco $SpO_2$ udává procento vazebných míst hemoglobinu obsazených $O_2$.",
+        "$PaO_2$ vyjadřuje podíl kyslíku vázaného na trojmocné železo $\\mathrm{Fe}^{3+}$, zatímco $SpO_2$ měří celkovou spotřebu kyslíku v mitochondriích buněk.",
+        "$PaO_2$ stanovuje rychlost přenosu kyslíku přes buněčnou membránu, zatímco $SpO_2$ vyjadřuje celkový objemový obsah kyslíku v jednom litru krve."
+      ],
+      "correctIndex": 1,
+      "explanation": "Přibližně 98 % kyslíku je vázáno na hemoglobin (vyjádřeno saturací $SpO_2$ / $SaO_2$), zatímco jen asi 1,5–2 % je fyzikálně rozpuštěno v plazmě úměrně parciálnímu tlaku $PaO_2$ (Henryho zákon). $PaO_2$ je však rozhodující hnací silou difuze kyslíku přes membrány."
+    },
+    {
+      "id": "oxy-seg-3",
+      "type": "segment",
+      "heading": "Disociační křivka hemoglobinu (OHDC), P₅₀ a Bohrův efekt",
+      "body": "Vztah mezi parciálním tlakem kyslíku ($pO_2$) a procentuální saturací hemoglobinu ($SaO_2$) není lineární, ale má charakteristický **esovitý (sigmoidní) tvar** označovaný jako **disociační křivka hemoglobinu (OHDC — *Oxyhemoglobin Dissociation Curve*)**. Sigmoidní tvar vzniká díky **pozitivní kooperativitě**: navázání první molekuly $O_2$ na jednu hemovou podjednotku vyvolá konformační změnu celé molekuly Hb (přechod z napjatého T-stavu do relaxovaného R-stavu), čímž výrazně zvýší afinitu zbývajících podjednotek pro další molekuly $O_2$.\n\n- **Plochá horní část křivky ($pO_2 > 60\\,\\mathrm{mmHg}$):** představuje bezpečnostní rezervu v plicích — i při poklesu $PaO_2$ ze $100$ na $60\\,\\mathrm{mmHg}$ klesá saturace jen mírně (ze $\\sim 98\\,\\%$ na $\\sim 90\\,\\%$). Zároveň však znamená, že $SpO_2$ je v horní oblasti málo citlivé na časný pokles $PaO_2$ i na hyperoxii.\n- **Strmá střední část ($pO_2 \\approx 15\\text{–}40\\,\\mathrm{mmHg}$):** v periferních tkáních vede již malý pokles $pO_2$ k masivnímu uvolnění kyslíku z hemoglobinu pro buněčný metabolismus.\n- **Parametr $P_{50}$:** parciální tlak kyslíku, při němž je hemoglobin nasycen přesně z **$50\\,\\%$**. U zdravého dospělého člověka při fyziologických podmínkách ($\\mathrm{pH} = 7{,}40$, $T = 37\\,^\\circ\\mathrm{C}$, $pCO_2 = 40\\,\\mathrm{mmHg}$) činí **$P_{50} \\approx 26\\text{–}27\\,\\mathrm{mmHg}$** ($3{,}5\\text{–}3{,}6\\,\\mathrm{kPa}$).\n\nAfinita hemoglobinu ke kyslíku je dynamická a reaguje na aktuální metabolické nároky tkání:\n\n- **Posun křivky doprava ($\\uparrow P_{50}$, nižší afinita — snazší uvolňování $O_2$ do tkání):** nastává při **poklesu $\\mathrm{pH}$ (acidóze)**, **zvýšení $pCO_2$** (tento vliv $\\mathrm{pH}$ a $CO_2$ se nazývá **Bohrův efekt**), **zvýšení teploty ($\\uparrow T$)** a **zvýšení koncentrace 2,3-bisfosfoglycerátu (2,3-BPG / 2,3-DPG)** v erytrocytech (např. při chronické hypoxii či ve vysoké nadmořské výšce).\n- **Posun křivky doleva ($\\downarrow P_{50}$, vyšší afinita — pevnější vazba $O_2$):** nastává při **alkalóze ($\\uparrow \\mathrm{pH}$)**, **hypokapnii ($\\downarrow pCO_2$)**, **hypotermii ($\\downarrow T$)**, **poklesu 2,3-BPG** (např. ve skladovaných krevních konzervách), při přítomnosti **fetálního hemoglobinu (HbF)** ($P_{50} \\approx 19\\,\\mathrm{mmHg}$, aby plod dokázal přebírat kyslík z mateřské krve v placentě) a při otravě oxidem uhelnatým (**COHb**).",
+      "image": {
+        "src": "images/oxy-ohdc-spektra.svg",
+        "alt": "Dvojpanelové schéma: vlevo disociační křivka hemoglobinu OHDC s posuny doleva a doprava a hodnotou P50, vpravo molární absorpční spektra HbO2, HHb, COHb a MetHb s vlnovými délkami 660, 805 a 940 nm",
+        "caption": "Obr. 1. Vlevo: sigmoidní disociační křivka hemoglobinu (OHDC) s fyziologickou hodnotou P₅₀ ≈ 27 mmHg a posuny afinity. Vpravo: molární absorpční spektra derivátů Hb v červené a NIR oblasti."
+      }
+    },
+    {
+      "id": "oxy-seg-4",
+      "type": "segment",
+      "heading": "Deriváty hemoglobinu, dyshemoglobiny a funkční vs. frakční saturace",
+      "body": "V lidské krvi se nevyskytují pouze dvě fyziologické formy hemoglobinu schopné reverzibilně přenášet kyslík, ale i patologické či speciální deriváty (**dyshemoglobiny**), které zásadně ovlivňují přesnost měření saturace:\n\n- **Oxyhemoglobin ($HbO_2$):** hemoglobin s navázaným kyslíkem na $\\mathrm{Fe}^{2+}$ (jasně červená arteriální krev).\n- **Deoxyhemoglobin ($HHb$, redukovaný Hb):** hemoglobin po uvolnění kyslíku, stále se železnatým iontem $\\mathrm{Fe}^{2+}$ (tmavě červenofialová žilní krev).\n- **Karboxyhemoglobin ($COHb$):** vzniká navázáním oxidu uhelnatého ($CO$) na $\\mathrm{Fe}^{2+}$ místo kyslíku. $CO$ má zhruba **$200\\text{–}300\\times$ vyšší afinitu** k hemoglobinu než $O_2$, blokuje vazebná místa a navíc posouvá OHDC zbývajících podjednotek doleva, čímž brání uvolňování kyslíku v tkáních (zdroj: požáry, výfukové plyny, vadná topidla, kuřáci).\n- **Methemoglobin ($MetHb$):** vzniká **oxidací železnatého iontu $\\mathrm{Fe}^{2+}$ na trojmocný železitý iont $\\mathrm{Fe}^{3+}$**, který **nedokáže vázat kyslík** (fyziologicky do $1\\text{–}2\\,\\%$). Patologický vzestup vyvolávají lokální anestetika (benzokain, prilokain), nitráty a dusitany (kontaminovaná studniční voda u kojenců), dapson či genetické deficity enzymu MetHb-reduktázy.\n- **Sulfhemoglobin ($SulfHb$):** vzácný ireverzibilní derivát s navázanou sírou (některé sulfonamidy), rovněž nepřenáší $O_2$.\n- **Karbaminohemoglobin ($HbCO_2$):** fyziologická forma pro transport části $CO_2$ — oxid uhličitý se **neváže na železo hemu**, ale na koncové aminoskupiny globinu, a proto optické měření $SpO_2$ prakticky neovlivňuje.\n\nZ rozlišení funkčních a nefunkčních forem vyplývají dvě odlišné definice saturace:\n\n$$SaO_{2,\\text{funkční}} = \\frac{[HbO_2]}{[HbO_2] + [HHb]} \\cdot 100\\,\\%$$\n\n$$SaO_{2,\\text{frakční}} = \\frac{[HbO_2]}{[HbO_2] + [HHb] + [COHb] + [MetHb]} \\cdot 100\\,\\%$$\n\nKlasický **dvouvlnový pulsní oxymetr** dokáže ze dvou rovnic (pro dvě vlnové délky) určit pouze poměr dvou neznámých, a tedy odhaduje **funkční saturaci** za předpokladu nulové koncentrace dyshemoglobinů. Skutečnou **frakční saturaci** určí až vícevlnový laboratorní CO-oxymetr nebo vícevlnový pulzní CO-oxymetr."
+    },
+    {
+      "id": "oxy-quiz-2",
+      "type": "quiz",
+      "question": "Pacient má laboratorní CO-oxymetrií stanoveno $70\\,\\%$ $HbO_2$, $10\\,\\%$ $HHb$ a $20\\,\\%$ $COHb$ (při $0\\,\\%$ $MetHb$). Jaké jsou hodnoty jeho frakční a funkční saturace?",
+      "options": [
+        "Frakční saturace činí $87{,}5\\,\\%$ a funkční saturace činí $70{,}0\\,\\%$, protože $COHb$ se přičítá do čitatele funkční rovnice.",
+        "Frakční saturace činí $77{,}8\\,\\%$ a funkční saturace činí $90{,}0\\,\\%$, protože $COHb$ vyřazuje ze vzorce pouze deoxyhemoglobin.",
+        "Frakční saturace činí $80{,}0\\,\\%$ a funkční saturace činí $87{,}5\\,\\%$, protože čitatel zahrnuje součet $HbO_2$ a $HHb$.",
+        "Frakční saturace činí $70{,}0\\,\\%$ a funkční saturace činí $87{,}5\\,\\%$, protože funkční saturace nebere dyshemoglobiny v potaz."
+      ],
+      "correctIndex": 3,
+      "explanation": "Frakční saturace dělí $HbO_2$ celkovým hemoglobinem: $70 / (70 + 10 + 20) = 70{,}0\\,\\%$. Funkční saturace uvažuje jen funkční formy schopné vázat kyslík: $70 / (70 + 10) = 70/80 = 87{,}5\\,\\%$. (Klasický 2-vlnový oxymetr přitom ukáže ještě více, blízko $90\\,\\%$, protože si $COHb$ splete s $HbO_2$.)"
+    },
+    {
+      "id": "oxy-seg-5",
+      "type": "segment",
+      "heading": "Spektrofotometrie a Beer–Lambertův zákon (a jeho limity v tkáni)",
+      "body": "Fyzikálním základem pulsní oxymetrie je **spektrofotometrie** — optická analýza koncentrace látek na základě selektivního pohlcování (absorpce) elektromagnetického záření na různých vlnových délkách $\\lambda$. Prochází-li monochromatický paprsek o vstupní intenzitě $I_0$ homogenním, nekalým roztokem o tloušťce (optické dráze) $d$ obsahujícím absorbující látku o molární koncentraci $c$, klesá výstupní intenzita $I$ exponenciálně podle **Beer–Lambertova zákona**:\n\n$$I = I_0 \\cdot e^{-\\varepsilon(\\lambda) \\cdot c \\cdot d} \\qquad \\text{(resp. } I = I_0 \\cdot 10^{-\\varepsilon_{10}(\\lambda) \\cdot c \\cdot d}\\text{)}$$\n\nkde $\\varepsilon(\\lambda)$ je **molární extinkční (absorpční) koeficient** specifický pro danou látku a vlnovou délku $\\lambda$. Z poměru výstupní a vstupní intenzity definujeme **transmitanci ($T$)** a **absorbanci ($A$)**:\n\n$$T = \\frac{I}{I_0}, \\qquad A = -\\ln T = \\varepsilon(\\lambda) \\cdot c \\cdot d \\quad \\text{(v dekadickém tvaru } A = -\\log_{10} T\\text{)}$$\n\nPro směs dvou látek ($HbO_2$ a $HHb$) v ideálním roztoku je celková absorbance jednoduše lineárním součtem obou příspěvků: $A(\\lambda) = [\\varepsilon_{HbO_2}(\\lambda) c_{HbO_2} + \\varepsilon_{HHb}(\\lambda) c_{HHb}] \\cdot d$.\n\n**Proč čistý Beer–Lambertův zákon v živé lidské tkáni nestačí?**\n\n- **Mnohonásobný rozptyl světla:** biologická tkáň (kůže, podkoží, erytrocyty) je silně opticky nehomogenní a zakalené prostředí. Fotony se nešíří po přímce, ale podléhají mnohonásobnému rozptylu (Mieův a Rayleighův rozptyl), takže **skutečná optická dráha je výrazně delší** než geometrická tloušťka prstu $d$ a není přesně známá.\n- **Neznámé a proměnné absorbéry:** vedle arteriálního hemoglobinu světlo pohlcuje melanin, žilní krev, voda, tkáňové proteiny a kost, přičemž tloušťka prstu i vlnová délka LED diod se kus od kusu mírně liší.\n- **Důsledek:** analytický výpočet $SpO_2$ přímo z Beer–Lambertova zákona by vykazoval systematickou chybu. Výrobci proto používají **empirickou kalibrační křivku** získanou přímým srovnáním s laboratorní analýzou arteriálních krevních plynů ($SaO_2$)."
+    },
+    {
+      "id": "oxy-seg-6",
+      "type": "segment",
+      "heading": "Absorpční spektra hemoglobinu a volba vlnových délek (660 nm vs. 940 nm)",
+      "body": "Abychom ze dvou optických měření dokázali s maximální citlivostí určit poměr oxyhemoglobinu ($HbO_2$) a deoxyhemoglobinu ($HHb$), musíme zvolit **dvě vlnové délky**, při nichž se jejich molární extinkční koeficienty $\\varepsilon(\\lambda)$ **výrazně a opačným směrem liší**, a zároveň v oblasti, kde světlo dobře proniká lidskou tkání (tzv. **optické / terapeutické okno** přibližně $650\\text{–}950\\,\\mathrm{nm}$).\n\nStandardní dvouvlnové pulsní oxymetry používají kombinaci dvou polovodičových LED diod:\n\n- **Červené světlo ($\\lambda_1 \\approx 660\\,\\mathrm{nm}$):** v této oblasti má **deoxyhemoglobin ($HHb$) přibližně $10\\times$ vyšší absorpci** než oxyhemoglobin ($HbO_2$). Čím méně je krev okysličená, tím více červeného světla pohltí (a proto je žilní krev tmavší a méně červená než arteriální).\n- **Blízké infračervené světlo ($\\lambda_2 \\approx 940\\,\\mathrm{nm}$, někdy $905\\text{–}940\\,\\mathrm{nm}$):** zde je poměr obrácený — **oxyhemoglobin ($HbO_2$) absorbuje silněji** než deoxyhemoglobin ($HHb$).\n- **Izobestický bod ($\\lambda \\approx 805\\,\\mathrm{nm}$, v literatuře $800\\text{–}805\\,\\mathrm{nm}$):** vlnová délka, při které se absorpční křivky $HbO_2$ a $HHb$ protínají ($\\varepsilon_{HbO_2} = \\varepsilon_{HHb}$). Absorbance v izobestickém bodě nezávisí na stupni okysličení, ale pouze na **celkové koncentraci hemoglobinu** (objemu krve). V pulsní oxymetrii se proto leží-li obě pracovní vlnové délky po opačných stranách izobestického bodu maximalizuje kontrast měření.\n\n**Proč se nepoužívají kratší ani delší vlnové délky?**\n\n- **Kratší vlnové délky ($\\lambda < 600\\,\\mathrm{nm}$, zelená/modrá oblast):** hemoglobin i melanin zde mají o několik řádů vyšší absorpci, takže světlo proniká jen do zlomku milimetru pod kůži a neprojde skrz prst (zelené LED $525\\,\\mathrm{nm}$ se proto používají jen v reflexních chytrých hodinkách pro měření tepu PPG, nikoli pro transmisní $SpO_2$).\n- **Delší vlnové délky ($\\lambda \\ge 980\\text{–}1000\\,\\mathrm{nm}$):** prudce narůstá **absorpce vodou**, která tvoří většinu tkáně — signál je velmi slabý, zašuměný a navíc jsou LED i křemíkové fotodetektory nad $1000\\,\\mathrm{nm}$ méně účinné a dražší."
+    },
+    {
+      "id": "oxy-quiz-3",
+      "type": "quiz",
+      "question": "Jaký je hlavní fyzikální důvod, proč standardní pulsní oxymetr používá dvojici vlnových délek $660\\,\\mathrm{nm}$ a $940\\,\\mathrm{nm}$ a ne například $520\\,\\mathrm{nm}$ nebo $1050\\,\\mathrm{nm}$?",
+      "options": [
+        "V okně $660\\text{–}940\\,\\mathrm{nm}$ světlo prochází tkání a $HHb$ s $HbO_2$ mají opačný poměr absorpcí, zatímco pod $600\\,\\mathrm{nm}$ pohlcuje melanin a nad $980\\,\\mathrm{nm}$ voda.",
+        "Vlnové délky $660\\,\\mathrm{nm}$ a $940\\,\\mathrm{nm}$ leží přesně v izobestickém bodě hemoglobinu, kde jsou extinkční koeficienty obou forem totožné a nezávisí na průtoku krve.",
+        "Při $660\\,\\mathrm{nm}$ absorbuje světlo výhradně krevní plazma a při $940\\,\\mathrm{nm}$ výhradně kostní tkáň, takže jejich odečtením lze izolovat čistý arteriální pulzní signál.",
+        "Krátké vlnové délky pod $600\\,\\mathrm{nm}$ vyvolávají tepelné popálení kůže a delší vlnové délky nad $1000\\,\\mathrm{nm}$ nedokážou v živé tkáni podléhat žádnému optickému rozptylu."
+      ],
+      "correctIndex": 0,
+      "explanation": "V optickém okně tkáně ($650\\text{–}950\\,\\mathrm{nm}$) světlo dobře proniká prstem a po obou stranách izobestického bodu ($805\\,\\mathrm{nm}$) má $HHb$ a $HbO_2$ opačný poměr absorpce (při $660\\,\\mathrm{nm}$ dominuje $HHb$, při $940\\,\\mathrm{nm}$ dominuje $HbO_2$). Pod $600\\,\\mathrm{nm}$ je absorpce příliš vysoká a nad $980\\,\\mathrm{nm}$ silně pohlcuje voda."
+    },
+    {
+      "id": "oxy-seg-7",
+      "type": "segment",
+      "heading": "Separace pulzující (AC) a statické (DC) složky absorpce a fotopletysmografie",
+      "body": "Prochází-li světlo prstem nebo ušním lalůčkem, celková absorbance se skládá ze dvou časově odlišných komponent, jejichž oddělení je genialitou metody pulsní oxymetrie:\n\n- **Statická (stejnosměrná) složka $DC$:** tvoří přibližně **$95\\text{–}99\\,\\%$** celkové absorpce. Zahrnuje pohlcování a rozptyl v **kůži, podkoží, kosti, pigmentu, nepulzující žilní krvi** a v **diastolickém (stálém) objemu arteriální krve**. Tato složka se v průběhu jednoho srdečního cyklu nemění.\n- **Pulzující (střídavá) složka $AC$:** tvoří pouze **$1\\text{–}5\\,\\%$** celkového signálu. Je způsobena cyklickým **systolickým rozepnutím arteriol a drobných tepen** při průchodu arteriální pulzní vlny, kdy krátkodobě vzroste objem arteriální krve (a tedy i optická dráha $\\Delta d$) v prosvěcované tkáni. V systole je absorpce nejvyšší (intenzita dopadající na fotodiodu nejnižší), v diastole je tomu naopak.\n\nInvertovaný časový průběh této $AC$ složky vytváří **fotopletysmografickou křivku ($Pleth$ / PPG)**, která poskytuje kromě samotného $SpO_2$ další důležité klinické parametry:\n\n- **Tepová frekvence ($PR$ — *Pulse Rate*):** určena ze vzdálenosti po sobě jdoucích systolických vrcholů $Pleth$ křivky (pozor: při periferním pulzovém deficitu, např. u fibrilace síní, může být $PR$ nižší než elektrická $HR$ z EKG!).\n- **Perfuzní index ($PI$):** poměr pulzující a statické složky infračerveného signálu $PI = (AC_{IR} / DC_{IR}) \\cdot 100\\,\\%$ (typicky $0{,}02\\text{–}20\\,\\%$). Odráží sílu periferního prokrvení v místě senzoru — velmi nízké $PI$ ($< 0{,}5\\,\\%$) varuje před vazokonstrikcí či šokem a nižší spolehlivostí $SpO_2$.\n- **Index variability pletysmogramu ($PVI$):** měří dynamické respirační kolísání $PI$ během umělé plicní ventilace a slouží jako neinvazivní ukazatel odpovědi pacienta na podání tekutin (*fluid responsiveness*)."
+    },
+    {
+      "id": "oxy-seg-8",
+      "type": "segment",
+      "heading": "Poměr modulací R a empirická kalibrační křivka SpO₂ = f(R)",
+      "body": "Aby byl výpočet nezávislý na absolutní svítivosti obou LED diod, na tloušťce a barvě prstu i na statické absorpci tkáně a žilní krve, oxymetr nejprve pro každou vlnovou délku **normalizuje** pulzující složku $AC$ jejím podílem ke statické složce $DC$ a poté vypočte **poměr modulací $R$** (*Ratio of Ratios*):\n\n$$R = \\frac{AC_{660} / DC_{660}}{AC_{940} / DC_{940}} \\approx \\frac{\\ln(I_{\\min,660} / I_{\\max,660})}{\\ln(I_{\\min,940} / I_{\\max,940})}$$\n\nJak roste podíl deoxyhemoglobinu ($HHb$), roste absorpce červeného světla ($AC_{660}/DC_{660}$) a klesá absorpce infračerveného světla ($AC_{940}/DC_{940}$), takže **poměr $R$ s klesající saturací roste**. Převod hodnoty $R$ na výsledné $SpO_2$ provádí mikroprocesor pomocí **empirické kalibrační křivky $SpO_2 = f(R)$** uložené ve vyhledávací tabulce (*look-up table*) přístroje. Orientačně platí lineární aproximace $SpO_2 \\approx 110 - 25 \\cdot R\\,(\\%)$ s klíčovými záchytnými body:\n\n- **$R \\approx 0{,}4\\text{–}0{,}5 \\longrightarrow SpO_2 \\approx 100\\,\\%$** (čistý oxyhemoglobin, minimální pulzace v červeném pásmu).\n- **$R \\approx 1{,}0 \\longrightarrow SpO_2 \\approx 85\\,\\%$** (stejná relativní modulace v červeném i infračerveném kanálu — kritický bod u methemoglobinemie!).\n- **$R \\approx 2{,}0 \\longrightarrow SpO_2 \\approx 50\\,\\%$** (silná pulzace absorpce v červeném pásmu, těžká hypoxémie).\n\n**Etické omezení kalibrace pod 70–80 %:** kalibrační křivka se vytváří desaturačními studiemi na zdravých dobrovolnících, kteří dýchají směsi se sníženým obsahem kyslíku, přičemž se současně odebírá arteriální krev pro referenční laboratorní CO-oxymetrii ($SaO_2$). Ze zásadních **etických a bezpečnostních důvodů** nelze zdravé dobrovolníky vystavovat hluboké hypoxémii pod $70\\text{–}80\\,\\%$. Pod touto hranicí jsou proto kalibrační křivky **extrapolovány** (případně doplněny historickými daty z 80. let, optickými fantomy či zvířecími modely), kvůli čemuž pod $70\\,\\%$ výrazně roste chyba měření (často $\\pm 4\\text{–}5\\,\\%$ i více).",
+      "image": {
+        "src": "images/oxy-ac-dc-kalibrace.svg",
+        "alt": "Dvojpanelové schéma: vlevo časový průběh absorpce světla tkání s rozdělením na statickou DC a pulzující AC složku, vpravo empirická kalibrační křivka SpO2 = f(R) se zónou extrapolace pod 70 %",
+        "caption": "Obr. 2. Vlevo: vrstvený model absorpce světla v tkáni (statická složka DC vs. pulzující arteriální složka AC). Vpravo: empirická kalibrační křivka SpO₂ = f(R) v porovnání s teorií Beer–Lambertova zákona."
+      }
+    },
+    {
+      "id": "oxy-quiz-4",
+      "type": "quiz",
+      "question": "Proč pulsní oxymetr při výpočtu poměru modulací $R$ dělí každou střídavou složku $AC$ její vlastní stejnosměrnou složkou $DC$?",
+      "options": [
+        "Aby se zesílila absorpce žilní krve a umožnil se přímý výpočet smíšené žilní saturace bez nutnosti kalibrace.",
+        "Aby se kompenzoval Bohrův efekt a automaticky se přepočetla teplota tkáně na referenčních $37\\,^\\circ\\mathrm{C}$.",
+        "Aby se eliminoval vliv rozdílné intenzity obou LED diod, proměnlivé tloušťky prstu a statické absorpce tkání.",
+        "Aby se oddělil karboxyhemoglobin od oxyhemoglobinu bez nutnosti přidávat do senzoru další vlnové délky."
+      ],
+      "correctIndex": 2,
+      "explanation": "Normalizace $AC_{660}/DC_{660}$ a $AC_{940}/DC_{940}$ vyruší neznámou vstupní intenzitu obou LED diod, citlivost fotodiody, rozdílnou tloušťku tkáně i statickou absorpci kůže, kosti a žilní krve, takže výsledné $R$ závisí primárně na saturaci arteriální krve."
+    },
+    {
+      "id": "oxy-quiz-5",
+      "type": "quiz",
+      "question": "Proč mají všechny klinické pulsní oxymetry výrazně vyšší nejistotu měření při hodnotách $SpO_2$ pod $70\\,\\%$?",
+      "options": [
+        "Protože pod $70\\,\\%$ mizí arteriální pulzní vlna a fotodioda zachytává pouze statickou absorpci lebeční kosti.",
+        "Protože u zdravých dobrovolníků nelze z etických důvodů navozovat hlubokou hypoxémii a křivka je zde extrapolována.",
+        "Protože při saturaci pod $70\\,\\%$ se izobestický bod hemoglobinu posouvá na $940\\,\\mathrm{nm}$ a infračervená LED selhává.",
+        "Protože pod $70\\,\\%$ přestává platit Henryho zákon a většina kyslíku se uvolňuje z krevní plazmy do podkožní tkáně."
+      ],
+      "correctIndex": 1,
+      "explanation": "Empirická kalibrace oxymetrů se provádí na zdravých dobrovolnících v bezpečném rozmezí (typicky $70\\text{–}100\\,\\%$, dnes často od $80\\,\\%$). Pod $70\\,\\%$ by desaturační studie ohrožovaly zdraví a mozek dobrovolníků, takže kalibrační křivka je pouze extrapolována a chyba měření roste."
+    },
+    {
+      "id": "oxy-seg-9",
+      "type": "segment",
+      "heading": "Konstrukce SpO₂ senzoru a časové multiplexování LED",
+      "body": "Srdcem každého klasického $SpO_2$ senzoru jsou **dvě světelné diody (LED)** — červená ($660\\,\\mathrm{nm}$) a infračervená ($940\\,\\mathrm{nm}$) — a pouze **jediná širokopásmová křemíková fotodioda (PD)**, která je citlivá na celé viditelné i blízké infračervené spektrum. Protože jedna fotodioda sama o sobě nerozliší vlnovou délku dopadajícího fotonu, řeší se oddělení obou kanálů i potlačení rušivého okolního světla pomocí **časového multiplexování (TDM — *Time-Division Multiplexing*)**.\n\nŘídicí elektronika oxymetru přepíná LED diody vysokou frekvencí (typicky **$400\\text{–}1000\\,\\mathrm{Hz}$**, tedy mnohonásobně rychleji než srdeční tep i síťové blikání zářivek $50/60\\,\\mathrm{Hz}$) v opakujícím se čtyřfázovém cyklu:\n\n- **Fáze 1 (Červená LED zapnuta):** fotodioda změří součet signálu červeného světla a okolního světla: $I_1 = I_{660} + I_{\\text{okolí}}$.\n- **Fáze 2 (Tma — obě LED vypnuty):** fotodioda změří čisté okolní (ambientní) světlo pronikající do senzoru: $I_2 = I_{\\text{okolí}}$.\n- **Fáze 3 (Infračervená LED zapnuta):** fotodioda změří součet infračerveného a okolního světla: $I_3 = I_{940} + I_{\\text{okolí}}$.\n- **Fáze 4 (Tma — obě LED vypnuty):** opětovné změření okolního světla $I_4 = I_{\\text{okolí}}$ pro kontrolu rychlých změn osvětlení.\n\nDemultiplexor a obvod typu *sample-and-hold* následně z každého cyklu odečtou fázi tmy ($I_{\\text{čisté, }660} = I_1 - I_2$ a $I_{\\text{čisté, }940} = I_3 - I_4$) a rekonstruují dva oddělené spojité signály pro červený a infračervený kanál. Moderní přístroje navíc automaticky regulují napájecí proud LED diod (*AGC — Automatic Gain Control*), aby se fotodioda nepřesytila u tenkého prstu novorozence a zároveň měla dostatečný odstup signálu od šumu u silného prstu dospělého. Každý senzor obsahuje také **identifikační rezistor (nebo paměťový čip)**, který přístroji sdělí přesnou střední vlnovou délku použitých LED diod pro výběr správné kalibrační křivky."
+    },
+    {
+      "id": "oxy-seg-10",
+      "type": "segment",
+      "heading": "Transmisní vs. reflexní SpO₂ senzory a místa aplikace",
+      "body": "Podle vzájemného prostorového uspořádání LED diod a fotodiody rozdělujeme $SpO_2$ senzory do dvou konstrukčních kategorií:\n\n- **Transmisní senzory (průchozí):** LED diody a fotodioda leží **přesně naproti sobě** a prosvěcují tenkou, dobře prokrvenou část těla — nejčastěji **prst ruky** (klipový nebo samolepicí senzor), **ušní lalůček**, křídlo nosu, u novorozenců **chodidlo či dlaň**. Transmisní geometrie poskytuje nejvyšší odstup signálu od šumu (silnější $AC/DC$ modulace) a je standardem v běžné praxi. Její nevýhodou je náchylnost k selhání při periferní vazokonstrikci (chlad, šok, vazopresory) a delší zpoždění při detekci centrální hypoxie na prstu.\n- **Reflexní senzory (odrazové):** LED diody i fotodioda jsou umístěny **vedle sebe v jedné rovině** a odděleny neprůhlednou optickou clonou, která brání přímému přestupu světla po povrchu kůže. Světlo proniká do podkožního kapilárního řečiště, odráží se (zpětně rozptyluje) zejména od podkladové **kosti** a vrací se zpět k fotodiodě. Typickým místem aplikace je **čelo** (nad obočím, zásobeno větvemi *a. carotis interna* — zachovává prokrvení i při těžké periferní vazokonstrikci a reaguje na desaturaci o $15\\text{–}30\\,\\mathrm{s}$ rychleji než prst!), případně hrudník, záda či obličej u novorozenců a plodu během porodu.\n\nNevýhodou reflexních čelních senzorů je slabší $AC$ složka (větší citlivost na polohu a přítlak) a možnost **žilní pulzace** v povrchových cévách čela, zejména v poloze vleže na zádech nebo v Trendelenburgově poloze — proto se čelní senzory často fixují elastickou čelenkou s definovaným lehkým přítlakem, který žilní pleteň jemně stlačí bez omezení arteriálního průtoku.",
+      "image": {
+        "src": "images/oxy-senzor-multiplex.svg",
+        "alt": "Dvojpanelové schéma: vlevo srovnání transmisního senzoru na prstu a reflexního senzoru na čele, vpravo časový diagram multiplexování LED 660 nm, 940 nm a fáze tmy na jedné fotodiodě",
+        "caption": "Obr. 3. Vlevo: geometrie transmisního a reflexního SpO₂ senzoru. Vpravo: čtyřfázové časové multiplexování (R → TMA → IR → TMA) umožňující použití jedné fotodiody a odečet okolního světla."
+      }
+    },
+    {
+      "id": "oxy-quiz-6",
+      "type": "quiz",
+      "question": "Jakou funkci plní fáze „tma“ (obě LED vypnuty) v časovém multiplexovacím cyklu pulsního oxymetru?",
+      "options": [
+        "Umožňuje fotodiodě přepnout z červeného na infračervené spektrální pásmo změnou vnitřního optického filtru.",
+        "Slouží k pravidelnému chlazení polovodičových LED diod, aby nedocházelo k jejich tepelnému posunu vlnové délky.",
+        "Zajišťuje krátkodobé odkrvení kapilárního řečiště v prstu pro oddělení žilní a arteriální složky pletysmogramu.",
+        "Umožňuje změřit intenzitu okolního světla pronikajícího do fotodiody a matematicky ji odečíst od signálu obou LED."
+      ],
+      "correctIndex": 3,
+      "explanation": "Během fáze tmy nesvítí ani červená, ani infračervená LED, takže fotodioda registruje výhradně rušivé okolní (ambientní) světlo. Jeho okamžité odečtení od fází svitu LED eliminuje vliv osvětlení místnosti i blikání zářivek."
+    },
+    {
+      "id": "oxy-seg-11",
+      "type": "segment",
+      "heading": "Artefakty a klinické chyby SpO₂ I: pohyb a žilní pulzace",
+      "body": "Klasický algoritmus pulsní oxymetrie vychází z kritického předpokladu, že **jedinou pulzující (časově proměnnou) složkou v tkáni je arteriální krev**. Jakákoli situace, která tento předpoklad naruší, vede ke zkreslení výsledku nebo k falešným alarmům.\n\n- **Pohybové artefakty (třes, zimnice, transport, neklid novorozence):** nejčastější příčina falešných alarmů na JIP a v záchranné službě. Při mechanickém pohybu končetiny se jednak mění geometrie senzoru a optická dráha, ale především dochází k **rozvlnění nízkotlaké žilní krve** v tkáni. Protože žilní krev má výrazně nižší saturaci (typicky $65\\text{–}75\\,\\%$) než arteriální krev, klasický oxymetr zamění tento pohybový šum za arteriální $AC$ složku a zobrazí **falešně nízké $SpO_2$** (často směrem k $\\sim 85\\,\\%$, protože mechanický pohyb mění oba kanály podobně a $R \\to 1$).\n- **Patologická žilní pulzace:** žilní krev může pulzovat synchronně se srdeční akcí i v klidu — typicky u **těžké trikuspidální regurgitace**, výrazné pravostranné srdeční insuficience, AV píštěle, příliš těsně utaženého senzoru či čelního senzoru bez kompresní čelenky. Žilní pulzace se sčítá s arteriální a opět způsobuje **podhodnocení $SpO_2$**.\n- **Jak artefakt odhalit v praxi?** Zásadním pravidlem je **vždy kontrolovat kvalitu pletysmografické křivky ($Pleth$)** a **porovnat tepovou frekvenci z oxymetru ($PR$) se srdeční frekvencí z EKG ($HR$)**. Pokud je $Pleth$ chaotická, rozpadlá nebo se $PR$ neshoduje s $HR$ z EKG, zobrazené číselné hodnotě $SpO_2$ nelze důvěřovat."
+    },
+    {
+      "id": "oxy-seg-12",
+      "type": "segment",
+      "heading": "Artefakty a klinické chyby SpO₂ II: hypoperfuze, non-pulzatilní oběh a zpoždění",
+      "body": "Druhou velkou skupinou technicko-fyziologických limitací je oslabení nebo úplná ztráta arteriální pulzní vlny v místě aplikace senzoru:\n\n- **Periferní hypoperfuze a vazokonstrikce:** při šoku (hypovolemickém, kardiogenním), hypotermii, Raynaudově fenoménu, podávání silných vazopresorů (noradrenalin) nebo při nafouknutí manžety tonometru na téže končetině dochází ke stažení periferních arteriol. Amplituda $AC$ složky klesá pod rozlišovací práh přístroje ($PI < 0{,}2\\text{–}0{,}3\\,\\%$), signál se ztrácí v šumu a oxymetr hlásí *„Low Perfusion“*, vynechává měření nebo ukazuje nestabilní hodnoty. Řešením je přemístění senzoru na **centrálněji prokrvené místo** (ušní lalůček, křídlo nosu nebo reflexní čelní senzor).\n- **Non-pulzatilní oběh (kontinuální LVAD / TAH / mimotělní oběh):** pacient s implantovanou dlouhodobou srdeční podporou s kontinuálním průtokem (axiální či centrifugální pumpa) nebo na mimotělním oběhu při kardiochirurgické operaci **nemá arteriální pulzní vlnu** ($AC \\approx 0$). Klasický pulsní oxymetr u takového pacienta **nelze spolehlivě použít** (nezobrazí žádnou hodnotu nebo vypíše chybu), a monitoraci oxygenace je nutné zajistit arteriálními krevními plyny ($SaO_2$) nebo regionální NIRS oxymetrií ($rSO_2$), která na pulzaci nezávisí!\n- **Zpoždění odezvy na periferní hypoxii:** při náhlém přerušení ventilace (apnoe, rozpojení okruhu) se pokles saturace objeví na **prstu ruky se zpožděním $30\\text{–}60\\,\\mathrm{s}$** (při vazokonstrikci a chladu až přes $90\\,\\mathrm{s}$), protože okysličená krev musí nejprve doputovat z plic až do periferie. Ušní lalůček a čelo reagují výrazně rychleji ($\\sim 10\\text{–}20\\,\\mathrm{s}$), přesto je pro okamžitou detekci apnoe a rozpojení dýchacího okruhu nenahraditelná **kapnografie ($EtCO_2$)**."
+    },
+    {
+      "id": "oxy-quiz-7",
+      "type": "quiz",
+      "question": "Pacient má implantovanou mechanickou srdeční náhradu (TAH / LVAD) s plně kontinuálním (nepulzatilním) tokem krve. Jak se zachová standardní pulsní oxymetr na jeho prstu?",
+      "options": [
+        "Oxymetr nebude schopen spolehlivě změřit $SpO_2$, protože pro oddělení arteriální krve nezbytně vyžaduje pulzující složku $AC$.",
+        "Oxymetr změří $SpO_2$ s ještě vyšší přesností než u zdravého pacienta, protože nepřítomnost pulzace eliminuje pohybové artefakty.",
+        "Oxymetr zobrazí trvale hodnotu $85\\,\\%$, protože nepřítomnost pulzace vyrovnává stejnosměrnou složku $DC$ na obou vlnových délkách.",
+        "Oxymetr automaticky přejde do režimu měření parciálního tlaku kyslíku $PaO_2$ z čistě statické absorpce tkáňových kapilár."
+      ],
+      "correctIndex": 0,
+      "explanation": "Pulsní oxymetrie potřebuje periodické objemové změny arteriální krve (složku $AC$), aby odlišila arteriální krev od žilní krve a tkáně. Při čistě kontinuálním průtoku je $AC \\approx 0$ a klasický pulsní oxymetr selhává (zde se uplatní ABR nebo NIRS)."
+    },
+    {
+      "id": "oxy-seg-13",
+      "type": "segment",
+      "heading": "Artefakty a klinické chyby SpO₂ III: otrava CO, MetHb a histotoxická hypoxie",
+      "body": "Nejbezpečnostněji kritickou slabinou klasického dvouvlnového pulsního oxymetru je jeho **slepota vůči dyshemoglobinům** a buněčným jedům, kde přístroj může ukazovat uklidňující, ale život ohrožující falešně normální hodnoty:\n\n- **Otrava oxidem uhelnatým ($COHb$):** karboxyhemoglobin má při červené vlnové délce **$660\\,\\mathrm{nm}$ téměř totožný absorpční koeficient jako oxyhemoglobin ($HbO_2$)** (a při $940\\,\\mathrm{nm}$ absorbuje jen minimálně). Dvouvlnový oxymetr proto zaměňuje $COHb$ za $HbO_2$ a zobrazuje **falešně vysoké až normální $SpO_2$ ($95\\text{–}100\\,\\%$)**, přestože pacient má např. $40\\,\\%$ $COHb$ a trpí těžkou tkáňovou hypoxií! U každého pacienta z požáru nebo s podezřením na otravu $CO$ je nutné provést **laboratorní CO-oxymetrii** (nebo použít vícevlnový pulzní CO-oxymetr).\n- **Methemoglobinemie ($MetHb$):** methemoglobin absorbuje světlo silně a téměř **stejně na obou pracovních vlnových délkách ($660\\,\\mathrm{nm}$ i $940\\,\\mathrm{nm}$)**. S rostoucí koncentrací $MetHb$ (nad $15\\text{–}30\\,\\%$) se proto poměr modulací $R$ bez ohledu na skutečné okysličení krve blíží hodnotě **$R \\to 1{,}0$**, což na kalibrační křivce odpovídá hodnotě **$SpO_2 \\approx 85\\,\\%$**! Typickým klinickým znakem je pacient s čokoládově hnědou krví a $SpO_2$ „přilepeným“ kolem $85\\,\\%$, které nereaguje na podání $100\\,\\%$ kyslíku (při vysokém $SaO_2$ oxymetr podhodnocuje, při velmi nízkém $SaO_2$ naopak nebezpečně nadhodnocuje!).\n- **Histotoxická hypoxie (otrava kyanidy):** kyanidové ionty ($\\mathrm{CN}^-$) blokují mitochondriální enzym **cytochrom c oxidázu**, takže buňky nedokážou kyslík využít. Vazba kyslíku na hemoglobin v plicích zůstává normální — **$SpO_2$ je $98\\text{–}100\\,\\%$** (a dokonce i žilní saturace $SvO_2$ je paradoxně vysoká, protože tkáně kyslík neodebírají), přestože pacient umírá na buněčnou hypoxii."
+    },
+    {
+      "id": "oxy-seg-14",
+      "type": "segment",
+      "heading": "Artefakty a klinické chyby SpO₂ IV: laky, barviva, okolní světlo a pigmentace",
+      "body": "Vedle hemodynamických a biochemických vlivů zkreslují optickou dráhu a spektrální poměr také vnější i vnitřní optické interference:\n\n- **Laky na nehty a umělé nehty:** především **tmavé, modré, zelené a černé laky** silně absorbují záření v oblasti $660\\,\\mathrm{nm}$ a mohou snižovat zobrazené $SpO_2$ o $2\\text{–}10\\,\\%$ (čiré a světle červené laky mají vliv minimální). Řešením je odlakování nehtu, otočení senzoru o $90^\\circ$ (prosvícení prstu ze strany na stranu) nebo použití ušního/čelního senzoru.\n- **Intravaskulární diagnostická barviva:** nitrožilní podání barviv s výraznou absorpcí kolem $660\\,\\mathrm{nm}$ způsobí okamžitý, přechodný (několikaminutový), ale dramatický **falešný pokles $SpO_2$**. Nejsilnější efekt má **methylenová modř** (používaná právě jako antidotum při methemoglobinemii! — způsobí dočasný propad $SpO_2$ až na $65\\,\\%$), slabší pak indigokarmín a indocyaninová zeleň (ICG).\n- **Silné okolní (ambientní) světlo:** přestože fáze tmy běžné osvětlení odečítá, extrémně intenzivní zdroje (operační xenonové a halogenové lampy, infračervené tepelné zářiče v inkubátorech, fototerapie novorozenecké žloutenky) mohou **přesytit fotodiodu** nebo interferovat s multiplexovací frekvencí. Pomáhá správné doléhání a zakrytí senzoru neprůhledným materiálem.\n- **Tmavší pigmentace kůže (melanin):** řada novějších klinických studií (zejména z období pandemie COVID-19) prokázala, že u osob s tmavší pigmentací kůže mají klasické oxymetry tendenci **mírně nadhodnocovat skutečné $SaO_2$** (o $1\\text{–}3\\,\\%$), zejména v oblasti nižších saturací pod $90\\,\\%$, což zvyšuje riziko tzv. **okultní (skryté) hypoxémie** ($SpO_2 \\ge 92\\,\\%$ při reálném $SaO_2 < 88\\,\\%$). Melanin sice tvoří primárně složku $DC$, ale mění spektrální rozptyl a efektivní optickou dráhu fotonů."
+    },
+    {
+      "id": "oxy-quiz-8",
+      "type": "quiz",
+      "question": "U pacienta po lokální anestezii benzokainem je arteriální krev nápadně hnědá a pulsní oxymetr ukazuje stabilní hodnotu $SpO_2 = 85\\,\\%$, která se nemění ani po podání $100\\,\\%$ kyslíku. Jaký je fyzikální mechanismus této hodnoty?",
+      "options": [
+        "Benzokain vyvolává silnou periferní vazokonstrikci, při níž klesne perfuzní index $PI$ a přístroj se přepne do výchozí nouzové hodnoty.",
+        "Oxid uhelnatý uvolněný z anestetika absorbuje při $660\\,\\mathrm{nm}$ stejně jako $HbO_2$, což posouvá poměr modulací k hodnotě $R \\approx 0{,}5$.",
+        "Vzniklý methemoglobin absorbuje téměř stejně při $660$ i $940\\,\\mathrm{nm}$, takže poměr $R$ konverguje k $1{,}0$ ($SpO_2 \\approx 85\\,\\%$).",
+        "Kyanidové metabolity benzokainu blokují dýchací řetězec v mitochondriích a snižují rozdíl mezi arteriální a žilní saturací krve."
+      ],
+      "correctIndex": 2,
+      "explanation": "Benzokain je typickým spouštěčem toxické methemoglobinemie ($\\mathrm{Fe}^{2+} \\to \\mathrm{Fe}^{3+}$). Protože $MetHb$ vykazuje vysokou a téměř shodnou absorpci na obou vlnových délkách ($660$ a $940\\,\\mathrm{nm}$), poměr modulací směřuje k $R \\to 1{,}0$, což na kalibrační křivce odpovídá právě hodnotě $SpO_2 \\approx 85\\,\\%$."
+    },
+    {
+      "id": "oxy-quiz-9",
+      "type": "quiz",
+      "question": "Proč je u pacienta vyproštěného z hořící budovy klasický dvouvlnový pulsní oxymetr zcela nevhodný k vyloučení otravy oxidem uhelnatým?",
+      "options": [
+        "Saze na kůži prstu pohlcují výhradně infračervené záření $940\\,\\mathrm{nm}$, čímž přístroj zobrazí falešně nízkou saturaci kolem $50\\,\\%$.",
+        "Karboxyhemoglobin ($COHb$) absorbuje při $660\\,\\mathrm{nm}$ podobně jako $HbO_2$, takže oxymetr vykazuje falešně normální až vysoké $SpO_2$.",
+        "Oxid uhelnatý reaguje s plazmatickou vodou za vzniku kyseliny uhličité, která přes Bohrův efekt zruší arteriální pulzní vlnu $AC$.",
+        "Karboxyhemoglobin vyvolává silný optický rozptyl v izobestickém bodě $805\\,\\mathrm{nm}$, takže fotodioda přejde do saturace a signál vypadne."
+      ],
+      "correctIndex": 1,
+      "explanation": "Spektrum $COHb$ je při $660\\,\\mathrm{nm}$ téměř shodné se spektrem $HbO_2$. Dvouvlnový oxymetr proto nedokáže $COHb$ a $HbO_2$ odlišit, sčítá je dohromady a zobrazuje falešně uklidňující $SpO_2$ ($96\\text{–}100\\,\\%$) i u smrtelně otráveného pacienta."
+    },
+    {
+      "id": "oxy-seg-15",
+      "type": "segment",
+      "heading": "Technologie Masimo SET (Signal Extraction Technology) a adaptivní filtrace DST",
+      "body": "Klasické pulsní oxymetry nedokážou při pohybu pacienta oddělit arteriální pulzní signál od pohybového šumu žilní krve, protože oba signály leží v téže frekvenční oblasti ($0{,}5\\text{–}5\\,\\mathrm{Hz}$), takže běžná pásmová filtrace selhává. Zásadní inženýrský průlom přinesla v 90. letech technologie **Masimo SET (*Signal Extraction Technology*)** založená na **adaptivní filtraci** a algoritmu **DST (*Discrete Saturation Transform*)**.\n\n**Princip fungování DST (Discrete Saturation Transform):**\n\n- **Model signálu se šumem:** červený a infračervený signál lze vyjádřit jako součet arteriálního signálu a žilního pohybového šumu: $I_R = S_R + N_R$ a $I_{IR} = S_{IR} + N_{IR}$. Zatímco poměr arteriální složky odpovídá arteriální saturaci ($r_a = S_R / S_{IR}$), poměr šumové složky odpovídá nižší žilní saturaci ($r_v = N_R / N_{IR}$).\n- **Generátor referenčního šumu:** algoritmus systematicky testuje celou škálu možných hodnot saturace (např. od $1\\,\\%$ do $100\\,\\%$, tedy odpovídajících poměrů $r'$). Pro každou testovanou hodnotu $r'$ vytvoří referenční signál $N'(t) = I_R(t) - r' \\cdot I_{IR}(t)$.\n- **Adaptivní filtr:** referenční signál $N'(t)$ vstupuje do adaptivního filtru, který ze vstupního signálu odečte všechny korelované frekvenční složky. Výsledkem je **výkonové spektrum DST** v závislosti na saturaci — objevují se v něm výrazné vrcholy (*peaky*).\n- **Identifikace arteriálního vrcholu:** v klidu existuje jediný vrchol (arteriální $SpO_2$). Při pohybu se objeví dva vrcholy: nižší odpovídá rozvlněné **žilní krvi** (např. $70\\,\\%$) a **nejpravější (nejvyšší) vrchol** vždy odpovídá **arteriální saturaci $SpO_2$** (protože arteriální krev má v těle nejvyšší saturaci!).\n\nDíky DST a paralelním algoritmům dokáže Masimo SET spolehlivě měřit $SpO_2$ i při intenzivním pohybu a velmi nízké perfuzi (např. u neklidných novorozenců na NICU nebo při transportu v sanitce), čímž snižuje počet falešných alarmů až o $90\\,\\%$."
+    },
+    {
+      "id": "oxy-seg-16",
+      "type": "segment",
+      "heading": "Vícevlnová pulzní CO-oxymetrie (Masimo Rainbow) a rozšířené parametry",
+      "body": "Matematický důvod, proč klasický pulsní oxymetr nedokáže odlišit $COHb$ a $MetHb$, je prostý: dvě vlnové délky poskytují pouze dvě nezávislé rovnice, ze kterých lze určit jen jeden poměr dvou látek ($HbO_2$ vs. $HHb$). Chceme-li neinvazivně rozlišit $N$ různých forem hemoglobinu současně, potřebujeme v senzoru alespoň $N$ (v praxi kvůli rozptylu $7\\text{–}8$ a více) přesně definovaných vlnových délek.\n\nToto řešení přinesla **vícevlnová pulzní CO-oxymetrie** (např. platforma **Masimo Rainbow SET**), která v prstovém senzoru využívá pole **7 až 12 LED diod** v červeném a blízkém infračerveném spektru (cca $610\\text{–}1300\\,\\mathrm{nm}$) a pokročilé spektrální modelování. Umožňuje neinvazivně a kontinuálně sledovat celou rodinu parametrů:\n\n- **$SpCO$ (karboxyhemoglobin):** okamžitý screening otravy oxidem uhelnatým přímo v terénu (hasiči, ZZS, urgentní příjem) bez nutnosti čekat na odběr arteriální krve.\n- **$SpMet$ (methemoglobin):** včasná detekce polékové či toxické methemoglobinemie na operačním sále a JIP.\n- **$SpHb$ (celkový hemoglobin v $\\mathrm{g\\cdot dL^{-1}}$):** neinvazivní trendová monitorace hladiny hemoglobinu při chirurgickém krvácení a podávání krevních transfuzí (přesnost oproti laboratoři $\\approx \\pm 1\\,\\mathrm{g\\cdot dL^{-1}}$, ideální pro sledování trendu).\n- **$SpOC$ (celkový obsah kyslíku v krvi):** kombinuje $SpO_2$ a $SpHb$ pro odhad reálné transportní kapacity krve ($\\mathrm{mL\\,O_2\\cdot dL^{-1}}$).\n- **$PI$ a $PVI$:** perfuzní index a dynamická variabilita pletysmogramu pro řízení tekutinové terapie.\n- **$RRa$ (akustická dechová frekvence):** doplňkový akustický senzor na krku detekující proudění vzduchu v průdušnici (často integrovaný v týchž monitorech)."
+    },
+    {
+      "id": "oxy-quiz-10",
+      "type": "quiz",
+      "question": "Jakým způsobem odliší algoritmus DST (Discrete Saturation Transform) v technologii Masimo SET arteriální saturaci od pohybového artefaktu žilní krve?",
+      "options": [
+        "Adaptivní filtrací spočítá spektrum signálu pro škálu zkušebních saturací a jako arteriální vybere nejvyšší (nejpravější) vrchol.",
+        "Přepne senzor z transmisního režimu na reflexní a pomocí tlakové manžety v klipu krátkodobě vyprázdní žilní pleteň v prstu.",
+        "Využije horní propust s mezní frekvencí $10\\,\\mathrm{Hz}$, která kompletně odstraní pomalé pohybové kmity i žilní pulzaci.",
+        "Synchronizuje optické měření s vlnou R na EKG a vyhodnocuje intenzitu světla výhradně v průběhu izovolumické relaxace."
+      ],
+      "correctIndex": 0,
+      "explanation": "Algoritmus DST pomocí adaptivní filtrace generuje výkonové spektrum přes všechny možné hodnoty saturace ($1\\text{–}100\\,\\%$). Při pohybu vznikají dva vrcholy (žilní šum a arteriální signál); jelikož arteriální krev má vždy nejvyšší saturaci v těle, identifikuje DST právě nejpravější vrchol."
+    },
+    {
+      "id": "oxy-seg-17",
+      "type": "segment",
+      "heading": "Invazivní metody: analýza krevních plynů (ABR / Astrup) a laboratorní CO-oxymetrie",
+      "body": "Přestože je pulsní oxymetrie nenahraditelná pro kontinuální screening, **zlatým standardem** pro přesné stanovení okysličení krve a kalibraci optických přístrojů zůstávají **invazivní laboratorní metody** vyžadující odběr arteriální krve (typicky z *a. radialis* nebo *a. femoralis* do heparinizované stříkačky).\n\n- **Analýza arteriálních krevních plynů (ABR, metoda podle Astrupa):** analyzátor pomocí specializovaných elektrochemických senzorů přímo měří **parciální tlak kyslíku ($PaO_2$)** (Clarkova elektroda), **parciální tlak $CO_2$ ($PaCO_2$)** (Severinghausova elektroda) a **$\\mathrm{pH}$** (skleněná elektroda). Z těchto hodnot přístroj vypočítá bikarbonáty ($\\mathrm{HCO_3^-}$), přebytek bází ($BE$) a acidobazickou rovnováhu. Pozor: pokud analyzátor neobsahuje optický modul, může hodnotu $SaO_2$ pouze **vypočítat** z $PaO_2$ a $\\mathrm{pH}$ pomocí standardní OHDC rovnice — takový výpočet ignoruje dyshemoglobiny!\n- **Laboratorní CO-oxymetrie (vícevlnová spektrofotometrie):** moderní krevní analyzátory mají integrovaný **CO-oxymetr**. Vzorek krve se nejprve **hemolyzuje** (ultrazvukem nebo chemicky se rozbijí erytrocyty, čímž se odstraní rozptyl světla na buněčných membránách a přesně platí Beer–Lambertův zákon!). Tenkou kyvetou známé tloušťky pak prochází světlo o **4 až 128 vlnových délkách** (polychromátor s diodovým polem). Přístroj soustavou lineárních rovnic přesně stanoví absolutní koncentraci celkového hemoglobinu ($tHb$) i všechny frakce: **$HbO_2$, $HHb$, $COHb$, $MetHb$** (případně $SulfHb$ a bilirubin) a vypočte skutečnou **frakční saturaci $SaO_2$**.\n\nNevýhodou ABR a laboratorní CO-oxymetrie je jejich **invazivita** (bolestivost, riziko hematomu či trombózy tepny) a **diskontinuální charakter** — poskytují pouze statický „snímek“ stavu v okamžiku odběru."
+    },
+    {
+      "id": "oxy-seg-18",
+      "type": "segment",
+      "heading": "Intravaskulární optovláknová oxymetrie: měření SvO₂ a ScvO₂",
+      "body": "Zatímco $SpO_2$ a $SaO_2$ hodnotí pouze to, jak dobře plíce okysličují krev (**nabídku kyslíku**), pro intenzivní medicínu a kardiochirurgii je zásadní znát také **rovnováhu mezi celkovou dodávkou kyslíku ($DO_2$) a jeho spotřebou v tkáních ($VO_2$)**. Tento globální poměr vyjadřuje **saturace žilní krve vracející se do srdce**.\n\n- **Smíšená žilní saturace ($SvO_2$):** měří se přímo v **plicnici (*a. pulmonalis*)** pomocí speciálního **oxymetrického Swan–Ganzova katetru**, kde je již dokonale promíchána žilní krev z horní i dolní duté žíly a z koronárního sinu. Fyziologická hodnota $SvO_2$ činí **$65\\text{–}75\\,\\%$** (tkáně v klidu extrahují přibližně $25\\text{–}30\\,\\%$ dodaného kyslíku).\n- **Centrální žilní saturace ($ScvO_2$):** méně invazivní alternativa měřená oxymetrickým centrálním žilním katetrem (CŽK) v **horní duté žíle (*v. cava superior*)** těsně nad pravou síní. Odráží především extrakci kyslíku z mozku a horní poloviny těla (norma $\\approx 70\\text{–}75\\,\\%$; v šoku bývá $ScvO_2$ o $5\\text{–}8\\,\\%$ vyšší než $SvO_2$).\n\n**Technický princip intravaskulární oxymetrie:** uvnitř katetru vedou až k jeho distální špičce **dvě optická vlákna** (vysílací a přijímací). Z externího optického modulu se vysílají impulsy světla o 2 až 3 vlnových délkách (červená a NIR, třetí vlnová délka slouží ke kompenzaci změn hematokritu a průtoku). Světlo se **odráží přímo od proudících erytrocytů** před špičkou katetru (**reflexní spektrofotometrie**) a vrací se druhým vláknem k fotodetektoru. Metoda poskytuje **kontinuální** údaj v reálném čase, ale vyžaduje *in vitro* nebo *in vivo* kalibraci proti laboratornímu vzorku a je citlivá na polohu špičky u cévní stěny (*wall artifact*).\n\nPokles $SvO_2$ pod $60\\,\\%$ signalizuje kritický nepoměr nabídky a spotřeby (pokles srdečního výdeje $CO$, anémie, hypoxémie nebo zvýšená spotřeba $VO_2$ při horečce či třesu). Naopak patologicky vysoké $SvO_2$ ($> 80\\,\\%$) varuje před neschopností tkání využít kyslík (septický šok s mikrocirkulačním zkratem, otrava kyanidy)."
+    },
+    {
+      "id": "oxy-quiz-11",
+      "type": "quiz",
+      "question": "Jaký je zásadní rozdíl mezi informací, kterou poskytuje pulsní oxymetrie ($SpO_2$), a informací z intravaskulární optovláknové oxymetrie v plicnici ($SvO_2$)?",
+      "options": [
+        "$SpO_2$ měří parciální tlak rozpuštěného kyslíku v tepnách, kdežto $SvO_2$ měří celkovou koncentraci hemoglobinu v plicních kapilárách.",
+        "$SpO_2$ vyhodnocuje výhradně žilní návrat z dolních končetin, kdežto $SvO_2$ sleduje pouze regionální okysličení frontální mozkové kůry.",
+        "$SpO_2$ vyžaduje hemolýzu krevního vzorku v kyvetě, kdežto $SvO_2$ pracuje zcela neinvazivně na principu odrazu přes neporušenou kůži.",
+        "$SpO_2$ hodnotí okysličení arteriální krve v plicích, kdežto $SvO_2$ odráží globální rovnováhu mezi dodávkou ($DO_2$) a spotřebou ($VO_2$) kyslíku."
+      ],
+      "correctIndex": 3,
+      "explanation": "$SpO_2$ informuje o úspěšnosti oxygenace arteriální krve v plicích (norma $97\\text{–}99\\,\\%$). Smíšená žilní saturace $SvO_2$ měřená optovláknovým Swan–Ganzovým katetrem v *a. pulmonalis* (norma $65\\text{–}75\\,\\%$) ukazuje, kolik kyslíku zůstalo po průchodu tkáněmi, tedy rovnováhu $DO_2 / VO_2$."
+    },
+    {
+      "id": "oxy-seg-19",
+      "type": "segment",
+      "heading": "Regionální tkáňová oxymetrie (NIRS): fyzikální princip a optické okno",
+      "body": "**Blízká infračervená spektroskopie (NIRS — *Near-Infrared Spectroscopy*)** je neinvazivní, kontinuální optická metoda pro měření **regionální tkáňové saturace kyslíkem ($rSO_2$ / $rScO_2$)** přímo v hlouběji uložených orgánech — nejčastěji v **mozkové kůře** (cerebrální oxymetrie přes neporušenou lebku!), ale také v ledvinách, splanchnické oblasti či kosterních svalech (somatická oxymetrie).\n\nFyzikálně využívá tzv. **biologické optické okno v oblasti $700\\text{–}900\\,\\mathrm{nm}$** (někdy uváděno $650\\text{–}950\\,\\mathrm{nm}$): v tomto spektrálním pásmu je absorpce vody, melaninu i kostní tkáně natolik nízká, že fotony blízkého infračerveného záření dokážou proniknout skrz kůži a lebeční kost až do hloubky **$2\\text{–}3\\,\\mathrm{cm}$** do mozkového parenchymu. Hlavními proměnnými chromofory (látkami měnícími absorpci v závislosti na okysličení) jsou zde **$HbO_2$**, **$HHb$** (a v menší míře mitochondriální cytochrom c oxidáza).\n\n**Zásadní rozdíl oproti pulsní oxymetrii ($SpO_2$):**\n\n- **Nezávislost na pulzaci:** NIRS **neodděluje pulzující složku $AC$**, ale vyhodnocuje statickou (celkovou) absorpci v prosvěcovaném objemu tkáně. Proto **spolehlivě funguje i bez pulzní vlny** — např. během kardiochirurgických operací na **mimotělním oběhu (ECC)**, u pacientů s kontinuálním LVAD/TAH, v hluboké hypotermii či dokonce během srdeční zástavy a resuscitace!\n- **Měří mikrocirkulaci (převážně žilní krev):** protože v mozkové tkáni připadá většina objemu krve na venuly a kapiláry, hodnota $rSO_2$ odráží vážený průměr přibližně **$70\\text{–}75\\,\\%$ žilní krve a $25\\text{–}30\\,\\%$ arteriální krve** (u různých výrobců nastaveno např. $75:25$ nebo $70:30$)."
+    },
+    {
+      "id": "oxy-seg-20",
+      "type": "segment",
+      "heading": "Modifikovaný Beer–Lambertův zákon, banánovitá dráha a metoda SRS",
+      "body": "Protože v biologické tkáni dochází k silnému mnohonásobnému rozptylu fotonů (každý foton se na cestě od zdroje k detektoru tisíckrát rozptýlí), nelze u NIRS použít klasický Beer–Lambertův zákon, ale **modifikovaný Beer–Lambertův zákon (MBLL)**:\n\n$$A(\\lambda) = \\varepsilon(\\lambda) \\cdot c \\cdot d \\cdot DPF(\\lambda) + G(\\lambda)$$\n\nkde $d$ je geometrická vzdálenost mezi zdrojem a detektorem na povrchu kůže, **$DPF(\\lambda)$ (*Differential Pathlength Factor*)** je bezrozměrný faktor prodloužení skutečné střední dráhy fotonů rozptylem (pro dospělou hlavu typicky $DPF \\approx 5\\text{–}6$, takže při vzdálenosti $4\\,\\mathrm{cm}$ urazí fotony reálně $20\\text{–}24\\,\\mathrm{cm}$!) a **$G(\\lambda)$** představuje geometrické ztráty záření únikem rozptýlených fotonů mimo detektor.\n\n**Banánovitá dráha fotonů a prostorově rozlišená spektroskopie (SRS — *Spatially Resolved Spectroscopy*):**\n\nFotony vyslané do tkáně, které se po difuzním rozptylu vrátí zpět na povrch k detektoru, statisticky procházejí charakteristickým prohnutým obloukem tvaru banánu (**„banánovitá dráha“**). Střední hloubka průniku do tkáně odpovídá přibližně **jedné třetině až polovině vzdálenosti zdroj–detektor** ($z \\approx \\frac{1}{3}d\\text{ až }\\frac{1}{2}d$). Aby se eliminoval rušivý vliv povrchových extrakraniálních vrstev (kůže, podkoží, lebka), používají klinické NIRS senzory (např. INVOS, FORE-SIGHT, Masimo O3) **jeden zdroj NIR a dva (nebo více) detektory v různé vzdálenosti**:\n\n- **Blízký (mělký) detektor $D_1$ ($d_1 \\approx 25\\text{–}30\\,\\mathrm{mm}$):** zachycuje fotony procházející převážně jen **kůží, podkožím a lebeční kostí**.\n- **Vzdálený (hluboký) detektor $D_2$ ($d_2 \\approx 40\\text{–}50\\,\\mathrm{mm}$):** zachycuje fotony, které prošly povrchovou vrstvou **i mozkovou kůrou** (hloubka $\\sim 2\\text{–}2{,}5\\,\\mathrm{cm}$).\n\nMatematickým odečtením (váženou diferencí) signálu blízkého detektoru od vzdáleného detektoru přístroj **potlačí extrakraniální kontaminaci** a získá specifický index regionální mozkové saturace **$rSO_2$**.",
+      "image": {
+        "src": "images/nirs-bananova-draha.svg",
+        "alt": "Průřez hlavou s nalepeným NIRS senzorem: zdroj NIR a dva detektory (blízký mělký D1 pro kůži a lebku, vzdálený hluboký D2 s banánovitou dráhou zasahující do mozkové kůry) a rovnice modifikovaného Beer-Lambertova zákona",
+        "caption": "Obr. 4. Princip prostorově rozlišené NIRS spektroskopie (SRS): kombinace blízkého (D₁) a vzdáleného (D₂) detektoru izoluje hlubokou banánovitou dráhu v mozkové kůře od povrchových tkání."
+      }
+    },
+    {
+      "id": "oxy-quiz-12",
+      "type": "quiz",
+      "question": "Jaký je hlavní důvod použití dvou fotodetektorů v různé vzdálenosti od zdroje světla (metoda SRS) u samolepicího cerebrálního NIRS senzoru?",
+      "options": [
+        "Blízký detektor měří červenou vlnovou délku $660\\,\\mathrm{nm}$ a vzdálený detektor měří infračervenou vlnovou délku $940\\,\\mathrm{nm}$.",
+        "Vzdálený detektor sleduje výhradně arteriální pulzní vlnu $AC$, zatímco blízký detektor zachycuje statickou složku $DC$ pro výpočet poměru $R$.",
+        "Rozdílem signálů z blízkého (mělkého) a vzdáleného (hlubokého) detektoru se eliminuje absorpce v kůži a lebce a izoluje se mozková kůra.",
+        "Dva detektory slouží k záloze měření při pohybu hlavy pacienta, přičemž přístroj vždy zobrazí vyšší z obou naměřených saturací."
+      ],
+      "correctIndex": 2,
+      "explanation": "Hloubka průniku banánovité dráhy fotonů roste se vzdáleností zdroj–detektor. Blízký detektor ($\\sim 30\\,\\mathrm{mm}$) snímá hlavně extrakraniální vrstvy (kůži a lebku), vzdálený ($\\sim 40\\text{–}50\\,\\mathrm{mm}$) i mozkovou kůru. Jejich diferencí se odstraní povrchový vliv."
+    },
+    {
+      "id": "oxy-seg-21",
+      "type": "segment",
+      "heading": "Klinická interpretace rSO₂ v cerebrální a somatické NIRS oxymetrii",
+      "body": "Protože NIRS snímá směs přibližně $70\\text{–}75\\,\\%$ žilní a $25\\text{–}30\\,\\%$ arteriální krve v lokální mikrocirkulaci, jsou fyziologické hodnoty cerebrálního **$rSO_2$** výrazně nižší než $SpO_2$ a pohybují se u zdravého dospělého v rozmezí **$60\\text{–}75\\,\\%$** (u novorozenců často $65\\text{–}85\\,\\%$). Stejně jako $SvO_2$ představuje $rSO_2$ lokální rovnováhu mezi **dodávkou kyslíku** (mozkový průtok, $SaO_2$, hladina Hb) a **metabolickou spotřebou kyslíku** v mozku ($CMRO_2$).\n\n- **Význam trendu a výchozí hodnoty (*baseline*):** vzhledem k interindividuální variabilitě tloušťky lebky, šířky subarachnoidálního prostoru a rozložení žilních splavů má zásadní klinickou hodnotu především **změna oproti klidové výchozí hodnotě pacienta** před výkonem. Za kritický alarmující pokles indikující hrozící **mozkovou ischemii** se obvykle považuje **pokles $rSO_2$ o více než $20\\,\\%$ oproti výchozí hodnotě** nebo pokles pod absolutní hranici **$50\\,\\%$**.\n- **Hlavní klinické indikace:**\n  - **Kardiochirurgie na mimotělním oběhu:** detekce špatné polohy kanyly v aortě, nízkého perfuzního tlaku, hemodiluce či asymetrické perfuze mozkových hemisfér (bilaterální senzory vlevo a vpravo na čele).\n  - **Operace karotid (karotická endarterektomie):** okamžitá detekce nedostatečného kolaterálního oběhu po zasvorkování *a. carotis interna*.\n  - **Neonatologie a dětská JIP:** sledování cerebrální i somatické (ledvinné, střevní) oxygenace u nezralých novorozenců a vrozených srdečních vad.\n- **Omezení metody:** NIRS snímá jen malou povrchovou oblast mozkové kůry pod senzorem (přibližně $1\\text{–}2\\,\\mathrm{cm^3}$ čelního laloku — nezachytí hluboké ischemie zadní cirkulace!), signál může být zkreslen subdurálním hematomem, otokem kůže, vysokým bilirubinem či i.v. barvivy."
+    },
+    {
+      "id": "oxy-quiz-13",
+      "type": "quiz",
+      "question": "Proč má zdravý člověk při současném měření normální periferní saturaci $SpO_2 = 98\\,\\%$, ale cerebrální NIRS oxymetr na čele ukazuje fyziologickou hodnotu $rSO_2 = 68\\,\\%$?",
+      "options": [
+        "Lebeční kost pohlcuje přibližně třetinu infračervených fotonů, což systematicky snižuje zobrazenou arteriální saturaci o $30\\,\\%$.",
+        "NIRS neizoluje pulzaci, ale měří smíšenou tkáňovou mikrocirkulaci tvořenou ze $70\\text{–}75\\,\\%$ žilní a $25\\text{–}30\\,\\%$ arteriální krví.",
+        "Mozková kůra má kvůli vysokému obsahu methemoglobinu v kapilárách fyziologicky posunutou disociační křivku výrazně doprava.",
+        "Cerebrální NIRS senzor měří pouze kyslík fyzikálně rozpuštěný v mozkomíšním moku, jehož hodnota odpovídá tlaku v milimetrech rtuti."
+      ],
+      "correctIndex": 1,
+      "explanation": "Na rozdíl od pulsní oxymetrie ($SpO_2$), která sleduje výhradně pulzující arteriální krev ($\\sim 98\\,\\%$), hodnotí NIRS celkovou tkáňovou krev v mikrocirkulaci, v níž převažuje žilní krev ($\\sim 70\\text{–}75\\,\\%$) nad arteriální ($\\sim 25\\text{–}30\\,\\%$). Výsledné $rSO_2$ je proto fyziologicky $60\\text{–}75\\,\\%$."
+    },
+    {
+      "id": "oxy-seg-22",
+      "type": "segment",
+      "heading": "Transkutánní oxymetrie (tcPO₂) a tepelná arterializace kapilár",
+      "body": "**Transkutánní oxymetrie ($tcPO_2$ / $PtcO_2$)** je neinvazivní **elektrochemická** (nikoli optická!) metoda, která kontinuálně měří **parciální tlak kyslíku difundujícího přes neporušenou kůži** (v $\\mathrm{mmHg}$ nebo $\\mathrm{kPa}$). Na rozdíl od $SpO_2$ neměří procento obsazení hemoglobinu, ale přímo odráží koncentraci fyzikálně rozpuštěného kyslíku.\n\n**Proč je nutný řízený ohřev kůže?**\n\nPři normální kožní teplotě ($\\sim 33\\,^\\circ\\mathrm{C}$) je parciální tlak kyslíku na povrchu kůže prakticky nulový ($< 5\\,\\mathrm{mmHg}$), protože rohová vrstva pokožky (*stratum corneum*) klade difuzi velký odpor a kožní buňky většinu kyslíku samy spotřebují. Senzor proto obsahuje precizně regulovaný **topný prstenec s termistorem**, který kůži pod sondou ohřívá na **$43\\text{–}45\\,^\\circ\\mathrm{C}$** (u nezralých novorozenců šetrněji $42\\text{–}44\\,^\\circ\\mathrm{C}$; v některých protokolech se pro základní vazodilataci uvádí již rozmezí od $38\\text{–}42\\,^\\circ\\mathrm{C}$). Lokální ohřev vyvolá tři klíčové efekty:\n\n- **Maximální tepelná vazodilatace (arterializace kapilár):** průtok krve kožními kapilárami mnohonásobně vzroste, takže kapilární krev nestačí odevzdat kyslík a její $pO_2$ se těsně přiblíží **arteriálnímu $PaO_2$**.\n- **Zvýšení propustnosti *stratum corneum*:** teplo změkčuje lipidovou strukturu pokožky a výrazně usnadňuje difuzi molekul $O_2$ směrem k elektrodě.\n- **Lokální posun OHDC doprava:** vyšší teplota snižuje afinitu hemoglobinu ke kyslíku a zvyšuje lokální $pO_2$ (čímž částečně kompenzuje úbytek kyslíku spotřebou v epidermis).\n\nHlavní klinickou výhodou $tcPO_2$ oproti $SpO_2$ je schopnost **detekovat hyperoxii** (vysoké $PaO_2 > 100\\,\\mathrm{mmHg}$), kde pulsní oxymetr již naráží na svůj strop $100\\,\\%$. To je životně důležité v **neonatologii** (prevence **retinopatie nedonošených — ROP** způsobené hyperoxií) a v **cévní chirurgii / angiologii** (hodnocení lokálního prokrvení tkáně u ischemické choroby dolních končetin a před určením výšky amputace)."
+    },
+    {
+      "id": "oxy-seg-23",
+      "type": "segment",
+      "heading": "Clarkova polarografická elektroda a bezpečnost transkutánního měření",
+      "body": "Vlastním detekčním prvkem transkutánního $tcPO_2$ senzoru (i laboratorních analyzátorů krevních plynů) je miniaturizovaná **Clarkova polarografická (amperometrická) elektroda**. Tvoří ji tenká **platinová (Pt) katoda** zatavená ve skle a prstencová **stříbrná/chloridostříbrná (Ag/AgCl) referenční anoda**, ponořené v tenké vrstvě elektrolytu (roztok $\\mathrm{KCl}$ s pufrem) a oddělené od kůže **polopropustnou hydrofobní membránou** (teflon, polypropylen), která propouští plynný $O_2$, ale nepropouští vodu ani ionty.\n\nMezi elektrody se přiloží konstantní **polarizační napětí přibližně $-0{,}6\\text{ až }-0{,}8\\,\\mathrm{V}$** (katoda záporně vůči anodě). Molekuly kyslíku difundující z kůže skrz membránu se na povrchu platinové katody elektrochemicky **redukují**:\n\n$$\\mathrm{O_2 + 2\\,H_2O + 4\\,e^- \\longrightarrow 4\\,OH^-} \\qquad \\text{(Pt katoda)}$$\n\n$$\\mathrm{4\\,Ag + 4\\,Cl^- \\longrightarrow 4\\,AgCl + 4\\,e^-} \\qquad \\text{(Ag/AgCl anoda)}$$\n\nVýsledný elektrický proud (řádově nanoampéry) je v oblasti difuzního omezení **přímo úměrný parciálnímu tlaku kyslíku $pO_2$** pod membránou. Moderní sondy často integrují v jednom pouzdře Clarkovu elektrodu ($tcPO_2$) se Severinghausovou pH elektrodou ($tcPCO_2$) pro současné sledování ventilace.\n\n**Technická a bezpečnostní omezení $tcPO_2$:**\n\n- **Riziko tepelných popálenin:** kvůli ohřevu na $43\\text{–}45\\,^\\circ\\mathrm{C}$ se senzor musí **pravidelně přemisťovat každé $2\\text{–}4\\,\\mathrm{hodiny}$** (u křehké kůže nedonošenců i častěji).\n- **Pomalý náběh a nutnost kalibrace:** po přiložení trvá $10\\text{–}20\\,\\mathrm{minut}$, než se kůže prohřeje a údaj stabilizuje; elektroda vyžaduje pravidelnou dvoubodovou kalibraci a výměnu membrány s elektrolytem.\n- **Závislost na kožní tloušťce a perfuzi:** u dospělých se silnější rohovou vrstvou nebo při šoku a vazokonstrikci je $tcPO_2$ výrazně nižší než skutečné arteriální $PaO_2$ (což se však v angiologii cíleně využívá k diagnostice lokální ischemie končetin).",
+      "image": {
+        "src": "images/clark-elektroda-tcpo2.svg",
+        "alt": "Průřez transkutánním tcPO2 senzorem s Clarkovou polarografickou elektrodou na kůži: platinová katoda, Ag/AgCl anoda, elektrolyt, membrána propustná pro kyslík, topný prstenec 43-45 °C a tepelně arterializované kožní kapiláry",
+        "caption": "Obr. 5. Stavba transkutánního tcPO₂ senzoru s Clarkovou polarografickou elektrodou, topným prstencem pro arterializaci kapilár a elektrochemickými reakcemi."
+      }
+    },
+    {
+      "id": "oxy-quiz-14",
+      "type": "quiz",
+      "question": "Jaká je hlavní klinická výhoda transkutánní oxymetrie ($tcPO_2$) oproti pulsní oxymetrii ($SpO_2$) u předčasně narozených novorozenců na kyslíkové terapii?",
+      "options": [
+        "Dokáže spolehlivě odhalit nebezpečnou hyperoxii ($PaO_2 > 100\\,\\mathrm{mmHg}$), kterou $SpO_2$ kvůli stropu $100\\,\\%$ nezachytí.",
+        "Nevyžaduje žádný ohřev kůže ani pravidelnou kalibraci, takže ji lze ponechat na jednom místě bez přemístění celé dny.",
+        "Poskytuje okamžitou odezvu do dvou sekund po přiložení a nevyžaduje přímý kontakt senzoru s kůží pacienta.",
+        "Dokáže jako jediná neinvazivní metoda přímo rozlišit koncentraci karboxyhemoglobinu a methemoglobinu v kapilární krvi."
+      ],
+      "correctIndex": 0,
+      "explanation": "Na horní ploché části OHDC může $PaO_2$ stoupnout ze $100$ na $300\\,\\mathrm{mmHg}$, zatímco $SpO_2$ ukazuje stále $100\\,\\%$. Transkutánní $tcPO_2$ měří parciální tlak kyslíku, a proto včas varuje před hyperoxií (prevence retinopatie nedonošených — ROP)."
+    },
+    {
+      "id": "oxy-seg-24",
+      "type": "segment",
+      "heading": "Cytochromová spektroskopie (cytochrom c oxidáza v mitochondriích)",
+      "body": "Vedle hemoglobinu, myoglobinu, melaninu, karotenů a bilirubinu patří mezi biologicky významné chromofory v lidské tkáni také **cytochromy** — hemoproteiny přenášející elektrony v dýchacím řetězci vnitřní membrány **mitochondrií**. Nejdůležitějším z nich pro optickou spektroskopii je terminální enzym respiračního řetězce **cytochrom c oxidáza ($Cyt\\,aa_3$ / $oxCCO$)**, který katalyzuje přenos elektronů na molekulární kyslík za vzniku vody a udržuje protonový gradient pro syntézu ATP.\n\n- **Optický princip:** měděné centrum ($\\mathrm{Cu_A}$) cytochromu c oxidázy mění své absorpční spektrum v závislosti na **redoxním stavu** (oxidovaná vs. redukovaná forma). Pro jeho sledování se využívají charakteristické vlnové délky kolem **$600\\,\\mathrm{nm}$** (oblast hemu $a/a_3$) a široký absorpční pás v blízké infračervené oblasti kolem **$830\\,\\mathrm{nm}$** (oxidované centrum $\\mathrm{Cu_A}$).\n- **Fyziologický přínos:** zatímco $SpO_2$ i NIRS ($rSO_2$) sledují dostupnost kyslíku v *cévním řečišti*, cytochromová spektroskopie nahlíží přímo do **intracelulárního buněčného dýchání** — dokáže rozlišit, zda buňky kyslík skutečně metabolicky využívají (a mohla by tak zachytit i mitochondriální dysfunkci či histotoxickou hypoxii).\n- **Technické limity:** koncentrace cytochromu c oxidázy v mozkové tkáni je přibližně **$10\\times$ nižší** než koncentrace hemoglobinu, takže jeho signál je snadno překrytý mohutnou absorpcí $HbO_2$ a $HHb$ (vyžaduje širokopásmovou NIRS s vysokým počtem vlnových délek). Stejně jako u jiných reflexních metod navíc brání neznámá statická složka a rozptyl určení absolutní koncentrace — metoda proto poskytuje výhradně **relativní vývoj (trend)** oxidačně-redukčního stavu v čase a uplatňuje se převážně v biomedicínském výzkumu a specializované neurointenzivní péči."
+    },
+    {
+      "id": "oxy-seg-25",
+      "type": "segment",
+      "heading": "Transkutánní bilirubinometrie (TcB) a NIR spektroskopie glukózy",
+      "body": "Stejný princip neinvazivní vícevlnové reflexní spektrofotometrie jako u oxymetrie se úspěšně uplatňuje i při stanovování dalších endogenních chromoforů a metabolitů v lidském těle:\n\n- **Transkutánní bilirubinometrie (TcB):** rychlá, neinvazivní a bezbolestná metoda pro screening a sledování **novorozenecké žloutenky (hyperbilirubinemie / ikteru)**, která výrazně omezuje nutnost opakovaných krevních odběrů z patičky novorozence. Optická sonda se jemně přiloží na **čelo nebo sternum (hrudní kost)** novorozence a vyšle krátký světelný záblesk. Měří se intenzita odraženého světla na dvou (případně více) klíčových vlnových délkách:\n  - **$\\lambda_1 \\approx 455\\,\\mathrm{nm}$ (modré světlo):** oblast **absorpčního maxima žlutého bilirubinu** v kůži a podkoží.\n  - **$\\lambda_2 \\approx 575\\,\\mathrm{nm}$ (žlutozelené světlo):** referenční vlnová délka, kde absorbuje hlavně hemoglobin a melanin, nikoli bilirubin — jejich porovnáním (a vícedráhovou geometrií) přístroj kompenzuje prokrvení a pigmentaci kůže a odhadne sérovou koncentraci bilirubinu ($\\mu\\mathrm{mol\\cdot L^{-1}}$). U hraničně vysokých hodnot či během fototerapie je stále nutné výsledek ověřit krevním odběrem.\n- **NIR spektroskopie metabolitů a neinvazivní monitorace glukózy:** širší oblast blízkého infračerveného spektra (**$780\\text{–}3000\\,\\mathrm{nm}$**) obsahuje specifické kombinační a overtonové vibrační absorpční pásy vazeb $\\mathrm{C-H}$, $\\mathrm{O-H}$ a $\\mathrm{N-H}$, díky nimž lze spektroskopicky hodnotit obsah **vody, tuků, bílkovin a glukózy**. Neinvazivní optické měření glykémie (např. NIR absorpční, Ramanova či fotoakustická spektroskopie) představuje perspektivní směr pro diabetologii, avšak v klinické praxi dosud čelí obrovské technické výzvě: koncentrace glukózy v krvi je oproti vodě a bílkovinám velmi nízká, absorpční pásy se silně překrývají a výsledek je citlivý na teplotu kůže, hydrataci i perfuzi (proto dnes v běžné praxi dominují minimálně invazivní elektrochemické CGM senzory v podkoží)."
+    },
+    {
+      "id": "oxy-quiz-15",
+      "type": "quiz",
+      "question": "Jakou dvojici vlnových délek využívá transkutánní bilirubinometr pro neinvazivní screening novorozenecké žloutenky na čele nebo hrudníku a proč?",
+      "options": [
+        "$660\\,\\mathrm{nm}$ a $940\\,\\mathrm{nm}$, protože žlutý bilirubin má nejvyšší absorpční maximum v blízké infračervené oblasti spektra.",
+        "$600\\,\\mathrm{nm}$ a $830\\,\\mathrm{nm}$, které selektivně oddělují oxidovanou a redukovanou formu bilirubinu v mitochondriích kožních buněk.",
+        "$700\\,\\mathrm{nm}$ a $805\\,\\mathrm{nm}$, aby světlo proniklo hluboko do hrudní kosti a eliminovalo se rušení z povrchových kožních kapilár.",
+        "$455\\,\\mathrm{nm}$ (absorpční maximum bilirubinu) a $575\\,\\mathrm{nm}$ (referenční pásmo pro kompenzaci vlivu hemoglobinu a pigmentu)."
+      ],
+      "correctIndex": 3,
+      "explanation": "Bilirubin jako žlutý pigment silně absorbuje modré světlo kolem $455\\,\\mathrm{nm}$. Druhá vlnová délka kolem $575\\,\\mathrm{nm}$ slouží jako reference k odečtení pozadí tvořeného hemoglobinem a melaninem v kůži."
+    },
+    {
+      "id": "oxy-seg-26",
+      "type": "segment",
+      "heading": "Světelná reflexní reografie (LRR) v diagnostice žilního systému",
+      "body": "**Světelná reflexní reografie (LRR — *Light Reflection Rheography*, též D-PPG — digitální fotopletysmografie)** je neinvazivní optická vyšetřovací metoda určená k **funkční diagnostice žilního systému dolních končetin** — zejména k posouzení výkonnosti **svalově-žilní pumpy lýtka** a odhalení **chronické žilní insuficience (chlopenní nedomykavosti)**.\n\n**Fyzikální princip měření:**\n\n- Optická sonda (obsahující **infračervenou LED** kolem $880\\text{–}940\\,\\mathrm{nm}$ a fotodetektor) se přilepí nad vnitřní kotník (typicky $8\\text{–}10\\,\\mathrm{cm}$ nad *malleolus medialis*, mimo průběh velké varixové žíly).\n- Infračervené záření proniká do hloubky $1\\text{–}3\\,\\mathrm{mm}$ do **povrchového kožního žilního plexu**. Protože krev silněji absorbuje IR světlo než okolní tkáň, **intenzita zpětně odraženého světla je nepřímo úměrná objemu krve v povrchových žilách** (čím více krve se z nohy odčerpá, tím více světla se odrazí zpět k detektoru).\n\n**Průběh standardního funkčního testu a hodnocení křivky:**\n\n- Pacient sedí se svěšenými bérci a během cca $15\\,\\mathrm{s}$ provede **8–10 rytmických dorzálních flexí v hlezenním kloubu** (šlapání špičkami). Zdravá svalově-žilní pumpa lýtka vytlačí žilní krev směrem k srdci, povrchový plexus se vyprázdní a křivka odraženého světla prudce stoupá (parametr **žilní pumpovací výkon / amplituda vyprázdnění**).\n- Po ukončení cvičení pacient zůstane v klidu a přístroj měří **čas zpětného plnění žilního řečiště ($t_0$ — *venous refilling time*)** do výchozí rovnovážné polohy:\n  - **Zdravé žíly (funkční chlopně):** žíly se plní pomalu pouze přítokem z arteriálních kapilár — doba zpětného plnění je dlouhá (**$t_0 > 25\\,\\mathrm{s}$**).\n  - **Žilní insuficience (nedomykavost chlopní):** krev se okamžitě vrací zpět shora refluxem — doba zpětného plnění je výrazně **zkrácená ($t_0 < 20\\,\\mathrm{s}$**; pod $10\\,\\mathrm{s}$ značí těžkou insuficienci). Opakováním testu s přiloženým turniketem (škrtidlem) pod kolenem lze navíc odlišit insuficienci povrchového systému od postižení hlubokých žil."
+    },
+    {
+      "id": "oxy-quiz-16",
+      "type": "quiz",
+      "question": "Jaký nález na křivce světelné reflexní reografie (LRR) po provedení standardního testu dorzálních flexí nohy svědčí pro chlopenní insuficienci žil dolních končetin?",
+      "options": [
+        "Výrazné prodloužení doby zpětného plnění nad $40\\,\\mathrm{s}$ doprovázené úplným vymizením odraženého infračerveného světla.",
+        "Trvalý vzestup odraženého infračerveného světla po skončení cvičení způsobený zpětným plněním žil z arteriálních kapilár.",
+        "Výrazné zkrácení doby zpětného žilního plnění ($t_0 < 20\\,\\mathrm{s}$) v důsledku rychlého patologického refluxu krve zpět do bérce.",
+        "Posun absorpčního maxima z infračerveného pásma do červené oblasti doprovázený poklesem tepové frekvence pod $50\\,\\mathrm{min^{-1}}$."
+      ],
+      "correctIndex": 2,
+      "explanation": "U zdravých žilních chlopní se vyprázdněný žilní plexus po cvičení plní pomalu jen přes kapiláry ($t_0 > 25\\,\\mathrm{s}$). Při chlopenní nedomykavosti dochází k rychlému refluxu krve shora dolů, což se projeví výrazným zkrácením doby zpětného plnění ($t_0 < 20\\,\\mathrm{s}$)."
+    },
+    {
+      "id": "oxy-seg-27",
+      "type": "segment",
+      "heading": "Souhrnné srovnání optických a elektrochemických metod monitorace oxygenace",
+      "body": "Pro úspěšné zvládnutí zkoušky i klinické praxe je klíčové umět rychle a přesně vybrat vhodnou metodu podle **invazivity, měřené fyzikální veličiny, závislosti na pulzaci a klinické otázky**:\n\n- **Klasická pulsní oxymetrie ($SpO_2$):** neinvazivní, kontinuální, transmisní/reflexní spektrofotometrie ($660$ a $940\\,\\mathrm{nm}$). Měří **funkční arteriální saturaci** ($97\\text{–}99\\,\\%$). **Vyžaduje arteriální pulzaci ($AC$)**; nerozliší $COHb$ ani $MetHb$, nezachytí hyperoxii ani histotoxickou hypoxii.\n- **Vícevlnová pulzní CO-oxymetrie (Masimo Rainbow):** neinvazivní, kontinuální ($7+$ vlnových délek). Měří $SpO_2$, $SpCO$, $SpMet$, $SpHb$, $PI$, $PVI$; technologie **SET / DST** potlačuje pohybové artefakty a nízkou perfuzi.\n- **Arteriální krevní plyny (ABR) + laboratorní CO-oxymetrie:** invazivní, diskontinuální **zlatý standard**. Elektrochemicky měří $PaO_2$, $PaCO_2$, $\\mathrm{pH}$ a opticky (na hemolyzovaném vzorku) stanovuje přesnou **frakční $SaO_2$** i všechny dyshemoglobiny.\n- **Intravaskulární optovláknová oxymetrie ($SvO_2$ / $ScvO_2$):** vysoce invazivní (Swan–Ganz / CŽK), kontinuální reflexní spektrofotometrie v krvi. Hodnotí **globální rovnováhu $DO_2 / VO_2$** ($SvO_2 \\approx 65\\text{–}75\\,\\%$).\n- **Regionální tkáňová oxymetrie (NIRS — $rSO_2$):** neinvazivní, kontinuální difuzní spektroskopie ($700\\text{–}900\\,\\mathrm{nm}$, dva detektory SRS). Měří smíšenou mikrocirkulaci mozku či tkání ($\\sim 70\\text{–}75\\,\\%$ žilní, norma $60\\text{–}75\\,\\%$). **Nevyžaduje pulzaci!** (ideální pro mimotělní oběh a LVAD).\n- **Transkutánní oxymetrie ($tcPO_2$):** neinvazivní, kontinuální **elektrochemická** metoda (Clarkova elektroda + ohřev kůže $43\\text{–}45\\,^\\circ\\mathrm{C}$). Měří **parciální tlak $pO_2$** — zachytí hyperoxii u novorozenců i lokální ischemii končetin, ale vyžaduje přemisťování každé $2\\text{–}4\\,\\mathrm{h}$."
+    },
+    {
+      "id": "oxy-seg-28",
+      "type": "segment",
+      "heading": "Zkouškové klinické scénáře: rychlá diagnostická rozvaha v praxi",
+      "body": "U zkoušky z LPZ I i v reálném nemocničním provozu se technické principy nejlépe ověřují na konkrétních klinických situacích. Ověřte si správnou inženýrsko-klinickou rozvahu na čtyřech typických scénářích:\n\n- **Scénář 1 — Pacient s dlouhodobou totální srdeční náhradou (TAH) s kontinuálním průtokem:** standardní pulsní oxymetr na prstu **nelze použít**, protože chybí arteriální pulzní vlna ($AC \\approx 0$). Pro kontinuální neinvazivní sledování okysličení mozku a tkání zvolíme **NIRS ($rSO_2$)** a pro přesné arteriální hodnoty **ABR / laboratorní CO-oxymetrii**.\n- **Scénář 2 — Hasič přivezený ze zakouřeného bytu s bolestí hlavy a $SpO_2 = 99\\,\\%$:** normální údaj běžného dvouvlnového oxymetru **v žádném případě nevylučuje těžkou otravu $CO$**, protože $COHb$ při $660\\,\\mathrm{nm}$ napodobuje $HbO_2$. Okamžitě provedeme **laboratorní CO-oxymetrii** (nebo screening vícevlnovým pulzním CO-oxymetrem $SpCO$) a zahájíme podávání $100\\,\\%$ kyslíku.\n- **Scénář 3 — Pacient na JIP po podání methylenové modři kvůli methemoglobinemii ($SpO_2$ rázem spadne z $85\\,\\%$ na $68\\,\\%$):** nejde o náhlé zhoršení oxygenace, ale o **přechodný optický artefakt barviva** (methylenová modř silně absorbuje kolem $660\\,\\mathrm{nm}$ a během několika minut se z krve rozředí a vyloučí).\n- **Scénář 4 — Nedonošený novorozenec s dechovou podporou, $SpO_2 = 100\\,\\%$:** u nedonošence je $SpO_2 = 100\\,\\%$ varovný signál možného překysličení ($PaO_2$ může být klidně $250\\,\\mathrm{mmHg}$ s rizikem poškození sítnice ROP). Bezpečné cílové $SpO_2$ se udržuje níže (typicky $90\\text{–}95\\,\\%$) a pro sledování reálného parciálního tlaku kyslíku lze doplnit **transkutánní $tcPO_2$** (s pravidelnou rotací místa senzoru proti popáleninám)."
+    },
+    {
+      "id": "oxy-quiz-17",
+      "type": "quiz",
+      "question": "Během kardiochirurgické operace na mimotělním oběhu (bez pulzace srdce) potřebuje anesteziolog neinvazivně a kontinuálně sledovat okysličení mozku. Kterou metodu zvolí a proč?",
+      "options": [
+        "Regionální cerebrální NIRS oxymetrii ($rSO_2$), protože nevyžaduje pulzující složku $AC$ a pomocí dvou detektorů snímá mozkovou kůru.",
+        "Reflexní pulsní oxymetrii na čele ($SpO_2$), protože odraz od lebeční kosti nahrazuje chybějící arteriální pulzní vlnu.",
+        "Transkutánní oxymetrii na čele ($tcPO_2$), protože ohřev na $44\\,^\\circ\\mathrm{C}$ umožní Clarkově elektrodě přímou difuzi kyslíku skrz lebku.",
+        "Světelnou reflexní reografii (LRR) na spánku, protože infračervené záření měří dobu zpětného plnění hlubokých mozkových splavů."
+      ],
+      "correctIndex": 0,
+      "explanation": "Na mimotělním oběhu chybí pulzace ($AC \\approx 0$), takže klasický pulsní oxymetr ($SpO_2$) nefunguje. Cerebrální NIRS ($rSO_2$) využívá statickou difuzní spektroskopii v okně $700\\text{–}900\\,\\mathrm{nm}$, nevyžaduje pulzaci a prostorově rozlišenou detekcí (SRS) monitoruje přímo mozkovou kůru."
+    }
+  ]
+}

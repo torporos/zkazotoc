@@ -1,0 +1,401 @@
+{
+  "id": "lpz1-srdecni-vydej",
+  "title": "LPZ I: Měření srdečního výdeje (CO)",
+  "items": [
+    {
+      "id": "co-seg-1",
+      "type": "segment",
+      "heading": "Definice srdečního výdeje (CO), tepového objemu (SV) a normální hodnoty",
+      "body": "**Srdeční výdej** (*Cardiac Output*, **CO**, též minutový srdeční objem) je objem krve, který jedna srdeční komora (typicky levá) vypudí do krevního oběhu za jednotku času (zpravidla za jednu minutu). Z fyzikálního hlediska jde o objemový průtok krve krevním řečištěm, který zajišťuje **homeostázu, tekutinovou rovnováhu a dodávku kyslíku ($DO_2$) tkáním**.\n\nZákladní vztah vyjadřuje srdeční výdej jako součin **tepového objemu ($SV$ — Stroke Volume)** a **srdeční frekvence ($HR$ — Heart Rate)**:\n\n$$CO = SV \\cdot HR$$\n\nTepový objem představuje rozdíl mezi objemem krve v komoře na konci diastoly (**EDV** — *End-Diastolic Volume*) a objemem zůstávajícím na konci systoly (**ESV** — *End-Systolic Volume*):\n\n$$SV = EDV - ESV$$\n\nTypické fyziologické hodnoty u zdravého dospělého člověka v klidu:\n\n- **End-diastolický objem ($EDV$):** přibližně **$135\\,\\mathrm{mL}$** (rozmezí $110\\text{–}140\\,\\mathrm{mL}$).\n- **End-systolický objem ($ESV$):** přibližně **$65\\,\\mathrm{mL}$** (rozmezí $40\\text{–}70\\,\\mathrm{mL}$).\n- **Tepový objem ($SV$):** $135 - 65 = \\mathbf{70\\,\\mathrm{mL}}$ na jeden srdeční stah (rozmezí $60\\text{–}100\\,\\mathrm{mL}$).\n- **Klidový srdeční výdej ($CO$):** při $HR = 75\\,\\mathrm{min^{-1}}$ platí $CO = 75 \\cdot 70 = 5250\\,\\mathrm{mL\\cdot min^{-1}} \\approx \\mathbf{5{,}2\\,\\mathrm{L\\cdot min^{-1}}}$ (klidová norma **$4\\text{–}6\\,\\mathrm{L\\cdot min^{-1}}$**).\n\nCelkový objem krve v těle dospělého člověka činí přibližně **$5\\,\\mathrm{L}$** — v klidu tedy celý objem krve oběhne krevním oběhem zhruba jednou za minutu. Při maximální fyzické zátěži může $CO$ u trénovaných sportovců stoupnout až na **$30\\text{–}35\\,\\mathrm{L\\cdot min^{-1}}$**."
+    },
+    {
+      "id": "co-seg-2",
+      "type": "segment",
+      "heading": "Odvozené hemodynamické parametry: ejekční frakce (EF), srdeční index (CI) a SVR",
+      "body": "Samotná hodnota srdečního výdeje v litrech za minutu závisí na tělesné konstituci pacienta (jiný výdej má pacient s hmotností $50\\,\\mathrm{kg}$ než pacient se $110\\,\\mathrm{kg}$). Pro přesné klinické hodnocení se proto používají normalizované a odvozené hemodynamické parametry:\n\n- **Ejekční frakce ($EF$):** vyjadřuje podíl krve vypuzené z komory během systoly k jejímu konečnému diastolickému objemu:\n\n$$EF = \\frac{SV}{EDV} \\cdot 100\\,\\% = \\frac{EDV - ESV}{EDV} \\cdot 100\\,\\%$$\n\nFyziologická hodnota $EF$ levé komory činí **$55\\text{–}70\\,\\%$** (u ilustračního příkladu $70/135 \\approx 52\\,\\%$; pokles pod $40\\,\\%$ značí systolické srdeční selhání s redukovanou ejekční frakcí — HFrEF).\n\n- **Srdeční index ($CI$ — Cardiac Index):** srdeční výdej vztažený na plochu tělesného povrchu (**BSA** — *Body Surface Area*, u průměrného dospělého $\\approx 1{,}73\\text{–}1{,}9\\,\\mathrm{m^2}$):\n\n$$CI = \\frac{CO}{BSA}$$\n\nNormální rozmezí $CI$ je **$2{,}5\\text{–}4{,}0\\,\\mathrm{L\\cdot min^{-1}\\cdot m^{-2}}$** (hodnoty pod $2{,}2\\,\\mathrm{L\\cdot min^{-1}\\cdot m^{-2}}$ varují před hypoperfuzí a kardiogenním šokem). Analogicky se definuje indexovaný tepový objem $SVI = SV / BSA$ ($33\\text{–}47\\,\\mathrm{mL\\cdot m^{-2}}$).\n\n- **Systémová cévní rezistence ($SVR$):** celkový odpor systémového řečiště vypočtený z Ohmova zákona pro hemodynamiku:\n\n$$SVR = \\frac{MAP - CVP}{CO} \\cdot 80 \\quad [\\mathrm{dyn\\cdot s\\cdot cm^{-5}}]$$\n\nkde $MAP$ je střední arteriální tlak a $CVP$ centrální žilní tlak (norma $SVR \\approx 800\\text{–}1200\\,\\mathrm{dyn\\cdot s\\cdot cm^{-5}}$; u septického šoku výrazně klesá, u kardiogenního a hypovolemického šoku kompenzačně stoupá)."
+    },
+    {
+      "id": "co-quiz-1",
+      "type": "quiz",
+      "question": "Pacient s tělesným povrchem $BSA = 2{,}0\\,\\mathrm{m^2}$ má end-diastolický objem $EDV = 120\\,\\mathrm{mL}$, end-systolický objem $ESV = 45\\,\\mathrm{mL}$ a srdeční frekvenci $HR = 80\\,\\mathrm{min^{-1}}$. Jaké jsou jeho hodnoty $SV$, $CO$ a $CI$?",
+      "options": [
+        "Tepový objem $SV = 75\\,\\mathrm{mL}$, srdeční výdej $CO = 5{,}4\\,\\mathrm{L\\cdot min^{-1}}$ a srdeční index $CI = 2{,}7\\,\\mathrm{L\\cdot min^{-1}\\cdot m^{-2}}$.",
+        "Tepový objem $SV = 75\\,\\mathrm{mL}$, srdeční výdej $CO = 6{,}0\\,\\mathrm{L\\cdot min^{-1}}$ a srdeční index $CI = 3{,}0\\,\\mathrm{L\\cdot min^{-1}\\cdot m^{-2}}$.",
+        "Tepový objem $SV = 65\\,\\mathrm{mL}$, srdeční výdej $CO = 5{,}2\\,\\mathrm{L\\cdot min^{-1}}$ a srdeční index $CI = 2{,}6\\,\\mathrm{L\\cdot min^{-1}\\cdot m^{-2}}$.",
+        "Tepový objem $SV = 80\\,\\mathrm{mL}$, srdeční výdej $CO = 6{,}4\\,\\mathrm{L\\cdot min^{-1}}$ a srdeční index $CI = 3{,}2\\,\\mathrm{L\\cdot min^{-1}\\cdot m^{-2}}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Platí $SV = EDV - ESV = 120 - 45 = 75\\,\\mathrm{mL}$. Srdeční výdej je $CO = SV \\cdot HR = 75\\,\\mathrm{mL} \\cdot 80\\,\\mathrm{min^{-1}} = 6000\\,\\mathrm{mL\\cdot min^{-1}} = 6{,}0\\,\\mathrm{L\\cdot min^{-1}}$. Srdeční index pak vychází $CI = CO / BSA = 6{,}0 / 2{,}0 = 3{,}0\\,\\mathrm{L\\cdot min^{-1}\\cdot m^{-2}}$."
+    },
+    {
+      "id": "co-seg-3",
+      "type": "segment",
+      "heading": "Determinanty srdečního výdeje: předtížení (preload) a Frankův–Starlingův mechanismus",
+      "body": "Velikost tepového objemu $SV$ je v každém srdečním cyklu určena třemi hlavními faktory — **předtížením (preload)**, **dotížením (afterload)** a **kontraktilitou (inotropií)** — které spolu se **srdeční frekvencí ($HR$)** tvoří čtyři základní determinanty srdečního výdeje.\n\n**Předtížení (preload)** je definováno jako napětí stěny srdeční komory (protažení sarkomer kardiomyocytů) na konci diastoly těsně před zahájením kontrakce. V klinické praxi jej nejvěrněji odráží konečný diastolický objem $EDV$, který závisí především na **žilním návratu**, celkovém intravaskulárním objemu, poddajnosti komory a příspěvku síňového stahu.\n\nVztah mezi předtížením a tepovým objemem popisuje **Frankův–Starlingův mechanismus (zákon srdce)**: v rámci fyziologických mezí vede větší naplnění komory (vyšší $EDV$) k optimálnějšímu překrytí aktinových a myozinových filament v sarkomeře a ke zvýšení citlivosti myofilament vůči iontům $\\mathrm{Ca}^{2+}$, díky čemuž komora vypudí **větší tepový objem**.\n\nTento mechanismus má zásadní význam na JIP při hodnocení tzv. **odpovědi na tekutiny (*fluid responsiveness*)**:\n\n- **Vzestupná (strmá) část křivky:** pacient je závislý na preloadu — podání objemového bolusu tekutin výrazně zvýší $SV$ a $CO$.\n- **Plochá část křivky (plató):** komora již pracuje na hranici své rezervy — další podání tekutin nezvýší $CO$, ale pouze zvedne plnicí tlaky a vyvolá **plicní či tkáňový edém**."
+    },
+    {
+      "id": "co-seg-4",
+      "type": "segment",
+      "heading": "Determinanty srdečního výdeje: dotížení (afterload), kontraktilita a srdeční frekvence",
+      "body": "Kromě předtížení modulují srdeční výdej další tři vzájemně provázané determinanty:\n\n- **Dotížení (afterload):** napětí stěny komory během ejekce, tedy celkový odpor, proti němuž musí komora vypuzovat krev. Pro levou komoru je určeno především **systémovou cévní rezistencí ($SVR$)**, poddajností aorty a případnou stenózou aortální chlopně; pro pravou komoru **plicní cévní rezistencí ($PVR$)**. Nárůst dotížení (např. arteriální hypertenze nebo vazokonstrikce) zpomaluje zkracování svalových vláken a **snižuje tepový objem $SV$** (roste $ESV$).\n- **Kontraktilita (inotropie):** vnitřní schopnost myokardu generovat sílu a rychlost zkracování **nezávisle na změnách preloadu a afterloadu**. Pozitivně inotropně působí sympatikus ($\\beta_1$-receptory, adrenalin, dobutamin) zvýšením intracelulárního $\\mathrm{Ca}^{2+}$; negativně inotropně působí ischemie myokardu, acidóza, hypoxie či $\\beta$-blokátory. Zvýšení kontraktility posouvá celou Frankovu–Starlingovu křivku **nahoru a doleva**.\n- **Srdeční frekvence ($HR$):** řízena sinoatriálním uzlem pod vlivem autonomního nervového systému. Vzestup $HR$ zvyšuje $CO$ pouze do určité fyziologické hranice (u mladých zdravých osob $\\approx 160\\text{–}180\\,\\mathrm{min^{-1}}$, u kardiaků výrazně níže). Při **extrémní tachykardii** se totiž neúměrně zkracuje doba diastoly, komora se nestíhá plnit krví, $EDV$ i $SV$ prudce klesají a výsledný **$CO$ se snižuje**."
+    },
+    {
+      "id": "co-quiz-2",
+      "type": "quiz",
+      "question": "Jaký hemodynamický důsledek má extrémní tachykardie (např. $HR = 210\\,\\mathrm{min^{-1}}$) na velikost tepového objemu a výsledného srdečního výdeje?",
+      "options": [
+        "Srdeční výdej lineárně roste bez omezení, protože tepový objem zůstává díky Frankovu–Starlingovu zákonu konstantní.",
+        "Tepový objem se zvyšuje díky kratší systole, ale srdeční výdej klesá v důsledku poklesu systémové cévní rezistence.",
+        "Předtížení komor výrazně stoupá prodloužením plnicí fáze, čímž dochází k přetížení levé komory a poklesu kontraktility.",
+        "Diastola se kriticky zkrátí, omezí se plnění komor a pokles $SV$ způsobí snížení srdečního výdeje."
+      ],
+      "correctIndex": 3,
+      "explanation": "S rostoucí srdeční frekvencí se zkracuje zejména diastola (fáze plnění komor). Nad kritickou hranicí (~160–180/min) už komory nestíhají přijmout dostatečný žilní návrat, $EDV$ i $SV$ výrazně klesají a převažují nad samotným nárůstem $HR$, takže $CO$ klesá."
+    },
+    {
+      "id": "co-seg-5",
+      "type": "segment",
+      "heading": "Klasifikace metod měření srdečního výdeje podle invazivity a kontinuálnosti",
+      "body": "V klinické praxi i biomedicínském inženýrství neexistuje jediný ideální přístroj pro všechny situace — vždy vyvažujeme **přesnost, míru invazivity (riziko komplikací), kontinuálnost měření a dostupnost doplňkových parametrů**. Metody měření $CO$ se dělí podle stupně invazivity do tří hlavních skupin:\n\n- **Neinvazivní metody:** nezavádějí se žádné cévní katetry. Patří sem **transtorakální echokardiografie (TTE)** s Dopplerovským měřením, suprasternální kontinuální Doppler (**USCOM 1A**), **neinvazivní Fickova metoda** (částečné zpětné dýchání $CO_2$ — systém **NICO**), hrudní bioimpedance/bioreaktance a neinvazivní fotopletysmografická analýza pulzové křivky.\n- **Minimálně až středně invazivní (semi-invazivní) metody:** využívají běžně zavedené vstupy na JIP či operačním sále bez katetrizace plicnice. Patří sem **transezofageální Doppler (TEE / EDM)**, nekalibrovaná analýza arteriální pulzové křivky (**Vigileo / FloTrac**) a kalibrované transpulmonální metody (**PiCCO** — CŽK + femorální tepna; **LiDCO** — periferní žíla + tepna).\n- **Vysoce invazivní metody:** vyžadují pravostrannou srdeční katetrizaci (zavedení katetru až do *a. pulmonalis*). Patří sem **plicnicová termodiluce** pomocí **Swan–Ganzova katetru**, klasická **barvivová diluce** a **přímá (klasická) Fickova metoda** pro kyslík.\n\nZ hlediska časového rozlišení rozlišujeme metody **diskontinuální (intermitentní)** — vyžadují manuální bolus nebo jednorázové vyšetření (TTE, USCOM, bolusová termodiluce, přímý Fick) — a **kontinuální (beat-to-beat)**, které sledují změny $CO$ v reálném čase tep po tepu (analýza pulzové křivky, EDM)."
+    },
+    {
+      "id": "co-seg-6",
+      "type": "segment",
+      "heading": "Echokardiografie a Dopplerův princip pro měření krevního průtoku",
+      "body": "Echokardiografie umožňuje neinvazivně (transtorakálně — TTE) nebo semi-invazivně (transezofageálně — TEE) vypočítat srdeční výdej přes **jakoukoli anatomickou strukturu**, u níž dokážeme změřit **plochu průřezu ($CSA$)** a **rychlost toku krve** (nejčastěji výtokový trakt levé komory — **LVOT**, případně kořen aorty, plicnice či srdeční chlopně).\n\nRychlost proudících erytrocytů se určuje pomocí **Dopplerova jevu**: ultrazvuková vlna vyslaná sondou o frekvenci $f_0$ se odráží od pohybujících se krvinek a vrací se se změněnou frekvencí. **Dopplerův frekvenční posun $\\Delta f$** je popsán vztahem:\n\n$$\\Delta f = f_r - f_0 = \\frac{2 \\cdot f_0 \\cdot v \\cdot \\cos\\theta}{c}$$\n\nkde $v$ je rychlost toku krve, $c \\approx 1540\\,\\mathrm{m\\cdot s^{-1}}$ rychlost šíření ultrazvuku v měkkých tkáních a $\\theta$ je **Dopplerův (insonační) úhel** mezi osou ultrazvukového svazku a směrem toku krve. Okamžitá rychlost krve se tedy vypočte jako:\n\n$$v(t) = \\frac{c \\cdot \\Delta f(t)}{2 \\cdot f_0 \\cdot \\cos\\theta}$$\n\nPro měření v LVOT se standardně používá **pulzní vlnový Doppler (PW Doppler)**, který umožňuje umístit vzorkovací objem (*sample volume*) přesně do místa, kde byl změřen průměr LVOT (na rozdíl od kontinuálního CW Dopplera, jenž snímá nejvyšší rychlost podél celé linie svazku)."
+    },
+    {
+      "id": "co-seg-7",
+      "type": "segment",
+      "heading": "Výpočet tepového objemu pomocí plochy průřezu (CSA) a integrálu rychlosti (VTI)",
+      "body": "Výpočet tepového objemu $SV$ pomocí echokardiografie vychází z jednoduchého geometrického modelu: objem tekutiny, který proteče válcovým průřezem během jedné systoly, je roven součinu **plochy průřezu** a **dráhy (délky sloupce krve)**, kterou krev za tuto dobu urazí.\n\nPostup má dva kroky:\n\n- **1. Změření plochy průřezu ($CSA$ — Cross-Sectional Area):** v parasternální dlouhé ose (PLAX) se změří průměr výtokového traktu levé komory $d$ těsně pod aortální chlopní (předpokládá se kruhový průřez):\n\n$$CSA = \\pi \\left(\\frac{d}{2}\\right)^2 = \\frac{\\pi d^2}{4} \\approx 0{,}785 \\cdot d^2$$\n\n- **2. Změření integrálu rychlosti v čase ($VTI$ — Velocity Time Integral):** z apikální pětídutinové projekce se PW Dopplerem zaznamená spektrální křivka rychlosti $v(t)$ v LVOT a obkreslí se obálka jedné systolické ejekce. Plocha pod touto křivkou je $VTI$ s fyzikální jednotkou délky (typicky $\\mathrm{cm}$; fyziologicky $18\\text{–}22\\,\\mathrm{cm}$):\n\n$$VTI = \\int_{t_{sys}} v(t)\\,dt$$\n\nVýsledný tepový objem a srdeční výdej pak činí:\n\n$$SV = CSA \\cdot VTI, \\qquad CO = CSA \\cdot VTI \\cdot HR$$\n\n*Příklad:* pro $d = 2{,}0\\,\\mathrm{cm}$ platí $CSA = \\pi \\cdot 1^2 \\approx 3{,}14\\,\\mathrm{cm^2}$. Při $VTI = 22\\,\\mathrm{cm}$ je $SV = 3{,}14 \\cdot 22 \\approx 69\\,\\mathrm{cm^3} = 69\\,\\mathrm{mL}$ a při $HR = 75\\,\\mathrm{min^{-1}}$ vychází $CO \\approx 5{,}18\\,\\mathrm{L\\cdot min^{-1}}$.",
+      "image": {
+        "src": "images/co-echo-doppler-vti.svg",
+        "alt": "Schéma výpočtu tepového objemu pomocí echokardiografie a Dopplera: plocha průřezu LVOT (CSA) a spektrální křivka rychlosti v čase (VTI)",
+        "caption": "Obr. 1. Geometrický princip výpočtu SV = CSA · VTI: plocha kruhového průřezu LVOT vynásobená integrálem systolické rychlosti v čase."
+      }
+    },
+    {
+      "id": "co-seg-8",
+      "type": "segment",
+      "heading": "Zdroje chyb v Dopplerovské echokardiografii: kvadratická chyba průměru a úhel θ",
+      "body": "Přestože je echokardiografie neinvazivní a vysoce informativní, její přesnost při kvantifikaci srdečního výdeje je silně citlivá na dvě fyzikálně-geometrické chyby:\n\n- **Kvadratická citlivost na chybu průměru $d$ ($CSA \\propto d^2$):** protože průměr LVOT vstupuje do vzorce ve **druhé mocnině**, každá relativní chyba v jeho měření se ve výsledném $SV$ a $CO$ přibližně **zdvojnásobí**. Například chyba pouhých $2\\,\\mathrm{mm}$ u průměru $20\\,\\mathrm{mm}$ ($+10\\,\\%$) způsobí chybu plochy i tepového objemu $(1{,}10)^2 - 1 = \\mathbf{+21\\,\\%}$. Právě nepřesnost odečtu $d$ (případně eliptický místo kruhového tvaru LVOT) bývá nejčastějším zdrojem chyby. Při sledování trendu u téhož pacienta se proto často sleduje přímo změna samotného $VTI$ (průměr LVOT se u pacienta nemění).\n- **Kosinová (úhlová) chyba ($\\cos\\theta$):** Dopplerův efekt měří pouze složku rychlosti rovnoběžnou s ultrazvukovým svazkem ($v_{\\text{měř}} = v \\cdot \\cos\\theta$). Protože pro každý nenulový úhel platí $\\cos\\theta < 1$, vede nedokonalé zarovnání svazku s osou toku vždy k **podhodnocení** skutečné rychlosti a $VTI$. Do úhlu $\\theta \\le 20^\\circ$ je chyba přijatelná ($\\cos 20^\\circ \\approx 0{,}94$, tj. podhodnocení o $6\\,\\%$), avšak při $\\theta = 30^\\circ$ činí chyba již $13\\,\\%$ a při $\\theta = 60^\\circ$ dokonce $50\\,\\%$.\n\nMezi další omezení patří závislost na zkušenosti vyšetřujícího, špatné akustické okno (obezita, emfyzém, UPV), arytmie (např. u fibrilace síní je nutné průměrovat alespoň 5–10 cyklů) a diskontinuální charakter měření."
+    },
+    {
+      "id": "co-quiz-3",
+      "type": "quiz",
+      "question": "Pokud vyšetřující při echokardiografickém měření srdečního výdeje nadhodnotí průměr výtokového traktu levé komory ($d$) o $10\\,\\%$, jak se tato chyba projeví ve vypočteném tepovém objemu ($SV$)?",
+      "options": [
+        "Tepový objem bude nadhodnocen přibližně o $21\\,\\%$, protože plocha průřezu roste s druhou mocninou $d$.",
+        "Vypočtený tepový objem bude nadhodnocen přesně o $10\\,\\%$, protože plocha průřezu závisí na průměru lineárně.",
+        "Vypočtený tepový objem bude podhodnocen přibližně o $17\\,\\%$, protože průměr stojí ve jmenovateli rovnice průtoku.",
+        "Vypočtený tepový objem zůstane nezměněn, protože integrál rychlosti $VTI$ automaticky kompenzuje chybu rozměru."
+      ],
+      "correctIndex": 0,
+      "explanation": "Plocha průřezu je $CSA = \\pi (d/2)^2 \\propto d^2$. Při nadhodnocení průměru na $1{,}10\\,d$ vzroste vypočtená plocha i tepový objem $SV = CSA \\cdot VTI$ na $(1{,}10)^2 = 1{,}21$-násobek, tedy o $+21\\,\\%$."
+    },
+    {
+      "id": "co-quiz-4",
+      "type": "quiz",
+      "question": "Jak ovlivní chybně velký insonační úhel ($\\theta = 45^\\circ$ místo ideálních $0^\\circ$) mezi ultrazvukovým svazkem a směrem krevního toku výsledek Dopplerovského měření $VTI$ bez úhlové korekce?",
+      "options": [
+        "Povede k výraznému nadhodnocení rychlosti i $VTI$, protože frekvenční posun roste s rostoucím sinusovým faktorem.",
+        "Povede k nadhodnocení vrcholové rychlosti, ale výsledný integrál $VTI$ zůstane zachován prodloužením doby ejekce.",
+        "Povede k podhodnocení rychlosti i $VTI$ asi o $29\\,\\%$, protože Doppler měří pouze složku $v \\cdot \\cos\\theta$.",
+        "Nemá na výsledek žádný vliv, protože u pulzního Dopplera se krevní rychlost odvozuje z amplitudy odraženého signálu."
+      ],
+      "correctIndex": 2,
+      "explanation": "Dopplerův posun je úměrný $\\cos\\theta$. Pro $\\theta = 45^\\circ$ je $\\cos 45^\\circ \\approx 0{,}707$, takže přístroj naměří jen asi $71\\,\\%$ skutečné rychlosti a $VTI$ (podhodnocení o $\\approx 29\\,\\%$). V praxi se proto vyžaduje $\\theta < 20^\\circ$."
+    },
+    {
+      "id": "co-seg-9",
+      "type": "segment",
+      "heading": "Transezofageální Doppler (TEE / EDM) a suprasternální systém USCOM 1A",
+      "body": "Kromě klasické transtorakální echokardiografie se v akutní a perioperační medicíně využívají dva specializované Dopplerovské systémy navržené přímo pro rychlé nebo kontinuální sledování srdečního výdeje:\n\n- **Transezofageální Doppler (EDM — Esophageal Doppler Monitor / TEE):** tenká ohebná ultrazvuková sonda (průměr $\\sim 6\\,\\mathrm{mm}$) zavedená jícnem do úrovně středního hrudníku (používá se u sedovaných a intubovaných pacientů na operačním sále či JIP). Jícen probíhá těsně a paralelně podél **sestupné hrudní aorty**, což zajišťuje stabilní fixní insonační úhel (typicky $45^\\circ$). Sonda měří **kontinuálně** $VTI$ v sestupné aortě, průměr aorty buď odhaduje z antropometrického nomogramu (věk, výška, hmotnost), nebo přímo měří M-módem, a výsledek násobí korekčním faktorem (sestupná aorta vede $\\approx 70\\,\\%$ celkového $CO$, zbylých $30\\,\\%$ směřuje do hlavy a horních končetin). Výhodou je kontinuální sledování trendů $SV$ a **korigovaného času průtoku ($FTc$)** jako ukazatele preloadu; nevýhodou je citlivost na posun sondy a nepřesnost při redistribuci průtoku.\n- **USCOM 1A (*Ultrasonic Cardiac Output Monitor*):** plně **neinvazivní**, přenosný přístroj využívající **kontinuální vlnový (CW) Doppler** přes **suprasternální jamku** (aortální chlopeň) nebo parasternálně (plicnicová chlopeň). Průměr chlopně přístroj odhaduje z vestavěných antropometrických nomogramů podle výšky, hmotnosti a věku pacienta a během několika desítek sekund spočítá $SV$, $CO$, $CI$ i $SVR$. Výhodou je nulová invazivita a rychlost (urgentní příjem, pediatrie, JIP); nevýhodou je diskontinuálnost, závislost na přesném nasměrování sondy operátorem a možná chyba antropometrického nomogramu."
+    },
+    {
+      "id": "co-quiz-5",
+      "type": "quiz",
+      "question": "Jaký je hlavní rozdíl v principu a klinickém použití mezi suprasternálním systémem USCOM 1A a transezofageálním Dopplerem (EDM)?",
+      "options": [
+        "USCOM 1A měří průtok termodilucí přes centrální žílu, zatímco EDM využívá pulzní Doppler přes hrudní stěnu pacienta.",
+        "USCOM 1A je neinvazivní diskontinuální CW Doppler ze suprasternální jamky; EDM zavádí jícnovou sondu k sestupné aortě.",
+        "USCOM 1A vyžaduje intubovaného pacienta a měří pouze průtok sestupnou aortou, zatímco EDM je určen pro bdělé pacienty na ambulanci.",
+        "USCOM 1A měří přímo objem plicní vody EVLW, zatímco EDM stanovuje tlak v zaklínění plicnice pomocí balónkového katetru."
+      ],
+      "correctIndex": 1,
+      "explanation": "USCOM 1A přikládá neinvazivní CW Dopplerovskou sondu zvenčí (suprasternálně či parasternálně) pro rychlá intermitentní měření. Transezofageální Doppler (EDM) je semi-invazivní (sonda v jícnu u sedovaných/intubovaných pacientů) a umožňuje kontinuální monitoring průtoku v sestupné aortě."
+    },
+    {
+      "id": "co-seg-10",
+      "type": "segment",
+      "heading": "Analýza pulzové křivky (Pulse Contour / Pulse Pressure Analysis): biofyzikální princip",
+      "body": "Metody **analýzy pulzové křivky** (*Pulse Contour Analysis* / *Pulse Pressure Methods*) umožňují **kontinuální měření tepového objemu tep po tepu (beat-to-beat)** přímo z křivky invazivního arteriálního krevního tlaku (zavedené v *a. radialis* nebo *a. femoralis*).\n\nBiofyzikálním základem je **Windkesselův (pružníkový) model** arteriálního řečiště (Otto Frank, 1899): aorta a velké elastické tepny se během systoly rozepnou (akumulují část tepového objemu díky své poddajnosti $C$) a během diastoly svou elasticitou udržují plynulý průtok přes periferní cévní rezistenci $R$. Plocha pod systolickou částí arteriální tlakové křivky (od začátku vzestupu tlaku po **dikrotický zářez**, který značí uzavření aortální chlopně) je úměrná tepovému objemu $SV$ a nepřímo úměrná charakteristické impedanci aorty $Z_{ao}$:\n\n$$SV = k \\cdot \\frac{\\int_{t_{sys}} \\big(P(t) - P_{ED}\\big)\\,dt}{Z_{ao}}$$\n\nkde $P(t)$ je okamžitý arteriální tlak, $P_{ED}$ konečný diastolický tlak a $k$ kalibrační faktor.\n\n**Zásadní biofyzikální úskalí:** poddajnost aorty $C(P)$ není konstantní — je to **nelineární funkce tlaku** (při vyšším tlaku je cévní stěna tužší) a navíc se výrazně liší mezi pacienty (věk, ateroskleróza) i u téhož pacienta v čase při změnách cévního tonu (sepse, vazopresory). Přesnost těchto metod proto zásadně závisí na tom, zda a jak je aortální poddajnost kalibrována."
+    },
+    {
+      "id": "co-seg-11",
+      "type": "segment",
+      "heading": "Nekalibrované vs. kalibrované systémy analýzy pulzové křivky (FloTrac, PiCCO, LiDCO)",
+      "body": "Podle způsobu, jakým řeší neznámou individuální poddajnost a impedanci aorty, rozdělujeme systémy analýzy pulzové křivky do dvou kategorií:\n\n- **Nekalibrované (autokalibrační) systémy (např. Edwards Vigileo / FloTrac, ProAQT):** k provozu stačí pouze **standardní periferní arteriální kanyla** (např. *a. radialis*) bez nutnosti centrálního žilního katetru či bolusových injekcí. Systém FloTrac počítá tepový objem ze směrodatné odchylky arteriálního tlaku $\\sigma_P$ (vzorkované po $20\\,\\mathrm{s}$) vynásobené algoritmickým korekčním faktorem $\\chi$, který odhaduje poddajnost tepen z demografických údajů pacienta (věk, pohlaví, výška, hmotnost) a tvarové analýzy křivky (šikmost — *skewness*, špičatost — *kurtosis*): $SV = \\chi \\cdot \\sigma_P$. Výhodou je rychlé nasazení na operačním sále; **hlavní limitací** je pokles přesnosti při náhlých a výrazných změnách $SVR$ (septický šok, vazoplegie, vysoké dávky noradrenalinu, jaterní selhání).\n- **Externě kalibrované systémy (PiCCO, LiDCOplus):** k přesnému stanovení individuální konstanty $k$ (aortální impedance a poddajnosti) provádějí referenční měření **indikátorovou dilucí** — **PiCCO** pomocí transpulmonální termodiluce a **LiDCOplus** pomocí lithiové diluce. Při výrazné změně hemodynamického stavu nebo vazoaktivní léčby (typicky po 4–8 hodinách) se provede rychlá rekalibrace.\n\n**Společná omezení všech pulzových metod:** vyžadují technicky bezchybnou arteriální křivku (přetlumení bublinami či krevní sraženinou nebo podtlumení/rezonance zkreslují výpočet $SV$), dále selhávají nebo ztrácejí přesnost u **těžkých arytmií** (fibrilace síní), významné **aortální regurgitace** a při zavedené **intraaortální balónkové kontrapulzaci (IABP)**."
+    },
+    {
+      "id": "co-quiz-6",
+      "type": "quiz",
+      "question": "Proč ztrácejí nekalibrované systémy analýzy pulzové křivky (např. Vigileo/FloTrac) přesnost u pacienta v těžkém septickém šoku na vysokých dávkách vazopresorů?",
+      "options": [
+        "Protože vazopresory chemicky narušují iontově selektivní elektrodu uvnitř periferní arteriální kanyly.",
+        "Protože vysoká tělesná teplota při sepsi vyřazuje z provozu termistor měřící pokles teploty krve v aortě.",
+        "Protože při septickém šoku dochází k zástavě žilního návratu a vymizení dikrotického zářezu u všech pacientů.",
+        "Protože model poddajnosti z biometrie nezachytí extrémní a náhlé změny cévního tonu ($SVR$)."
+      ],
+      "correctIndex": 3,
+      "explanation": "Nekalibrované systémy odhadují poddajnost a impedanci aorty ze statistických modelů (věk, výška, hmotnost, tvar křivky). Při těžké vazoplegii v septickém šoku nebo prudké změně dávek vazopresorů se skutečná $SVR$ a poddajnost aorty výrazně odchylují od modelu, což bez externí diluční kalibrace (jako u PiCCO/LiDCO) vede k chybě."
+    },
+    {
+      "id": "co-seg-12",
+      "type": "segment",
+      "heading": "Indikátorové diluční metody: zákon zachování hmotnosti a Stewartova–Hamiltonova rovnice",
+      "body": "**Indikátorové diluční metody** patří k nejvýznamnějším referenčním postupům měření srdečního výdeje. Jejich fyzikálním základem je **zákon zachování hmotnosti** (resp. tepelné energie): do krevního řečiště rychle vstříkneme známé množství (hmotnost $m$, v literatuře též $Q$) neškodného indikátoru (bolus), necháme jej dokonale promísit v srdečních oddílech a po proudu snímáme časový průběh jeho koncentrace $c(t)$.\n\nCelkové množství indikátoru $m$, které za dobu prvního průchodu proteče místem detekce, musí být rovno součinu průtoku krve ($CO$) a integrálu koncentrace podle času:\n\n$$m = CO \\cdot \\int_0^{\\infty} c(t)\\,dt$$\n\nVyjádřením průtoku získáme slavnou **Stewartovu–Hamiltonovu rovnici**:\n\n$$CO = \\frac{m}{\\int_0^{\\infty} c(t)\\,dt} = \\frac{m}{\\bar{c} \\cdot \\Delta t}$$\n\nkde $\\bar{c}$ je průměrná koncentrace indikátoru během doby průchodu $\\Delta t$.\n\n**Zásadní nepřímá úměra:** srdeční výdej $CO$ je **nepřímo úměrný ploše pod diluční křivkou** ($\\int c(t)\\,dt$):\n\n- **Vysoký $CO$:** rychlý proud krve indikátor silně naředí a rychle odplaví $\\Rightarrow$ křivka je **úzká a nízká (malá plocha)**.\n- **Nízký $CO$:** pomalý průtok způsobí pomalé odplavování indikátoru $\\Rightarrow$ křivka je **široká a protáhlá (velká plocha)**.\n\n*Výpočetní příklad:* vstříkneme $m = 5\\,\\mathrm{mg}$ barviva; naměřená průměrná koncentrace činí $\\bar{c} = 2\\,\\mathrm{mg\\cdot L^{-1}}$ po dobu průchodu $\\Delta t = 0{,}5\\,\\mathrm{min}$. Objem krve, který barvivo naředil, je $V = 5 / 2 = 2{,}5\\,\\mathrm{L}$ za $0{,}5\\,\\mathrm{min}$ $\\Rightarrow$ $CO = 2{,}5 / 0{,}5 = \\mathbf{5{,}0\\,\\mathrm{L\\cdot min^{-1}}}$."
+    },
+    {
+      "id": "co-seg-13",
+      "type": "segment",
+      "heading": "Barvivová diluce (indocyaninová zeleň), problém recirkulace a semilogaritmická extrapolace",
+      "body": "Klasickou realizací indikátorové diluce je **barvivová diluce** (*dye dilution*). Použité barvivo musí být netoxické, snadno opticky detekovatelné a nesmí se rychle vstřebávat ani vázat na stěny cév během prvního průchodu. Nejčastěji se používá **indocyaninová zeleň (ICG — Indocyanine Green)**, která má absorpční maximum v blízké infračervené oblasti ($\\approx 805\\,\\mathrm{nm}$ — izosbestický bod oxyhemoglobinu a deoxyhemoglobinu, takže optickou denzitometrii neruší změny saturace krve kyslíkem). Barvivo se injikuje do centrální žíly či plicnice a koncentrace se měří optickým denzitometrem (kyvetou) na arteriální krvi (např. z *a. brachialis*).\n\n**Problém recirkulace:** krevní oběh je uzavřený okruh. Ještě předtím, než koncentrace barviva z prvního průchodu klesne zpět k nule, dorazí k detektoru část barviva, která již stihla oběhnout krátké systémové okruhy (zejména koronární a renální řečiště). Na sestupné větvi křivky tak vzniká **druhý (recirkulační) vrchol**. Kdybychom integrovali celou naměřenou křivku včetně recirkulace, zvětšili bychom jmenovatel ve Stewartově–Hamiltonově rovnici a **výrazně bychom podhodnotili $CO$**.\n\n**Matematické řešení (semilogaritmická extrapolace):** sestupná větev čistého prvního průchodu klesá exponenciálně ($c(t) = c_0 \\cdot e^{-k t}$). Vyneseme-li koncentraci v **semilogaritmickém grafu** ($\\ln c(t)$ jako funkci času $t$), změní se exponenciální pokles před nástupem recirkulace na **přímku** ($\\ln c(t) = \\ln c_0 - k\\,t$). Tuto přímku lze snadno lineárně prodloužit (extrapolovat) k základní linii, a tím přesně oddělit čistou plochu prvního průchodu. Barvivová diluce je však invazivní, diskontinuální a omezená počtem opakování (akumulace barviva), proto byla na JIP z velké části nahrazena termodilucí a lithiovou dilucí.",
+      "image": {
+        "src": "images/co-stewart-hamilton.svg",
+        "alt": "Indikátorová diluční křivka c(t) s primárním vrcholem, recirkulační vlnou a její separací pomocí semilogaritmického grafu ln c(t)",
+        "caption": "Obr. 2. Stewartova–Hamiltonova diluční křivka v lineárním (A) a semilogaritmickém (B) měřítku: lineární extrapolace sestupné větve odstraňuje chybu recirkulace."
+      }
+    },
+    {
+      "id": "co-quiz-7",
+      "type": "quiz",
+      "question": "Při barvivové diluci byl podán bolus $6\\,\\mathrm{mg}$ indocyaninové zeleně. Průměrná koncentrace barviva během prvního průchodu trvajícího $0{,}4\\,\\mathrm{min}$ činila $2{,}5\\,\\mathrm{mg\\cdot L^{-1}}$. Jaký je srdeční výdej pacienta?",
+      "options": [
+        "Srdeční výdej činí $6{,}0\\,\\mathrm{L\\cdot min^{-1}}$, protože plocha pod křivkou odpovídá hodnotě $1{,}0\\,\\mathrm{mg\\cdot min\\cdot L^{-1}}$.",
+        "Srdeční výdej činí $4{,}8\\,\\mathrm{L\\cdot min^{-1}}$, protože průměrná koncentrace se násobí hmotností podaného indikátoru.",
+        "Srdeční výdej činí $3{,}75\\,\\mathrm{L\\cdot min^{-1}}$, protože objem zředění činí $1{,}5\\,\\mathrm{L}$ za dobu průchodu $0{,}4\\,\\mathrm{min}$.",
+        "Srdeční výdej činí $7{,}5\\,\\mathrm{L\\cdot min^{-1}}$, protože čas průchodu v minutách vstupuje do čitatele rovnice."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ze Stewartovy–Hamiltonovy rovnice platí $CO = \\frac{m}{\\bar{c} \\cdot \\Delta t} = \\frac{6\\,\\mathrm{mg}}{2{,}5\\,\\mathrm{mg\\cdot L^{-1}} \\cdot 0{,}4\\,\\mathrm{min}} = \\frac{6}{1{,}0} = 6{,}0\\,\\mathrm{L\\cdot min^{-1}}$."
+    },
+    {
+      "id": "co-quiz-8",
+      "type": "quiz",
+      "question": "Jak se u barvivové diluce řeší problém recirkulace barviva a jakou chybu by způsobilo její opomenutí?",
+      "options": [
+        "Recirkulace se eliminuje zvýšením dávky barviva; její opomenutí vede k výraznému nadhodnocení srdečního výdeje.",
+        "Recirkulace se eliminuje chlazením odběrové kyvety; její opomenutí vede ke zkrácení doby průchodu a nadhodnocení výdeje.",
+        "Oddělí se lineární extrapolací v semilogaritmickém grafu; její opomenutí vede k podhodnocení $CO$.",
+        "Recirkulace se oddělí odečtením diastolického tlaku v aortě; její opomenutí vede k poklesu citlivosti optického snímače."
+      ],
+      "correctIndex": 2,
+      "explanation": "Sestupná část prvního průchodu je exponenciální, takže v grafu $\\ln c(t)$ tvoří přímku, kterou lze extrapolovat k nule. Pokud by se do integrálu $\\int c(t)\\,dt$ zahrnula i recirkulační vlna, jmenovatel by byl příliš velký a vypočtený $CO$ by byl podhodnocen."
+    },
+    {
+      "id": "co-seg-14",
+      "type": "segment",
+      "heading": "Lithiová diluce (LiDCO): princip, iontově selektivní elektroda a klinické limity",
+      "body": "Systém **LiDCO (*Lithium Dilution Cardiac Output*)** představuje moderní transpulmonální indikátorovou diluční metodu, která používá jako indikátor malý bolus izotonického roztoku **chloridu lithného ($\\mathrm{LiCl}$)** (typicky $0{,}15\\text{–}0{,}3\\,\\mathrm{mmol}$). Velkou výhodou je, že bolus lze aplikovat i do běžné **periferní žíly** (není nezbytně nutný centrální žilní katetr).\n\n**Princip detekce a výpočtu:** z periferní arteriální kanyly se malou peristaltickou pumpou odsává vzorek krve konstantním průtokem ($\\approx 4\\,\\mathrm{mL\\cdot min^{-1}}$) přes jednorázový externí senzor obsahující **iontově selektivní elektrodu pro $\\mathrm{Li}^+$**. Elektroda generuje Nernstovo napětí úměrné logaritmu koncentrace lithiových iontů v plazmě. Protože lithium neproniká během prvního průchodu do erytrocytů a distribuuje se výhradně v **krevní plazmě**, musí se Stewartova–Hamiltonova rovnice korigovat na hematokrit ($PCV$ — *Packed Cell Volume*, vypočtený z hladiny hemoglobinu):\n\n$$CO = \\frac{\\text{dávka LiCl} \\cdot 60}{\\text{AUC} \\cdot (1 - PCV)}$$\n\nkde $\\text{AUC} = \\int c_{Li^+}(t)\\,dt$ je plocha pod primární křivkou koncentrace lithia v plazmě. V klinické praxi se používá systém **LiDCOplus**, který touto lithiovou dilucí kalibruje kontinuální algoritmus analýzy pulzové síly (**PulseCO**).\n\n**Specifická omezení a kontraindikace LiDCO:**\n\n- **Pacienti léčení lithiem** (psychiatrická terapie): zvýšené bazální pozadí $\\mathrm{Li}^+$ v krvi znemožňuje spolehlivou kalibraci (nadhodnocení $CO$).\n- **Nedepolarizující myorelaxancia:** některá svalová relaxancia na bázi kvarterních amoniových solí (např. atrakurium, vekuronium, pankuronium, rokuronium) zkříženě reagují se selektivní membránou $\\mathrm{Li}^+$ elektrody a způsobují její drift či falešnou odezvu.\n- **Omezený počet kalibrací:** kvůli akumulaci lithia a odběru malého objemu krve při každé kalibraci nelze bolusy opakovat neomezeně často (nevhodné u pacientů s nízkou hmotností $< 40\\,\\mathrm{kg}$ či v prvním trimestru těhotenství)."
+    },
+    {
+      "id": "co-quiz-9",
+      "type": "quiz",
+      "question": "Který klinický faktor dokáže přímo zkreslit nebo znemožnit kalibraci srdečního výdeje systémem LiDCO pomocí iontově selektivní elektrody?",
+      "options": [
+        "Podání chladného fyziologického roztoku do periferní žíly těsně před měřením, které změní teplotní koeficient elektrody.",
+        "Chronická léčba lithiem nebo nedávné podání nedepolarizujících myorelaxancií (např. vekuronia či atrakuria).",
+        "Zavedení běžné periferní žilní kanyly místo centrálního žilního katetru, protože lithium vyžaduje injekci do plicnice.",
+        "Vysoká koncentrace vdechovaného kyslíku ($FiO_2 > 0{,}8$), která mění absorpční spektrum lithiových iontů v plazmě."
+      ],
+      "correctIndex": 1,
+      "explanation": "Iontově selektivní elektroda pro $\\mathrm{Li}^+$ je citlivá na zvýšenou bazální hladinu lithia (u pacientů na psychiatrické léčbě lithiem) a zkříženě reaguje s některými nedepolarizujícími myorelaxancii (kvarterní amoniové soli). Periferní žilní přístup naopak u LiDCO stačí."
+    },
+    {
+      "id": "co-seg-15",
+      "type": "segment",
+      "heading": "Termodiluce: modifikovaná Stewartova–Hamiltonova rovnice pro tepelný bolus",
+      "body": "**Termodiluce** aplikuje stejný fyzikální princip jako barvivová diluce, ale místo chemického indikátoru používá **změnu tepelné energie** — do krevního oběhu se rychle vstříkne známý objem $V_i$ (typicky $5\\text{–}10\\,\\mathrm{mL}$ u plicnicového katetru) chladného ($0\\text{–}5\\,^\\circ\\mathrm{C}$) nebo pokojového fyziologického roztoku (či $5\\,\\%$ glukózy) o teplotě $T_i < T_b$.\n\nOproti barvivům má tepelný indikátor tři zásadní výhody: je zcela **netoxický a levný**, měření lze **opakovat prakticky neomezeně** (limitací je jen celková tekutinová bilance) a **recirkulace je zanedbatelná**, protože po průchodu plícemi a systémovým kapilárním řečištěm se teplota krve rychle vyrovná s okolními tkáněmi.\n\nPro výpočet srdečního výdeje z poklesu teploty krve $\\Delta T_b(t) = T_b - T(t)$ měřeného termistorem platí **modifikovaná Stewartova–Hamiltonova rovnice**:\n\n$$CO = \\frac{V_i \\cdot (T_b - T_i) \\cdot K_1 \\cdot K_2}{\\int_0^{\\infty} \\Delta T_b(t)\\,dt}$$\n\nkde:\n\n- **$V_i$** je objem injikovaného roztoku ($\\mathrm{mL}$),\n- **$T_b$** a **$T_i$** jsou výchozí teplota krve a teplota injikátu ($^\\circ\\mathrm{C}$),\n- **$K_1 = \\frac{\\rho_i c_i}{\\rho_b c_b}$** je hustotně-tepelný faktor (poměr součinů hustoty a měrné tepelné kapacity injikátu a krve; pro fyziologický roztok $\\approx 1{,}08$),\n- **$K_2$** je výpočetní konstanta katetru (zohledňuje převod jednotek, mrtvý prostor katetru a ztrátu chladu do stěny katetru při průchodu tělem).\n\nStejně jako u barviva platí: **čím nižší je $CO$, tím větší je plocha $\\int \\Delta T_b(t)\\,dt$** pod teplotní křivkou (chladný bolus prochází kolem termistoru pomalu)."
+    },
+    {
+      "id": "co-seg-16",
+      "type": "segment",
+      "heading": "Swanův–Ganzův plicnicový katetr (PAC): konstrukce, zavedení a měřené parametry",
+      "body": "**Swanův–Ganzův plicnicový katetr** (*Pulmonary Artery Catheter*, **PAC**, zavedený roku 1970) je vícelumenový balónkový plovoucí katetr, který představuje dlouhodobý klinický referenční standard invazivního hemodynamického monitorování.\n\nKatetr se zavádí přes velkou centrální žílu (*v. jugularis interna* nebo *v. subclavia*). Po dosažení pravé síně se na jeho hrotu nafoukne malý latexový či polyuretanový **balónek** ($\\approx 1{,}5\\,\\mathrm{mL}$ vzduchu), díky němuž krevní proud katetr šetrně zanese (*flow-directed*) přes trikuspidální chlopeň do pravé komory a dále přes pulmonální chlopeň až do větve **plicní tepny (*a. pulmonalis*)**.\n\nJednotlivé funkční prvky katetru umožňují komplexní hemodynamický profil:\n\n- **Proximální lumen** (ústí asi $30\\,\\mathrm{cm}$ od hrotu v **pravé síni**): slouží k aplikaci chladného bolusu pro termodiluci a ke kontinuálnímu měření **centrálního žilního tlaku ($CVP$)**.\n- **Distální lumen** (ústí na hrotu v **plicnici**): měří **tlak v plicnici ($PAP$)** a umožňuje odběr **smíšené žilní krve** (pro měření saturace $S_{vO_2}$ či přímou Fickovu metodu). Po dočasném nafouknutí balónku a zaklínění katetru v malé větvi plicnice se měří **tlak v zaklínění plicnice ($PCWP$ / PAOP)** — tento tlak za přerušeným tokem odráží tlak v levé síni, a tedy odhaduje **preload levé komory** (norma $6\\text{–}12\\,\\mathrm{mmHg}$).\n- **Rychlý termistor** ($\\approx 4\\,\\mathrm{cm}$ od hrotu): snímá bazální teplotu jádra $T_b$ a teplotní změnu $\\Delta T_b(t)$ při průchodu chladného bolusu (u optických variant je navíc přítomno vlákno pro kontinuální oxymetrii $S_{vO_2}$).",
+      "image": {
+        "src": "images/co-swan-ganz-termodiluce.svg",
+        "alt": "Schéma zavedení Swan–Ganzova katetru v pravém srdci a plicnici a srovnání termodilučních křivek při nízkém a vysokém srdečním výdeji",
+        "caption": "Obr. 3. Swanův–Ganzův plicnicový katetr (injekce v pravé síni, termistor a balónek v a. pulmonalis) a vliv velikosti CO na tvar a plochu termodiluční křivky."
+      }
+    },
+    {
+      "id": "co-seg-17",
+      "type": "segment",
+      "heading": "Artefakty a limity plicnicové termodiluce a kontinuální termodiluce (CCO)",
+      "body": "Přesnost bolusové termodiluce pomocí Swan–Ganzova katetru je ovlivněna několika fyziologickými a technickými faktory:\n\n- **Fáze dýchání (zejména při UPV):** změny nitrohrudního tlaku během dechového cyklu mění žilní návrat i bazální teplotu krve v plicnici až o několik setin stupně. Proto se vždy provádějí **3 až 5 měření** (buď rozložených rovnoměrně přes dechový cyklus, nebo konzistentně na konci výdechu) a výsledky se průměrují.\n- **Trikuspidální regurgitace:** při nedomykavosti trojcípé chlopně se část chladného bolusu vrací ze srdeční komory zpět do pravé síně, což deformuje a prodlužuje termodiluční křivku. Výsledný srdeční výdej bývá typicky **podhodnocen** (při těžké regurgitaci je metoda nespolehlivá).\n- **Intrakardiální zkraty (L–P či P–L):** narušují průtok bolusu pravým srdcem a zkreslují křivku předčasným vrcholem nebo recirkulací.\n- **Chyby aplikace injikátu:** pomalá či nerovnoměrná injekce deformuje křivku; **podání menšího objemu** $V_i$ nebo **ohřátí stříkačky** v dlani způsobí menší naměřený pokles teploty $\\int \\Delta T_b(t)\\,dt$ než odpovídá zadanému čitateli v monitoru $\\Rightarrow$ vede k falešnému **nadhodnocení $CO$**.\n- **Rizika invazivity:** arytmie při zavádění, infekce, trombóza, vzácně ruptura větve plicnice při nadměrném nafouknutí balónku.\n\n**Kontinuální termodiluce (CCO — Continuous Cardiac Output):** modifikovaný Swan–Ganzův katetr má v úseku procházejícím pravou síní a komorou integrované **topné vlákno (*thermal filament*)**, které dodává bezpečné, přesně definované tepelné pulzy (v pseudonáhodné binární sekvenci, ohřev krve $< 0{,}1\\,^\\circ\\mathrm{C}$). Monitor korelační analýzou odezvy termistoru automaticky aktualizuje $CO$ každých $30\\text{–}60\\,\\mathrm{s}$ bez manuálních bolusů a bez tekutinové zátěže. Zobrazená hodnota je však klouzavým průměrem za posledních **3–6 minut**, takže nereaguje okamžitě (není beat-to-beat)."
+    },
+    {
+      "id": "co-quiz-10",
+      "type": "quiz",
+      "question": "Sestra nastaví v monitoru pro termodiluci objem bolusu $10\\,\\mathrm{mL}$, ale omylem vstříkne do proximálního portu katetru pouze $7\\,\\mathrm{mL}$ chladného fyziologického roztoku. Jak se tato chyba projeví na vypočteném srdečním výdeji?",
+      "options": [
+        "Monitor vypočítá správnou hodnotu $CO$, protože termistor měří relativní rychlost poklesu teploty nezávisle na objemu.",
+        "Monitor výrazně podhodnotí skutečný $CO$, protože menší objem injikátu zvětší plochu pod teplotní křivkou.",
+        "Monitor odmítne měření vyhodnotit kvůli recirkulaci tepla v plicním oběhu a zobrazí chybové hlášení.",
+        "Monitor falešně nadhodnotí $CO$, protože menší skutečný bolus vytvoří menší plochu ve jmenovateli."
+      ],
+      "correctIndex": 3,
+      "explanation": "V modifikované Stewartově–Hamiltonově rovnici je $CO \\propto V_i / \\int \\Delta T_b(t)\\,dt$. Monitor dosadí do čitatele zadaných $10\\,\\mathrm{mL}$, ale menší skutečný bolus ($7\\,\\mathrm{mL}$) způsobí menší pokles teploty a tedy menší jmenovatel $\\int \\Delta T_b(t)\\,dt$. Podíl je proto falešně vyšší (nadhodnocení $CO$)."
+    },
+    {
+      "id": "co-quiz-11",
+      "type": "quiz",
+      "question": "Který stav nejvýrazněji znehodnocuje přesnost plicnicové termodiluce pomocí Swan–Ganzova katetru a jaký přídavný parametr tento katetr poskytuje pomocí balónku na hrotu?",
+      "options": [
+        "Přesnost narušuje těžká trikuspidální regurgitace; nafouknutím balónku na hrotu se měří tlak v zaklínění plicnice (PCWP).",
+        "Přesnost narušuje arteriální hypertenze v pažní tepně; nafouknutím balónku na hrotu se měří extravaskulární plicní voda (EVLW).",
+        "Přesnost narušuje léčba lithiem a myorelaxancii; nafouknutím balónku na hrotu se měří integrál rychlosti toku (VTI).",
+        "Přesnost narušuje vysoká frakce kyslíku $FiO_2$; nafouknutím balónku na hrotu se měří end-tidální tlak oxidu uhličitého."
+      ],
+      "correctIndex": 0,
+      "explanation": "Při těžké trikuspidální regurgitaci se chladný bolus vrací zpět do pravé síně, což deformuje teplotní křivku a podhodnocuje $CO$. Nafouknutím balónku na hrotu a zaklíněním v plicnici se měří $PCWP$ (PAOP), který odráží tlak v levé síni."
+    },
+    {
+      "id": "co-seg-18",
+      "type": "segment",
+      "heading": "Transpulmonální termodiluce (systém PiCCO): princip a uspořádání",
+      "body": "Systém **PiCCO (*Pulse Contour Cardiac Output*)** kombinuje výhody přesné termodiluční kalibrace a kontinuální analýzy pulzové křivky, přičemž se **vyhýbá rizikové katetrizaci plicní tepny** (není nutný Swan–Ganzův katetr).\n\n**Technické uspořádání vyžaduje dva standardní vstupy na JIP:**\n\n- **Centrální žilní katetr (CŽK):** zavedený do *v. jugularis interna* nebo *v. subclavia*, do něhož se přes teplotní senzor vstřikuje chladný bolus ($15\\text{–}20\\,\\mathrm{mL}$ ledového fyziologického roztoku, $< 8\\,^\\circ\\mathrm{C}$).\n- **Speciální arteriální kanyla s integrovaným termistorem:** zavedená do velké centrální tepny — nejčastěji ***a. femoralis*** (případně *a. brachialis* či *a. axillaris*). Kanyla současně snímá arteriální tlakovou křivku a teplotu krve.\n\nChladný bolus prochází celou **transpulmonální dráhou**: pravá síň $\\rightarrow$ pravá komora $\\rightarrow$ **plicní řečiště** $\\rightarrow$ levá síň $\\rightarrow$ levá komora $\\rightarrow$ aorta $\\rightarrow$ femorální tepna. Protože indikátor urazí výrazně delší cestu a mísí se ve větším objemu, je termodiluční křivka PiCCO oproti Swan–Ganzovu katetru **pozdější, nižší a širší**. Díky tomu je však výrazně **méně ovlivněna fází dýchacího cyklu** a méně citlivá na mírnou trikuspidální regurgitaci.\n\nZ plochy pod transpulmonální termodiluční křivkou systém vypočítá absolutní $CO$ (Stewart–Hamilton) a okamžitě touto hodnotou **zkalibruje kontinuální algoritmus pulzové křivky ($PCCO$)**, který následně sleduje $CO$ tep po tepu.",
+      "image": {
+        "src": "images/co-picco-transpulmonalni.svg",
+        "alt": "Princip systému PiCCO: dráha transpulmonální termodiluce z CŽK přes plíce do femorální tepny, kontinuální analýza pulzové křivky a výpočet GEDV a EVLW",
+        "caption": "Obr. 4. Systém PiCCO: spojení transpulmonální termodiluce (kalibrace + objemové parametry GEDV, EVLW) s kontinuální analýzou arteriální pulzové křivky."
+      }
+    },
+    {
+      "id": "co-seg-19",
+      "type": "segment",
+      "heading": "Objemové hemodynamické parametry systému PiCCO: GEDV, ITBV a EVLW",
+      "body": "Jedinečnou klinickou předností transpulmonální termodiluce (PiCCO) je schopnost vypočítat ze tvaru jediné teplotní křivky **intrathorakální objemy**, které hodnotí srdeční předtížení a plicní edém výrazně spolehlivěji než statické tlaky ($CVP$, $PCWP$).\n\nAnalýza využívá dva časové parametry diluční křivky — **střední čas průchodu ($MTt$ — Mean Transit Time)** a **exponenciální čas poklesu sestupné větve ($DSt$ — Downslope Time)**, který podle teorie řady směšovacích komor odpovídá průchodu největším objemovým oddílem na trase (plicemi):\n\n- **Intrathorakální tepelný objem ($ITTV$):** celkový objem, v němž se chlad distribuuje (všechny 4 srdeční oddíly + plicní krevní objem + extravaskulární plicní voda): $ITTV = CO \\cdot MTt$.\n- **Plicní tepelný objem ($PTV$):** objem krve a vody v plicích: $PTV = CO \\cdot DSt$.\n- **Globální konečný diastolický objem ($GEDV$ — Global End-Diastolic Volume):** celkový objem krve ve všech čtyřech srdečních dutinách na konci diastoly:\n\n$$GEDV = ITTV - PTV$$\n\nIndexovaná hodnota **$GEDVI$** ($680\\text{–}800\\,\\mathrm{mL\\cdot m^{-2}}$) je vysoce spolehlivým **volumetrickým ukazatelem preloadu** (na rozdíl od $CVP$ není zkreslena změnami nitrohrudního tlaku při UPV).\n\n- **Extravaskulární plicní voda ($EVLW$ — Extravascular Lung Water):** z empiricky ověřeného vztahu pro intrathorakální objem krve $ITBV = 1{,}25 \\cdot GEDV$ se určí voda nahromaděná mimo cévy v plicním intersticiu a alveolech:\n\n$$EVLW = ITTV - ITBV$$\n\nIndexovaná hodnota **$EVLWI$** (vztažená na predikovanou tělesnou hmotnost; norma **$3\\text{–}7\\,\\mathrm{mL\\cdot kg^{-1}}$**) přímo a kvantitativně měří **plicní edém** (hodnoty $> 10\\,\\mathrm{mL\\cdot kg^{-1}}$ jsou typické pro těžký plicní edém a ARDS)."
+    },
+    {
+      "id": "co-quiz-12",
+      "type": "quiz",
+      "question": "Jakou zásadní přidanou informaci poskytuje systém PiCCO (transpulmonální termodiluce) oproti samotné plicnicové termodiluci Swan–Ganzovým katetrem?",
+      "options": [
+        "Umožňuje přímé měření tlaku v zaklínění plicnice ($PCWP$) a saturace smíšené žilní krve v kmeni plicnice.",
+        "Nevyžaduje zavedení centrálního žilního katetru ani arteriální kanyly, protože pracuje čistě neinvazivně z prstu.",
+        "Poskytuje objemový preload ($GEDV$) a plicní edém ($EVLW$) bez nutnosti katetrizace plicnice.",
+        "Určuje srdeční výdej z rozdílu end-tidálního a žilního tlaku oxidu uhličitého bez podávání jakýchkoli bolusů."
+      ],
+      "correctIndex": 2,
+      "explanation": "PiCCO vyžaduje CŽK a femorální/brachiální tepnu (vyhne se katetrizaci plicnice) a z tvaru transpulmonální termodiluční křivky ($MTt$, $DSt$) určí globální end-diastolický objem ($GEDV$ — preload) a extravaskulární plicní vodu ($EVLW$ — plicní edém)."
+    },
+    {
+      "id": "co-seg-20",
+      "type": "segment",
+      "heading": "Fickův princip: zákon zachování hmotnosti pro kyslík a odvození rovnice",
+      "body": "Německý fyziolog **Adolf Fick** formuloval v roce **1870** elegantní princip měření průtoku krve založený přímo na **zákonu zachování hmotnosti**: celkové množství látky přijaté orgánem (nebo do něj přidané) za jednotku času se musí rovnat součinu průtoku krve orgánem ($CO$) a rozdílu koncentrací této látky v krvi z orgánu vystupující a do něj vstupující.\n\n*Názorná analogie:* pokud do potrubí s tekoucí vodou přidáváme rovnoměrně $10$ kuliček za minutu a po promíchání naměříme koncentraci $2$ kuličky na litr, musí být průtok vody $10 / 2 = 5\\,\\mathrm{L\\cdot min^{-1}}$.\n\nAplikujeme-li tento zákon na **plicní oběh a kyslík ($O_2$)**, který organismus v plicích přijímá rychlostí $\\dot{V}_{O_2}$ (spotřeba kyslíku za minutu), platí bilance:\n\n$$\\dot{V}_{O_2} = CO \\cdot (C_{aO_2} - C_{vO_2})$$\n\nOdtud plyne **klasická (přímá) Fickova rovnice**:\n\n$$CO = \\frac{\\dot{V}_{O_2}}{C_{aO_2} - C_{vO_2}}$$\n\nkde $C_{aO_2}$ je obsah kyslíku v arteriální krvi ($\\mathrm{mL\\,O_2\\cdot L^{-1}}$) a $C_{vO_2}$ obsah kyslíku ve **smíšené žilní krvi** ($\\mathrm{mL\\,O_2\\cdot L^{-1}}$). Obsah kyslíku v krvi je dán především vazbou na hemoglobin ($1{,}34 \\cdot Hb \\cdot S_{O_2}$) a malým podílem fyzikálně rozpuštěného $O_2$ ($0{,}003 \\cdot P_{O_2}$).\n\n*Fyziologický příklad:* při klidové spotřebě $\\dot{V}_{O_2} = 250\\,\\mathrm{mL\\cdot min^{-1}}$, arteriálním obsahu $C_{aO_2} = 190\\,\\mathrm{mL\\cdot L^{-1}}$ a smíšeném žilním obsahu $C_{vO_2} = 140\\,\\mathrm{mL\\cdot L^{-1}}$ (arteriovenózní diference $50\\,\\mathrm{mL\\cdot L^{-1}}$) vychází:\n\n$$CO = \\frac{250}{190 - 140} = \\frac{250}{50} = \\mathbf{5{,}0\\,\\mathrm{L\\cdot min^{-1}}}$$",
+      "image": {
+        "src": "images/co-fick-princip.svg",
+        "alt": "Srovnání klasického invazivního Fickova principu pro kyslík (O2) a neinvazivní diferenciální Fickovy metody s částečným zpětným dýcháním CO2 (NICO)",
+        "caption": "Obr. 5. Fickův princip: (A) klasická invazivní metoda založená na bilanci O₂ v plicích; (B) neinvazivní diferenciální metoda (NICO) s krátkodobým připojením smyčky mrtvého prostoru."
+      }
+    },
+    {
+      "id": "co-seg-21",
+      "type": "segment",
+      "heading": "Klasická invazivní Fickova metoda: nutnost smíšené žilní krve a praktická omezení",
+      "body": "Přestože Fickův princip pochází již z roku 1870, do klinické praxe pronikl až v **50. letech 20. století** s rozvojem srdeční katetrizace. Dodnes představuje **teoretický zlatý standard** přesnosti měření $CO$ (zejména v katetrizačních laboratořích u nízkých srdečních výdejů), avšak na běžných JIP se **rutinně nepoužívá**.\n\n**1. Problém reprezentativního vzorku žilní krve:**\n\n- Získat reprezentativní **arteriální vzorek** ($C_{aO_2}$) je snadné — arteriální krev je po průchodu levým srdcem dokonale promísená a má stejný obsah $O_2$ v kterékoli tepně (*a. radialis*, *a. brachialis*, *a. femoralis*).\n- Naopak **periferní žilní krev nelze použít**, protože jednotlivé orgány mají drasticky odlišnou extrakci kyslíku: žilní krev z ledvin (*v. renalis*) obsahuje stále přibližně **$170\\,\\mathrm{mL\\,O_2\\cdot L^{-1}}$** (vysoký průtok, malá extrakce), zatímco žilní krev ze srdce (*sinus coronarius*) obsahuje jen asi **$70\\,\\mathrm{mL\\,O_2\\cdot L^{-1}}$** (extrémně vysoká extrakce).\n- Jediným místem, kde jsou všechny žilní proudy těla dokonale promíchány (**smíšená žilní krev**), je **pravá komora nebo kmen plicnice (*a. pulmonalis*)**, což vyžaduje invazivní pravostrannou katetrizaci.\n\n**2. Další praktická omezení:**\n\n- **Náročnost měření $\\dot{V}_{O_2}$:** přesná spirometrie či nepřímá kalorimetrie (analýza vdechovaného a vydechovaného $O_2$ a minutové ventilace) je technicky složitá, náchylná k netěsnostem dýchacího okruhu a při vysoké frakci kyslíku ($FiO_2 > 0{,}6$) vysoce nepřesná. (Nahrazení měření tabulkovým odhadem $\\dot{V}_{O_2}$ podle hmotnosti či BSA — tzv. nepřímý Fick — vnáší u kriticky nemocných chybu i přes $25\\,\\%$.)\n- **Diskontinuálnost a nutnost ustáleného stavu (*steady state*):** během měření se nesmí měnit metabolismus ani ventilace pacienta."
+    },
+    {
+      "id": "co-quiz-13",
+      "type": "quiz",
+      "question": "Proč nelze při výpočtu srdečního výdeje klasickou Fickovou metodou odebrat vzorek žilní krve z běžné periferní žíly na paži, ale je nutná smíšená žilní krev z plicnice?",
+      "options": [
+        "Protože periferní žilní krev neobsahuje hemoglobin schopný vázat kyslík a vykazuje nulovou koncentraci $C_{vO_2}$.",
+        "Protože orgány mají různou extrakci $O_2$ a žilní krev se plně promísí až v pravé komoře a plicnici.",
+        "Protože tlak v periferní žíle je příliš nízký na to, aby bylo možné stanovit saturaci krve kyslíkem v analyzátoru.",
+        "Protože periferní žilní krev má vyšší koncentraci kyslíku než arteriální krev, což by vedlo k zápornému výsledku."
+      ],
+      "correctIndex": 1,
+      "explanation": "Extrakce $O_2$ se mezi orgány dramaticky liší (renální žíla $\\approx 170\\,\\mathrm{mL\\,O_2/L}$, koronární sinus jen $\\approx 70\\,\\mathrm{mL\\,O_2/L}$). Reprezentativní celotělovou hodnotu $C_{vO_2}$ poskytuje až dokonale promísená žilní krev v pravé komoře či kmeni *a. pulmonalis*."
+    },
+    {
+      "id": "co-seg-22",
+      "type": "segment",
+      "heading": "Neinvazivní Fickova metoda pomocí CO₂: end-tidální tlak a zpětné dýchání",
+      "body": "Zákon zachování hmotnosti platí stejně dobře i pro **oxid uhličitý ($CO_2$)**, který tělo plícemi naopak vylučuje (žilní koncentrace je vyšší než arteriální):\n\n$$CO = \\frac{\\dot{V}_{CO_2}}{C_{vCO_2} - C_{aCO_2}}$$\n\nkde $\\dot{V}_{CO_2}$ je objem vydechovaného $CO_2$ za minutu (snadno a přesně měřitelný průtokoměrem a rychlým infračerveným kapnografem).\n\nPro **plně neinvazivní** stanovení bez odběrů krve je třeba nahradit obě krevní koncentrace dechovými měřeními:\n\n- **Neinvazivní odhad arteriální složky ($C_{aCO_2}$):** využívá se **end-tidální parciální tlak $p_{ET}CO_2$** měřený na konci hlubokého výdechu. Tento vzduch pochází z plicních alveolů a u zdravých plic je v rovnováze s arteriální krví ($p_{ET}CO_2 \\approx P_{aCO_2}$). Zásadní limitací je, že tento předpoklad **selhává při poruchách poměru ventilace/perfuze ($V/Q$)**, atelektázách, těžké obstrukci a velkých intrapulmonálních zkratech (např. **ARDS**), kdy se gradient $P_{aCO_2} - p_{ET}CO_2$ výrazně zvětšuje.\n- **Neinvazivní odhad žilní složky ($C_{vCO_2}$ — rovnovážná metoda zpětného dýchání):** pacient opakovaně vdechuje a vydechuje do uzavřeného vaku (*rebreathing*) po dobu maximálně **$45\\,\\mathrm{s}$**, dokud se parciální tlak $pCO_2$ ve vaku neustálí. V tomto rovnovážném stavu se $pCO_2$ ve vaku vyrovná s $pCO_2$ ve smíšené žilní krvi (delší doba než $45\\,\\mathrm{s}$ by již byla zkreslena recirkulací krve obohacené o $CO_2$)."
+    },
+    {
+      "id": "co-seg-23",
+      "type": "segment",
+      "heading": "Diferenciální Fickova metoda (NICO) a využití inertních plynů",
+      "body": "V klinické praxi u pacientů na umělé plicní ventilaci se využívá elegantní zdokonalení zvané **částečné zpětné dýchání $CO_2$** (*Partial $CO_2$ Rebreathing* — systém **NICO**), které **nevyžaduje vůbec měřit absolutní žilní koncentraci $C_{vCO_2}$**.\n\n**Princip diferenciální Fickovy rovnice:** každé $3\\,\\mathrm{minuty}$ ventilátor na dobu **$50\\,\\mathrm{s}$** elektronickým ventilem přepojí dýchací okruh přes krátkou **smyčku přídavného mrtvého prostoru** (cca $150\\text{–}200\\,\\mathrm{mL}$). Během tohoto krátkého zpětného dýchání ($R$) klesne eliminace $\\dot{V}_{CO_2}$ a stoupne end-tidální $p_{ET}CO_2$, ale žilní $C_{vCO_2}$ a $CO$ se za tak krátkou dobu nestihnou změnit. Odečtením Fickovy rovnice v normálním stavu ($N$) a při zpětném dýchání ($R$) se neznámé $C_{vCO_2}$ **algebraicky vykrátí**:\n\n$$PCBF = \\frac{\\dot{V}_{CO_2, N} - \\dot{V}_{CO_2, R}}{C_{aCO_2, R} - C_{aCO_2, N}} = \\frac{\\Delta \\dot{V}_{CO_2}}{S \\cdot \\Delta p_{ET}CO_2}$$\n\nkde $S$ je sklon disociační křivky $CO_2$ v krvi a **$PCBF$** (*Pulmonary Capillary Blood Flow*) je efektivní průtok krve **ventilovanými** plicními kapilárami.\n\n**Korekce na intrapulmonální zkrat ($Q_s / Q_t$):** krev protékající neventilovanými oblastmi plic (zkratem) se výměny $CO_2$ neúčastní. Celkový srdeční výdej se proto dopočítává pomocí odhadu zkratu (z nastaveného $FiO_2$ a saturace $SpO_2$ podle Nunn–Nunn izošuntových křivek):\n\n$$CO = \\frac{PCBF}{1 - Q_s / Q_t}$$\n\nNICO je neinvazivní a semi-kontinuální, ale vyžaduje stabilní řízenou UPV a má nižší přesnost u pacientů s těžkým **ARDS**, velkým zkratem či nestabilní hemodynamikou.\n\n**Modifikace s cizorodými inertními plyny (např. $N_2O$, acetylen, $SF_6$):** pacient vdechuje směs obsahující stopové množství inertního plynu, který se v těle přirozeně nevyskytuje. Zásadní výhodou je, že před zahájením měření (před recirkulací) je jeho **žilní přítok nulový ($C_v = 0$)**, což výrazně zjednodušuje Fickovu rovnici (využíváno např. v zátěžové fyziologii — přístroj Innocor)."
+    },
+    {
+      "id": "co-quiz-14",
+      "type": "quiz",
+      "question": "Jak systém NICO (částečné zpětné dýchání $CO_2$) obchází nutnost invazivního měření žilní koncentrace $C_{vCO_2}$ a co je jeho hlavní klinickou limitací?",
+      "options": [
+        "Zapojí smyčku mrtvého prostoru, čímž se $C_{vCO_2}$ v rozdílu vykrátí; limitací jsou velké zkraty (ARDS).",
+        "Měří $C_{vCO_2}$ opticky z ušního lalůčku pomocí infračervené absorpce; limitací je selhání při nízkém hematokritu a arytmiích.",
+        "Přidává do vdechované směsi čistý kyslík k vynulování $C_{vCO_2}$; limitací je nutnost zavedení femorální arteriální kanyly.",
+        "Vypočítává $C_{vCO_2}$ z antropometrického nomogramu pacienta; limitací je závislost na zkušenosti operátora se sondou."
+      ],
+      "correctIndex": 0,
+      "explanation": "Během 50s zpětného dýchání přes smyčku mrtvého prostoru se změní $\\dot{V}_{CO_2}$ a $p_{ET}CO_2$, ale žilní $C_{vCO_2}$ zůstane konstantní a v diferenciální Fickově rovnici se odečte. Metoda však přímo měří jen průtok ventilovanými kapilárami ($PCBF$) a u těžkého ARDS s velkým intrapulmonálním zkratem ztrácí přesnost."
+    },
+    {
+      "id": "co-seg-24",
+      "type": "segment",
+      "heading": "Hrudní elektrická bioimpedance (ICG) a bioreaktance (NICOM)",
+      "body": "V přehledech neinvazivních metod měření srdečního výdeje (Webster, Penhaker) mají důležité místo také **impedanční metody**, které nevyžadují ultrazvuk ani analýzu dechových plynů:\n\n- **Hrudní elektrická bioimpedance (TEB / ICG — Impedance Cardiography):** na krk a dolní část hrudníku se přiloží čtyři páry elektrod (tetrapolární uspořádání). Vnější elektrody přivádějí bezpečný vysokofrekvenční střídavý proud o malé amplitudě ($20\\text{–}100\\,\\mathrm{kHz}$, $1\\text{–}4\\,\\mathrm{mA}$), vnitřní elektrody snímají změny napětí odpovídající celkové hrudní impedanci $Z_0$ a jejím malým pulzovým změnám $\\Delta Z(t)$. Při systole se zvětší objem krve v hrudní aortě a erytrocyty se orientují ve směru toku, čímž klesne elektrický odpor hrudníku. Tepový objem se počítá z maximální strmosti poklesu impedance $(dZ/dt)_{max}$ a doby ejekce $LVET$ (Kubickova či Sramekova–Bernsteinova rovnice). Výhodou je nízká cena, neinvazivnost a kontinuálnost; **nevýhodou** je vysoká citlivost na pohybové artefakty, elektrokauter, polohu elektrod a přítomnost tekutiny v hrudníku (plicní edém, pleurální výpotek).\n- **Bioreaktance (např. systém NICOM / Starling):** modernější nástupce bioimpedance, který místo změn amplitudy elektrické impedance měří **fázový posun ($d\\Phi/dt$)** vysokofrekvenčního proudu procházejícího hrudníkem (vyvolaný kapacitní složkou pulzujícího krevního objemu v aortě). Fázový posun je řádově odolnější vůči poloze elektrod, obezitě i tekutině v hrudníku, takže dosahuje výrazně lepšího poměru signál/šum."
+    },
+    {
+      "id": "co-seg-25",
+      "type": "segment",
+      "heading": "Dynamické parametry odpovědi na tekutiny: PPV a SVV",
+      "body": "Na jednotkách intenzivní péče často nestačí znát pouze absolutní hodnotu $CO$ — klíčovou otázkou je, zda pacient v oběhovém selhání zareaguje na podání tekutinového bolusu zvýšením tepového objemu (zda leží na vzestupné části Frankovy–Starlingovy křivky). Statické tlaky ($CVP$, $PCWP$) mají pro tuto predikci velmi nízkou spolehlivost.\n\nSystémy s kontinuální analýzou arteriální pulzové křivky (PiCCO, FloTrac, LiDCO) proto využívají cyklických změn nitrohrudního tlaku během řízené umělé plicní ventilace (UPV) a automaticky počítají **dynamické prediktory odpovědi na tekutiny**:\n\n- **Variabilita pulzového tlaku ($PPV$ — Pulse Pressure Variation):**\n\n$$PPV = \\frac{PP_{max} - PP_{min}}{(PP_{max} + PP_{min}) / 2} \\cdot 100\\,\\%$$\n\n- **Variabilita tepového objemu ($SVV$ — Stroke Volume Variation):**\n\n$$SVV = \\frac{SV_{max} - SV_{min}}{(SV_{max} + SV_{min}) / 2} \\cdot 100\\,\\%$$\n\nHodnoty **$PPV$ nebo $SVV > 12\\text{–}13\\,\\%$** s vysokou senzitivitou i specificitou predikují, že podání tekutin povede k nárůstu $SV$ a $CO$ alespoň o $10\\text{–}15\\,\\%$.\n\n**Přísné podmínky platnosti $PPV$ a $SVV$:**\n\n- Pacient musí být na **plně řízené UPV** bez vlastní spontánní dechové aktivity (s dostatečným dechovým objemem $V_T \\ge 8\\,\\mathrm{mL\\cdot kg^{-1}}$).\n- Musí mít **pravidelný sinusový rytmus** (při fibrilaci síní či častých extrasystolách jsou $PPV$ a $SVV$ nepoužitelné).\n- Nesmí mít otevřený hrudník, těžké selhání pravé komory ani výrazně zvýšený nitrobřišní tlak."
+    },
+    {
+      "id": "co-quiz-15",
+      "type": "quiz",
+      "question": "U kterého z následujících pacientů na JIP lze spolehlivě využít dynamický parametr $SVV$ (variabilita tepového objemu) k predikci odpovědi na podání tekutin?",
+      "options": [
+        "U bdělého, spontánně dýchajícího pacienta s pravidelným sinusovým rytmem a zavedenou radiální arteriální kanylou.",
+        "U pacienta na řízené umělé plicní ventilaci s chronickou fibrilací síní a nepravidelnou komorovou odpovědí.",
+        "U pacienta během kardiochirurgického výkonu s otevřeným hrudníkem a dechovým objemem $5\\,\\mathrm{mL\\cdot kg^{-1}}$.",
+        "U sedovaného pacienta na řízené UPV ($V_T = 8\\,\\mathrm{mL\\cdot kg^{-1}}$) v sinusovém rytmu s uzavřeným hrudníkem."
+      ],
+      "correctIndex": 3,
+      "explanation": "Spolehlivost $SVV$ a $PPV$ vyžaduje, aby cyklické kolísání tepového objemu bylo vyvoláno výhradně pravidelnými změnami nitrohrudního tlaku od ventilátoru — tedy řízená UPV bez spontánních dechů ($V_T \\ge 8\\,\\mathrm{mL/kg}$), pravidelný sinusový rytmus a uzavřený hrudník."
+    },
+    {
+      "id": "co-seg-26",
+      "type": "segment",
+      "heading": "Přehledové srovnání metod měření srdečního výdeje",
+      "body": "Pro zkouškovou i klinickou orientaci shrňme klíčové vlastnosti všech hlavních metod měření srdečního výdeje z hlediska invazivity, kontinuálnosti, přesnosti a doplňkových parametrů:\n\n- **Přímá (klasická) Fickova metoda ($O_2$):** velmi vysoká invazivita (PAC + tepna + měření $\\dot{V}_{O_2}$), diskontinuální. Teoretický zlatý standard přesnosti, avšak pro technickou náročnost se rutinně na JIP nepoužívá (doménou zůstávají katetrizační laboratoře).\n- **Plicnicová termodiluce (Swan–Ganzův katetr):** vysoká invazivita (katetrizace pravého srdce a plicnice), intermitentní bolusy (varianta CCO s topným vláknem semi-kontinuální se zpožděním 3–6 min). Klinický zlatý standard, unikátně měří $PAP$, $PCWP$ a smíšenou žilní saturaci $S_{vO_2}$.\n- **Transpulmonální termodiluce + pulzová křivka (PiCCO):** střední invazivita (CŽK + femorální/brachiální tepna), kontinuální (kalibrovaný beat-to-beat). Vysoká přesnost i při nestabilní $SVR$, unikátně poskytuje objemové parametry $GEDV$ (preload), $EVLW$ (plicní edém) a $PPV/SVV$.\n- **Lithiová diluce + PulseCO (LiDCOplus):** minimální až střední invazivita (stačí periferní žíla + periferní tepna), kontinuální (kalibrovaný). Rušena léčbou lithiem a některými nedepolarizujícími myorelaxancii.\n- **Nekalibrovaná analýza pulzové křivky (Vigileo/FloTrac):** minimální invazivita (pouze periferní arteriální kanyla), kontinuální. Rychlé nasazení, poskytuje $SVV$, avšak nižší přesnost při extrémních změnách $SVR$ (septický šok).\n- **Echokardiografie (TTE/TEE) a USCOM 1A:** neinvazivní (TEE/EDM semi-invazivní), TTE a USCOM diskontinuální, EDM kontinuální. Silně operátor-dependentní (chyby $d^2$ a $\\cos\\theta$), ale TTE/TEE navíc přímo zobrazí morfologii srdce, chlopně a kontraktilitu.\n- **Neinvazivní Fick ($CO_2$ — NICO):** neinvazivní (pouze u intubovaných pacientů na UPV), semi-kontinuální (cyklus každé 3 min). Přesnost klesá při těžkém ARDS a velkém intrapulmonálním zkratu."
+    },
+    {
+      "id": "co-seg-27",
+      "type": "segment",
+      "heading": "Klinický výběr metody měření CO na JIP, ARO a operačním sále",
+      "body": "Volba konkrétního systému pro monitorování srdečního výdeje se řídí závažností stavu pacienta, typem oběhového šoku a dostupnými cévními vstupy (princip „co nejméně invazivní, ale dostatečně přesné pro danou situaci“):\n\n- **Akutní diferenciální diagnostika šoku u lůžka:** metodou první volby je **bedside echokardiografie (TTE)** — během několika minut neinvazivně odliší hypovolemii, srdeční tamponádu, akutní plicní embolii, chlopenní vadu i těžkou systolickou dysfunkci levé komory.\n- **Středně až vysoce rizikové chirurgické výkony (operační sál):** pokud není přítomna těžká vazoplegie, volí se minimálně invazivní kontinuální monitorace — **nekalibrovaná analýza pulzové křivky (FloTrac)** (využije již zavedenou radiální tepnu) nebo **transezofageální Doppler (EDM)** pro cílenou tekutinovou terapii.\n- **Těžký septický šok, ARDS, rozsáhlé popáleniny:** metodou volby bývá **PiCCO** — termodiluční kalibrace udrží přesnost $CO$ i při prudkých změnách $SVR$ na vazopresorech a parametry $GEDVI$ a $EVLWI$ umožní bezpečně řídit tekutinovou léčbu bez zhoršení plicního edému.\n- **Kardiochirurgie, kardiogenní šok, těžká plicní hypertenze, selhání pravé komory:** zde si nadále drží své nezastupitelné místo **Swanův–Ganzův plicnicový katetr**, protože jako jediný přímo a kontinuálně měří tlaky v plicním řečišti ($PAP$, $PCWP$) a saturaci smíšené žilní krve ($S_{vO_2}$)."
+    },
+    {
+      "id": "co-quiz-16",
+      "type": "quiz",
+      "question": "U pacienta na JIP v těžkém septickém šoku komplikovaném ARDS (plicním edémem) s vysokou potřebou noradrenalinu potřebujete přesně sledovat kontinuální $CO$, objemový preload a míru plicního edému. Který systém je nejvhodnější volbou?",
+      "options": [
+        "Neinvazivní systém NICO (částečné zpětné dýchání $CO_2$), protože u těžkého ARDS dosahuje nejvyšší přesnosti bez korekce na zkrat.",
+        "Nekalibrovaný systém Vigileo/FloTrac z radiální tepny, protože přímo měří extravaskulární plicní vodu a nepodléhá změnám $SVR$.",
+        "Systém PiCCO, protože umožňuje termodiluční rekalibraci při změnách $SVR$ a přímo měří $GEDVI$ i $EVLWI$.",
+        "Suprasternální Doppler USCOM 1A, protože zajišťuje kontinuální beat-to-beat monitoring tlaku v plicnici i plicního edému."
+      ],
+      "correctIndex": 2,
+      "explanation": "U septického šoku s ARDS je PiCCO ideální volbou: transpulmonální termodiluce přesně kalibruje pulzovou křivku navzdory kolísající $SVR$ na noradrenalinu a navíc poskytuje $GEDVI$ (objemový preload) a $EVLWI$ (přímá kvantifikace plicního edému). NICO selhává u velkých zkratů (ARDS) a FloTrac ztrácí přesnost při těžké vazoplegii a neměří $EVLW$."
+    }
+  ]
+}

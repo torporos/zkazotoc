@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360">
+  <rect width="720" height="360" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="358" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1D1A16">Blokové schéma elektromyografu s elektrickým stimulátorem</text>
+
+  <!-- Isolation barrier vertical dashed line -->
+  <line x1="256" y1="42" x2="256" y2="342" stroke="#8D4B3F" stroke-width="1.6" stroke-dasharray="6,4" />
+  <rect x="192" y="324" width="128" height="18" fill="#FBF9F4" />
+  <text x="256" y="337" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">Galvanická izolace (BF/CF)</text>
+
+  <!-- TOP CHAIN: Recording chain -->
+  <text x="34" y="54" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#3A5A78">Snímací (registrační) řetězec</text>
+
+  <!-- Electrodes -->
+  <rect x="24" y="66" width="84" height="54" rx="4" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.3" />
+  <text x="66" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">Elektrody</text>
+  <text x="66" y="103" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">A, Ref, GND</text>
+  <text x="66" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">+ kalibrace</text>
+
+  <!-- Arrow -->
+  <line x1="108" y1="93" x2="128" y2="93" stroke="#1D1A16" stroke-width="1.4" />
+  <polygon points="132,93 125,89 125,97" fill="#1D1A16" />
+
+  <!-- Input preamp -->
+  <rect x="132" y="66" width="106" height="54" rx="4" fill="#F4EFE6" stroke="#3A5A78" stroke-width="1.5" />
+  <text x="185" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">Vstupní dif.</text>
+  <text x="185" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">předzesilovač</text>
+  <text x="185" y="113" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">Z&gt;200 MΩ, CMRR&gt;110 dB</text>
+
+  <!-- Arrow across isolation -->
+  <line x1="238" y1="93" x2="274" y2="93" stroke="#1D1A16" stroke-width="1.4" />
+  <polygon points="278,93 271,89 271,97" fill="#1D1A16" />
+
+  <!-- Filters HP/DP + Variable Gain -->
+  <rect x="278" y="66" width="114" height="54" rx="4" fill="#F4EFE6" stroke="#1D1A16" stroke-width="1.3" />
+  <text x="335" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#1D1A16">Filtry HP / DP</text>
+  <text x="335" y="99" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">+ nastavitelný zisk</text>
+  <text x="335" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">(0,05 Hz – 10 kHz)</text>
+
+  <!-- Arrow -->
+  <line x1="392" y1="93" x2="412" y2="93" stroke="#1D1A16" stroke-width="1.4" />
+  <polygon points="416,93 409,89 409,97" fill="#1D1A16" />
+
+  <!-- A/D converter -->
+  <rect x="416" y="66" width="76" height="54" rx="4" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.3" />
+  <text x="454" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">A/D</text>
+  <text x="454" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">převodník</text>
+  <text x="454" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">20–50 kHz</text>
+
+  <!-- Arrow -->
+  <line x1="492" y1="93" x2="512" y2="93" stroke="#1D1A16" stroke-width="1.4" />
+  <polygon points="516,93 509,89 509,97" fill="#1D1A16" />
+
+  <!-- Control / DSP / PC -->
+  <rect x="516" y="66" width="182" height="54" rx="4" fill="#EFEAE0" stroke="#556B4D" stroke-width="1.6" />
+  <text x="607" y="87" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#556B4D">Řídicí a zprac. jednotka</text>
+  <text x="607" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">průměrování, FFT, analýza</text>
+  <text x="607" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">monitor / záznam / tisk</text>
+
+  <!-- Audio output branch -->
+  <line x1="560" y1="120" x2="560" y2="152" stroke="#9A6B2F" stroke-width="1.4" />
+  <polygon points="560,156 556,149 564,149" fill="#9A6B2F" />
+  <rect x="490" y="156" width="142" height="40" rx="4" fill="#F4EFE6" stroke="#9A6B2F" stroke-width="1.4" />
+  <text x="561" y="173" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#9A6B2F">Akustický výstup</text>
+  <text x="561" y="187" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">audio zesilovač + repro</text>
+
+  <!-- Trigger & Blanking connection -->
+  <line x1="654" y1="120" x2="654" y2="226" stroke="#556B4D" stroke-width="1.4" />
+  <polygon points="654,230 650,223 658,223" fill="#556B4D" />
+  <text x="662" y="174" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#556B4D">trigger</text>
+  <text x="662" y="187" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">(synchro)</text>
+
+  <!-- Blanking feedback to preamp/filters -->
+  <path d="M 335,230 L 335,124" fill="none" stroke="#8D4B3F" stroke-width="1.3" stroke-dasharray="4,3" />
+  <polygon points="335,120 331,127 339,127" fill="#8D4B3F" />
+  <rect x="278" y="162" width="114" height="30" rx="3" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1" />
+  <text x="335" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#8D4B3F">Blokování (blanking)</text>
+  <text x="335" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">potlačení stim. artefaktu</text>
+
+  <!-- BOTTOM CHAIN: Electrical Stimulator -->
+  <text x="34" y="220" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#8D4B3F">Elektrický stimulátor (konstantní proud 0–50 mA)</text>
+
+  <!-- Stim electrodes -->
+  <rect x="24" y="232" width="84" height="54" rx="4" fill="#EFEAE0" stroke="#8D4B3F" stroke-width="1.4" />
+  <text x="66" y="254" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">Stimulační</text>
+  <text x="66" y="269" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">elektrody</text>
+  <text x="66" y="281" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">katoda (−), anoda (+)</text>
+
+  <!-- Arrow from isolator to electrodes -->
+  <line x1="132" y1="259" x2="112" y2="259" stroke="#8D4B3F" stroke-width="1.4" />
+  <polygon points="108,259 115,255 115,263" fill="#8D4B3F" />
+
+  <!-- Output isolation stage -->
+  <rect x="132" y="232" width="106" height="54" rx="4" fill="#F4EFE6" stroke="#8D4B3F" stroke-width="1.5" />
+  <text x="185" y="254" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">Izolační obvod</text>
+  <text x="185" y="269" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">oddělení od země</text>
+  <text x="185" y="281" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">(trafo / optočlen)</text>
+
+  <!-- Arrow across isolation -->
+  <line x1="278" y1="259" x2="242" y2="259" stroke="#8D4B3F" stroke-width="1.4" />
+  <polygon points="238,259 245,255 245,263" fill="#8D4B3F" />
+
+  <!-- Output amp / current regulator -->
+  <rect x="278" y="232" width="114" height="54" rx="4" fill="#F4EFE6" stroke="#1D1A16" stroke-width="1.3" />
+  <text x="335" y="253" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#1D1A16">Výstupní stupeň</text>
+  <text x="335" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">nastavitelná amplituda</text>
+  <text x="335" y="279" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">(proudový zdroj)</text>
+
+  <!-- Arrow -->
+  <line x1="416" y1="259" x2="396" y2="259" stroke="#1D1A16" stroke-width="1.4" />
+  <polygon points="392,259 399,255 399,263" fill="#1D1A16" />
+
+  <!-- MKO (pulse duration) -->
+  <rect x="416" y="232" width="110" height="54" rx="4" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.3" />
+  <text x="471" y="253" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#1D1A16">MKO (šířka pulzu)</text>
+  <text x="471" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">0,05 ms – 1 s</text>
+  <text x="471" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">(monostabilní KO)</text>
+
+  <!-- Arrow -->
+  <line x1="550" y1="259" x2="530" y2="259" stroke="#1D1A16" stroke-width="1.4" />
+  <polygon points="526,259 533,255 533,263" fill="#1D1A16" />
+
+  <!-- Pulse generator -->
+  <rect x="550" y="232" width="148" height="54" rx="4" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.3" />
+  <text x="624" y="253" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#1D1A16">Pulzní generátor</text>
+  <text x="624" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">frekvence 1–100 Hz</text>
+  <text x="624" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">dvojstimuly / spouštění</text>
+
+  <!-- Patient zone label -->
+  <text x="130" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-style="italic" fill="#5A5449">Pacientská (plovoucí) část</text>
+  <text x="480" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-style="italic" fill="#5A5449">Zpracovávací a řídicí část přístroje</text>
+</svg>

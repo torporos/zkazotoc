@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390">
+  <defs>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="390" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="388" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Tympanometrie: 3kanálová sonda a Jergerova klasifikace křivek</text>
+
+  <!-- LEFT PANEL: Probe schematic -->
+  <rect x="16" y="42" width="290" height="332" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="161" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">A) Princip tympanometrické sondy</text>
+
+  <!-- Three functional boxes -->
+  <rect x="30" y="76" width="118" height="44" rx="4" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.3" />
+  <text x="89" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#3A5A78">1. Reproduktor</text>
+  <text x="89" y="109" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">tón 226 Hz (85 dB SPL)</text>
+
+  <rect x="30" y="132" width="118" height="44" rx="4" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.3" />
+  <text x="89" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#8D4B3F">2. Mikrofon</text>
+  <text x="89" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">snímá odražený zvuk</text>
+
+  <rect x="30" y="188" width="118" height="44" rx="4" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.3" />
+  <text x="89" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#556B4D">3. Tlaková pumpa</text>
+  <text x="89" y="221" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">+200 až −400 daPa</text>
+
+  <!-- Tubes into sealed ear canal -->
+  <path d="M 148 98 L 194 98 L 194 140 L 224 140" fill="none" stroke="#3A5A78" stroke-width="1.8" />
+  <path d="M 148 154 L 224 154" fill="none" stroke="#8D4B3F" stroke-width="1.8" />
+  <path d="M 148 210 L 194 210 L 194 168 L 224 168" fill="none" stroke="#556B4D" stroke-width="1.8" />
+
+  <!-- Rubber ear tip sealing the canal -->
+  <rect x="206" y="128" width="18" height="52" rx="4" fill="#9A6B2F" fill-opacity="0.35" stroke="#9A6B2F" stroke-width="1.4" />
+  <text x="215" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A5449">těsnění</text>
+
+  <!-- Ear canal + Tympanic membrane -->
+  <path d="M 224 130 L 278 130 M 224 178 L 278 178" stroke="#5A5449" stroke-width="2" />
+  <rect x="224" y="131" width="52" height="46" fill="#EFEAE0" />
+  <ellipse cx="278" cy="154" rx="5" ry="24" fill="#9A6B2F" fill-opacity="0.35" stroke="#9A6B2F" stroke-width="2" />
+  <text x="250" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">Zvukovod</text>
+  <text x="278" y="205" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#9A6B2F">Bubínek</text>
+
+  <!-- Incident & reflected wave arrows -->
+  <line x1="230" y1="145" x2="266" y2="145" stroke="#3A5A78" stroke-width="1.5" marker-end="url(#arrBlue)" />
+  <line x1="268" y1="163" x2="232" y2="163" stroke="#8D4B3F" stroke-width="1.5" marker-end="url(#arrRed)" />
+
+  <!-- Key physical note box -->
+  <rect x="28" y="248" width="266" height="114" rx="5" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="40" y="266" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">Fyzikální princip:</text>
+  <text x="40" y="282" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">• Nevyšetřuje sluch, ale impedanci</text>
+  <text x="48" y="295" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">(poddajnost / admitanci) středouší.</text>
+  <text x="40" y="312" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">• Maximum přenosu (vrchol křivky)</text>
+  <text x="48" y="325" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">nastává při P_zvukovod = P_středouší.</text>
+  <text x="40" y="342" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">• Vyšší tuhost (výpotek, otoskleróza)</text>
+  <text x="48" y="355" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">= více odraženého zvuku = nižší vrchol.</text>
+
+  <!-- RIGHT PANEL: Jerger Tympanogram Curves -->
+  <rect x="318" y="42" width="386" height="332" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="511" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">B) Jergerova klasifikace tympanogramů</text>
+
+  <!-- Plot area -->
+  <rect x="366" y="76" width="318" height="196" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Normal compliance/pressure shaded zone -->
+  <rect x="524" y="128" width="60" height="94" fill="#556B4D" fill-opacity="0.11" stroke="#556B4D" stroke-width="1" stroke-dasharray="3,2" />
+  <text x="554" y="123" text-anchor="middle" font-family="Georgia, serif" font-size="7.5" fill="#556B4D">norma</text>
+
+  <!-- Gridlines -->
+  <!-- Vertical pressure lines: -400 (386), -200 (470), 0 (554), +200 (638) -->
+  <line x1="386" y1="76" x2="386" y2="272" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="470" y1="76" x2="470" y2="272" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="554" y1="76" x2="554" y2="272" stroke="#D4CEC0" stroke-width="1.2" stroke-dasharray="4,3" />
+  <line x1="638" y1="76" x2="638" y2="272" stroke="#EFEAE0" stroke-width="1" />
+
+  <!-- Horizontal compliance lines -->
+  <line x1="366" y1="128" x2="684" y2="128" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="366" y1="176" x2="684" y2="176" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="366" y1="224" x2="684" y2="224" stroke="#EFEAE0" stroke-width="1" />
+
+  <!-- Axes -->
+  <line x1="366" y1="272" x2="684" y2="272" stroke="#1D1A16" stroke-width="1.3" />
+  <line x1="366" y1="76" x2="366" y2="272" stroke="#1D1A16" stroke-width="1.3" />
+
+  <!-- X-axis ticks & labels -->
+  <text x="386" y="285" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">−400</text>
+  <text x="470" y="285" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">−200</text>
+  <text x="554" y="285" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#1D1A16">0</text>
+  <text x="638" y="285" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">+200</text>
+  <text x="525" y="299" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#1D1A16">Tlak ve zvukovodu [daPa]</text>
+
+  <!-- Y-axis labels -->
+  <text x="360" y="272" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#5A5449">0</text>
+  <text x="360" y="227" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#5A5449">0,5</text>
+  <text x="360" y="179" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#5A5449">1,0</text>
+  <text x="360" y="131" text-anchor="end" font-family="Georgia, serif" font-size="8" fill="#5A5449">1,5</text>
+  <text x="334" y="174" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#1D1A16" transform="rotate(-90, 334, 174)">Poddajnost (Compliance) [ml]</text>
+
+  <!-- Curve Ad (Hypermobile - very tall peak at 0 daPa) -->
+  <path d="M 380 264 C 460 262, 514 252, 536 160 C 546 112, 550 86, 554 84 C 558 86, 562 112, 572 160 C 594 252, 636 262, 672 264" fill="none" stroke="#9A6B2F" stroke-width="2" stroke-dasharray="5,3" />
+  <text x="572" y="94" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#9A6B2F">Ad</text>
+
+  <!-- Curve A (Normal - peak in normal box at 0 daPa) -->
+  <path d="M 380 264 C 460 262, 516 254, 538 206 C 547 180, 550 162, 554 162 C 558 162, 561 180, 570 206 C 592 254, 636 262, 672 264" fill="none" stroke="#556B4D" stroke-width="2.5" />
+  <text x="570" y="160" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#556B4D">A</text>
+
+  <!-- Curve As (Stiff - low peak at 0 daPa) -->
+  <path d="M 380 264 C 460 263, 520 260, 540 242 C 548 234, 551 230, 554 230 C 557 230, 560 234, 568 242 C 588 260, 636 263, 672 264" fill="none" stroke="#1D1A16" stroke-width="2" />
+  <text x="572" y="238" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">As</text>
+
+  <!-- Curve C (Negative pressure - peak shifted to -220 daPa) -->
+  <path d="M 378 258 C 414 252, 434 226, 452 178 C 457 166, 460 162, 463 162 C 466 162, 469 166, 474 178 C 494 228, 522 258, 672 264" fill="none" stroke="#3A5A78" stroke-width="2.2" />
+  <text x="444" y="158" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#3A5A78">C</text>
+
+  <!-- Curve B (Flat - effusion / perforation) -->
+  <path d="M 380 261 L 672 261" fill="none" stroke="#8D4B3F" stroke-width="2.5" />
+  <text x="652" y="255" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#8D4B3F">B</text>
+
+  <!-- Legend below graph -->
+  <rect x="330" y="308" width="362" height="58" rx="4" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="340" y="323" font-family="Georgia, serif" font-size="8.5" fill="#556B4D"><tspan font-weight="700">A:</tspan> norma (vrchol ~0 daPa)</text>
+  <text x="506" y="323" font-family="Georgia, serif" font-size="8.5" fill="#1D1A16"><tspan font-weight="700">As:</tspan> tuhost (otoskleróza)</text>
+  <text x="340" y="339" font-family="Georgia, serif" font-size="8.5" fill="#9A6B2F"><tspan font-weight="700">Ad:</tspan> hypermobilita (kůstky)</text>
+  <text x="506" y="339" font-family="Georgia, serif" font-size="8.5" fill="#8D4B3F"><tspan font-weight="700">B:</tspan> plochá (výpotek / perforace)</text>
+  <text x="340" y="355" font-family="Georgia, serif" font-size="8.5" fill="#3A5A78"><tspan font-weight="700">C:</tspan> podtlak &lt; −100 daPa (dysfunkce Eustachovy trubice)</text>
+</svg>

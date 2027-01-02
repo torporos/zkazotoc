@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350">
+  <rect width="720" height="350" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="348" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Header -->
+  <text x="182" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1D1A16">Účinky střídavého proudu (50 Hz)</text>
+  <text x="536" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1D1A16">Makrošok vs. mikrošok a vliv frekvence</text>
+  <line x1="20" y1="36" x2="700" y2="36" stroke="#D4CEC0" stroke-width="1" />
+  <line x1="360" y1="12" x2="360" y2="338" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="4,3" />
+
+  <!-- LEFT: Logarithmic current scale (bottom=10 uA, top=10 A) -->
+  <!-- Y coords: 10 A = 56, 1 A = 100, 100 mA = 144, 10 mA = 188, 1 mA = 232, 100 uA = 276, 10 uA = 320 -->
+  <line x1="78" y1="52" x2="78" y2="324" stroke="#1D1A16" stroke-width="1.6" />
+
+  <!-- Colored risk bands next to axis -->
+  <rect x="82" y="56" width="16" height="44" fill="#8D4B3F" opacity="0.95" />
+  <rect x="82" y="100" width="16" height="44" fill="#8D4B3F" opacity="0.72" />
+  <rect x="82" y="144" width="16" height="44" fill="#9A6B2F" opacity="0.80" />
+  <rect x="82" y="188" width="16" height="44" fill="#3A5A78" opacity="0.55" />
+  <rect x="82" y="232" width="16" height="44" fill="#8D4B3F" opacity="0.35" />
+  <rect x="82" y="276" width="16" height="44" fill="#556B4D" opacity="0.55" />
+
+  <!-- Ticks and labels -->
+  <g font-family="Georgia, serif" font-size="11" fill="#1D1A16">
+    <!-- 10 A -->
+    <line x1="72" y1="56" x2="82" y2="56" stroke="#1D1A16" stroke-width="1.4" />
+    <text x="68" y="60" text-anchor="end" font-weight="700">10 A</text>
+    <text x="106" y="60" font-weight="700" fill="#8D4B3F">Těžké popáleniny, zástava</text>
+
+    <!-- 1 A -->
+    <line x1="72" y1="100" x2="82" y2="100" stroke="#1D1A16" stroke-width="1.4" />
+    <text x="68" y="104" text-anchor="end" font-weight="700">1 A</text>
+    <text x="106" y="104" fill="#8D4B3F">Kontrakce myokardu, popáleniny</text>
+
+    <!-- 100 mA -->
+    <line x1="72" y1="144" x2="82" y2="144" stroke="#1D1A16" stroke-width="1.4" />
+    <text x="68" y="148" text-anchor="end" font-weight="700">100 mA</text>
+    <text x="106" y="148" font-weight="700" fill="#8D4B3F">Fibrilace komor (MAKROŠOK)</text>
+
+    <!-- 10 mA -->
+    <line x1="72" y1="188" x2="82" y2="188" stroke="#1D1A16" stroke-width="1.4" />
+    <text x="68" y="192" text-anchor="end" font-weight="700">10 mA</text>
+    <text x="106" y="192" fill="#9A6B2F" font-weight="700">Práh uvolnění (10–15 mA, křeč)</text>
+
+    <!-- 1 mA -->
+    <line x1="72" y1="232" x2="82" y2="232" stroke="#1D1A16" stroke-width="1.4" />
+    <text x="68" y="236" text-anchor="end" font-weight="700">1 mA</text>
+    <text x="106" y="236" fill="#3A5A78">Práh vnímání kůží (mravenčení)</text>
+
+    <!-- 100 uA -->
+    <line x1="72" y1="276" x2="82" y2="276" stroke="#1D1A16" stroke-width="1.4" />
+    <text x="68" y="280" text-anchor="end" font-weight="700">100 μA</text>
+    <text x="106" y="276" font-weight="700" fill="#8D4B3F">Fibrilace (MIKROŠOK, ~20–100 μA)</text>
+    <text x="106" y="290" font-size="10" fill="#5A5449">Limit pro příložnou část B / BF (NC)</text>
+
+    <!-- 10 uA -->
+    <line x1="72" y1="320" x2="82" y2="320" stroke="#1D1A16" stroke-width="1.4" />
+    <text x="68" y="324" text-anchor="end" font-weight="700">10 μA</text>
+    <text x="106" y="324" font-weight="700" fill="#556B4D">Bezpečnostní limit typu CF (NC)</text>
+  </g>
+
+  <!-- RIGHT TOP: Macroshock vs Microshock comparison -->
+  <rect x="376" y="48" width="154" height="122" rx="4" fill="#F4EFE6" stroke="#3A5A78" stroke-width="1.2" />
+  <text x="453" y="67" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#3A5A78">Makrošok (povrch)</text>
+  <!-- Torso outline -->
+  <rect x="433" y="76" width="40" height="44" rx="10" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.2" />
+  <path d="M 412,92 L 433,92 M 473,92 L 494,92" stroke="#3A5A78" stroke-width="2" />
+  <!-- Dispersed current lines -->
+  <path d="M 433,92 Q 453,82 473,92 M 433,92 Q 453,108 473,92" fill="none" stroke="#3A5A78" stroke-width="1.1" stroke-dasharray="2,2" />
+  <circle cx="456" cy="96" r="6" fill="#8D4B3F" opacity="0.7" />
+  <text x="453" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#1D1A16">Proud se rozprostře v těle,</text>
+  <text x="453" y="151" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">srdcem projde jen zlomek.</text>
+  <text x="453" y="164" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#3A5A78">R_kůže: 1–100 kΩ</text>
+
+  <rect x="544" y="48" width="156" height="122" rx="4" fill="#EFEAE0" stroke="#8D4B3F" stroke-width="1.4" />
+  <text x="622" y="67" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#8D4B3F">Mikrošok (katétr)</text>
+  <!-- Heart + catheter -->
+  <rect x="602" y="76" width="40" height="44" rx="10" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.2" />
+  <circle cx="624" cy="98" r="8" fill="#8D4B3F" />
+  <!-- Catheter going directly into heart -->
+  <path d="M 578,84 L 622,98" stroke="#1D1A16" stroke-width="2.4" />
+  <circle cx="622" cy="98" r="2.5" fill="#FBF9F4" />
+  <text x="622" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#1D1A16">Katétr obchází odpor kůže,</text>
+  <text x="622" y="151" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#8D4B3F">vysoká hustota J v myokardu.</text>
+  <text x="622" y="164" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8D4B3F">Stačí ~20–100 μA!</text>
+
+  <!-- RIGHT BOTTOM: Frequency dependence graph -->
+  <rect x="376" y="182" width="324" height="150" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="538" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">Frekvenční závislost prahu dráždivosti</text>
+
+  <!-- Axes -->
+  <line x1="418" y1="302" x2="682" y2="302" stroke="#1D1A16" stroke-width="1.3" />
+  <line x1="418" y1="212" x2="418" y2="302" stroke="#1D1A16" stroke-width="1.3" />
+  <text x="410" y="220" text-anchor="end" font-family="Georgia, serif" font-size="10" fill="#5A5449">I_práh</text>
+  <text x="682" y="317" text-anchor="end" font-family="Georgia, serif" font-size="10" fill="#5A5449">f (log)</text>
+
+  <!-- Curve: high at DC, minimum at 50-60 Hz, rises steeply > 1 kHz -->
+  <path d="M 424,256 Q 454,284 486,288 Q 520,290 558,272 Q 604,246 654,216" fill="none" stroke="#8D4B3F" stroke-width="2.4" />
+
+  <!-- Minimum marker at 50/60 Hz -->
+  <line x1="486" y1="288" x2="486" y2="302" stroke="#8D4B3F" stroke-width="1.2" stroke-dasharray="2,2" />
+  <circle cx="486" cy="288" r="3.5" fill="#8D4B3F" />
+  <text x="486" y="317" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#8D4B3F">50/60 Hz</text>
+  <text x="428" y="317" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">DC</text>
+  <text x="564" y="317" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">1 kHz</text>
+  <text x="638" y="317" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#556B4D">&gt;100 kHz</text>
+
+  <!-- Annotations on graph -->
+  <text x="498" y="274" font-family="Georgia, serif" font-size="10" fill="#8D4B3F">nejvyšší riziko</text>
+  <text x="594" y="228" font-family="Georgia, serif" font-size="10" fill="#556B4D">VF: tepelný efekt</text>
+</svg>

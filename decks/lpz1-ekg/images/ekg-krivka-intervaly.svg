@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <defs>
+    <pattern id="smallGrid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#E8DFD3" stroke-width="0.6" />
+    </pattern>
+    <pattern id="largeGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="url(#smallGrid)" />
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#D7C7B8" stroke-width="1.1" />
+    </pattern>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="340" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="338" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1D1A16">Fyziologická křivka EKG — vlny, intervaly a úseky (25 mm/s, 10 mm/mV)</text>
+
+  <!-- Millimeter ECG Grid Area (x: 40..680 -> 640px, y: 42..262 -> 220px) -->
+  <rect x="40" y="42" width="640" height="220" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <rect x="40" y="42" width="640" height="220" fill="url(#largeGrid)" />
+
+  <!-- Isoelectric baseline at y = 190 -->
+  <line x1="40" y1="190" x2="680" y2="190" stroke="#787063" stroke-width="0.9" stroke-dasharray="4,4" />
+
+  <!-- Calibration pulse (1 mV = 10 mm = 120px? Let's use 1 small square = 12px = 1 mm -> 5 mm = 60px -> 1 mV = 10 mm = 120px!) -->
+  <!-- Wait: 190 - 120 = 70, which fits nicely inside 42..262! -->
+  <path d="M 52 190 L 64 190 L 64 70 L 100 70 L 100 190 L 116 190" fill="none" stroke="#5A5449" stroke-width="1.8" stroke-linejoin="miter" />
+  <text x="82" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#5A5449">1 mV</text>
+  <text x="82" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">200 ms</text>
+
+  <!-- Vertical reference guides for intervals -->
+  <!-- P onset: x=160, P end: x=208 (4 mm = 160 ms? Actually P is ~80-100 ms = 2-2.5 mm = 24-30px -> let's make P x=160..196 (36px = 120 ms? No, 12px=40ms -> 30px=100ms)) -->
+  <!-- Let's use 12px = 1 mm = 40 ms (horizontal) and 12px = 1 mm = 0.1 mV (vertical) -->
+  <!-- P wave: x=160 to x=190 (2.5 mm = 100 ms), peak at x=175, y=170 (1.7 mm = 0.17 mV) -->
+  <!-- PR segment: x=190 to x=208 (1.5 mm = 60 ms) -> Total PR interval: x=160 to x=208 (4 mm = 160 ms) -->
+  <!-- Q wave: x=208 to x=216, trough at x=213, y=204 (-1.2 mm) -->
+  <!-- R wave: x=216 to x=228, peak at x=222, y=64 (+10.5 mm = 1.05 mV) -->
+  <!-- S wave: x=228 to x=238, trough at x=232, y=218 (-2.3 mm) -> J point at x=238, y=190 -->
+  <!-- QRS duration: x=208 to x=238 (30px = 2.5 mm = 100 ms) -->
+  <!-- ST segment: x=238 to x=298 (60px = 5 mm = 200 ms? Actually ST is ~80-120 ms = 2-3 mm = 24-36px, let's make ST x=238..286 (48px)) -->
+  <!-- Wait: QT interval is ~380-400 ms = 9.5-10 mm = 114-120px. If Q onset = 208, T end = 208 + 120 = 328? Let's make the time scale slightly expanded visually (e.g., 1 small square = 1 mm, or scale 1.5x for clarity while keeping proportions realistic): -->
+  <!-- Let's keep grid square = 12px = 1 mm, and draw a crisp, realistic ECG beat centered in x=160..580 with clear spacing for labels! -->
+  <!-- Let's set 1 small square = 12px = 0.04 s, wait: if QT = 400 ms = 10 squares = 120px, that's a bit tight for P, Q, R, S, ST, T, U labels. Instead, let's set 50 mm/s visual equivalent OR make 1 big square = 60px and 1 small square = 12px, with the beat spanning:
+       P: 160..204 (44px)
+       PR seg: 204..232 (28px) -> PR interval = 72px
+       Q: 232..244 (trough y=206)
+       R: 244..262 (peak x=253, y=68)
+       S: 262..276 (trough x=268, y=218) -> J point at x=276, y=190 -> QRS = 44px
+       ST seg: 276..340 (64px)
+       T wave: 340..436 (peak x=394, y=150) -> QT = 204px
+       U wave: 448..496 (peak x=472, y=178)
+       TP seg: 496..640 -->
+
+  <!-- Highlighted ST segment band -->
+  <rect x="276" y="176" width="64" height="28" fill="#556B4D" opacity="0.16" />
+
+  <!-- Vertical dashed marker lines -->
+  <line x1="160" y1="190" x2="160" y2="292" stroke="#3A5A78" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="232" y1="190" x2="232" y2="318" stroke="#8D4B3F" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="276" y1="190" x2="276" y2="292" stroke="#8D4B3F" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="436" y1="190" x2="436" y2="318" stroke="#9A6B2F" stroke-width="1" stroke-dasharray="3,3" />
+
+  <!-- Main ECG waveform -->
+  <path d="M 116 190
+           L 160 190
+           C 170 190, 174 168, 182 168
+           C 190 168, 194 190, 204 190
+           L 232 190
+           L 239 208
+           L 253 68
+           L 268 220
+           L 276 190
+           L 340 190
+           C 362 190, 376 148, 394 148
+           C 410 148, 420 190, 436 190
+           L 448 190
+           C 458 190, 464 178, 472 178
+           C 480 178, 486 190, 496 190
+           L 660 190"
+        fill="none" stroke="#1D1A16" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- J-point dot -->
+  <circle cx="276" cy="190" r="3.5" fill="#556B4D" />
+  <text x="292" y="172" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#556B4D">J-bod</text>
+  <line x1="289" y1="175" x2="279" y2="187" stroke="#556B4D" stroke-width="1" />
+
+  <!-- Wave labels -->
+  <g font-family="Georgia, serif" font-weight="700" fill="#1D1A16">
+    <text x="182" y="158" text-anchor="middle" font-size="14" fill="#3A5A78">P</text>
+    <text x="239" y="226" text-anchor="middle" font-size="13.5" fill="#8D4B3F">Q</text>
+    <text x="253" y="59" text-anchor="middle" font-size="14" fill="#8D4B3F">R</text>
+    <text x="268" y="236" text-anchor="middle" font-size="13.5" fill="#8D4B3F">S</text>
+    <text x="394" y="138" text-anchor="middle" font-size="14" fill="#9A6B2F">T</text>
+    <text x="472" y="168" text-anchor="middle" font-size="13" fill="#5A5449">U</text>
+  </g>
+
+  <!-- Segment annotations above/on baseline -->
+  <text x="308" y="216" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#556B4D">úsek ST</text>
+  <text x="578" y="182" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5A5449">úsek TP (izolinie)</text>
+
+  <!-- Physiological descriptions in upper right box -->
+  <rect x="462" y="54" width="206" height="92" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <g font-family="Georgia, serif" font-size="11" fill="#1D1A16">
+    <text x="472" y="72" font-weight="700" fill="#3A5A78">P: depolarizace síní (&lt; 120 ms)</text>
+    <text x="472" y="90" font-weight="700" fill="#8D4B3F">QRS: depolarizace komor (60–100 ms)</text>
+    <text x="472" y="108" font-weight="700" fill="#556B4D">ST: plató AP (izoelektrický)</text>
+    <text x="472" y="126" font-weight="700" fill="#9A6B2F">T: repolarizace komor</text>
+    <text x="472" y="140" font-size="10" fill="#5A5449">1 malý čtverec = 1 mm (40 ms; 0,1 mV)</text>
+  </g>
+
+  <!-- Interval dimension lines below grid -->
+  <!-- PR interval: 160..232 -->
+  <line x1="160" y1="282" x2="232" y2="282" stroke="#3A5A78" stroke-width="1.5" />
+  <line x1="160" y1="277" x2="160" y2="287" stroke="#3A5A78" stroke-width="1.5" />
+  <line x1="232" y1="277" x2="232" y2="287" stroke="#3A5A78" stroke-width="1.5" />
+  <text x="196" y="298" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#3A5A78">PR (120–200 ms)</text>
+
+  <!-- QRS interval: 232..276 -->
+  <line x1="232" y1="282" x2="276" y2="282" stroke="#8D4B3F" stroke-width="1.5" />
+  <line x1="276" y1="277" x2="276" y2="287" stroke="#8D4B3F" stroke-width="1.5" />
+  <text x="254" y="275" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">QRS</text>
+
+  <!-- QT interval: 232..436 -->
+  <line x1="232" y1="312" x2="436" y2="312" stroke="#9A6B2F" stroke-width="1.5" />
+  <line x1="232" y1="307" x2="232" y2="317" stroke="#9A6B2F" stroke-width="1.5" />
+  <line x1="436" y1="307" x2="436" y2="317" stroke="#9A6B2F" stroke-width="1.5" />
+  <text x="334" y="328" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#9A6B2F">interval QT (350–440 ms; QTc = QT / √RR)</text>
+</svg>

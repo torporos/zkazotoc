@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350">
+  <defs>
+    <marker id="arrX" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+    <marker id="arrY" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#556B4D" />
+    </marker>
+    <marker id="arrZ" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="350" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="348" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1D1A16">Frankův ortogonální svodový systém (7 elektrod) a osy X, Y, Z</text>
+
+  <!-- Divider lines -->
+  <line x1="255" y1="42" x2="255" y2="334" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="495" y1="42" x2="495" y2="334" stroke="#D4CEC0" stroke-width="1" stroke-dasharray="4,4" />
+
+  <!-- PANEL 1 (LEFT): Horizontal cross-section of torso at 5th ICS -->
+  <text x="130" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#1D1A16">Příčný řez hrudníkem (5. mž.)</text>
+  <text x="130" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">pohled shora (5 hrudních elektrod)</text>
+
+  <!-- Torso ellipse centered at (130, 185), rx=84, ry=64 -->
+  <ellipse cx="130" cy="185" rx="84" ry="64" fill="#EFEAE0" stroke="#787063" stroke-width="1.6" />
+
+  <!-- Heart silhouette (eccentric: anterior-left) -->
+  <ellipse cx="148" cy="202" rx="22" ry="16" fill="#8D4B3F" opacity="0.22" stroke="#8D4B3F" stroke-width="1.2" transform="rotate(-20, 148, 202)" />
+  <text x="148" y="205" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#8D4B3F">srdce</text>
+
+  <!-- X axis (right -> left) -->
+  <line x1="36" y1="185" x2="226" y2="185" stroke="#8D4B3F" stroke-width="1.6" marker-end="url(#arrX)" />
+  <text x="234" y="189" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#8D4B3F">+X</text>
+
+  <!-- Z axis (anterior -> posterior, top is back M, bottom is front E) -->
+  <line x1="130" y1="262" x2="130" y2="104" stroke="#3A5A78" stroke-width="1.6" marker-end="url(#arrZ)" />
+  <text x="130" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#3A5A78">+Z (záda)</text>
+  <text x="130" y="278" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">přední strana (sternum)</text>
+
+  <!-- 5 horizontal ring electrodes: I (right midaxillary), E (anterior midline), C (45° ant-left), A (left midaxillary), M (posterior midline) -->
+  <!-- I: (46, 185) -->
+  <circle cx="46" cy="185" r="10" fill="#1D1A16" />
+  <text x="46" y="189" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#FBF9F4">I</text>
+
+  <!-- A: (214, 185) -->
+  <circle cx="214" cy="185" r="10" fill="#1D1A16" />
+  <text x="214" y="189" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#FBF9F4">A</text>
+
+  <!-- M: (130, 121) -->
+  <circle cx="130" cy="121" r="10" fill="#3A5A78" />
+  <text x="130" y="125" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#FBF9F4">M</text>
+
+  <!-- E: (130, 249) -->
+  <circle cx="130" cy="249" r="10" fill="#3A5A78" />
+  <text x="130" y="253" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#FBF9F4">E</text>
+
+  <!-- C: 45° between E and A -> (130 + 84*0.707, 185 + 64*0.707) = (189, 230) -->
+  <circle cx="189" cy="230" r="10" fill="#9A6B2F" />
+  <text x="189" y="234" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#FBF9F4">C</text>
+
+  <text x="130" y="304" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">I = pravá MAL | A = levá MAL</text>
+  <text x="130" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">E = vpředu | M = vzadu | C = 45°</text>
+
+  <!-- PANEL 2 (MIDDLE): Vertical view showing H, F and 3D axes -->
+  <text x="375" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#1D1A16">Vertikální pohled (osa Y)</text>
+  <text x="375" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">elektrody H (krk) a F (levá noha)</text>
+
+  <!-- Simplified head + torso silhouette -->
+  <circle cx="375" cy="96" r="16" fill="#EFEAE0" stroke="#787063" stroke-width="1.4" />
+  <path d="M 366 112 L 366 124 L 330 134 L 326 244 L 346 244 L 352 296 L 368 296 L 375 246 L 382 296 L 398 296 L 404 244 L 424 244 L 420 134 L 384 124 L 384 112"
+        fill="#EFEAE0" stroke="#787063" stroke-width="1.4" stroke-linejoin="round" />
+
+  <!-- Horizontal ring line at 5th ICS -->
+  <line x1="322" y1="184" x2="428" y2="184" stroke="#9A6B2F" stroke-width="1.4" stroke-dasharray="4,3" />
+  <text x="434" y="188" font-family="Georgia, serif" font-size="9.5" fill="#9A6B2F">I,E,C,A,M</text>
+
+  <!-- Y axis (top -> bottom) -->
+  <line x1="375" y1="118" x2="375" y2="288" stroke="#556B4D" stroke-width="1.8" marker-end="url(#arrY)" />
+  <text x="375" y="312" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#556B4D">+Y (k nohám)</text>
+
+  <!-- Electrode H (neck) -->
+  <circle cx="375" cy="118" r="10" fill="#556B4D" />
+  <text x="375" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#FBF9F4">H</text>
+
+  <!-- Electrode F (left leg) -->
+  <circle cx="390" cy="276" r="10" fill="#556B4D" />
+  <text x="390" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#FBF9F4">F</text>
+
+  <text x="375" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">+ odporová váhovací síť (kompenzace)</text>
+
+  <!-- PANEL 3 (RIGHT): Vectorcardiographic (VCG) loops & orthogonal triad -->
+  <text x="608" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#1D1A16">Vektorokardiogram (VCG)</text>
+  <text x="608" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">3 rovinné smyčky (P, QRS, T)</text>
+
+  <!-- Frontal plane loop box (X, Y) -->
+  <rect x="520" y="88" width="176" height="122" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <!-- Axes inside box -->
+  <line x1="538" y1="140" x2="678" y2="140" stroke="#8D4B3F" stroke-width="1.2" marker-end="url(#arrX)" />
+  <line x1="596" y1="98" x2="596" y2="200" stroke="#556B4D" stroke-width="1.2" marker-end="url(#arrY)" />
+  <text x="682" y="144" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">+X</text>
+  <text x="604" y="202" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#556B4D">+Y</text>
+
+  <!-- QRS VCG loop (large) -->
+  <path d="M 596 140 C 584 128, 616 116, 650 154 C 668 176, 646 196, 622 186 C 604 178, 598 158, 596 140 Z"
+        fill="none" stroke="#1D1A16" stroke-width="2" />
+  <!-- T loop (medium) -->
+  <path d="M 596 140 C 614 146, 628 162, 618 168 C 608 172, 598 156, 596 140 Z"
+        fill="none" stroke="#9A6B2F" stroke-width="1.5" />
+  <!-- P loop (small) -->
+  <path d="M 596 140 C 602 146, 608 150, 604 152 C 600 153, 596 146, 596 140 Z"
+        fill="none" stroke="#3A5A78" stroke-width="1.4" />
+
+  <text x="652" y="120" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#1D1A16">QRS</text>
+  <text x="634" y="176" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#9A6B2F">T</text>
+  <text x="530" y="103" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">frontální rovina</text>
+
+  <!-- Summary box bottom right -->
+  <rect x="520" y="224" width="176" height="106" rx="4" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <g font-family="Georgia, serif" font-size="10.5" fill="#1D1A16">
+    <text x="530" y="244" font-weight="700" fill="#8D4B3F">X: zprava doleva</text>
+    <text x="530" y="264" font-weight="700" fill="#556B4D">Y: od hlavy k nohám</text>
+    <text x="530" y="284" font-weight="700" fill="#3A5A78">Z: zepředu dozadu</text>
+    <text x="530" y="304" font-size="10" fill="#5A5449">Smyčky: frontální (XY),</text>
+    <text x="530" y="319" font-size="10" fill="#5A5449">horizontální (XZ), sagitální (YZ)</text>
+  </g>
+</svg>

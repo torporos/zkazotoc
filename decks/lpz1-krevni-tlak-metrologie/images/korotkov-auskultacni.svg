@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A5449" />
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="380" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="378" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="27" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1D1A16">Auskultační metoda — pokles tlaku v manžetě a Korotkovovy fenomény (fáze I–V)</text>
+
+  <!-- Plot Area: x=70..680 (610px), y=46..240 (194px) -->
+  <!-- Pressure scale: 160 mmHg at y=58, 120 mmHg at y=110, 80 mmHg at y=162, 40 mmHg at y=214 (1.3 px/mmHg) -->
+  <rect x="70" y="46" width="610" height="194" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Phase vertical shaded bands -->
+  <!-- STK intersection around x=205 (p=120 mmHg), DTK intersection around x=505 (p=80 mmHg) -->
+  <!-- Phase I: x=205..265, Phase II: x=265..345, Phase III: x=345..440, Phase IV: x=440..505, Phase V: x=505..680 -->
+  <rect x="205" y="46" width="60" height="194" fill="#8D4B3F" opacity="0.10" />
+  <rect x="265" y="46" width="80" height="194" fill="#9A6B2F" opacity="0.09" />
+  <rect x="345" y="46" width="95" height="194" fill="#556B4D" opacity="0.09" />
+  <rect x="440" y="46" width="65" height="194" fill="#3A5A78" opacity="0.10" />
+
+  <!-- Horizontal gridlines -->
+  <g stroke="#D4CEC0" stroke-width="0.8" stroke-dasharray="3,3">
+    <line x1="70" y1="58" x2="680" y2="58" />
+    <line x1="70" y1="110" x2="680" y2="110" />
+    <line x1="70" y1="162" x2="680" y2="162" />
+    <line x1="70" y1="214" x2="680" y2="214" />
+  </g>
+
+  <!-- Axes -->
+  <line x1="70" y1="240" x2="686" y2="240" stroke="#5A5449" stroke-width="1.4" marker-end="url(#arrowDark)" />
+  <line x1="70" y1="240" x2="70" y2="42" stroke="#5A5449" stroke-width="1.4" marker-end="url(#arrowDark)" />
+
+  <!-- Y-axis labels -->
+  <g font-family="Georgia, serif" font-size="11" fill="#5A5449" text-anchor="end">
+    <text x="62" y="62">160</text>
+    <text x="62" y="114" font-weight="700" fill="#8D4B3F">120</text>
+    <text x="62" y="166" font-weight="700" fill="#3A5A78">80</text>
+    <text x="62" y="218">40</text>
+  </g>
+  <text x="20" y="143" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16" transform="rotate(-90 20 143)">Tlak (mmHg)</text>
+  <text x="662" y="256" text-anchor="end" font-family="Georgia, serif" font-size="11" fill="#5A5449">Čas t (vypouštění 2–3 mmHg/s)</text>
+
+  <!-- STK and DTK reference dashed lines -->
+  <line x1="70" y1="110" x2="680" y2="110" stroke="#8D4B3F" stroke-width="1" stroke-dasharray="5,4" />
+  <line x1="70" y1="162" x2="680" y2="162" stroke="#3A5A78" stroke-width="1" stroke-dasharray="5,4" />
+
+  <!-- Arterial blood pressure waveform (oscillating between 120 (y=110) and 80 (y=162), period 48px) -->
+  <path d="M 74 162
+           L 86 110 C 92 110, 96 136, 101 140 C 105 135, 111 148, 122 162
+           L 134 110 C 140 110, 144 136, 149 140 C 153 135, 159 148, 170 162
+           L 182 110 C 188 110, 192 136, 197 140 C 201 135, 207 148, 218 162
+           L 230 110 C 236 110, 240 136, 245 140 C 249 135, 255 148, 266 162
+           L 278 110 C 284 110, 288 136, 293 140 C 297 135, 303 148, 314 162
+           L 326 110 C 332 110, 336 136, 341 140 C 345 135, 351 148, 362 162
+           L 374 110 C 380 110, 384 136, 389 140 C 393 135, 399 148, 410 162
+           L 422 110 C 428 110, 432 136, 437 140 C 441 135, 447 148, 458 162
+           L 470 110 C 476 110, 480 136, 485 140 C 489 135, 495 148, 506 162
+           L 518 110 C 524 110, 528 136, 533 140 C 537 135, 543 148, 554 162
+           L 566 110 C 572 110, 576 136, 581 140 C 585 135, 591 148, 602 162
+           L 614 110 C 620 110, 624 136, 629 140 C 633 135, 639 148, 650 162
+           L 662 110 C 668 110, 672 136, 677 140"
+        fill="none" stroke="#8D4B3F" stroke-width="1.8" stroke-linejoin="round" />
+
+  <!-- Cuff pressure linear deflation line: starts (85, 58 -> 160 mmHg), passes (205, 110 -> 120), (505, 162 -> 80), ends (665, 226) -->
+  <!-- Check linear slope: from (85, 70) to (665, 190)? Wait: (205,110) and (505,162): dx=300, dy=52 -> slope=0.17333 -->
+  <!-- At x=85: y = 110 - 120*0.17333 = 89.2. Better: let's make cuff start at (85, 58) -> (205, 110) is dy=52, dx=120 -> slope=0.4333 -> at x=325, y=162! -->
+  <!-- Actually let's set STK at x=205 (y=110) and DTK at x=505 (y=162): that's fine! At x=75, y = 110 - 130*(52/300) = 87.5 (137 mmHg). Let's make cuff start at (75, 62 -> 157 mmHg) and go to (665, 198 -> 52 mmHg): wait: slope = 136/590 = 0.2305. -->
+  <!-- Let's calculate exact intersections for line from (80, 64) to (660, 198):
+       slope m = (198 - 64) / (660 - 80) = 134 / 580 = 0.231034
+       y = 110 -> x = 80 + (110-64)/0.231034 = 80 + 199.1 = 279? No, we want STK at x=205, DTK at x=505:
+       Line through (205, 110) and (505, 162): slope = 52/300 = 0.17333.
+       Wait: before x=205, cuff can deflate slightly steeper or start at 143 mmHg (y=80) at x=75: 110 - 130*0.1733 = 87.5. Let's draw a clean linear ramp from (75, 87) through (205, 110) and (505, 162) to (670, 191)! -->
+  <line x1="75" y1="87" x2="670" y2="191" stroke="#1D1A16" stroke-width="2.4" />
+  <text x="128" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Tlak v manžetě p_c</text>
+
+  <!-- Intersection markers for STK and DTK -->
+  <circle cx="205" cy="110" r="4.5" fill="#8D4B3F" stroke="#FBF9F4" stroke-width="1.5" />
+  <circle cx="505" cy="162" r="4.5" fill="#3A5A78" stroke="#FBF9F4" stroke-width="1.5" />
+
+  <!-- Labels for STK and DTK -->
+  <line x1="205" y1="104" x2="205" y2="70" stroke="#8D4B3F" stroke-width="1.2" />
+  <rect x="164" y="50" width="84" height="20" rx="3" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1" />
+  <text x="206" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">STK (fáze I)</text>
+
+  <line x1="505" y1="168" x2="505" y2="204" stroke="#3A5A78" stroke-width="1.2" />
+  <rect x="462" y="205" width="86" height="20" rx="3" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1" />
+  <text x="505" y="219" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#3A5A78">DTK (fáze V)</text>
+
+  <!-- Occlusion label on left -->
+  <text x="136" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">Úplná okluze tepny</text>
+  <text x="136" y="214" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-style="italic" fill="#787063">(ticho — bez průtoku)</text>
+
+  <!-- Laminar flow label on right -->
+  <text x="605" y="205" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">Laminární proudění</text>
+  <text x="605" y="219" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-style="italic" fill="#787063">(ticho — fáze V)</text>
+
+  <!-- Vertical dividers between phases down into phonocardiogram strip -->
+  <g stroke="#787063" stroke-width="0.9" stroke-dasharray="3,3">
+    <line x1="205" y1="46" x2="205" y2="320" />
+    <line x1="265" y1="46" x2="265" y2="320" />
+    <line x1="345" y1="46" x2="345" y2="320" />
+    <line x1="440" y1="46" x2="440" y2="320" />
+    <line x1="505" y1="46" x2="505" y2="320" />
+  </g>
+
+  <!-- Korotkoff sounds strip: y=268..316 -->
+  <rect x="70" y="268" width="610" height="48" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="62" y="295" text-anchor="end" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#1D1A16">Ozvy</text>
+  <line x1="70" y1="292" x2="680" y2="292" stroke="#787063" stroke-width="0.9" />
+
+  <!-- Acoustic bursts representing Korotkoff phases I-IV -->
+  <g fill="none" stroke="#1D1A16" stroke-width="1.3">
+    <!-- Phase I (sharp tapping) -->
+    <polyline points="212,292 215,281 218,303 221,284 224,299 227,292" stroke="#8D4B3F" stroke-width="1.6" />
+    <polyline points="238,292 241,278 244,306 247,282 250,301 253,292" stroke="#8D4B3F" stroke-width="1.6" />
+    <!-- Phase II (murmur/swishing, softer) -->
+    <polyline points="274,292 276,285 278,299 280,286 282,298 284,287 286,297 288,292" stroke="#9A6B2F" />
+    <polyline points="304,292 306,284 308,300 310,285 312,299 314,286 316,298 318,292" stroke="#9A6B2F" />
+    <!-- Phase III (loud crisp knocking) -->
+    <polyline points="354,292 357,274 360,310 363,276 366,308 369,282 372,300 375,292" stroke="#556B4D" stroke-width="1.7" />
+    <polyline points="396,292 399,273 402,311 405,275 408,309 411,281 414,301 417,292" stroke="#556B4D" stroke-width="1.7" />
+    <!-- Phase IV (abrupt muffling) -->
+    <polyline points="452,292 455,286 458,298 461,287 464,297 467,292" stroke="#3A5A78" />
+    <polyline points="480,292 483,288 486,296 489,289 492,295 495,292" stroke="#3A5A78" />
+  </g>
+
+  <!-- Phase labels row below strip -->
+  <g font-family="Georgia, serif" font-size="10.5" text-anchor="middle">
+    <text x="235" y="336" font-weight="700" fill="#8D4B3F">Fáze I</text>
+    <text x="235" y="350" fill="#5A5449">První klepání</text>
+    <text x="235" y="363" font-size="9.5" fill="#787063">(odečet STK)</text>
+
+    <text x="305" y="336" font-weight="700" fill="#9A6B2F">Fáze II</text>
+    <text x="305" y="350" fill="#5A5449">Šelestivý tón</text>
+    <text x="305" y="363" font-size="9.5" fill="#787063">(možná mezera)</text>
+
+    <text x="392" y="336" font-weight="700" fill="#556B4D">Fáze III</text>
+    <text x="392" y="350" fill="#5A5449">Hlasitý ostrý tón</text>
+    <text x="392" y="363" font-size="9.5" fill="#787063">(turbulence)</text>
+
+    <text x="472" y="336" font-weight="700" fill="#3A5A78">Fáze IV</text>
+    <text x="472" y="350" fill="#5A5449">Tlumení tónu</text>
+    <text x="472" y="363" font-size="9.5" fill="#787063">(děti, těhotné)</text>
+
+    <text x="592" y="336" font-weight="700" fill="#1D1A16">Fáze V</text>
+    <text x="592" y="350" fill="#5A5449">Úplné vymizení ozev</text>
+    <text x="592" y="363" font-size="9.5" fill="#787063">(odečet DTK u dospělých)</text>
+  </g>
+</svg>

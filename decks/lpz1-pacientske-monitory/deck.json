@@ -1,0 +1,407 @@
+{
+  "id": "lpz1-pacientske-monitory",
+  "title": "LPZ I: Pacientské monitory životních funkcí",
+  "items": [
+    {
+      "id": "mon-seg-1",
+      "type": "segment",
+      "heading": "Účel, definice a klinické nasazení pacientských monitorů",
+      "body": "**Pacientský monitor životních funkcí** je zdravotnický přístroj určený ke kontinuálnímu nebo periodickému sledování klíčových fyziologických parametrů pacienta, jejich přehledné vizualizaci, ukládání trendů a včasnému varování obsluhy při překročení nastavených mezí prostřednictvím **systému alarmů**.\n\nZ hlediska legislativy (nařízení MDR) spadají pacientské monitory do **rizikové třídy IIb** (*aktivní prostředky určené ke sledování životních funkcí, u nichž by odchylky mohly bezprostředně ohrozit život pacienta*). Základní sledovaná sestava zahrnuje **EKG**, **neinvazivní (NIBP)** a **invazivní krevní tlak (IBP)**, **pulzní oxymetrii ($\\mathrm{SpO_2}$)**, **dechovou frekvenci (RR)** a **tělesnou teplotu**. Podle klinického zaměření ji lze rozšířit o kapnografii ($EtCO_2$), hloubku anestezie (BIS/entropie), nervosvalovou blokádu (NMT), srdeční výdej (CO) či analýzu anesteziologických plynů.\n\nKlinické nasazení pokrývá široké spektrum pracovišť:\n\n- **ARO a JIP (včetně kardio JIP a neonatální JIP):** nepřetržitý vícekanálový monitoring kriticky nemocných, propojení s centrální stanicí.\n- **Operační sály:** integrace do anesteziologického pracoviště s důrazem na kapnografii, multigas analýzu, BIS a odolnost vůči elektrochirurgii.\n- **Přednemocniční péče (RZP) a vnitronemocniční transport:** robustní kompaktní provedení na akumulátor, často kombinované s externím defibrilátorem.\n- **Standardní oddělení, ambulance, MRI a domácí péče (*home-care*):** jednodušší stacionární či telemetrické jednotky, případně speciální nemagnetické MRI monitory."
+    },
+    {
+      "id": "mon-seg-2",
+      "type": "segment",
+      "heading": "Konstrukční architektura: kompaktní vs. modulární systémy",
+      "body": "Z pohledu hardwarové konstrukce a nemocniční logistiky rozlišujeme dvě základní architektury pacientských monitorů:\n\n- **Kompaktní monitory („All-in-One“):** veškerá měřicí elektronika (EKG, NIBP pumpa, $\\mathrm{SpO_2}$, teplota, případně 1–2 kanály IBP nebo $EtCO_2$) je pevně integrována v jednom šasi spolu s displejem a napájecím zdrojem. Rozsah měřených parametrů je nutné **přesně specifikovat před samotným nákupem**, protože přístroj nelze dodatečně snadno rozšířit. Výhodou je nižší pořizovací cena, menší hmotnost a snadná dezinfekce; nevýhodou je, že při poruše jediného vstupního kanálu musí do servisu celý monitor.\n- **Modulární systémy:** tvoří je hlavní zobrazovací a řídicí jednotka (*Host*) propojená přes vysokorychlostní sběrnici (*Plug & Play* rám/rack) s **výměnnými zásuvnými moduly** (např. multigas, BIS, NMT, CO, rozšiřující IBP). Umožňují **duplikaci parametrů** (např. současné měření čtyř invazivních tlaků nebo dvou teplot na různých částech těla) a sdílení drahých specializovaných modulů napříč lůžky celého oddělení.\n\nV nemocniční logistice se proto kompaktní monitory uplatňují na standardních odděleních, ambulancích, v sanitkách a na menších JIP, zatímco modulární systémy dominují na **ARO, operačních sálech a specializovaných JIP**, kde se požadavky na monitoring u jednoho pacienta dynamicky mění a výpadek lze vyřešit okamžitou výměnou vadného modulu za rezervní.",
+      "image": {
+        "src": "images/monitor-architektura.svg",
+        "alt": "Porovnání architektury kompaktního monitoru all-in-one a modulárního systému s výměnnými moduly a galvanickou izolací",
+        "caption": "Obr. 1. Srovnání pevné architektury kompaktního monitoru (vlevo) a škálovatelného modulárního systému s transportním sub-modulem a výměnnými specializovanými moduly (vpravo)."
+      }
+    },
+    {
+      "id": "mon-seg-3",
+      "type": "segment",
+      "heading": "Transportní sub-modul a kontinuita dat při převozu pacienta",
+      "body": "Klíčovým prvkem moderních modulárních systémů je **transportní (multiparametrový) sub-modul**. Jde o vyjímatelný základní modul (obvykle měřící EKG, RR, $\\mathrm{SpO_2}$, NIBP, 2× IBP a teplotu), do něhož jsou připojeny všechny pacientské kabely a čidla. Obsahuje vlastní **interní akumulátor**, paměť pro ukládání trendů a často i malý dotykový displej.\n\nPři převozu kritického pacienta (např. z operačního sálu na JIP nebo z JIP na CT vyšetření) personál tento sub-modul jednoduše vysune z lůžkového rámu, aniž by musel **odpojovat jedinou elektrodu či tlakový převodník**. Modul automaticky přejde na bateriové napájení a pokračuje v nepřetržitém měření i ukládání dat během transportu (případně komunikuje s centrální stanicí přes Wi-Fi roaming). Po zasunutí do cílového monitoru na JIP se veškerá naměřená data a trendy z transportu automaticky nahrají do lůžkového monitoru a pacientského záznamu, čímž se eliminují výpadky v dokumentaci i chyby při přepojování kabeláže.\n\nV přednemocniční neodkladné péči (vozy RZP) jsou transportní monitory řešeny jako kompaktní, mechanicky odolné přístroje s vysokou kapacitou vyměnitelných baterií, které bývají přímo integrovány s **externím bifázickým defibrilátorem** a transkutánním kardiostimulátorem."
+    },
+    {
+      "id": "mon-quiz-1",
+      "type": "quiz",
+      "question": "Jakou hlavní provozní výhodu přináší použití modulárního pacientského monitoru s vyjímatelným transportním sub-modulem na odděleních ARO a JIP?",
+      "options": [
+        "Odstraňuje nutnost galvanické izolace pacientských vstupů díky oddělenému napájení každého modulu ze sběrnice.",
+        "Umožňuje sdílet specializované moduly a převážet pacienta bez přepojování čidel i ztráty dat.",
+        "Zajišťuje výrazně nižší pořizovací náklady a jednodušší údržbu oproti pevně konfigurovaným kompaktním monitorům.",
+        "Automaticky nahrazuje potřebu centrální monitorovací stanice přímým tiskem křivek na každém lůžku oddělení."
+      ],
+      "correctIndex": 1,
+      "explanation": "Modulární systém dovoluje flexibilně osazovat drahé specializované moduly (např. BIS, CO, multigas) jen k pacientům, kteří je skutečně potřebují. Vyjímatelný transportní sub-modul navíc uchovává pacientskou kabeláž i historii trendů nepřerušenou během převozu mezi sálem, CT a JIP."
+    },
+    {
+      "id": "mon-seg-4",
+      "type": "segment",
+      "heading": "Cílové pacientské režimy: dospělý, pediatrický a neonatální",
+      "body": "Současné pacientské monitory jsou hardwarově univerzální a přizpůsobují své chování volbou **pacientského profilu (režimu)**: **dospělý** (*Adult*), **pediatrický** (*Pediatric*) a **neonatální** (*Neonate*). Správné nastavení režimu při příjmu pacienta je zásadní bezpečnostní krok, protože ovlivňuje nejen výchozí meze, ale přímo fyzikální limity a detekční algoritmy přístroje:\n\n- **Výchozí fyziologické alarmové meze:** například klidová tepová frekvence novorozence je fyziologicky $120\\text{–}160\\,\\mathrm{min^{-1}}$ a dechová frekvence $30\\text{–}60\\,\\mathrm{min^{-1}}$, což by v režimu dospělého okamžitě vyvolalo alarm tachykardie a tachypnoe.\n- **Bezpečnostní tlakové limity NIBP:** v neonatálním režimu je počáteční nafukovací tlak manžety výrazně snížen (typicky $90\\text{–}100\\,\\mathrm{mmHg}$) a maximální bezpečnostní přetlak je omezen hardwarově i softwarově na **$150\\,\\mathrm{mmHg}$** (oproti $300\\,\\mathrm{mmHg}$ u dospělých), aby nedošlo k traumatizaci a ischemii křehké novorozenecké končetiny.\n- **Algoritmy detekce QRS a arytmií:** u dětí a novorozenců je komplex QRS užší ($< 60\\,\\mathrm{ms}$) a tepová frekvence může přesáhnout $200\\,\\mathrm{min^{-1}}$. Detektor proto zkracuje refrakterní periodu po detekovaném kmitu R a upravuje prahování amplitudy.\n- **Detekce respirace a apnoe:** novorozenci mají menší dechový objem i menší změnu hrudní impedance $\\Delta Z$, proto neonatální režim zvyšuje citlivost dechového kanálu a nastavuje kratší práh pro vyhlášení **apnoického alarmu** (často $15\\text{–}20\\,\\mathrm{s}$)."
+    },
+    {
+      "id": "mon-quiz-2",
+      "type": "quiz",
+      "question": "Jaký kritický bezpečnostní důsledek má ponechání pacientského monitoru v režimu „Dospělý“ při monitorování novorozence?",
+      "options": [
+        "Monitor automaticky vypne galvanickou izolaci vstupu EKG a přepne příložnou část z typu CF na typ BF.",
+        "Přístroj zablokuje měření pulzní oxymetrie, protože novorozenecký hemoglobin vykazuje odlišnou absorpci světla.",
+        "Zesilovač EKG přepne dolní mezní kmitočet na $0{,}05\\,\\mathrm{Hz}$, což zcela znemožní detekci dechové frekvence.",
+        "Hrozí nadměrné nafouknutí manžety NIBP až k $300\\,\\mathrm{mmHg}$ a selhání detekce rychlého QRS i apnoe."
+      ],
+      "correctIndex": 3,
+      "explanation": "Režim pacienta neřídí jen tabulku výchozích alarmů, ale i maximální povolený tlak manžety NIBP ($150\\,\\mathrm{mmHg}$ u novorozenců vs. $300\\,\\mathrm{mmHg}$ u dospělých), refrakterní dobu detektoru QRS pro vysoké tepové frekvence a citlivost detekce mělkého dýchání."
+    },
+    {
+      "id": "mon-seg-5",
+      "type": "segment",
+      "heading": "Monitorovací EKG: 3- a 5svodové systémy vs. 12svodové EKG",
+      "body": "Na rozdíl od klidové diagnostické elektrokardiografie v kardiologické ambulanci (standardní **12svodové EKG s 10 elektrodami**) využívá dlouhodobý lůžkový monitoring na JIP a ARO nejčastěji **redukované svodové systémy**, které minimalizují počet kabelů na hrudníku pacienta a nebrání ošetřovatelské péči, defibrilaci ani RTG snímkování:\n\n- **3elektrodový systém (RA, LA, LL):** umožňuje snímat současně **jeden bipolární končetinový svod** (volitelně I, II nebo III), přičemž třetí elektroda slouží jako referenční. Používá se pro základní sledování srdeční frekvence (HR), rytmu a dechové frekvence (RR) u méně komplikovaných pacientů či při transportu.\n- **5elektrodový systém (RA, LA, LL, RL + 1 hrudní elektroda V):** představuje zlatý standard intenzivní péče. Čtyři končetinové elektrody (umístěné zpravidla na trupu pod klíčky a nad lopatami kyčelních kostí kvůli omezení svalových artefaktů) poskytují všech **6 končetinových svodů** (I, II, III, aVR, aVL, aVF) s referenčním obvodem DRL na RL. Pátá volitelná hrudní elektroda (nejčastěji v poloze **V1** pro rozlišení arytmií a blokád ramének nebo **V5** pro nejvyšší citlivost na ischemii levé komory) doplňuje **7. současně snímaný svod**.\n- **10elektrodový a EASI systém:** na koronárních jednotkách lze připojit plný 10elektrodový kabel pro kontinuální 12svodovou ST-analýzu, případně 5elektrodový **EASI systém**, který matematickou transformací syntetizuje aproximaci 12 svodů."
+    },
+    {
+      "id": "mon-seg-6",
+      "type": "segment",
+      "heading": "Šířka pásma monitorovacího EKG, ST/arytmie analýza, DRL a kardiostimulátor",
+      "body": "Zásadním rozdílem mezi diagnostickým elektrokardiografem a pacientským monitorem je **frekvenční charakteristika (šířka pásma)** zesilovacího řetězce:\n\n- **Monitorovací režim ($0{,}5\\text{–}40\\,\\mathrm{Hz}$):** zúžení pásma na dolní mezi ($0{,}5\\,\\mathrm{Hz}$) účinně potlačuje pomalé kolísání izolinie způsobené dýcháním a pohybem elektrod; horní mez ($40\\,\\mathrm{Hz}$) omezuje síťové rušení $50\\,\\mathrm{Hz}$ i vysokofrekvenční EMG šum svalů. Fázové zkreslení filtru na $0{,}5\\,\\mathrm{Hz}$ však **zkresluje nízkofrekvenční úsek ST**, a proto z monitorovacího režimu nelze spolehlivě diagnostikovat ischemii myokardu.\n- **Diagnostický režim ($0{,}05\\text{–}150\\,\\mathrm{Hz}$)** a **režim ST-analýzy ($0{,}05\\text{–}40\\,\\mathrm{Hz}$):** zachovávají dolní mezní kmitočet $0{,}05\\,\\mathrm{Hz}$ pro věrné zobrazení elevací a depresí úseku ST (hodnocených typicky $60\\text{–}80\\,\\mathrm{ms}$ za J-bodem vůči izolinii PR).\n\nModerní monitory integrují **obvod DRL (*Driven Right Leg*)**, který snímá souhlasné síťové rušení z těla pacienta, invertuje jej a zavádí zpět přes elektrodu RL, čímž zvyšuje potlačení souhlasného signálu (CMRR) nad $100\\,\\mathrm{dB}$. Dále provádějí **automatickou analýzu arytmií** (asystolie, komorová fibrilace/tachykardie, extrasystoly, fibrilace síní) ve více svodech současně.\n\nSpecifickým problémem jsou pacienti s **kardiostimulátorem**: stimulační impulzy jsou extrémně krátké ($0{,}1\\text{–}2\\,\\mathrm{ms}$) a ostré. Monitor proto disponuje dedikovaným vysokofrekvenčním kanálem (vzorkování $\\ge 4\\text{–}10\\,\\mathrm{kHz}$), který stimulační pulzy detekuje, vyznačí je grafickou značkou na displeji a **potlačí jejich započítání jako QRS**, aby nedocházelo k dvojitému počítání tepové frekvence ani k přehlédnutí asystolie při neúčinné stimulaci (*failure to capture*)."
+    },
+    {
+      "id": "mon-quiz-3",
+      "type": "quiz",
+      "question": "Proč není spolehlivé hodnotit elevace nebo deprese úseku ST při zapnutém standardním monitorovacím filtru EKG ($0{,}5\\text{–}40\\,\\mathrm{Hz}$)?",
+      "options": [
+        "Horní propust na $0{,}5\\,\\mathrm{Hz}$ potlačuje a fázově zkresluje nízkofrekvenční složky úseku ST.",
+        "Dolní propust na $40\\,\\mathrm{Hz}$ odstraňuje vysokofrekvenční složky, které výhradně tvoří úsek ST a vlnu T.",
+        "Obvod DRL v monitorovacím režimu zkratuje stejnosměrný potenciál Wilsonovy centrální svorky vůči zemi.",
+        "Detektor kardiostimulátoru v tomto režimu automaticky potlačuje segment mezi koncem QRS a začátkem vlny T."
+      ],
+      "correctIndex": 0,
+      "explanation": "Úsek ST představuje velmi pomalou (nízkofrekvenční) změnu potenciálu. Horní propust na $0{,}5\\,\\mathrm{Hz}$ sice stabilizuje izolinii proti dechovému a pohybovému driftu, ale vnáší fázové zkreslení a umělé posuny ST. Pro věrnou ST analýzu je nutné snížit dolní mez filtru na $0{,}05\\,\\mathrm{Hz}$."
+    },
+    {
+      "id": "mon-seg-7",
+      "type": "segment",
+      "heading": "Integrace neinvazivního krevního tlaku (NIBP) v monitoru",
+      "body": "Všechny pacientské monitory využívají pro neinvazivní měření krevního tlaku (**NIBP**) plně automatizovanou **oscilometrickou metodu** s integrovanou mikropumpou, proporcionálním vypouštěcím ventilem a piezorezistivním tlakovým senzorem. Primárně naměřenou veličinou je **střední arteriální tlak (MAP)** v maximu obálky tlakových oscilací, zatímco systolický ($STK$) a diastolický tlak ($DTK$) jsou dopočítány empirickými poměry (typicky $\\sim 50\\,\\%$ a $\\sim 80\\,\\%$ maxima oscilací).\n\nV rámci systémové integrace monitoru nabízí modul NIBP speciální klinické pracovní režimy:\n\n- **Automatický cyklický režim:** periodické měření v nastavitelných intervalech ($1, 2, 5, 10, 15, 30, 60\\text{ nebo }120\\,\\mathrm{min}$), přičemž naměřené hodnoty se automaticky zapisují do trendů.\n- **Režim STAT (nepřetržité měření):** při akutní hemodynamické nestabilitě (např. při úvodu do anestezie nebo ztrátě krve) spouští monitor měření bezprostředně za sebou po dobu **$5\\,\\mathrm{min}$** pro co nejrychlejší zpětnou vazbu.\n- **Režim venózní stázy (venepunkce):** monitor nafoukne manžetu na konstantní subdiastolický tlak (obvykle pod $DTK$, např. $40\\text{–}60\\,\\mathrm{mmHg}$) na omezenou dobu ($\\approx 2\\text{–}3\\,\\mathrm{min}$), čímž nahradí škrtidlo při zavádění periferní žilní kanyly.\n\nPro ochranu pacienta před ischemií a poškozením nervů končetiny obsahují monitory nezávislé hardwarové bezpečnostní obvody: **maximální dobu měření** (obvykle $120\\text{–}180\\,\\mathrm{s}$ u dospělých, $90\\,\\mathrm{s}$ u novorozenců) a **přetlakový pojistný ventil**, který okamžitě vyfoukne manžetu při selhání řízení či překročení limitního tlaku."
+    },
+    {
+      "id": "mon-seg-8",
+      "type": "segment",
+      "heading": "Multi-kanálový invazivní tlak (IBP), nulování a hemodynamické indexy",
+      "body": "**Invazivní měření krevního tlaku (IBP)** poskytuje kontinuální tlakovou křivku tep po tepu u hemodynamicky nestabilních pacientů. Tlak z cévního katétru je přenášen nestlačitelným sloupcem fyziologického roztoku v tuhé měřicí lince na jednorázový **tenzometrický snímač zapojený do Wheatstoneova můstku**. Aby nedocházelo ke srážení krve a ucpání katétru, je linka napojena na **kontinuální proplachový systém** s přetlakovou manžetou ($300\\,\\mathrm{mmHg}$), který přes kapilární restriktor dodává stálý průtok fyziologického roztoku kolem **$3\\,\\mathrm{ml/h}$** (v klasické literatuře s přídavkem heparinu, dnes často čistý fyziologický roztok kvůli riziku heparinem indukované trombocytopenie).\n\nPřed zahájením měření i při každé změně polohy pacienta je bezpodmínečně nutné provést **nulování vůči atmosférickému tlaku**: třícestný kohout se otevře do atmosféry v úrovni **flebostatické osy** (4. mezižebří ve střední axilární čáře — úroveň pravé síně), čímž se eliminuje hydrostatická chyba výškového rozdílu (každých $10\\,\\mathrm{cm}$ odchylky mění tlak o $\\approx 7{,}4\\,\\mathrm{mmHg}$).\n\nPacientský monitor umožňuje současný **multi-kanálový monitoring** různých tlaků s odlišným barevným kódováním a rozsahem:\n\n- **ABP / ART** (arteriální tlak, červená, $0\\text{–}300\\,\\mathrm{mmHg}$): z *a. radialis* či *a. femoralis*, sleduje se $STK$, $DTK$, $MAP$ a tvar dikrotického zářezu.\n- **CVP** (centrální žilní tlak, modrá, $0\\text{–}30\\,\\mathrm{mmHg}$): v horní duté žíle, odráží náplň řečiště a funkci pravého srdce.\n- **PAP / PCWP** (tlak v plicnici a zaklínění, žlutá): měřený Swan-Ganzovým katétrem.\n- **ICP** (intrakraniální tlak, fialová/bílá): v neurointenzivní péči monitor automaticky počítá **mozkový perfuzní tlak (CPP)**:\n\n$$CPP = MAP - ICP$$\n\n(cílově u dospělých obvykle $> 60\\text{–}70\\,\\mathrm{mmHg}$)."
+    },
+    {
+      "id": "mon-quiz-4",
+      "type": "quiz",
+      "question": "Jak se projeví chyba na monitoru IBP, pokud je tlakový převodník arteriálního tlaku (ABP) omylem umístěn o $20\\,\\mathrm{cm}$ níže pod úrovní flebostatické osy pacienta?",
+      "options": [
+        "Naměřený arteriální tlak bude falešně nižší přibližně o $15\\,\\mathrm{mmHg}$ vlivem podtlaku v měřicí hadičce.",
+        "Převodník ztratí možnost přenášet rychlou systolickou složku, ale střední tlak MAP zůstane zcela přesný.",
+        "Naměřený tlak bude falešně vyšší přibližně o $15\\,\\mathrm{mmHg}$ vlivem hydrostatického sloupce.",
+        "Monitor automaticky rozpozná změnu výšky převodníku a hydrostatickou odchylku digitálně kompenzuje."
+      ],
+      "correctIndex": 2,
+      "explanation": "Každých $10\\,\\mathrm{cm}$ vodního sloupce odpovídá hydrostatickému tlaku přibližně $7{,}36\\,\\mathrm{mmHg}$. Pokud je převodník o $20\\,\\mathrm{cm}$ níže než pravá síň (flebostatická osa), přičítá se k arteriálnímu tlaku hmotnost sloupce kapaliny a monitor ukazuje hodnoty falešně vyšší o $\\approx 15\\,\\mathrm{mmHg}$."
+    },
+    {
+      "id": "mon-seg-9",
+      "type": "segment",
+      "heading": "Integrace pulzní oxymetrie (SpO₂): pletysmogram, PI a korelace s EKG",
+      "body": "Modul **pulzní oxymetrie ($\\mathrm{SpO_2}$)** využívá dvouvlnovou spektrofotometrii (červená LED $\\approx 660\\,\\mathrm{nm}$ a infračervená LED $\\approx 940\\,\\mathrm{nm}$ s fotodiodou a I–U převodníkem) založenou na **Beerově–Lambertově zákonu**. Oddělením pulzující složky arteriální krve ($AC$) od stálé absorpce tkání a žilní krve ($DC$) vypočítá monitor poměr $R$ a saturaci hemoglobinu kyslíkem.\n\nV celkové architektuře pacientského monitoru však modul $\\mathrm{SpO_2}$ plní mnohem širší roli než jen zobrazení procenta saturace:\n\n- **Pletysmografická křivka (Pleth):** poskytuje vizuální kontrolu kvality signálu a detekci pohybových artefaktů. Její amplitudové kolísání v rytmu řízené ventilace (PVI — *Pleth Variability Index*) navíc pomáhá odhadnout odezvu pacienta na podání tekutin.\n- **Perfuzní index (PI):** udává poměr pulzující a nepulzující složky v infračerveném kanálu:\n\n$$PI = \\frac{AC_{IR}}{DC_{IR}} \\cdot 100\\,\\%$$\n\nHodnoty $PI$ (typicky $0{,}02\\text{–}20\\,\\%$) vyjadřují kvalitu **periferního prokrvení** v místě senzoru; velmi nízký $PI$ ($< 0{,}3\\,\\%$) upozorňuje na vazokonstrikci, hypotermii či šok a varuje před sníženou spolehlivostí údaje $\\mathrm{SpO_2}$.\n- **Korelace pulzové frekvence (PR) s EKG (HR):** monitor porovnává mechanickou pulzovou vlnu na periferii s elektrickou aktivitou srdce. Ztráta pulzu při zachovaném EKG signalizuje **bezpulzovou elektrickou aktivitu (PEA)** nebo periferní uzávěr, zatímco shoda PR a HR slouží ke snížení falešných alarmů arytmií.\n- **Limitace a vícevlnová oxymetrie:** klasické dvouvlnové oxymetry nerozliší **karboxyhemoglobin ($\\mathrm{COHb}$)** (falešně vysoké $\\mathrm{SpO_2}$ u otravy $\\mathrm{CO}$ a kuřáků) ani **methemoglobin ($\\mathrm{MetHb}$)** (stahuje hodnotu k $\\approx 85\\,\\%$). Moderní technologie (např. **Masimo SET / Rainbow**) proto využívají adaptivní filtraci pohybových artefaktů a **více než 7 vlnových délek**, díky čemuž měří neinvazivně i $\\mathrm{SpCO}$, $\\mathrm{SpMet}$ či celkový hemoglobin."
+    },
+    {
+      "id": "mon-quiz-5",
+      "type": "quiz",
+      "question": "Jaký je fyzikální význam perfuzního indexu (PI) zobrazovaného v modulu pulzní oxymetrie a jak ovlivňuje klinickou interpretaci měření $\\mathrm{SpO_2}$?",
+      "options": [
+        "Vyjadřuje poměr koncentrace karboxyhemoglobinu k deoxyhemoglobinu a koriguje vliv otravy oxidem uhelnatým.",
+        "Vyjadřuje poměr pulzující (AC) k nepulzující (DC) složce a hodnotí periferní prokrvení.",
+        "Vyjadřuje časové zpoždění mezi kmitem R na EKG a vrcholem pulzové vlny na prstu pro odhad NIBP.",
+        "Vyjadřuje poměr absorbovaného červeného a modrého záření a slouží ke korekci hladiny methemoglobinu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Perfuzní index $PI = (AC_{IR}/DC_{IR}) \\cdot 100\\,\\%$ kvantifikuje sílu arteriálního pulzu v místě čidla. Při silné vazokonstrikci, podchlazení nebo šoku $PI$ prudce klesá, což snižuje odstup signálu od šumu a upozorňuje obsluhu na nespolehlivost měření $\\mathrm{SpO_2}$."
+    },
+    {
+      "id": "mon-seg-10",
+      "type": "segment",
+      "heading": "Mechanika dechového cyklu a bioimpedance buněčné tkáně",
+      "body": "Pro pochopení monitorování **dechové frekvence (RR — *Respiratory Rate*)** pomocí bioimpedance je nutné propojit mechaniku dýchání s elektrickými vlastnostmi biologických tkání.\n\nBěhem **nádechu (inspiria)** dochází kontrakcí bránice a mezižeberních svalů ke zvětšení objemu hrudního koše a nasátí vzduchu do plicních sklípků (alveolů). Protože vzduch je elektrický izolant (měrná vodivost plic činí v průměru jen $\\approx 47\\,\\mathrm{mS\\cdot m^{-1}}$ oproti krvi $660\\,\\mathrm{mS\\cdot m^{-1}}$), **s rostoucím objemem plynu v plicích roste elektrická impedance hrudníku**. Současně se zvětšuje vzdálenost mezi povrchovými elektrodami, což růst impedance dále posiluje. Při pasivním výdechu objem vzduchu klesá a impedance se vrací k výchozí hodnotě.\n\nNa buněčné úrovni je elektrická vodivost tkáně **silně závislá na frekvenci** měřicího proudu. Náhradní elektrický model jedné buňky tvoří:\n\n- **Extracelulární tekutina:** odpor $R_e$ (ionty v mezibuněčném prostoru).\n- **Buněčná membrána** (tloušťka $\\approx 6\\,\\mathrm{nm}$): fosfolipidová dvojvrstva se chová jako **paralelní kombinace vysokého odporu $R_m$ a kapacity $C_m$**.\n- **Intracelulární tekutina:** odpor $R_i$.\n\nPro proudy s **nízkou frekvencí** (např. $< 1\\,\\mathrm{kHz}$) má kapacitní reaktance membrány $X_C = 1/(2\\pi f C_m)$ vysokou hodnotu — buňka se chová jako **obvod naprázdno** a proud obtéká buňky pouze extracelulárním prostorem. Pro **vysokofrekvenční signály** (desítky až stovky $\\mathrm{kHz}$) reaktance membrány výrazně klesá, buněčná membrána se chová téměř jako **zkrat** a proud prochází rovnoměrně extracelulárním i intracelulárním prostorem skrz celou plicní tkáň."
+    },
+    {
+      "id": "mon-seg-11",
+      "type": "segment",
+      "heading": "Transtorakální impedanční pneumografie přes EKG elektrody",
+      "body": "Standardní metodou měření dechové frekvence (RR) u lůžkových pacientských monitorů je **transtorakální impedanční pneumografie**, která elegantně využívá již nalepené **EKG elektrody** (nejčastěji dvojici **RA–LA** odpovídající svodu I pro hrudní dýchání nebo **RA–LL** odpovídající svodu II pro brániční dýchání u dětí a ležících pacientů).\n\nPrincip měření využívá **frekvenční separaci** od signálu EKG:\n\n1. **Buzení VF proudem:** přes elektrody se do hrudníku zavádí konstantní vysokofrekvenční střídavý proud o frekvenci typicky **$50\\text{–}100\\,\\mathrm{kHz}$** a velmi malé amplitudě ($< 100\\text{–}300\\,\\mathrm{\\mu A}$). Tato frekvence leží hluboko nad spektrem EKG ($< 150\\,\\mathrm{Hz}$) a zároveň je zcela bezpečná — práh dráždivosti myokardu a nervů pro $50\\text{–}100\\,\\mathrm{kHz}$ je řádově vyšší než pro síťových $50\\,\\mathrm{Hz}$.\n2. **Amplitudová modulace:** podle Ohmova zákona vzniká na snímacích elektrodách vysokofrekvenční napětí úměrné okamžité impedanci hrudníku:\n\n$$u_{VF}(t) = I_{VF}\\cdot\\left[Z_0 + \\Delta Z(t)\\right]$$\n\nkde bazální impedance hrudníku činí $Z_0 \\approx 200\\text{–}1000\\,\\Omega$ a respirační změna je řádově menší, typicky **$\\Delta Z \\approx 0{,}5\\text{–}3\\,\\Omega$**.\n3. **Separace a demodulace:** v diferenčním předzesilovači se signál rozvětví. Dolní propust vyčlení nízkofrekvenční **EKG**, zatímco pásmová propust na nosné frekvenci, **synchronní demodulátor** a respirační filtr ($0{,}1\\text{–}2{,}5\\,\\mathrm{Hz}$) extrahují obálku $\\Delta Z(t)$ — křivku respirace, z níž algoritmus počítá dechovou frekvenci RR a hlídá apnoické pauzy.",
+      "image": {
+        "src": "images/impedancni-pneumografie.svg",
+        "alt": "Blokové schéma transtorakální impedanční pneumografie přes EKG elektrody se zdrojem VF proudu, demodulátorem a průběhy signálů",
+        "caption": "Obr. 2. Princip transtorakální impedanční pneumografie: frekvenční separace umožňuje současně snímat EKG a vysokofrekvenční impedanční změny hrudníku ΔZ(t) z jediných elektrod."
+      }
+    },
+    {
+      "id": "mon-quiz-6",
+      "type": "quiz",
+      "question": "Proč využívá transtorakální impedanční pneumografie budicí proud o frekvenci kolem $50\\text{–}100\\,\\mathrm{kHz}$ namísto nízkofrekvenčního proudu kolem $50\\,\\mathrm{Hz}$?",
+      "options": [
+        "Nízkofrekvenční proud by byl zcela pohlcen vzduchem v alveolech a nemohl by projít mezi elektrodami RA a LA.",
+        "Vysokofrekvenční proud zcela eliminuje kardiogenní artefakty i falešnou detekci dýchání při obstrukční apnoi.",
+        "Při frekvenci $50\\text{–}100\\,\\mathrm{kHz}$ se buněčná membrána chová jako nekonečný odpor a zvyšuje citlivost.",
+        "Oddělí se od EKG, leží pod prahem dráždivosti a proniká i přes kapacitu buněčných membrán."
+      ],
+      "correctIndex": 3,
+      "explanation": "Frekvence $50\\text{–}100\\,\\mathrm{kHz}$ leží vysoko nad pásmem EKG (umožňuje čisté oddělení filtrací), minimalizuje riziko elektrické stimulace myokardu a navíc překonává kapacitní reaktanci buněčných membrán, takže proud prochází rovnoměrně celým objemem plicní tkáně."
+    },
+    {
+      "id": "mon-seg-12",
+      "type": "segment",
+      "heading": "Limitace impedanční pneumografie: obstrukční apnoe a kardiogenní artefakty",
+      "body": "Přestože je impedanční pneumografie díky využití EKG elektrod extrémně praktická a nevyžaduje žádný další senzor, má dvě zásadní **fyzikálně-fyziologické limitace**, které musí biomedicínský inženýr i klinický personál znát:\n\n- **Selhání při obstrukční apnoi:** impedanční metoda neměří skutečný průtok vzduchu dýchacími cestami, nýbrž pouze **mechanické pohyby a změny geometrie hrudníku**. Pokud dojde k ucpání horních dýchacích cest (zapadlý jazyk, laryngospasmus, zalomená endotracheální kanyla), pacient usilovně provádí paradoxní dýchací pohyby hrudníkem proti překážce. Tyto pohyby nadále generují změny $\\Delta Z(t)$, takže **monitor falešně zobrazuje normální dechovou křivku a nevyhlásí alarm apnoe**, ačkoli u pacienta neprobíhá žádná ventilace plic.\n- **Kardiogenní artefakty (CVA — *Cardiovascular Artifact*):** s každým srdečním stahem se mění objem vysoce vodivé krve v srdci a velkých hrudních cévách. Tyto pulzace vyvolávají drobné cyklické změny impedance hrudníku synchronní se srdeční frekvencí. Pokud pacient přestane dýchat (centrální apnoe), může citlivý prahový detektor začít počítat kardiogenní oscilace jako mělké dechy a **zcela zamaskovat zástavu dechu**.\n\nMonitory se proti kardiogenním artefaktům brání korelací s EKG (funkce potlačení CVA porovnává fázi $\\Delta Z$ s komplexy QRS) a adaptivním prahováním. U vysoce rizikových pacientů (sedace, celková anestezie, spánková apnoe, umělá plicní ventilace) však nelze spoléhat jen na impedanční RR — metodou volby je **kapnografie ($EtCO_2$)**, která prokazuje skutečnou výměnu plynů."
+    },
+    {
+      "id": "mon-quiz-7",
+      "type": "quiz",
+      "question": "Proč může pacientský monitor s impedanční pneumografií přehlédnout život ohrožující obstrukční apnoi?",
+      "options": [
+        "Sleduje změny impedance hrudníku, které pokračují při dechových pohybech proti uzávěru.",
+        "Při uzávěru dýchacích cest prudce klesá bazální impedance $Z_0$, což přepne zesilovač do diagnostického režimu.",
+        "Obstrukční apnoe zvyšuje amplitudu vlny T na EKG, kterou demodulátor mylně vyhodnotí jako hluboký nádech.",
+        "Zadržený oxid uhličitý v alveolech mění dielektrickou konstantu vzduchu a vyvolává falešné výkyvy kapnogramu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Impedanční pneumografie detekuje pohyb hrudní stěny a změny geometrie hrudníku, nikoli reálný průtok plynu. Při obstrukční apnoi se hrudník i břicho usilovně pohybují proti uzavřeným dýchacím cestám, takže křivka $\\Delta Z(t)$ pokračuje bez spuštění apnoického alarmu."
+    },
+    {
+      "id": "mon-seg-13",
+      "type": "segment",
+      "heading": "Kapnografie (EtCO₂): princip IR absorpce, mainstream vs. sidestream",
+      "body": "**Kapnografie** je kontinuální neinvazivní měření parciálního tlaku (nebo objemové koncentrace) oxidu uhličitého ($\\mathrm{CO_2}$) ve vydechovaném a vdechovaném plynu. Na rozdíl od impedanční pneumografie spolehlivě potvrzuje **skutečnou ventilaci plic** a správné uložení endotracheální kanyly.\n\nFyzikálním principem téměř všech klinických kapnografů je **nedisperzní infračervená spektroskopie (NDIR)**. Molekuly $\\mathrm{CO_2}$ vykazují výrazné a úzké absorpční maximum ve střední infračervené oblasti při vlnové délce **$\\lambda = 4{,}26\\,\\mathrm{\\mu m}$**. Infračervený paprsek prochází optickou kyvetou se vzorkem plynu a míra jeho zeslabení na detektoru (podle Beerova–Lambertova zákona) je úměrná parciálnímu tlaku $p\\mathrm{CO_2}$.\n\nPodle umístění měřicí kyvety rozlišujeme dvě konstrukční uspořádání:\n\n- **Mainstream (v hlavním proudu):** vyhřívaná optická kyveta (prevence rosení) s IR zdrojem a detektorem se nasazuje přímo do dýchacího okruhu mezi endotracheální kanylu a ventilátor. Výhodou je **nulové transportní zpoždění** a žádná ztráta odsávaného plynu; nevýhodou je zvýšení hmotnosti na kanyle (riziko tahu a zalomení), přidání přístrojového mrtvého prostoru a použitelnost téměř výhradně u intubovaných pacientů.\n- **Sidestream a Microstream (ve vedlejším proudu):** tenkou odběrovou hadičkou se kontinuálně odsává malý vzorek plynu (klasický sidestream $150\\text{–}200\\,\\mathrm{ml/min}$, moderní **microstream** jen $50\\,\\mathrm{ml/min}$, vhodný i pro novorozence) přes **odlučovač vody** do IR analyzátoru uvnitř monitoru. Výhodou je lehký konektor a **možnost měření i u neintubovaných pacientů** (speciální nosní kanylou); nevýhodou je transportní zpoždění ($1\\text{–}3\\,\\mathrm{s}$) a riziko ucpání hadičky kondenzátem či sekretem."
+    },
+    {
+      "id": "mon-seg-14",
+      "type": "segment",
+      "heading": "Normální kapnogram (fáze I–IV), EtCO₂ a alternativní senzory RR",
+      "body": "Grafický záznam průběhu $p\\mathrm{CO_2}$ v čase — **kapnogram** — má u zdravého člověka charakteristický lichoběžníkový tvar rozdělený do čtyř fází:\n\n- **Fáze I (inspirační základní linie a anatomický mrtvý prostor):** konec nádechu a počátek výdechu, kdy dýchacími cestami proudí plyn bez $\\mathrm{CO_2}$ ($p\\mathrm{CO_2} \\approx 0\\,\\mathrm{mmHg}$). Zvýšení základní linie nad nulu značí zpětné vdechování (*rebreathing*, např. vyčerpaný pohlcovač $\\mathrm{CO_2}$).\n- **Fáze II (výdechový vzestup):** strmý nárůst koncentrace $\\mathrm{CO_2}$ při mísení plynu z mrtvého prostoru a alveolů.\n- **Fáze III (alveolární plató):** téměř vodorovný, lehce stoupající úsek odpovídající vyprazdňování alveolů. Šikmý, zaoblený tvar („**žraločí ploutev**“) je typický pro obstrukci dýchacích cest (astma, CHOPN, zalomená kanyla). Nejvyšší hodnota na konci fáze III je **end-tidal $\\mathrm{CO_2}$ ($EtCO_2$)** — fyziologicky **$35\\text{–}45\\,\\mathrm{mmHg}$** ($4{,}7\\text{–}6{,}0\\,\\mathrm{kPa}$), tedy přibližně o $2\\text{–}5\\,\\mathrm{mmHg}$ méně než arteriální $p_a\\mathrm{CO_2}$.\n- **Fáze IV / 0 (nádechový pokles):** prudký pád křivky zpět k nule při zahájení dalšího nádechu.\n\nJako doplňkové či alternativní metody měření RR u neintubovaných pacientů se dále využívají **akustické senzory** nalepené na krku nad tracheou (analýza šelestu proudícího vzduchu) a **nosní termistory nebo termočlánky** (registrují rozdíl teploty chladnějšího vdechovaného a teplejšího vydechovaného vzduchu).",
+      "image": {
+        "src": "images/kapnografie-etco2.svg",
+        "alt": "Porovnání mainstream a sidestream IR kapnografie a fyziologický kapnogram s fázemi I až IV a hodnotou EtCO2",
+        "caption": "Obr. 3. Nahoře princip mainstream (vlevo) a sidestream (vpravo) kapnografie při vlnové délce 4,26 μm; dole normální časový kapnogram s vyznačenými fázemi I–IV a vrcholovou hodnotou EtCO₂."
+      }
+    },
+    {
+      "id": "mon-quiz-8",
+      "type": "quiz",
+      "question": "Jaká vlnová délka infračerveného záření se standardně využívá pro NDIR kapnografii a jakou výhodu má uspořádání sidestream oproti mainstream?",
+      "options": [
+        "Vlnová délka $940\\,\\mathrm{nm}$; sidestream zcela odstraňuje transportní zpoždění a nepotřebuje odlučovač vody.",
+        "Vlnová délka $660\\,\\mathrm{nm}$; sidestream pracuje bez vývěvy a měří koncentraci $\\mathrm{CO_2}$ přímo přes kůži.",
+        "Vlnová délka $4{,}26\\,\\mathrm{\\mu m}$; sidestream lze díky odběrové kanyle snadno použít i u neintubovaných pacientů.",
+        "Vlnová délka $10{,}6\\,\\mathrm{\\mu m}$; sidestream zabraňuje kondenzaci par vyhříváním optické kyvety na kanyle."
+      ],
+      "correctIndex": 2,
+      "explanation": "Oxid uhličitý má silné absorpční maximum při $\\lambda = 4{,}26\\,\\mathrm{\\mu m}$. Sidestream (a microstream) odsává vzorek plynu tenkou hadičkou do monitoru, takže jej lze použít nejen u intubovaných, ale i u spontánně dýchajících neintubovaných pacientů přes nosní kanylu."
+    },
+    {
+      "id": "mon-seg-15",
+      "type": "segment",
+      "heading": "Monitorování tělesné teploty: jádrová vs. povrchová a snímače NTC",
+      "body": "Kontinuální sledování tělesné teploty je na operačních sálech a jednotkách intenzivní péče nezbytné pro včasné odhalení **peroperační hypotermie** (která zhoršuje srážlivost krve a zvyšuje riziko infekce), **maligní hypertermie**, sepse nebo pro přesné řízení **terapeutické hypotermie** po srdeční zástavě.\n\nV klinickém monitoringu přísně rozlišujeme dvě teplotní kompartmenty (monitory mívají 2 kanály $T_1, T_2$ a přímo zobrazují jejich rozdíl $\\Delta T = T_1 - T_2$):\n\n- **Jádrová teplota (*Core temperature*):** odráží teplotu životně důležitých orgánů. Měří se invazivně či seminvazivně v **jícnu** (dolní třetina za srdcem — zlatý standard při anestezii), **močovém měchýři** (integrované čidlo ve Foleyově katétru), **nosohltanu**, **rektu** (pomalejší odezva při rychlých změnách) nebo přímo v **plicnici** termistorem na Swan-Ganzově katétru.\n- **Povrchová (periferní) teplota:** měří se plochou nalepovací sondou na kůži (např. na čele, v axile nebo na plosce nohy). Silně závisí na okolní teplotě a kožním prokrvení; nárůst gradientu **jádro–periferie** ($\\Delta T > 4\\text{–}5\\,^\\circ\\mathrm{C}$) je cenným klinickým ukazatelem periferní vazokonstrikce a rozvíjejícího se šoku.\n\nJako snímací prvek se v drtivé většině monitorů používají polovodičové **NTC termistory** (*Negative Temperature Coefficient*), jejichž elektrický odpor s rostoucí teplotou exponenciálně klesá. Oproti odporovým platinovým čidlům (Pt100) mají v úzkém biologickém rozsahu ($25\\text{–}45\\,^\\circ\\mathrm{C}$) mnohem **vyšší citlivost** (typicky $-4\\,\\%/\\mathrm{K}$) a malé rozměry. Jejich nelineární charakteristika $R(T)$ se v monitoru linearizuje digitálně pomocí **Steinhartovy–Hartovy rovnice** (standardní řady sond YSI 400 / 700)."
+    },
+    {
+      "id": "mon-quiz-9",
+      "type": "quiz",
+      "question": "Proč pacientské monitory často nabízejí dva nezávislé teplotní kanály ($T_1, T_2$) s výpočtem rozdílu $\\Delta T$ a jaký fyzikální princip využívají standardní sondy?",
+      "options": [
+        "Kanály měří průměr obou paží pro kompenzaci rušení; sondy využívají termočlánky s lineárním růstem odporu.",
+        "Umožňují sledovat gradient jádrové a periferní teploty (ukazatel perfuze); sondy využívají NTC termistory.",
+        "Druhý kanál slouží výhradně k ohřevu optické kyvety kapnografu; sondy využívají bimetalové kontakty.",
+        "Dva kanály kompenzují drift zesilovače EKG; sondy využívají piezoelektrické krystaly citlivé na teplo."
+      ],
+      "correctIndex": 1,
+      "explanation": "Současné měření jádrové teploty (např. jícnovou či močovou sondou) a periferní kožní teploty odhaluje periferní vazokonstrikci a centralizaci oběhu při šoku. Standardní sondy (např. řady YSI 400) jsou osazeny vysoce citlivými NTC termistory, jejichž odpor s teplotou klesá."
+    },
+    {
+      "id": "mon-seg-16",
+      "type": "segment",
+      "heading": "Pokročilé rozšiřující moduly: hloubka anestezie (BIS/entropie) a NMT",
+      "body": "Na operačních sálech a vysoce specializovaných lůžkách ARO se modulární monitory rozšiřují o specifické neurologické a svalové parametry:\n\n- **Monitorování hloubky anestezie (BIS a spektrální entropie):** snímá spontánní frontální **EEG** (a částečně frontální EMG) pomocí jednorázového samolepicího proužku elektrod na čele. **Bispektrální index (BIS)** kombinuje časovou, frekvenční a fázovou (bispektrální) analýzu EEG do bezrozměrného čísla na škále **$0\\text{–}100$** ($100$ = plná bdělost, $0$ = izoelektrické EEG / útlum mozkové aktivity). Cílové pásmo pro bezpečnou celkovou anestezii je **$40\\text{–}60$** — brání jak peroperační bdělosti (*awareness*), tak zbytečně hluboké anestezii a pooperačnímu deliriu. Alternativní **spektrální entropie** vyhodnocuje míru neuspořádanosti EEG spektra jako stavovou entropii (*SE*, $0{,}8\\text{–}32\\,\\mathrm{Hz}$) a odezvovou entropii (*RE*, až do $47\\,\\mathrm{Hz}$ včetně EMG obličeje).\n- **Monitorování nervosvalové blokády (NMT — *Neuromuscular Transmission*):** slouží k přesnému dávkování svalových relaxancií a ověření jejich odeznění před extubací. Supramaximální elektrické impulzy stimulují periferní nerv (nejčastěji ***n. ulnaris*** na zápěstí) a senzor měří svalovou odpověď (nejčastěji ***m. adductor pollicis*** na palci) pomocí **akceleromyografie** (piezoelektrický akcelerometr), EMG nebo kinemyografie. Nejpoužívanějším stimulačním vzorem je **TOF (*Train-of-Four*)** — série 4 impulzů o frekvenci $2\\,\\mathrm{Hz}$. Pro bezpečnou extubaci bez rizika reziduální svalové slabosti se vyžaduje poměr čtvrté ku první odpovědi **$T_4/T_1 \\ge 0{,}9$**."
+    },
+    {
+      "id": "mon-seg-17",
+      "type": "segment",
+      "heading": "Hemodynamické a plynové moduly: srdeční výdej (CO) a multigas analyzátor",
+      "body": "Další dvě zásadní skupiny rozšiřujících modulů pokrývají pokročilou hemodynamiku a analýzu dýchacích plynů při anestezii:\n\n- **Srdeční výdej (CO — *Cardiac Output*):** udává objem krve přečerpaný srdcem za minutu (klidově u dospělého $4\\text{–}8\\,\\mathrm{l/min}$, případně vztažený na tělesný povrch jako srdeční index $CI$). Referenční metodou v modulu monitoru je **termodiluce** přes Swan-Ganzův katétr: do pravé síně se vstříkne definovaný bolus chladného roztoku a termistor v plicnici snímá křivku poklesu teploty $\\Delta T(t)$. Srdeční výdej se vypočítá **Stewartovou–Hamiltonovou rovnicí** (nepřímo úměrný ploše pod termodiluční křivkou):\n\n$$CO = \\frac{V_i\\cdot(T_b - T_i)\\cdot K}{\\int \\Delta T_b(t)\\,\\mathrm{d}t}$$\n\nModerní systémy doplňují i méně invazivní **kontinuální pulzní konturovou analýzu** z arteriální křivky ABP.\n- **Multigas analyzátor (analýza anesteziologických plynů):** nepostradatelný modul na operačním sále, pracující obvykle na principu sidestream odběru vzorku plynu. Pomocí **NDIR spektroskopie** v několika pásmech středního IR spektra ($3\\text{–}12\\,\\mathrm{\\mu m}$) současně identifikuje a měří inspirační i exspirační koncentrace **$\\mathrm{CO_2}$**, **oxidu dusného ($\\mathrm{N_2O}$)** a **halogenovaných inhalačních anestetik** (sevofluran, desfluran, isofluran). Protože molekula **kyslíku ($\\mathrm{O_2}$)** je symetrická a neabsorbuje infračervené záření, měří se v modulu odděleně — nejčastěji rychlým **paramagnetickým analyzátorem** (využívá silný paramagnetismus $\\mathrm{O_2}$ v nehomogenním magnetickém poli) nebo elektrochemickým článkem. Z naměřených koncentrací plynů monitor automaticky počítá **MAC** (*Minimum Alveolar Concentration*)."
+    },
+    {
+      "id": "mon-quiz-10",
+      "type": "quiz",
+      "question": "Proč multigas analyzátor v anesteziologickém monitoru nemůže měřit koncentraci kyslíku ($\\mathrm{O_2}$) stejným infračerveným NDIR senzorem jako $\\mathrm{CO_2}$ a inhalační anestetika?",
+      "options": [
+        "Kyslík má příliš velkou molekulovou hmotnost a nedokáže plynule projít tenkou odběrovou hadičkou sidestream.",
+        "Kyslík reaguje s optickým materiálem kyvety a způsobuje rychlé zamlžení jejích infračervených oken.",
+        "Koncentrace kyslíku v dýchacím okruhu je příliš nízká pro detekci běžnými polovodičovými fotodiodami.",
+        "Symetrická molekula $\\mathrm{O_2}$ neabsorbuje IR záření, proto se měří paramagneticky."
+      ],
+      "correctIndex": 3,
+      "explanation": "Infračervené záření absorbují pouze plyny s asymetrickým rozložením náboje (dipólovým momentem při vibracích), jako $\\mathrm{CO_2}$, $\\mathrm{N_2O}$ a inhalační anestetika. Symetrické molekuly $\\mathrm{O_2}$ a $\\mathrm{N_2}$ jsou pro IR transparentní; kyslík se proto měří paramagnetickým nebo galvanickým senzorem."
+    },
+    {
+      "id": "mon-seg-18",
+      "type": "segment",
+      "heading": "Ergonomie uživatelského rozhraní a displeje pacientského monitoru",
+      "body": "V kritických situacích musí lékař nebo sestra vyčíst stav pacienta z displeje během zlomku sekundy, často i ze vzdálenosti několika metrů. Ergonomie rozhraní pacientského monitoru se proto řídí přísnými zásadami lidských faktorů (IEC 62366):\n\n- **Displej a čitelnost:** úhlopříčka lůžkových monitorů se pohybuje mezi **$10\\text{–}22\\text{''}$** (transportní $6\\text{–}10\\text{''}$). Vyžaduje se vysoký kontrast (tmavé pozadí s jasnými křivkami pro omezení oslnění v nočním provozu na JIP), široké pozorovací úhly a antireflexní úprava.\n- **Rozvržení a barevné kódování:** vlevo běží v reálném čase **kontinuální křivky** (typicky posuvem $25\\,\\mathrm{mm/s}$ u EKG/IBP/Pleth a $6{,}25\\text{–}12{,}5\\,\\mathrm{mm/s}$ u pomalých dechových křivek), vpravo jsou velké, z dálky čitelné **číselné bloky** doplněné menším písmem aktuálních alarmových mezí. Každý parametr má ustálenou barvu napříč oddělením (nejčastěji **zelená** = EKG/HR, **červená** = arteriální tlak ABP, **azurová/modrá** = $\\mathrm{SpO_2}$ a CVP, **žlutá/bílá** = respirace a $EtCO_2$, **bílá/fialová** = teplota).\n- **Ovládací prvky:** moderní monitory kombinují **kapacitní dotykový displej** (ovladatelný i v jednorázových rukavicích) s tradičním **otočným enkodérem s potvrzením (*trim knob*)**, který je spolehlivý při znečištění obrazovky tekutinami. Nejkritičtější funkce mají navíc vyhrazená **hardwarová tlačítka** přímo na čelním panelu: ztišení/pauza alarmu, okamžitý start NIBP, nulování IBP, zmrazení křivky a návrat na hlavní obrazovku."
+    },
+    {
+      "id": "mon-seg-19",
+      "type": "segment",
+      "heading": "Trendy, alarmové události a funkce Full-Disclosure",
+      "body": "Okamžitá číselná hodnota má bez časového kontextu jen omezenou vypovídací schopnost — pomalý, ale vytrvalý pokles krevního tlaku a vzestup tepové frekvence během dvou hodin často signalizuje skryté krvácení dříve, než dojde k překročení absolutního alarmového limitu. Pacientské monitory proto ukládají data ve třech úrovních:\n\n- **Grafické a tabulkové trendy:** zobrazují vývoj všech číselných parametrů za posledních **$24\\text{–}96\\,\\mathrm{hodin}$** (s volitelným krokem $1\\text{–}60\\,\\mathrm{min}$). Grafické trendy umožňují rychlé vizuální posouzení trendu a odezvy na podané léky (např. katecholaminy), zatímco tabulkové trendy slouží k přesnému přepisu hodnot a porovnání s časem měření NIBP.\n- **Záznam událostí (*Event Review*):** při každém významném alarmu nebo arytmii monitor automaticky uloží krátký úsek křivek (typicky $10\\text{–}30\\,\\mathrm{s}$ před a po události) včetně číselných parametrů pro zpětnou kontrolu lékařem.\n- **Full-Disclosure (úplný záznam křivek):** pokročilá funkce (na lůžkovém monitoru či centrální stanici), která kontinuálně ukládá **kompletní křivky (EKG, Pleth, ABP, Resp) v plném rozlišení za posledních 24–72 hodin**. Lékař tak může retrospektivně přiblížit libovolný okamžik dne, vyhledat přechodné epizody fibrilace síní či krátké elevace ST, které mohly uniknout pozornosti obsluhy.",
+      "image": {
+        "src": "images/monitor-displej-alarmy.svg",
+        "alt": "Rozvržení displeje pacientského monitoru s barevně kódovanými křivkami, číselnými bloky, ovládacími prvky a stupni priorit alarmů IEC 60601-1-8",
+        "caption": "Obr. 4. Typické ergonomické uspořádání displeje pacientského monitoru (křivky vlevo, číselné bloky vpravo, horní alarmová lišta, hardwarová tlačítka a enkodér) a přehled tří priorit alarmů dle IEC 60601-1-8."
+      }
+    },
+    {
+      "id": "mon-quiz-11",
+      "type": "quiz",
+      "question": "Jaký je hlavní klinický přínos funkce Full-Disclosure v pacientském monitoru nebo na centrální monitorovací stanici?",
+      "options": [
+        "Ukládá nepřetržitý záznam plných křivek za desítky hodin pro retrospektivní analýzu přechodných arytmií.",
+        "Automaticky zvětšuje písmo všech číselných parametrů přes celou obrazovku při poklesu okolního osvětlení.",
+        "Zajišťuje okamžité zobrazení všech 12 svodů EKG i při připojení pouhého tříelektrodového pacientského kabelu.",
+        "Přenáší v reálném čase kompletní obrazovku lůžkového monitoru přímo do mobilního telefonu pacienta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Funkce Full-Disclosure uchovává kontinuální nekomprimované (plnorozlišovací) záznamy vybraných křivek po dobu 24–72 hodin. Umožňuje lékaři zpětně detailně zkontrolovat podezřelé úseky, které mohly proběhnout bez přítomnosti personálu u lůžka."
+    },
+    {
+      "id": "mon-seg-20",
+      "type": "segment",
+      "heading": "Systém alarmů dle IEC 60601-1-8: typy a stupně priority",
+      "body": "Harmonizovaná norma **IEC 60601-1-8** stanovuje jednotná pravidla pro vizuální a akustickou signalizaci alarmů zdravotnických elektrických přístrojů, aby obsluha dokázala okamžitě rozlišit závažnost stavu napříč přístroji různých výrobců.\n\nZákladní dělení rozlišuje **fyziologické alarmy** (týkají se přímo pacienta — překročení mezí HR, $\\mathrm{SpO_2}$, tlaku, detekce asystolie či apnoe) a **technické alarmy** (týkají se přístroje nebo senzoru — odpadlá elektroda EKG, uvolněný senzor $\\mathrm{SpO_2}$, okluze hadičky NIBP, vybitý akumulátor). Z hlediska chování po odeznění příčiny se alarmy dělí na **blokující (*latching*)** — zůstávají aktivní až do ručního potvrzení obsluhou (typicky život ohrožující arytmie jako komorová fibrilace) — a **neblokující (*non-latching*)**, které samy ustanou po návratu parametru do normy.\n\nNorma definuje **tři stupně priority alarmů**:\n\n- **Vysoká priorita (okamžitá reakce):** červené blikající světlo s frekvencí **$1{,}4\\text{–}2{,}8\\,\\mathrm{Hz}$** a charakteristický naléhavý akustický vzor **10 tónů** (dvě rychlé série po 5 tónech). Příklady: asystolie, komorová fibrilace, apnoe, kritická desaturace $\\mathrm{SpO_2}$.\n- **Střední priorita (rychlá reakce):** žluté blikající světlo s frekvencí **$0{,}4\\text{–}0{,}8\\,\\mathrm{Hz}$** a akustický vzor **3 tónů**. Příklady: překročení horní či dolní meze HR, ABP nebo teploty.\n- **Nízká priorita (upozornění obsluhy):** trvale svítící **azurové/modré** (případně žluté) světlo a **1–2 tóny** (nebo bez zvuku). Typicky většina méně závažných technických alarmů (odpadlá elektroda, nutnost kontroly čidla)."
+    },
+    {
+      "id": "mon-seg-21",
+      "type": "segment",
+      "heading": "Únava z alarmů (Alarm Fatigue) a chytré řízení alarmů",
+      "body": "Jedním z nejzávažnějších bezpečnostních problémů moderní intenzivní medicíny je **únava z alarmů (*Alarm Fatigue*)**. Klinické studie na JIP opakovaně prokazují, že až **$80\\text{–}90\\,\\%$ všech akustických alarmů** tvoří falešné alarmy (způsobené pohybem pacienta, uvolněnou elektrodou) nebo klinicky nevýznamné krátkodobé výkyvy (např. přechodný pokles $\\mathrm{SpO_2}$ při kašli). Důsledkem je **desenzitizace personálu** — opožděné reakce, rutinní vypínání zvuku bez kontroly pacienta nebo nebezpečné rozšiřování alarmových mezí.\n\nModerní pacientské monitory a nemocniční protokoly proti únavě z alarmů bojují kombinací technických a organizačních opatření:\n\n- **Inteligentní zpoždění alarmu (*Alarm Delay*):** u parametrů náchylných ke krátkým artefaktům (zejména $\\mathrm{SpO_2}$ a RR) se nastavuje zpoždění vyhlášení alarmu (např. $10\\text{–}15\\,\\mathrm{s}$). Krátkodobý pohybový výkyv odezní bez spuštění sirény, zatímco trvalá desaturace vyvolá alarm spolehlivě.\n- **Kombinované alarmy a fúze parametrů (*Sensor Fusion*):** algoritmus ověřuje alarm z jednoho kanálu pomocí jiného nezávislého zdroje. Například podezření na asystolii na EKG porovná s přítomností pravidelné pulzové vlny na arteriální křivce ABP nebo pletysmogramu $\\mathrm{SpO_2}$, čímž potlačí falešný červený alarm při odlepené elektrodě.\n- **Individualizace mezí a ošetřovatelské postupy:** přizpůsobení limitů konkrétnímu pacientovi (např. nižší cílové $\\mathrm{SpO_2}$ u chronické CHOPN), pravidelná výměna EKG elektrod každých 24 hodin a správná příprava pokožky."
+    },
+    {
+      "id": "mon-quiz-12",
+      "type": "quiz",
+      "question": "Jakou vizuální a akustickou signalizaci předepisuje norma IEC 60601-1-8 pro alarm vysoké priority vyžadující okamžitou reakci personálu?",
+      "options": [
+        "Žluté blikající světlo o frekvenci $0{,}4\\text{–}0{,}8\\,\\mathrm{Hz}$ doprovázené opakováním tří krátkých tónů.",
+        "Trvale svítící červené světlo bez blikání doprovázené jediným dlouhým tónem každých deset sekund.",
+        "Červené blikání ($1{,}4\\text{–}2{,}8\\,\\mathrm{Hz}$) a naléhavý vzor deseti tónů ($2\\times 5$).",
+        "Azurové rychle blikající světlo o frekvenci nad $3\\,\\mathrm{Hz}$ doprovázené nepřetržitým vysokým tónem."
+      ],
+      "correctIndex": 2,
+      "explanation": "Podle IEC 60601-1-8 má alarm vysoké priority červenou barvu, rychlé blikání ($1{,}4\\text{–}2{,}8\\,\\mathrm{Hz}$) a naléhavý akustický vzor 10 tónů (dvě skupiny po 5 tónech). Střední priorita je žlutá ($0{,}4\\text{–}0{,}8\\,\\mathrm{Hz}$, 3 tóny) a nízká priorita azurová/modrá (trvalý svit, 1–2 tóny)."
+    },
+    {
+      "id": "mon-quiz-13",
+      "type": "quiz",
+      "question": "Který technický mechanismus v moderním pacientském monitoru nejúčinněji potlačuje falešné alarmy asystolie a přispívá ke snížení únavy z alarmů (alarm fatigue)?",
+      "options": [
+        "Trvalé vypnutí akustické signalizace u všech fyziologických alarmů střední a vysoké priority na lůžku.",
+        "Křížové ověření (fúze) EKG signálu proti přítomnosti pravidelné pulzové vlny z arteriální křivky ABP či SpO₂.",
+        "Automatické rozšíření dolní meze srdeční frekvence na $20\\,\\mathrm{min^{-1}}$ u každého nově přijatého pacienta.",
+        "Snížení vzorkovací frekvence EKG zesilovače pod $50\\,\\mathrm{Hz}$ pro odstranění všech vysokofrekvenčních rušení."
+      ],
+      "correctIndex": 1,
+      "explanation": "Víceparametrová fúze (*sensor fusion*) porovnává elektrickou aktivitu EKG s mechanickou pulzovou vlnou (IBP/Pleth). Pokud při výpadku EKG signálu (např. odlepení elektrody) běží pravidelný arteriální pulz, monitor potlačí falešný červený alarm asystolie a vyhlásí pouze technický alarm."
+    },
+    {
+      "id": "mon-seg-22",
+      "type": "segment",
+      "heading": "Napájení, záložní akumulátor a elektrická bezpečnost (CF vs. BF)",
+      "body": "Pacientský monitor musí zaručit nepřetržitý provoz i při výpadku elektrické sítě a zároveň absolutní ochranu pacienta před úrazem elektrickým proudem dle normy **IEC 60601-1**.\n\n- **Napájecí systém:** primárně využívá síťové napájení ($230\\,\\mathrm{V}$, $50\\,\\mathrm{Hz}$) přes zdravotnický izolovaný spínaný zdroj (třída ochrany I s ochranným vodičem nebo třída II s dvojitou izolací). Každý moderní monitor má integrovaný **záložní Li-Ion akumulátor**, který bez přerušení přebírá napájení při výpadku sítě nebo během převozu pacienta po dobu typicky **$2\\text{–}6\\,\\mathrm{hodin}$** (stav nabití a zbývající čas se trvale zobrazují na displeji).\n- **Galvanická izolace a příložné části CF vs. BF:** každá pacientská měřicí část je od síťové a digitální části monitoru **galvanicky oddělena** (izolované DC-DC měniče pro napájení a optočleny / kapacitní izolátory pro přenos dat) a jednotlivé moduly jsou navzájem izolovány také mezi sebou. Podle rizika **mikrošoku** (fibrilace komor vyvolaná proudem již kolem $100\\,\\mathrm{\\mu A}$ při přímé aplikaci k srdci) rozlišujeme:\n  - **Příložná část typu CF (*Cardiac Floating*):** povinná pro vstupy s možností přímé vodivé cesty k srdci — tedy **EKG** a **IBP** (centrální žilní a arteriální katétry). Norma stanovuje extrémně přísný limit pacientského unikajícího proudu **$10\\,\\mathrm{\\mu A}$** v normálním stavu ($50\\,\\mathrm{\\mu A}$ při první poruše).\n  - **Příložná část typu BF (*Body Floating*):** používá se pro neinvazivní povrchové senzory bez přímého kontaktu se srdcem (**NIBP**, **$\\mathrm{SpO_2}$**, povrchová teplota, kapnografie) s limitem unikajícího proudu **$100\\,\\mathrm{\\mu A}$** v normálním stavu ($500\\,\\mathrm{\\mu A}$ při první poruše)."
+    },
+    {
+      "id": "mon-seg-23",
+      "type": "segment",
+      "heading": "Ochrana monitoru proti defibrilaci a VF elektrochirurgii (ESU)",
+      "body": "Na ARO, JIP a operačních sálech je pacientský monitor trvale připojen k pacientovi i v okamžiku aplikace extrémních energií — při **defibrilaci** a **vysokofrekvenční elektrochirurgii (ESU)**. Vstupy monitoru (zejména EKG a IBP) proto musí obsahovat speciální ochranné obvody (označené na přístroji symbolem příložné části s „křidélky“):\n\n- **Ochrana proti defibrilaci:** bifázický či monofázický defibrilační výboj dodává na hrudník pacienta napěťový impulz až **$5\\,\\mathrm{kV}$** o energii do $360\\,\\mathrm{J}$. Vstupní ochrana (sériové proud omezující vysokonapěťové rezistory $1\\text{–}10\\,\\mathrm{k\\Omega}$ v kabelu nebo na vstupu + **plynové bleskojistky / neonové doutnavky** a rychlé ochranné diody) musí splnit dva cíle: (1) ochránit citlivý vstupní zesilovač před zničením a (2) **neodvést významnou část defibrilační energie** ($< 10\\,\\%$) mimo srdce pacienta. Norma IEC 60601-2-27 navíc vyžaduje **rychlé zotavení křivky EKG** po výboji do **$< 5\\,\\mathrm{s}$**, aby lékař okamžitě viděl, zda byl obnoven rytmus.\n- **Ochrana proti VF elektrochirurgii (ESU):** elektrochirurgický generátor pracuje na frekvencích **$300\\,\\mathrm{kHz}\\text{–}3\\,\\mathrm{MHz}$** s vysokým výkonem. Aby nedocházelo k **popáleninám kůže pod EKG elektrodami** (vlivem odtoku VF proudu přes EKG kabel) ani k saturaci a výpadku EKG křivky, vkládají se do EKG kabelů a vstupů **VF tlumivky (feritové korálky)** a pasivní **RC/LC dolní propusti**, které vytvářejí pro VF proud vysokou impedanci."
+    },
+    {
+      "id": "mon-quiz-14",
+      "type": "quiz",
+      "question": "Jaký je maximální povolený pacientský unikající proud v normálním stavu u vstupu EKG/IBP typu CF a proč se do pacientského kabelu vkládají ochranné rezistory a tlumivky?",
+      "options": [
+        "Limit je $100\\,\\mathrm{\\mu A}$; rezistory a tlumivky slouží ke zvýšení zisku zesilovače při měření impedanční respirace.",
+        "Limit je $500\\,\\mathrm{\\mu A}$; rezistory a tlumivky vyrovnávají rozdílnou vodivost krve a plicní tkáně v hrudníku.",
+        "Limit je $50\\,\\mathrm{\\mu A}$; rezistory a tlumivky nahrazují galvanickou izolaci napájecího zdroje třídy ochrany I.",
+        "Limit je $10\\,\\mathrm{\\mu A}$; rezistory omezují defibrilační proud a tlumivky brání VF popáleninám při elektrochirurgii."
+      ],
+      "correctIndex": 3,
+      "explanation": "Příložné části typu CF (EKG, IBP) chrání před mikrošokem limitem pacientského unikajícího proudu $10\\,\\mathrm{\\mu A}$ v normálním stavu. Sériové rezistory (s bleskojistkami) chrání vstup při defibrilaci do $5\\,\\mathrm{kV}$ bez odvodu energie, zatímco VF tlumivky potlačují rušení a riziko popálenin od ESU."
+    },
+    {
+      "id": "mon-seg-24",
+      "type": "segment",
+      "heading": "Centrální monitorovací stanice (CMS) a architektura monitorovací sítě",
+      "body": "Zatímco jednotlivý lůžkový monitor (*stand-alone*) poskytuje informace jen u lůžka, moderní oddělení JIP, ARO a kardiologie propojují všechny monitory do **centrální monitorovací stanice (CMS)** umístěné na sesterském a lékařském pracovišti.\n\nKlíčové funkce a schopnosti centrální monitorovací stanice zahrnují:\n\n- **Současný přehled více pacientů:** na jednom nebo dvou velkoformátových displejích zobrazuje v reálném čase křivky, číselné hodnoty a alarmy typicky **8–32 pacientů** najednou.\n- **Obousměrná komunikace a přehled sousedních lůžek (*Bed-to-Bed Overview*):** obsluha může ze stanice CMS vzdáleně potvrzovat či ztišovat alarmy, upravovat alarmové meze a měnit pacientské profily. Zároveň mohou sestry na lůžkovém monitoru u jednoho pacienta zobrazit vyskakovací okno s alarmem ze sousedního lůžka.\n- **Centrální archivace a analýza:** CMS uchovává dlouhodobé trendy, alarmové události a kompletní záznamy *full-disclosure* pro celé oddělení a umožňuje jejich tisk či export do dokumentace.\n- **Eskalace alarmů na mobilní zařízení:** prostřednictvím distribučního serveru lze nepotvrzené alarmy vysoké priority automaticky přeposílat na služební **DECT telefony, GSM terminály nebo pagery** příslušné sestry, čímž se výrazně zkracuje reakční doba.",
+      "image": {
+        "src": "images/centralni-monitoring-sit.svg",
+        "alt": "Síťová architektura centrální monitorovací stanice propojující lůžkové monitory, telemetrii, dedikovanou VLAN, CMS a HL7 bránu do NIS",
+        "caption": "Obr. 5. Architektura nemocniční monitorovací sítě: oddělená medicínská VLAN spojuje lůžkové monitory a telemetrii s centrální stanicí (CMS), distribucí alarmů a přes HL7 bránu s nemocničním informačním systémem (NIS)."
+      }
+    },
+    {
+      "id": "mon-seg-25",
+      "type": "segment",
+      "heading": "Drátová LAN vs. bezdrátová telemetrie a provozní spolehlivost",
+      "body": "Přenos kritických pacientských dat do centrální stanice vyžaduje extrémně vysokou dostupnost, nízkou latenci a odolnost vůči výpadkům:\n\n- **Drátová síť (Ethernet / dedikovaná VLAN):** standard pro všechna stacionární lůžka na ARO a JIP. Pacientské monitory nesmějí být zapojeny do běžné kancelářské sítě nemocnice — provozují se ve vyhrazené, fyzicky nebo logicky oddělené **medicínské síti (VLAN)** s prioritizací paketů (**QoS**), **redundantními síťovými přepínači** a záložním napájením (UPS), aby výpadek jednoho prvku či zahlcení běžné sítě nepřerušil přenos alarmů.\n- **Bezdrátová telemetrie:** u mobilních pacientů (např. na intermediární kardiologii po infarktu či při vyšetřování arytmií) se používají lehké přenosné **telemetrické vysílače** (snímající 3–5svodové EKG a volitelně $\\mathrm{SpO_2}$). Vysílají buď v licencovaném medicínském pásmu **WMTS** (*Wireless Medical Telemetry Service*, např. $608\\text{–}614\\,\\mathrm{MHz}$ nebo $1{,}4\\,\\mathrm{GHz}$ bez rušení běžnými spotřebiči), nebo v dedikovaném nemocničním **Wi-Fi** ($2{,}4 / 5\\,\\mathrm{GHz}$) s bezvýpadkovým roamingem mezi přístupovými body.\n\nPro zajištění bezpečnosti mají telemetrické jednotky **lokální vyrovnávací paměť (buffer)**, která při krátkodobém výpadku pokrytí signálem ukládá EKG a po obnovení spojení data zpětně doplní do CMS, přičemž CMS okamžitě hlásí technický alarm ztráty signálu (*Telemetry Out of Range*)."
+    },
+    {
+      "id": "mon-quiz-15",
+      "type": "quiz",
+      "question": "Proč se lůžkové monitory a centrální monitorovací stanice provozují v oddělené dedikované síti (VLAN) s QoS namísto běžné nemocniční kancelářské sítě?",
+      "options": [
+        "Zajišťuje se tím garantovaná nízká latence přenosu alarmů, ochrana před zahlcením provozem a kybernetická izolace.",
+        "Pacientské monitory využívají analogové telefonní linky, které nejsou elektricky slučitelné se standardem Ethernet.",
+        "Běžná nemocniční síť neumožňuje přenášet křivky EKG o vzorkovací frekvenci vyšší než $10\\,\\mathrm{Hz}$.",
+        "Dedikovaná VLAN automaticky zajišťuje galvanickou izolaci příložných částí typu CF bez potřeby optočlenů."
+      ],
+      "correctIndex": 0,
+      "explanation": "Klinický monitoring v reálném čase je bezpečnostně kritický provoz. Oddělená medicínská VLAN s nastavenou prioritou paketů (QoS) a redundantním napájením chrání monitory před přetížením sítě jiným provozem (např. PACS/kancelář) i před kybernetickými hrozbami."
+    },
+    {
+      "id": "mon-seg-26",
+      "type": "segment",
+      "heading": "Integrace do NIS/CIS, standard HL7, časová synchronizace a kyberbezpečnost",
+      "body": "Moderní centrální stanice nekončí u obrazovky na sesterně, ale propojuje se s nemocničním a klinickým informačním systémem (**NIS / CIS**) a elektronickou zdravotní dokumentací (**EHR**):\n\n- **Standardy HL7 a IHE PCD:** komunikace probíhá přes integrační bránu využívající standardy **HL7 v2** (případně moderní **HL7 FHIR**) podle implementačních profilů **IHE PCD** (*Patient Care Device*). Zprávy **ADT** (*Admission, Discharge, Transfer*) automaticky přenášejí identifikační údaje přijatého pacienta z NIS do lůžkového monitoru (eliminace ručního přepisování a záměny pacientů), zatímco zprávy **ORU** (*Observation Result*) periodicky odesílají naměřené vitální hodnoty zpět do elektronického dekurzu v NIS/CIS.\n- **Časová synchronizace (NTP):** všechny monitory, CMS, plicní ventilátory i infuzní pumpy musí být synchronizovány z jednotného nemocničního **NTP serveru** (*Network Time Protocol*). Bez přesného společného času nelze zpětně korelovat pokles krevního tlaku na monitoru s okamžikem podání léku infuzní pumpou či změnou nastavení ventilátoru.\n- **Kyberbezpečnost zdravotnických prostředků:** síťově připojené monitory jsou potenciálním cílem kybernetických útoků (ransomware, neoprávněná změna alarmů). Vyžaduje se proto důsledná **segmentace sítě a firewall** na hranici mezi CMS a NIS, **šifrování přenosu (TLS)**, řízení uživatelských rolí, pravidelný audit logů a řízená správa bezpečnostních záplat schválených výrobcem bez narušení certifikace zdravotnického prostředku."
+    },
+    {
+      "id": "mon-seg-27",
+      "type": "segment",
+      "heading": "Speciální provedení: MRI-kompatibilní monitory a přednemocniční péče (RZP)",
+      "body": "Některá klinická prostředí kladou na konstrukci pacientských monitorů extrémní fyzikální požadavky, kterým běžné lůžkové monitory nevyhovují:\n\n- **MRI-kompatibilní monitory (*MR Conditional*):** v prostředí vyšetřovny magnetické rezonance působí extrémně silné statické magnetické pole ($1{,}5\\text{–}3\\,\\mathrm{T}$), rychle proměnná gradientní pole a silné radiofrekvenční (RF) pulzy. Běžný monitor by byl vtažen do magnetu (projektilový efekt) a kovové EKG kabely by se indukovanými proudy rozžhavily a způsobily pacientovi **těžké tepelné popáleniny**. MRI monitor proto využívá **nemagnetickou konstrukci** (speciální baterie a hliníkové/plastové šasi), **optická vlákna** pro senzor $\\mathrm{SpO_2}$ (žádné kovové vodiče u pacienta), speciální krátké **vysoce odporové uhlíkové EKG vodiče** s RF filtry a **bezdrátový přenos** do duplicitního displeje v ovladovně za stíněným oknem.\n- **Monitory pro zdravotnickou záchrannou službu (RZP):** musí pracovat v dešti, mrazu, prachu i při silných vibracích v sanitce či vrtulníku (vysoké krytí **IP**, nárazuvzdorné šasi, displej čitelný na přímém slunci). Zpravidla jsou sloučeny do jedné jednotky s **bifázickým defibrilátorem**, podporují **12svodové EKG** s automatickou interpretací a disponují mobilním modemem pro **telemedicínské odeslání záznamu** přímo do kardiocentra ještě před příjezdem pacienta."
+    },
+    {
+      "id": "mon-seg-28",
+      "type": "segment",
+      "heading": "Metrologie, pravidelné kontroly (BTK) a údržba pacientských monitorů",
+      "body": "Spolehlivost pacientského monitoru jako prostředku rizikové třídy IIb závisí na systematické péči oddělení zdravotnické techniky po celou dobu jeho životního cyklu:\n\n- **Bezpečnostně technické kontroly (BTK):** ze zákona povinné periodické kontroly (typicky každých **12 měsíců** dle pokynů výrobce). Jejich nedílnou součástí je měření elektrické bezpečnosti dle normy **IEC 62353** (odpor ochranného vodiče, izolační odpor a unikající proudy přístroje i příložných částí CF/BF).\n- **Funkční a metrologické ověřování:** provádí se pomocí kalibrovaných **pacientských simulátorů** (např. Fluke ProSim), které generují přesné referenční signály EKG (včetně arytmií a detekce kardiostimulátoru), simulují změny impedance $\\Delta Z$ pro respiraci, přesné tlaky pro IBP a optickou křivku pro $\\mathrm{SpO_2}$. U modulu NIBP se dle metrologických předpisů kontroluje **přesnost statického tlakoměru**, **těsnost pneumatického okruhu** (únik tlaku za minutu) a funkčnost **přetlakového bezpečnostního ventilu**.\n- **Ověření alarmů, akumulátorů a hygieny:** při každé kontrole se testuje optická i akustická signalizace všech tří priorit alarmů a skutečná **kapacita záložních Li-Ion baterií** (preventivní výměna obvykle po 2–3 letech). V každodenní praxi je klíčová správná dezinfekce povolenými přípravky — agresivní rozpouštědla poškozují izolaci EKG kabelů i optická okna senzorů $\\mathrm{SpO_2}$."
+    },
+    {
+      "id": "mon-quiz-16",
+      "type": "quiz",
+      "question": "Jakou klíčovou roli hraje časová synchronizace (NTP) v integrované monitorovací síti a jaká norma upravuje periodické zkoušky elektrické bezpečnosti monitorů při BTK?",
+      "options": [
+        "NTP šifruje pacientské zprávy HL7 na cestě do NIS; elektrickou bezpečnost při BTK upravuje norma IEC 60601-1-8.",
+        "NTP nahrazuje záložní akumulátor při výpadku sítě; elektrickou bezpečnost při BTK upravuje profil IHE PCD.",
+        "NTP zajišťuje přesnou časovou korelaci událostí mezi přístroji; zkoušky elektrické bezpečnosti upravuje IEC 62353.",
+        "NTP synchronizuje blikání alarmových diod na oddělení; zkoušky elektrické bezpečnosti upravuje standard HL7 FHIR."
+      ],
+      "correctIndex": 2,
+      "explanation": "Protokol NTP (*Network Time Protocol*) sjednocuje čas všech monitorů, CMS, ventilátorů a infuzních pump, aby bylo možné přesně korelovat hemodynamické události se zásahem a terapií. Periodické zkoušky elektrické bezpečnosti v provozu (v rámci BTK) se provádějí podle normy IEC 62353."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <rect width="720" height="340" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="338" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+  </defs>
+
+  <text x="360" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1D1A16">Blokové schéma moderního digitálního EEG přístroje</text>
+
+  <!-- Patient isolation barrier dashed vertical line -->
+  <line x1="364" y1="54" x2="364" y2="292" stroke="#8D4B3F" stroke-width="1.6" stroke-dasharray="6,4" />
+  <text x="364" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">Galvanická izolace (BF / CF)</text>
+  <text x="190" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-style="italic" fill="#5A5449">Pacientská (plovoucí) část</text>
+  <text x="540" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-style="italic" fill="#5A5449">Izolovaná řídicí a záznamová část</text>
+
+  <!-- ROW 1: Main Signal Chain -->
+  <!-- Block 1: Elektrody -->
+  <rect x="20" y="84" width="88" height="58" rx="4" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.5" />
+  <text x="64" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Elektrody</text>
+  <text x="64" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">10–20 + kabel</text>
+
+  <!-- Block 2: Přepínač montáží & ochrana -->
+  <rect x="128" y="84" width="96" height="58" rx="4" fill="#F4EFE6" stroke="#3A5A78" stroke-width="1.5" />
+  <text x="176" y="104" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#3A5A78">Vstupní blok</text>
+  <text x="176" y="119" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">přepínač svodů</text>
+  <text x="176" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">přepěťová ochr.</text>
+
+  <!-- Block 3: Přístrojový zesilovač + DRL -->
+  <rect x="244" y="84" width="104" height="58" rx="4" fill="#F4EFE6" stroke="#556B4D" stroke-width="1.6" />
+  <text x="296" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#556B4D">Zesilovač + DRL</text>
+  <text x="296" y="117" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">A = 10⁴–10⁵</text>
+  <text x="296" y="131" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">CMRR ≥ 100 dB</text>
+
+  <!-- Block 4: Filtry (HPF, LPF, Notch) -->
+  <rect x="380" y="84" width="104" height="58" rx="4" fill="#F4EFE6" stroke="#3A5A78" stroke-width="1.5" />
+  <text x="432" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#3A5A78">Filtrace</text>
+  <text x="432" y="117" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">HPF 0,5 Hz</text>
+  <text x="432" y="131" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">LPF 70 Hz, 50 Hz</text>
+
+  <!-- Block 5: A/D převodník -->
+  <rect x="504" y="84" width="82" height="58" rx="4" fill="#F4EFE6" stroke="#9A6B2F" stroke-width="1.5" />
+  <text x="545" y="106" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#9A6B2F">A/D převod</text>
+  <text x="545" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">≥ 256 Hz</text>
+  <text x="545" y="135" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">16–24 bitů</text>
+
+  <!-- Block 6: DSP & Archivace -->
+  <rect x="606" y="84" width="96" height="58" rx="4" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.5" />
+  <text x="654" y="104" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">Řídicí jedn.</text>
+  <text x="654" y="119" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">DSP, FFT, qEEG</text>
+  <text x="654" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">displej, archiv</text>
+
+  <!-- Main horizontal arrows -->
+  <line x1="108" y1="113" x2="126" y2="113" stroke="#1D1A16" stroke-width="1.4" marker-end="url(#arrow)" />
+  <line x1="224" y1="113" x2="242" y2="113" stroke="#1D1A16" stroke-width="1.4" marker-end="url(#arrow)" />
+  <line x1="348" y1="113" x2="378" y2="113" stroke="#1D1A16" stroke-width="1.4" marker-end="url(#arrow)" />
+  <line x1="484" y1="113" x2="502" y2="113" stroke="#1D1A16" stroke-width="1.4" marker-end="url(#arrow)" />
+  <line x1="586" y1="113" x2="604" y2="113" stroke="#1D1A16" stroke-width="1.4" marker-end="url(#arrow)" />
+
+  <!-- ROW 2: Auxiliary blocks -->
+  <!-- Impedance meter -->
+  <rect x="64" y="196" width="122" height="50" rx="4" fill="#F4EFE6" stroke="#9A6B2F" stroke-width="1.3" />
+  <text x="125" y="216" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#9A6B2F">Měřič impedance</text>
+  <text x="125" y="233" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">AC ~10 Hz (&lt; 5 kΩ)</text>
+  <path d="M 150,196 L 150,144" fill="none" stroke="#1D1A16" stroke-width="1.2" marker-end="url(#arrow)" />
+
+  <!-- Calibration pulse generator -->
+  <rect x="206" y="196" width="136" height="50" rx="4" fill="#F4EFE6" stroke="#9A6B2F" stroke-width="1.3" />
+  <text x="274" y="216" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#9A6B2F">Kalibrační pulz</text>
+  <text x="274" y="233" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">obdélník 10–1000 μV</text>
+  <path d="M 218,196 L 218,172 L 194,172 L 194,144" fill="none" stroke="#1D1A16" stroke-width="1.2" marker-end="url(#arrow)" />
+
+  <!-- DRL feedback arrow from Amp to Electrodes -->
+  <path d="M 296,142 L 296,164 L 64,164 L 64,144" fill="none" stroke="#556B4D" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arrow)" />
+  <text x="180" y="160" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#556B4D">zpětná vazba DRL (neutrální elektroda)</text>
+
+  <!-- Photostimulator & Time markers on isolated side -->
+  <rect x="394" y="196" width="144" height="50" rx="4" fill="#F4EFE6" stroke="#8D4B3F" stroke-width="1.3" />
+  <text x="466" y="216" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">Fotostimulátor</text>
+  <text x="466" y="233" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">stroboskop + časové značky</text>
+
+  <rect x="558" y="196" width="144" height="50" rx="4" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.3" />
+  <text x="630" y="216" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1D1A16">Autotest &amp; řízení</text>
+  <text x="630" y="233" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">volba montáží, zisk, filtry</text>
+
+  <!-- Control links -->
+  <path d="M 654,142 L 654,194" fill="none" stroke="#1D1A16" stroke-width="1.2" marker-end="url(#arrow)" />
+  <path d="M 558,221 L 540,221" fill="none" stroke="#8D4B3F" stroke-width="1.2" marker-end="url(#arrow-red)" />
+  <path d="M 610,196 L 610,172 L 432,172 L 432,144" fill="none" stroke="#787063" stroke-width="1.1" stroke-dasharray="3,2" marker-end="url(#arrow)" />
+</svg>

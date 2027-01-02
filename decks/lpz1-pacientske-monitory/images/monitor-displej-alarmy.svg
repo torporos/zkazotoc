@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+  <!-- Background & Border -->
+  <rect width="720" height="430" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="428" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1D1A16">Ergonomie displeje pacientského monitoru a priority alarmů (IEC 60601-1-8)</text>
+
+  <!-- MONITOR BEZEL -->
+  <rect x="24" y="38" width="672" height="278" rx="8" fill="#1D1A16" stroke="#5A5449" stroke-width="2" />
+
+  <!-- Top Alarm & Status Bar -->
+  <rect x="34" y="48" width="652" height="28" rx="3" fill="#2A2622" />
+  <!-- Patient mode badge -->
+  <rect x="40" y="52" width="120" height="20" rx="3" fill="#3A5A78" />
+  <text x="100" y="65.5" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#FBF9F4">DOSPĚLÝ • JIP-04</text>
+
+  <!-- High priority physiological alarm banner -->
+  <rect x="170" y="52" width="232" height="20" rx="3" fill="#8D4B3F" />
+  <text x="286" y="65.5" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#FBF9F4">!!! SpO₂ NÍZKÁ (&lt; 90 %) — VYSOKÁ</text>
+
+  <!-- Technical alarm banner -->
+  <rect x="412" y="52" width="174" height="20" rx="3" fill="#3A5A78" />
+  <text x="499" y="65.5" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#FBF9F4">i EKG SVOD V1 ODPADL (TECH.)</text>
+
+  <!-- Clock & Battery -->
+  <text x="676" y="65.5" text-anchor="end" font-family="Georgia, serif" font-size="10" fill="#EFEAE0">14:32 • BAT 98%</text>
+
+  <!-- WAVEFORM AREA (LEFT) -->
+  <rect x="34" y="82" width="446" height="196" rx="3" fill="#151311" stroke="#3D3832" stroke-width="1" />
+
+  <!-- Track 1: ECG II (Green) -->
+  <text x="42" y="96" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#7FB069">EKG II (0,5–40 Hz • 25 mm/s)</text>
+  <path d="M 42 118 L 62 118 C 65 118, 67 113, 70 113 C 73 113, 75 118, 78 118 L 83 118 L 85 122 L 89 94 L 93 125 L 96 118 L 106 118 C 110 118, 113 110, 118 110 C 123 110, 126 118, 130 118 L 154 118 C 157 118, 159 113, 162 113 C 165 113, 167 118, 170 118 L 175 118 L 177 122 L 181 94 L 185 125 L 188 118 L 198 118 C 202 118, 205 110, 210 110 C 215 110, 218 118, 222 118 L 246 118 C 249 118, 251 113, 254 113 C 257 113, 259 118, 262 118 L 267 118 L 269 122 L 273 94 L 277 125 L 280 118 L 290 118 C 294 118, 297 110, 302 110 C 307 110, 310 118, 314 118 L 338 118 C 341 118, 343 113, 346 113 C 349 113, 351 118, 354 118 L 359 118 L 361 122 L 365 94 L 369 125 L 372 118 L 382 118 C 386 118, 389 110, 394 110 C 399 110, 402 118, 406 118 L 430 118 C 433 118, 435 113, 438 113 C 441 113, 443 118, 446 118 L 451 118 L 453 122 L 457 94 L 461 125 L 464 118 L 472 118" fill="none" stroke="#7FB069" stroke-width="1.8" />
+
+  <line x1="36" y1="131" x2="478" y2="131" stroke="#2A2622" stroke-width="1" />
+
+  <!-- Track 2: ABP / IBP (Red) -->
+  <text x="42" y="144" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#D97264">ABP — Invazivní arteriální tlak [mmHg]</text>
+  <path d="M 42 172 L 54 172 L 62 146 L 72 162 L 77 158 L 96 172 L 134 172 L 146 172 L 154 146 L 164 162 L 169 158 L 188 172 L 226 172 L 238 172 L 246 146 L 256 162 L 261 158 L 280 172 L 318 172 L 330 172 L 338 146 L 348 162 L 353 158 L 372 172 L 410 172 L 422 172 L 430 146 L 440 162 L 445 158 L 464 172 L 472 172" fill="none" stroke="#D97264" stroke-width="1.8" />
+
+  <line x1="36" y1="180" x2="478" y2="180" stroke="#2A2622" stroke-width="1" />
+
+  <!-- Track 3: Pleth SpO2 (Cyan/Blue) -->
+  <text x="42" y="193" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#6FA8DC">PLETH — Pulzní oxymetrie (PI 3,4 %)</text>
+  <path d="M 42 220 C 52 220, 56 196, 65 196 C 72 196, 76 210, 82 208 C 88 206, 94 220, 108 220 L 134 220 C 144 220, 148 196, 157 196 C 164 196, 168 210, 174 208 C 180 206, 186 220, 200 220 L 226 220 C 236 220, 240 196, 249 196 C 256 196, 260 210, 266 208 C 272 206, 278 220, 292 220 L 318 220 C 328 220, 332 196, 341 196 C 348 196, 352 210, 358 208 C 364 206, 370 220, 384 220 L 410 220 C 420 220, 424 196, 433 196 C 440 196, 444 210, 450 208 C 456 206, 462 220, 472 220" fill="none" stroke="#6FA8DC" stroke-width="1.8" />
+
+  <line x1="36" y1="229" x2="478" y2="229" stroke="#2A2622" stroke-width="1" />
+
+  <!-- Track 4: Resp / Capnogram (Yellow/Ochre) -->
+  <text x="42" y="242" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#E3B962">CO₂ / RESP — Kapnogram [mmHg]</text>
+  <path d="M 42 271 L 68 271 L 78 248 L 144 245 L 152 271 L 194 271 L 204 248 L 270 245 L 278 271 L 320 271 L 330 248 L 396 245 L 404 271 L 446 271 L 456 248 L 472 246" fill="none" stroke="#E3B962" stroke-width="1.8" />
+
+  <!-- NUMERIC BLOCKS (RIGHT) -->
+  <!-- HR Block -->
+  <rect x="488" y="82" width="198" height="46" rx="3" fill="#151311" stroke="#7FB069" stroke-width="1" />
+  <text x="496" y="96" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#7FB069">HR [min⁻¹]</text>
+  <text x="496" y="110" font-family="Georgia, serif" font-size="8.5" fill="#9E9789">120</text>
+  <text x="496" y="121" font-family="Georgia, serif" font-size="8.5" fill="#9E9789">50</text>
+  <text x="674" y="118" text-anchor="end" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#7FB069">78</text>
+
+  <!-- ABP Block -->
+  <rect x="488" y="132" width="198" height="46" rx="3" fill="#151311" stroke="#D97264" stroke-width="1" />
+  <text x="496" y="146" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#D97264">ABP [mmHg]</text>
+  <text x="496" y="160" font-family="Georgia, serif" font-size="8.5" fill="#9E9789">160/90</text>
+  <text x="496" y="171" font-family="Georgia, serif" font-size="8.5" fill="#9E9789">MAP (93)</text>
+  <text x="674" y="167" text-anchor="end" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#D97264">122/78</text>
+
+  <!-- SpO2 Block (Alarming highlight) -->
+  <rect x="488" y="182" width="198" height="46" rx="3" fill="#3B1F1B" stroke="#D97264" stroke-width="1.6" />
+  <text x="496" y="196" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#6FA8DC">SpO₂ [%]</text>
+  <text x="496" y="210" font-family="Georgia, serif" font-size="8.5" fill="#EFEAE0">100</text>
+  <text x="496" y="221" font-family="Georgia, serif" font-size="8.5" fill="#D97264" font-weight="700">90</text>
+  <text x="674" y="218" text-anchor="end" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#FBF9F4">88</text>
+
+  <!-- EtCO2 / RR Block -->
+  <rect x="488" y="232" width="96" height="46" rx="3" fill="#151311" stroke="#E3B962" stroke-width="1" />
+  <text x="494" y="245" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#E3B962">EtCO₂ / RR</text>
+  <text x="576" y="269" text-anchor="end" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#E3B962">38 / 15</text>
+
+  <!-- Temp Block -->
+  <rect x="590" y="232" width="96" height="46" rx="3" fill="#151311" stroke="#D4CEC0" stroke-width="1" />
+  <text x="596" y="245" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#EFEAE0">T₁ [°C]</text>
+  <text x="678" y="269" text-anchor="end" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#EFEAE0">36,8</text>
+
+  <!-- Bottom Hard Keys & Rotary Encoder -->
+  <rect x="34" y="284" width="530" height="24" rx="3" fill="#2A2622" />
+  <rect x="42" y="288" width="82" height="16" rx="2" fill="#9A6B2F" />
+  <text x="83" y="299" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#FBF9F4">Ztišit alarm</text>
+  <rect x="132" y="288" width="74" height="16" rx="2" fill="#4A443C" />
+  <text x="169" y="299" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#EFEAE0">NIBP Start</text>
+  <rect x="214" y="288" width="74" height="16" rx="2" fill="#4A443C" />
+  <text x="251" y="299" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#EFEAE0">Nulovat IBP</text>
+  <rect x="296" y="288" width="82" height="16" rx="2" fill="#4A443C" />
+  <text x="337" y="299" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#EFEAE0">Trendy / Full</text>
+  <rect x="386" y="288" width="80" height="16" rx="2" fill="#4A443C" />
+  <text x="426" y="299" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#EFEAE0">Zmrazit / Tisk</text>
+  <rect x="474" y="288" width="82" height="16" rx="2" fill="#4A443C" />
+  <text x="515" y="299" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#EFEAE0">Hlavní menu</text>
+
+  <!-- Rotary encoder knob -->
+  <circle cx="628" cy="296" r="11" fill="#5A5449" stroke="#EFEAE0" stroke-width="1.4" />
+  <circle cx="628" cy="296" r="4" fill="#EFEAE0" />
+  <text x="646" y="299" font-family="Georgia, serif" font-size="8.5" fill="#EFEAE0">Enkodér</text>
+
+  <!-- BOTTOM LEGEND: IEC 60601-1-8 ALARM PRIORITIES -->
+  <text x="360" y="336" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">Tři stupně priority alarmů dle normy IEC 60601-1-8</text>
+
+  <!-- High priority card -->
+  <rect x="24" y="346" width="214" height="72" rx="5" fill="#F4EFE6" stroke="#8D4B3F" stroke-width="1.4" />
+  <rect x="24" y="346" width="214" height="20" rx="4" fill="#8D4B3F" />
+  <text x="131" y="359.5" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#FBF9F4">VYSOKÁ PRIORITA (Červená)</text>
+  <text x="131" y="381" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">Blikání 1,4–2,8 Hz • 10 tónů (2×5)</text>
+  <text x="131" y="396" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">Okamžitá reakce (asystolie, apnoe,</text>
+  <text x="131" y="409" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">kritická desaturace SpO₂)</text>
+
+  <!-- Medium priority card -->
+  <rect x="253" y="346" width="214" height="72" rx="5" fill="#F4EFE6" stroke="#9A6B2F" stroke-width="1.4" />
+  <rect x="253" y="346" width="214" height="20" rx="4" fill="#9A6B2F" />
+  <text x="360" y="359.5" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#FBF9F4">STŘEDNÍ PRIORITA (Žlutá)</text>
+  <text x="360" y="381" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">Blikání 0,4–0,8 Hz • 3 tóny</text>
+  <text x="360" y="396" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">Rychlá reakce (překročení mezí</text>
+  <text x="360" y="409" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">HR, NIBP, teploty či bradykardie)</text>
+
+  <!-- Low priority card -->
+  <rect x="482" y="346" width="214" height="72" rx="5" fill="#F4EFE6" stroke="#3A5A78" stroke-width="1.4" />
+  <rect x="482" y="346" width="214" height="20" rx="4" fill="#3A5A78" />
+  <text x="589" y="359.5" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#FBF9F4">NÍZKÁ PRIORITA (Azurová/Modrá)</text>
+  <text x="589" y="381" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">Trvalý svit • 1–2 tóny</text>
+  <text x="589" y="396" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">Upozornění (většinou technické:</text>
+  <text x="589" y="409" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">odpadlá elektroda, slabá baterie)</text>
+</svg>

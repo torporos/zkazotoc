@@ -1,0 +1,407 @@
+{
+  "id": "lpz1-ctg",
+  "title": "LPZ I: Kardiotokografie (CTG)",
+  "items": [
+    {
+      "id": "ctg-seg-1",
+      "type": "segment",
+      "heading": "Definice kardiotokografie (CTG) a její klinický význam",
+      "body": "**Kardiotokografie (CTG)** je neinvazivní či semiinvazivní diagnostická metoda sloužící k **současné kontinuální registraci srdeční frekvence plodu (FHR — Fetal Heart Rate)**, **děložní činnosti (motility / kontrakcí)** a zpravidla také **pohybů plodu**. Přístroj se označuje jako **kardiotokograf** (fetální monitor).\n\nHlavním klinickým smyslem CTG je **včasná detekce intrauterinní hypoxie plodu** (nedostatečného zásobení plodu kyslíkem) a odhalení poruch děložní činnosti dříve, než dojde k rozvoji závažné metabolické acidózy a trvalého poškození centrální nervové soustavy (CNS) plodu.\n\nZásadní klinické pravidlo interpretace zní:\n\n- **Celkový kontext:** Změny na CTG záznamu musí být vždy vyhodnocovány společně s celkovou klinickou situací rodičky a plodu (gestační stáří, průběh porodu, podaná medikace, tělesná teplota matky, kvalita plodové vody).\n- **Zákaz vytrženého hodnocení:** Není přípustné usuzovat na ohrožení plodu pouze na základě izolovaných, krátkých úseků záznamu bez posouzení trendu a časové souvislosti s děložní aktivitou."
+    },
+    {
+      "id": "ctg-seg-2",
+      "type": "segment",
+      "heading": "Indikace a typy CTG vyšetření (antepartální, vstupní, intrapartální)",
+      "body": "Kardiotokografie se v porodnictví využívá v závěru těhotenství a během porodu. Rutinně se provádí ke konci gravidity (podle zvyklostí pracoviště často od **36.–38. týdne**) a častěji po překročení termínu porodu. Standardní klidový záznam trvá **20–30 minut**; při nejasném nálezu nebo během porodu může být prodloužen či veden kontinuálně.\n\nPodle časování a cíle rozlišujeme tři základní typy vyšetření:\n\n- **Antepartální CTG (před porodem):** provádí se nejčastěji jako **non-stress test (NST)**, který hodnotí reaktivitu srdeční frekvence plodu v klidovém stavu (zejména výskyt akcelerací v reakci na pohyby plodu). Při nejasném nálezu nebo specifických indikacích lze provést **zátěžový test (OCT — Oxytocin Challenge Test / stress-test)**, kdy se vyvolají děložní kontrakce podáním oxytocinu, stimulací bradavek nebo zátěží (step-test) a sleduje se tolerance plodu na přechodný pokles uteroplacentárního průtoku.\n- **Vstupní CTG:** součást příjmového vyšetření rodičky při příchodu do porodnice; slouží k základnímu zhodnocení aktuálního stavu plodu a stanovení další strategie sledování.\n- **Intrapartální CTG (během porodu):** sleduje reakci plodu na pravidelné děložní kontrakce a vývoj samotného porodu. Zvláště důležité je u rizikových stavů (snížené pohyby plodu, podezření na předčasný porod, zkalená plodová voda, indukce porodu, onemocnění matky či růstová restrikce plodu)."
+    },
+    {
+      "id": "ctg-seg-3",
+      "type": "segment",
+      "heading": "Standardní záznam CTG a rychlost posuvu papíru (1 cm/min vs. 3 cm/min)",
+      "body": "Výstupem kardiotokografu je dvoukanálový časový záznam (kardiotokogram) tisknutý na kalibrovaný **termopapír** a současně zobrazovaný na obrazovce či v centrální monitorovací stanici:\n\n- **Horní stopa (kardiogram):** zaznamenává okamžitou srdeční frekvenci plodu (FHR), obvykle v měřítku **$50\\text{–}210\\,\\mathrm{tepů/min}$** (někdy $30\\text{–}240\\,\\mathrm{tepů/min}$).\n- **Dolní stopa (tokogram):** zobrazuje relativní či absolutní průběh děložních kontrakcí (měřítko $0\\text{–}100$ relativních jednotek nebo $\\mathrm{mmHg}$). Mezi stopami či na okraji se zaznamenávají **značky pohybů plodu** (automaticky aktografií nebo ručním tlačítkem matky).\n\nKlíčovým technickým parametrem, na který musí klinik i biomedicínský inženýr vždy pamatovat, je **rychlost posuvu papíru**:\n\n- **Evropa a ČR (standard FIGO):** používá se rychlost **$1\\,\\mathrm{cm/min}$** (méně často $2\\,\\mathrm{cm/min}$).\n- **USA a část anglosaských zemí:** používá se rychlost **$3\\,\\mathrm{cm/min}$**.\n\n**Vliv na vizuální vzhled křivky:** Při rychlosti $1\\,\\mathrm{cm/min}$ je časová osa oproti $3\\,\\mathrm{cm/min}$ třikrát komprimovaná. Stejná fyziologická variabilita tak při $1\\,\\mathrm{cm/min}$ vypadá vizuálně ostřeji a výrazněji („zubatěji“), zatímco při $3\\,\\mathrm{cm/min}$ je křivka roztažená a variabilita může na nezkušeného hodnotitele působit plošším dojmem. Změna posuvu papíru bez znalosti nastavení může vést k závažnému chybnému odhadu variability i sklonu decelerací."
+    },
+    {
+      "id": "ctg-quiz-1",
+      "type": "quiz",
+      "question": "Jaký praktický dopad má rozdíl ve standardní rychlosti posuvu CTG papíru mezi Evropou ($1\\,\\mathrm{cm/min}$) a USA ($3\\,\\mathrm{cm/min}$)?",
+      "options": [
+        "Při rychlosti $3\\,\\mathrm{cm/min}$ se třikrát zvyšuje amplituda křivky na svislé ose srdeční frekvence i kalibrace TOCO.",
+        "Při rychlosti $1\\,\\mathrm{cm/min}$ přístroj snižuje vzorkovací frekvenci autokorelačního výpočtu periody přesně na třetinu.",
+        "Při rychlosti $1\\,\\mathrm{cm/min}$ je časová osa komprimovaná, takže variabilita vypadá opticky výrazněji než při $3\\,\\mathrm{cm/min}$.",
+        "Při rychlosti $3\\,\\mathrm{cm/min}$ se mění měřítko dolní tokografické stopy z relativních jednotek na absolutní tlak v mmHg."
+      ],
+      "correctIndex": 2,
+      "explanation": "Rychlost posuvu papíru nemění svislou kalibraci ani samotný výpočet FHR, ale zásadně mění horizontální měřítko času. Při $1\\,\\mathrm{cm/min}$ je záznam třikrát hustší než při $3\\,\\mathrm{cm/min}$, takže stejné kolísání FHR působí opticky strměji a variabilněji."
+    },
+    {
+      "id": "ctg-seg-4",
+      "type": "segment",
+      "heading": "Tokografie — princip měření děložní činnosti",
+      "body": "**Tokografie** představuje kontinuální záznam děložní činnosti (motility). Z hlediska zpracování biosignálů jde o **nízkofrekvenční biomechanický signál** (typické frekvenční spektrum pod $0{,}1\\,\\mathrm{Hz}$), který odráží rytmické stahy hladké svaloviny děložní (myometria).\n\nHodnocení děložní činnosti je pro interpretaci CTG nezbytné ze dvou důvodů: jednak sleduje postup a efektivitu porodu, jednak umožňuje určit **časový vztah poklesů srdeční frekvence plodu (decelerací) ke kontrakcím**.\n\nZákladní parametry děložní činnosti:\n\n- **Frekvence kontrakcí:** počet kontrakcí za **10 minut** (průměr za 30minutový úsek). Podle aktuálních směrnic **FIGO 2015** je fyziologická frekvence nejvýše **$5\\,\\mathrm{kontrakcí / 10\\,min}$**; překročení hranice $> 5$ kontrakcí za 10 minut se označuje jako **tachysystolie** (ohrožuje plod zkrácením doby relaxace nutné k obnově placentárního průtoku).\n- **Trvání kontrakce:** doba od vzestupu křivky nad bazální linii po návrat zpět (typicky $40\\text{–}90\\,\\mathrm{s}$).\n- **Bazální tonus a amplituda:** klidové napětí dělohy mezi kontrakcemi a síla jednotlivého stahu — přesně a absolutně je lze změřit pouze interní tokografií."
+    },
+    {
+      "id": "ctg-seg-5",
+      "type": "segment",
+      "heading": "Externí tokografie (TOCO): konstrukce a fyzikální princip tenzometrického snímače",
+      "body": "**Externí (zevní) tokografie (TOCO)** je rutinní neinvazivní metoda záznamu děložních kontrakcí. Snímač (tokodynamometr) se upevňuje elastickým pásem na břišní stěnu matky v oblasti **děložního dna (fundu)**, kde je změna zakřivení a tvrdosti dělohy při kontrakci nejvýraznější.\n\n**Technická konstrukce snímače:**\n\n- Srdcem TOCO sondy je pohyblivý **tlakový pístek** (nebo centrální tlačítko v plochém krytu), který dosedá na břišní stěnu a mechanicky přenáší její deformaci na pružný nosník či membránu uvnitř sondy.\n- Na pružném členu jsou nalepeny **odporové tenzometry** (*strain gauges*) zapojené nejčastěji do **Wheatstoneova můstku** (případně se používá křemíkový piezorezistivní silový snímač).\n- Při děložní kontrakci se myometrium zpevní a vyklene proti břišní stěně, čímž zatlačí na pístek. Pružný nosník se nepatrně prohne, změní se elektrický odpor tenzometrů ($R + \\Delta R$) a na výstupu můstku vznikne úměrné elektrické napětí, které se po zesílení a dolnopropustné filtraci zobrazí jako tokografická křivka."
+    },
+    {
+      "id": "ctg-seg-6",
+      "type": "segment",
+      "heading": "Limity externí tokografie, kalibrace nuly a artefakty",
+      "body": "Přestože je externí TOCO sonda bezpečná a jednoduchá, má zásadní metrologická omezení, která plynou z nepřímého snímání přes břišní stěnu:\n\n- **Pouze relativní měření:** Externí TOCO měří jen **relativní časový průběh**, **frekvenci** a **přibližné trvání** kontrakcí. **Neměří absolutní nitroděložní tlak v $\\mathrm{mmHg}$** ani skutečnou sílu kontrakce či bazální tonus dělohy, protože výstup závisí na utažení elastického pásu a mechanických vlastnostech tkání.\n- **Nutnost nulování (nastavení bazální linie):** Před zahájením záznamu (v klidové pauze mezi kontrakcemi) je nutné stisknout nulovací tlačítko monitoru, které nastaví výchozí klidovou hodnotu na **10–20 relativních jednotek** (nikoli na čistou nulu, aby nedocházelo k oříznutí křivky při poklesu napětí pásu).\n- **Citlivost na artefakty a konstituci matky:** Kvalita záznamu výrazně klesá s **tloušťkou břišní stěny (obezitou matky)**, protože vrstva podkožního tuku tlumí přenos deformace. Záznam je rovněž silně náchylný na **pohyby matky**, změnu polohy, kašel, zvracení nebo sklouznutí pásu."
+    },
+    {
+      "id": "ctg-quiz-2",
+      "type": "quiz",
+      "question": "Jakou veličinu dokáže spolehlivě poskytnout externí tokografická (TOCO) sonda upevněná elastickým pásem na břiše matky?",
+      "options": [
+        "Relativní časový průběh, frekvenci a přibližné trvání děložních kontrakcí.",
+        "Absolutní hodnotu nitroděložního tlaku v milimetrech rtuťového sloupce.",
+        "Přesný bazální klidový tonus dělohy nezávislý na utažení upevňovacího pásu.",
+        "Celkovou intenzitu děložní aktivity vyjádřenou v Montevideo jednotkách (MVU)."
+      ],
+      "correctIndex": 0,
+      "explanation": "Externí TOCO sonda snímá pouze deformaci břišní stěny přes tenzometrický pístek, takže její amplituda závisí na utažení pásu a tloušťce podkoží. Poskytuje proto spolehlivě jen frekvenci, časové rozložení a relativní trvání kontrakcí; absolutní tlak v mmHg, bazální tonus i MVU vyžadují interní katetr IUPC."
+    },
+    {
+      "id": "ctg-seg-7",
+      "type": "segment",
+      "heading": "Interní tokografie (IUPC — intrauterinní tlakový katetr)",
+      "body": "**Interní (vnitřní) tokografie** umožňuje přímé a kvantitativní měření nitroděložního tlaku pomocí **intrauterinního tlakového katetru (IUPC — Intrauterine Pressure Catheter)** zavedeného vaginálně přímo do děložní dutiny (do plodové vody mezi stěnu dělohy a plod).\n\n**Technické provedení a měřené veličiny:**\n\n- Používají se buď klasické **kapalinové katetry naplněné fyziologickým roztokem** spojené s externím tenzometrickým tlakovým měničem (nutnost nulování v úrovni dělohy), nebo modernější katetry s **miniaturním piezorezistivním tlakovým senzorem přímo na špičce** (eliminují hydrostatické chyby a ucpání hlenem).\n- IUPC měří **absolutní nitroděložní tlak v $\\mathrm{mmHg}$**: fyziologický **bazální tonus** činí $8\\text{–}15\\,\\mathrm{mmHg}$, amplituda aktivních kontrakcí dosahuje $40\\text{–}70\\,\\mathrm{mmHg}$ (v druhé době porodní s tlačením přes $100\\,\\mathrm{mmHg}$).\n- Z absolutních amplitud lze vypočítat **Montevideo jednotky (MVU)** — součet čistých amplitud kontrakcí (vrcholový tlak minus bazální tonus) za 10minutový interval; za dostatečnou aktivitu pro postup porodu se považuje hodnota **$\\ge 200\\,\\mathrm{MVU}$**.\n\n**Podmínky, indikace a rizika:** Zavedení IUPC je možné až **po odtoku plodové vody** a při dostatečné dilataci děložní branky. Indikace jsou omezené (výrazná obezita matky s nečitelným externím TOCO, předchozí císařský řez pro včasnou detekci hypertonu či ruptury, protrahovaný porod, hypertonické kontrakce, patologické polohy plodu) vzhledem k invazivním rizikům: **vstup infekce** (chorioamnionitida), **poranění placenty**, perforace myometria nebo útlak pupečníku.",
+      "image": {
+        "src": "images/ctg-sondy-princip.svg",
+        "alt": "Anatomické umístění externích (UZV, TOCO) a interních (skalpová elektroda, IUPC) snímačů CTG spolu s řezem UZV krystalů a TOCO tenzometru",
+        "caption": "Obr. 1. A) Umístění externích a interních snímačů CTG na těhotné děloze; B) prstencové uspořádání piezokrystalů v UZV sondě; C) řez tenzometrickou TOCO sondou."
+      }
+    },
+    {
+      "id": "ctg-quiz-3",
+      "type": "quiz",
+      "question": "Která z následujících podmínek a vlastností platí pro interní tokografii pomocí intrauterinního tlakového katetru (IUPC)?",
+      "options": [
+        "Lze ji zavést kdykoli před odtokem plodové vody a vylučuje riziko zanesení infekce do děložní dutiny.",
+        "Slouží k neinvazivnímu snímání deformace břišní stěny a vyžaduje pravidelné nulování na 20 relativních jednotek.",
+        "Měří pouze frekvenci děložních stahů, nikoli bazální tonus, protože je tlumena vrstvou podkožního tuku.",
+        "Vyžaduje odtok plodové vody a umožňuje měřit absolutní nitroděložní tlak v mmHg i výpočet Montevideo jednotek."
+      ],
+      "correctIndex": 3,
+      "explanation": "Katetr IUPC se zavádí vaginálně přímo do děložní dutiny, což je možné až po odtoku plodové vody (s rizikem infekce či poranění placenty). Na rozdíl od externího TOCO poskytuje absolutní tlak v mmHg, bazální tonus dělohy i výpočet Montevideo jednotek (MVU)."
+    },
+    {
+      "id": "ctg-seg-8",
+      "type": "segment",
+      "heading": "Kardiografie plodu (FHR): přehled metod registrace",
+      "body": "**Kardiografie plodu** je kontinuální záznam srdeční frekvence plodu (FHR) jako hlavní ukazatel stavu jeho oxygenace a autonomní regulace. Historicky i v současné praxi se uplatňují čtyři přístupy registrace:\n\n- **Fonokardiografie (PCG):** snímání akustických srdečních ozev plodu citlivým mikrofonem přes břišní stěnu. Dnes má převážně **historický význam** pro mimořádnou citlivost na okolní hluk, střevní peristaltiku a pohyby matky.\n- **Dopplerovská ultrazvuková kardiografie (externí UZV):** současný **klinický standard** pro antepartální i rutinní intrapartální monitoring; neinvazivně detekuje mechanický pohyb srdečních stěn a chlopní plodu.\n- **Nepřímé (abdominální) fetální EKG:** snímání elektrické aktivity srdce plodu povrchovými elektrodami z břišní stěny matky. Technicky je velmi náročné, protože fetální QRS komplex má na povrchu břicha amplitudu jen **$\\sim 10\\text{–}50\\,\\mathrm{\\mu V}$** a je překryt mnohonásobně silnějším EKG matky ($\\sim 1\\,\\mathrm{mV}$), svalovým EMG a izolační vrstvou mázku (*vernix caseosa*); moderní přístroje však tento přístup rozvíjejí pomocí pokročilé adaptivní filtrace a separace zdrojů.\n- **Přímé (interní) fetální EKG (FECG):** invazivní snímání spirální elektrodou zavedenou do kůže hlavičky plodu po odtoku plodové vody — poskytuje nejvyšší přesnost určení jednotlivých tepů."
+    },
+    {
+      "id": "ctg-seg-9",
+      "type": "segment",
+      "heading": "Dopplerovská ultrazvuková metoda v CTG a uspořádání piezoelektrických krystalů",
+      "body": "Externí ultrazvuková sonda CTG využívá **Dopplerův jev** při odrazu kontinuálního nebo častěji **pulzního ultrazvuku** (umožňuje časové bránování hloubky — *range gating* — a potlačení odrazů z jiných hloubek) o nízké pracovní frekvenci **$1\\text{–}2\\,\\mathrm{MHz}$**. Sonda se přikládá přes akustický gel na břicho matky v místě **punctum maximum** srdečních ozev plodu (zpravidla nad zádíčky plodu).\n\nOdrazem ultrazvukového vlnění o frekvenci $f_0$ od pohybujících se **srdečních stěn a chlopní plodu** rychlostí $v$ pod úhlem $\\theta$ vzniká **Dopplerův frekvenční posuv** $\\Delta f$:\n\n$$\\Delta f = \\frac{2 \\cdot f_0 \\cdot v \\cdot \\cos\\theta}{c}$$\n\nkde $c \\approx 1540\\,\\mathrm{m\\cdot s^{-1}}$ je rychlost šíření ultrazvuku v měkkých tkáních. Pro typické rychlosti srdečních struktur leží $\\Delta f$ ve slyšitelném akustickém pásmu (stovky Hz), takže monitor jej může současně přehrávat reproduktorem.\n\n**Uspořádání piezoelektrických krystalů v CTG sondě:** Na rozdíl od diagnostických zobrazovacích sond (lineární či konvexní pole pro ostré zaostření) má CTG sonda ploché čelo s **víceměničovým prstencovým uspořádáním** — typicky **centrální vysílací (TX) krystal obklopený prstencem 6 až 8 přijímacích (RX) krystalů** (případně 7–9 krystalů pracujících společně v pulzním režimu). Účelem této geometrie je vytvořit **široký, rovnoměrný a nezaostřený ultrazvukový svazek**, který udrží srdce plodu v měřicím objemu i při menších pohybech plodu nebo posunu dělohy během kontrakce."
+    },
+    {
+      "id": "ctg-quiz-4",
+      "type": "quiz",
+      "question": "Proč má externí ultrazvuková CTG sonda typicky centrální vysílací krystal obklopený prstencem několika přijímacích piezokrystalů?",
+      "options": [
+        "Aby vytvořila extrémně úzký zaostřený svazek s vysokým prostorovým rozlišením pro měření tloušťky myokardu.",
+        "Aby vytvořila široký a rovnoměrný ultrazvukový svazek, který neztrácí signál při menších pohybech plodu.",
+        "Aby současně s ultrazvukem snímala přes stejné krystaly i elektrický potenciál skalpového EKG plodu.",
+        "Aby umožnila přímé měření absolutního nitroděložního tlaku bez nutnosti přiložit externí TOCO sondu."
+      ],
+      "correctIndex": 1,
+      "explanation": "V CTG nepotřebujeme anatomický obraz s vysokým rozlišením, ale stabilní záchyt pohybu srdce plodu po desítky minut. Prstencové uspořádání (typicky 6–9 piezokrystalů) generuje široký a rovnoměrný UZV svazek, který je tolerantní vůči drobným pohybům plodu i změně tvaru dělohy při kontrakci."
+    },
+    {
+      "id": "ctg-seg-10",
+      "type": "segment",
+      "heading": "Zpracování dopplerovského signálu a autokorelační algoritmus",
+      "body": "Odražený ultrazvukový signál z fetálního srdce je z hlediska měření tepové frekvence výrazně složitější než ostrý R-kmit EKG. V rámci jednoho srdečního cyklu vzniká **několik mechanických odrazů** (stah síní, uzavření a otevření atrioventrikulárních a semilunárních chlopní, pohyb stěn komor) a navíc je signál zarušen pohyby plodu a průtokem v cévách matky. Prostá prahová detekce vrcholů by proto selhávala.\n\nModerní CTG monitory proto využívají vícestupňové zpracování zakončené **autokorelačním algoritmem**:\n\n- **Demodulace a pásmová filtrace:** ze zpětného UZV signálu se vyextrahuje slyšitelná dopplerovská složka $\\Delta f$ (odfiltruje se nosná frekvence $1\\text{–}2\\,\\mathrm{MHz}$ i velmi pomalé pohyby stěny břišní).\n- **Extrakce obálky a A/D převod:** usměrněním a dolnopropustnou filtrací vznikne nízkofrekvenční obálka signálu $x(t)$, která se digitalizuje.\n- **Autokorelační funkce $R(\\tau)$:** digitální signálový procesor (DSP) porovnává aktuální obálku signálu s její časově posunutou kopií v okně délky přibližně $1\\text{–}1{,}5\\,\\mathrm{s}$:\n\n$$R(\\tau) = \\int_{0}^{T_w} x(t) \\cdot x(t - \\tau)\\,\\mathrm{d}t$$\n\nProtože náhodný šum není sám se sebou časově korelován, při integraci se **potlačí**, zatímco periodický srdeční děj se po posunutí o přesnou periodu srdečního cyklu $T_0$ konstruktivně sečte a vytvoří **výrazné první maximum** ve fyziologickém okně zpoždění $\\tau$. Z nalezené periody $T_0$ (v sekundách) se okamžitá srdeční frekvence vypočítá jako:\n\n$$FHR = \\frac{60}{T_0}\\,[\\mathrm{tepů/min}]$$",
+      "image": {
+        "src": "images/ctg-doppler-autokorelace.svg",
+        "alt": "Blokové schéma zpracování dopplerovského UZV signálu v CTG a princip určení periody T0 pomocí autokorelační funkce R(tau)",
+        "caption": "Obr. 2. Blokový řetězec zpracování dopplerovského signálu v CTG (nahoře) a princip potlačení šumu a určení základní periody srdečního cyklu T₀ autokorelační funkcí R(τ) (dole)."
+      }
+    },
+    {
+      "id": "ctg-seg-11",
+      "type": "segment",
+      "heading": "Artefakty dopplerovské FHR: zdvojení, dělení frekvence a záměna za tep matky (MHR)",
+      "body": "Přestože je autokorelace robustní, má externí dopplerovská kardiografie tři klasické technické artefakty, které mohou vést k závažnému klinickému omylu:\n\n- **Zdvojení frekvence (frequency doubling):** při hluboké bradykardii plodu (např. $70\\,\\mathrm{tepů/min}$) mohou dva přibližně stejně silné mechanické odrazy v jednom cyklu (systola a diastola/chlopně) vytvořit falešné korelační maximum v polovině periody $T_0/2$ — monitor pak chybně zobrazí zdánlivě normální frekvenci $140\\,\\mathrm{tepů/min}$!\n- **Dělení (polovina) frekvence (frequency halving):** při výrazné tachykardii plodu (např. $> 180\\text{–}200\\,\\mathrm{tepů/min}$) nebo při oslabeném signálu může algoritmus vynechat první maximum a zachytit až druhou harmonickou $2 T_0$ — na křivce se náhle objeví poloviční frekvence (falešná bradykardie $95\\,\\mathrm{tepů/min}$).\n- **Záměna s tepovou frekvencí matky (MHR — Maternal Heart Rate):** ultrazvukový svazek může zachytit pulzace velkých cév matky (břišní aorta, ilické tepny). Zvláště při zrychleném tepu matky v průběhu porodu ($100\\text{–}130\\,\\mathrm{tepů/min}$) může záznam vypadat jako „normální“ CTG plodu, i když je plod v těžké bradykardii nebo dokonce mrtvý!\n\n**Technické řešení:** Moderní CTG monitory snímají **současně tepovou frekvenci matky (MHR)** (pomocí mSpO₂ senzoru, mEKG nebo integrovaného senzoru v TOCO sondě) a aktivně využívají algoritmus **kontroly shody kanálů (cross-channel verification)**, který okamžitě spustí alarm, jakmile se křivky FHR a MHR začnou shodovat."
+    },
+    {
+      "id": "ctg-quiz-5",
+      "type": "quiz",
+      "question": "Jaký je hlavní důvod použití autokorelačního algoritmu při zpracování signálu z externí dopplerovské UZV sondy?",
+      "options": [
+        "Potlačuje nekorelovaný šum a spolehlivě určuje základní periodu srdečního cyklu i při více odrazech v jednom tepu.",
+        "Převádí dopplerovský frekvenční posuv na absolutní rychlost proudění krve v pupečníkové tepně plodu.",
+        "Nahrazuje galvanické oddělení ultrazvukové sondy od síťového napájení v plovoucí pacientské části monitoru.",
+        "Zvyšuje nosnou frekvenci vysílaného ultrazvuku z 1 MHz na 5 MHz při zhoršeném akustickém průniku u obézních rodiček."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dopplerovská obálka obsahuje v každém cyklu více vrcholů od různých srdečních struktur a je zarušena pohybem. Autokorelační funkce R(τ) potlačí náhodný nekorelovaný šum a zvýrazní pravidelnou základní periodu T₀ srdečního cyklu, z níž se vypočte FHR = 60 / T₀."
+    },
+    {
+      "id": "ctg-quiz-6",
+      "type": "quiz",
+      "question": "Proč představuje záměna srdeční frekvence plodu (FHR) za tepovou frekvenci matky (MHR) kritické riziko a jak jej moderní CTG řeší?",
+      "options": [
+        "Tep matky přetěžuje vstupní zesilovač UZV sondy; technickým řešením je zapnutí 50Hz pásmové zádrže v předzesilovači.",
+        "Tep matky zkresluje kalibraci tokografické stopy; technickým řešením je posunutí nulovací linie TOCO na 50 jednotek.",
+        "Tep matky může imitovat normální FHR a zakrýt ohrožení plodu; řeší se paralelním snímáním MHR a kontrolou shody kanálů.",
+        "Tep matky vyvolává interference mezi piezokrystaly; technickým řešením je přepnutí posuvu papíru na rychlost 3 cm/min."
+      ],
+      "correctIndex": 2,
+      "explanation": "UZV sonda může zachytit pulzace břišní aorty či ilických tepen matky. Při tachykardii matky (např. 110–130/min) může záznam falešně vypadat jako normální FHR. Moderní monitory proto paralelně registrují MHR (SpO₂/EKG/TOCO) a pomocí cross-channel verification upozorní na shodu obou signálů."
+    },
+    {
+      "id": "ctg-seg-12",
+      "type": "segment",
+      "heading": "Interní fetální EKG (FECG — spirální skalpová elektroda)",
+      "body": "**Přímá (interní) fetální elektrokardiografie (FECG)** snímá elektrickou aktivitu srdce plodu přímo pomocí tenké sterilní **spirální skalpové elektrody**, která se vaginálně zavede a jemným pootočením zakotví do povrchové vrstvy kůže vedoucí části plodu (nejčastěji hlavičky, vzácněji zadečku). Druhou (referenční) elektrodu tvoří kovový kroužek na těle elektrody v kontaktu s vaginálním sekretem a zemnicí/referenční destička na stehně matky.\n\n**Měřicí výhody oproti externí UZV metodě:**\n\n- **Přesnost beat-to-beat:** Monitor detekuje ostré **R-kmity** fetálního QRS komplexu a měří přesné individuální **R-R intervaly** bez vyhlazování autokorelačním oknem. Získaná křivka má nejvyšší věrnost pro hodnocení krátkodobé variability (STV) a srdečních arytmií plodu.\n- **Odolnost vůči artefaktům:** Signál není ovlivněn obezitou matky, pohyby plodu ani záměnou za pulzace mateřských cév (pozor: u mrtvého plodu však může velmi vzácně pronikat slabé mateřské EKG, je-li elektroda přiložena na mrtvou tkáň bez vlastní R-vlny!).\n- **Umožňuje ST analýzu (STAN):** Přímé FECG je nezbytným předpokladem pro pokročilou intrapartální analýzu úseku ST.\n\n**Podmínky, indikace a kontraindikace:** Vyžaduje **odtok plodové vody** a dostatečnou dilataci branky (alespoň $1\\text{–}2\\,\\mathrm{cm}$). Indikuje se při nekvalitním externím záznamu, arytmiích nebo potřebě STAN. **Kontraindikacemi** jsou přenosné infekce matky (**HIV, aktivní hepatitida B/C, aktivní genitální herpes**), *placenta praevia*, nejasná poloha nebo obličejová poloha plodu a podezření na poruchu srážlivosti krve plodu."
+    },
+    {
+      "id": "ctg-quiz-7",
+      "type": "quiz",
+      "question": "Jaká je hlavní technická a měřicí výhoda interní spirální skalpové elektrody (FECG) oproti externí ultrazvukové dopplerovské sondě?",
+      "options": [
+        "Lze ji zavést kdykoli v antepartálním období před odtokem plodové vody bez rizika zanesení infekce do dělohy.",
+        "Umožňuje současně měřit absolutní nitroděložní tlak a vypočítávat Montevideo jednotky bez nutnosti katetru IUPC.",
+        "Vylučuje nutnost galvanického oddělení pacientské části, protože pracuje s velmi nízkým napětím srdce plodu.",
+        "Detekuje přímo R-R intervaly s přesností beat-to-beat bez autokorelačního vyhlazování a odolává pohybům."
+      ],
+      "correctIndex": 3,
+      "explanation": "Skalpová elektroda snímá přímo elektrické R-kmity fetálního EKG, takže určuje přesné jednotlivé R-R intervaly (beat-to-beat) bez průměrovacího okna autokorelace, je odolná proti pohybům i obezitě matky a umožňuje navíc ST analýzu (STAN)."
+    },
+    {
+      "id": "ctg-seg-13",
+      "type": "segment",
+      "heading": "Fyziologická interpretace CTG (FIGO 2015): bazální srdeční frekvence",
+      "body": "Systematické hodnocení kardiotokogramu podle směrnic **FIGO 2015** stojí na čtyřech základních pilířích: bazální frekvenci, variabilitě, akceleracích a deceleracích (vždy v kontextu děložní činnosti).\n\n**Bazální srdeční frekvence (baseline FHR)** je průměrná stabilní úroveň srdeční frekvence (zaokrouhlená na násobky $5\\,\\mathrm{tepů/min}$) hodnocená v úseku **alespoň 10 minut** mimo děložní kontrakce, akcelerace a decelerace:\n\n- **Fyziologická norma (FIGO 2015):** **$110\\text{–}160\\,\\mathrm{tepů/min}$** (starší doporučení FIGO 1987 a některé domácí přehledy uváděly horní hranici $150\\,\\mathrm{tepů/min}$; donošené plody mívají díky vyššímu tonu parasympatiku nižší bazální frekvenci než plody nedonošené).\n- **Tachykardie ($> 160\\,\\mathrm{tepů/min}$ po dobu $> 10\\,\\mathrm{min}$; těžká $> 170\\text{–}180\\,\\mathrm{tepů/min}$):** nejčastější příčinou je **horečka matky** (včetně epidurální analgezie) nebo intrauterinní infekce (**chorioamnionitida**), dále podání léčiv ($\\beta$-sympatomimetika k tokolýze, atropin), arytmie plodu či časná kompenzační reakce na hypoxii.\n- **Bradykardie ($< 110\\,\\mathrm{tepů/min}$ po dobu $> 10\\,\\mathrm{min}$; těžká $< 100\\,\\mathrm{tepů/min}$):** může být fyziologická u některých přenášených plodů (mezi $100\\text{–}110\\,\\mathrm{tepů/min}$ při výborné variabilitě), ale hluboká či náhlá bradykardie $< 100\\,\\mathrm{tepů/min}$ varuje před **akutní hypoxií**, hypotenzí či hypotermií matky nebo vrozenou srdeční AV blokádou plodu."
+    },
+    {
+      "id": "ctg-seg-14",
+      "type": "segment",
+      "heading": "Variabilita srdeční frekvence (STV, LTV) a role autonomního nervového systému",
+      "body": "**Variabilita (oscilace)** představuje nepřetržité nepravidelné kolísání FHR kolem bazální linie (hodnotí se jako šířka pásma v jednominutových segmentech mimo akcelerace a decelerace). Z fyziologického hlediska je **nejcitlivějším ukazatelem integrity CNS a dynamické rovnováhy autonomního nervového systému (ANS)** — vzájemné souhry **sympatiku** (zrychluje tep) a **parasympatiku / n. vagus** (zpomaluje tep).\n\nRozlišujeme dvě složky:\n\n- **Krátkodobá variabilita (STV — Short-Term Variability):** rozdíly mezi jednotlivými po sobě jdoucími tepy (*beat-to-beat*); přesně ji hodnotí počítačová analýza (typicky norma $> 4\\,\\mathrm{ms}$), okem na papíru je obtížně rozlišitelná.\n- **Dlouhodobá variabilita (LTV — Long-Term Variability):** vizuálně hodnotitelná šířka oscilačního pásma na CTG křivce.\n\n**Klasifikace pásma variability (FIGO 2015 a tradiční české dělení):**\n\n- **Normální variabilita ($5\\text{–}25\\,\\mathrm{tepů/min}$):** svědčí pro dobrou oxygenaci CNS (v tradičním dělení se rozlišuje **undulatorní** $10\\text{–}25\\,\\mathrm{tepů/min}$ u bdělého plodu a **zúženě undulatorní** $5\\text{–}10\\,\\mathrm{tepů/min}$, typická např. pro klidný spánek plodu).\n- **Snížená / silentní variabilita ($< 5\\,\\mathrm{tepů/min}$):** krátkodobě (obvykle do $40\\text{–}50\\,\\mathrm{min}$) může jít o fyziologický hluboký spánek plodu nebo vliv léků tlumících CNS (opioidy, sedativa, magnézium sulfát); **přetrvávající ztráta variability $> 50\\,\\mathrm{min}$** je však závažnou známkou **hypoxie a rozvíjející se acidózy CNS**.\n- **Zvýšená / saltatorní variabilita ($> 25\\,\\mathrm{tepů/min}$ po dobu $> 30\\,\\mathrm{min}$):** prudké chaotické výkyvy spojené s akutní autonomní nestabilitou, často při **kompresi pupečníku** nebo prudce nastupující hypoxii."
+    },
+    {
+      "id": "ctg-quiz-8",
+      "type": "quiz",
+      "question": "Co z fyziologického hlediska odráží normální variabilita FHR ($5\\text{–}25\\,\\mathrm{tepů/min}$) a jak interpretujeme přetrvávající silentní křivku ($< 5\\,\\mathrm{tepů/min}$)?",
+      "options": [
+        "Odráží mechanickou pružnost chlopní srdce; silentní křivka vzniká výhradně při uvolnění elastického pásu TOCO sondy.",
+        "Odráží integritu CNS a souhru sympatiku s parasympatikem; silentní pásmo (> 50 min) varuje před hypoxií či útlumem.",
+        "Odráží přímý přenos tepové vlny matky přes placentu; silentní křivka prokazuje fyziologickou stabilitu průtoku krve.",
+        "Odráží rozsah děložní relaxace mezi kontrakcemi; silentní křivka je běžným fyziologickým znakem druhé doby porodní."
+      ],
+      "correctIndex": 1,
+      "explanation": "Variabilita FHR vzniká nepřetržitou souhrou sympatiku a parasympatiku řízenou z nepoškozeného CNS plodu. Krátkodobé zúžení může způsobit spánek plodu, ale přetrvávající silentní pásmo (< 5 tepů/min nad 50 min) je varovným znakem hypoxie CNS nebo farmakologického útlumu."
+    },
+    {
+      "id": "ctg-seg-15",
+      "type": "segment",
+      "heading": "Akcelerace a pohyby plodu (aktografie)",
+      "body": "**Akcelerace** jsou přechodné, náhlé vzestupy srdeční frekvence plodu nad bazální linii:\n\n- **Definice (FIGO 2015):** zvýšení FHR o **$\\ge 15\\,\\mathrm{tepů/min}$** oproti bazální frekvenci trvající **$\\ge 15\\,\\mathrm{s}$** (ale kratší než 10 minut; u nezralých plodů před 32. týdnem gravidity se akceptuje hranice $\\ge 10\\,\\mathrm{tepů/min}$ po dobu $\\ge 10\\,\\mathrm{s}$).\n- **Klinický význam:** Akcelerace jsou zpravidla vyvolány pohyby plodu a představují **mimořádně spolehlivou známku dobré oxygenace, reaktivity a absence metabolické acidózy** plodu. V antepartálním non-stress testu (NST) definují **reaktivní záznam** (typicky $\\ge 2$ akcelerace za 20 minut).\n\n**Hodnocení pohybů plodu (aktografie):** Současně s FHR sleduje kardiotokograf i motorickou aktivitu plodu, a to dvěma způsoby — buď matka stiskne ruční značkovač (*event marker*) při každém pocítěném pohybu, nebo přístroj automaticky vyhodnocuje nízkofrekvenční dopplerovské složky z UZV sondy (**fetální aktografie**). Fyziologickou **normou jsou minimálně 2 pohyby plodu za 20 minut**."
+    },
+    {
+      "id": "ctg-seg-16",
+      "type": "segment",
+      "heading": "Decelerace srdeční frekvence plodu: časné a pozdní",
+      "body": "**Decelerace** jsou přechodné poklesy FHR pod bazální linii o **$\\ge 15\\,\\mathrm{tepů/min}$** trvající **$\\ge 15\\,\\mathrm{s}$**. Jejich tvar a přesný časový vztah k děložní kontrakci na TOCO stopě odhaluje patofyziologický mechanismus vzniku:\n\n- **Časné decelerace:** mělké, plynulé, symetrické poklesy s krátkým trváním, které **zrcadlově kopírují děložní kontrakci** — začátek, minimum (**nadir**) i návrat k bazální linii přesně odpovídají začátku, vrcholu a konci kontrakce. Mechanismem je přechodná **komprese hlavičky plodu** v porodních cestách a reflexní stimulace **n. vagus** (parasympatiku). Samy o sobě **nejsou známkou hypoxie** a nevyžadují intervenci.\n- **Pozdní decelerace:** pravidelné, plynulé poklesy tvaru „U“, jejichž začátek, nadir i návrat jsou **výrazně opožděny za kontrakcí** (nadir nastává více než **$20\\text{–}30\\,\\mathrm{s}$ po vrcholu kontrakce** a návrat až po jejím odeznění). Mechanismem je **uteroplacentární insuficience**: při kontrakci poklesne prokrvení intervilózních prostor, klesne $pO_2$ v krvi plodu a chemoreceptory spustí vagové zpomalení tepu. Opakující se pozdní decelerace jsou **vážnou známkou hypoxie plodu**!"
+    },
+    {
+      "id": "ctg-seg-17",
+      "type": "segment",
+      "heading": "Variabilní a prolongované decelerace",
+      "body": "Vedle časných a pozdních decelerací se během porodu velmi často vyskytují další dva typy poklesů FHR:\n\n- **Variabilní decelerace:** nejčastější typ decelerací za porodu. Vyznačují se **náhlým, strmým poklesem** (tvar písmene **„V“**, doba od začátku k nadiru $< 30\\,\\mathrm{s}$), **proměnlivým tvarem, hloubkou i časovým vztahem ke kontrakcím** a rychlým návratem. Patofyziologicky jsou způsobeny přechodnou **kompresí pupečníku** — stlačení pupečníkové žíly a následně tepen zvýší periferní cévní odpor a vyvolá **baroreceptorový reflex**. Krátké izolované variabilní decelerace při zachované variabilitě bývají dobře tolerovány, ale hluboké, opakované a atypické decelerace (s pomalým návratem či ztrátou variability) vedou k postupné hypoxii.\n- **Prolongované decelerace:** pokles FHR o $\\ge 15\\,\\mathrm{tepů/min}$ trvající **déle než 3 minuty**. Pokud trvají **déle než 5 minut** (zvláště při poklesu pod $80\\,\\mathrm{tepů/min}$ a ztrátě variability uvnitř decelerace), jde o **akutní stav ohrožující plod těžkou hypoxií** (např. výhřez pupečníku, abrupce placenty, ruptura dělohy, těžká hypotenze matky) vyžadující okamžité řešení.",
+      "image": {
+        "src": "images/ctg-decelerace-figo.svg",
+        "alt": "Čtyři typické CTG vzorce s horní stopou FHR a dolní stopou TOCO: fyziologický záznam s akcelerací, časná decelerace, pozdní decelerace a variabilní decelerace",
+        "caption": "Obr. 3. Přehled klíčových CTG vzorců podle FIGO 2015: 1) fyziologický záznam s akcelerací; 2) časná decelerace (zrcadlový obraz); 3) pozdní decelerace (opožděný nadir > 20 s); 4) variabilní decelerace tvaru „V“."
+      }
+    },
+    {
+      "id": "ctg-quiz-9",
+      "type": "quiz",
+      "question": "Jaký časový vztah ke kontrakci a jaký patofyziologický mechanismus jsou charakteristické pro pozdní decelerace?",
+      "options": [
+        "Nadir decelerace je opožděn o více než 20–30 s za vrcholem kontrakce; mechanismem je uteroplacentární insuficience a hypoxie.",
+        "Nadir decelerace nastává přesně na vrcholu kontrakce v zrcadlovém obrazu; mechanismem je komprese hlavičky a vagový reflex.",
+        "Pokles má náhlý ostrý tvar písmene „V“ s proměnlivým časováním; mechanismem je přechodná komprese pupečníku.",
+        "Pokles předchází začátku kontrakce o 30 s a končí před jejím vrcholem; mechanismem je fyziologický spánek plodu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Pozdní decelerace se zpožďují za děložní kontrakcí (nadir > 20–30 s za vrcholem) a odrážejí přechodný pokles okysličení krve plodu při nedostatečné placentární rezervě (uteroplacentární insuficience). Časné decelerace jsou zrcadlové (komprese hlavičky) a variabilní mají náhlý tvar „V“ (komprese pupečníku)."
+    },
+    {
+      "id": "ctg-seg-18",
+      "type": "segment",
+      "heading": "FIGO 2015 klasifikace CTG záznamu (fyziologický, suspektní, patologický)",
+      "body": "Mezinárodní federace gynekologie a porodnictví (**FIGO 2015**) sjednocuje hodnocení intrapartálního CTG do **tří jasně definovaných kategorií**, které propojují parametry křivky s klinickým doporučením:\n\n- **Fyziologický (Normal):** bazální FHR **$110\\text{–}160\\,\\mathrm{tepů/min}$**, normální variabilita **$5\\text{–}25\\,\\mathrm{tepů/min}$**, **žádné opakující se decelerace**. Interpretace: plod není v hypoxii ani acidóze; není nutná žádná intervence.\n- **Suspektní (Suspicious):** chybí alespoň jedna z charakteristik fyziologického záznamu, ale nejsou přítomny patologické znaky (např. izolovaná tachykardie $165\\,\\mathrm{tepů/min}$ při normální variabilitě nebo ojedinělé variabilní decelerace). Interpretace: nízká pravděpodobnost hypoxie/acidózy; nutná **korekce reverzibilních příčin** (změna polohy matky na levý bok, hydratace, úprava oxytocinu) a pečlivé pokračování v monitoraci.\n- **Patologický (Pathological):** přítomen alespoň jeden ze závažných znaků — **bazální FHR $< 100\\,\\mathrm{tepů/min}$**, **snížená variabilita $< 5\\,\\mathrm{tepů/min}$ po dobu $> 50\\,\\mathrm{min}$**, **saltatorní variabilita $> 25\\,\\mathrm{tepů/min}$ po dobu $> 30\\,\\mathrm{min}$**, **opakující se pozdní nebo prolongované decelerace po dobu $> 30\\,\\mathrm{min}$** (či $> 20\\,\\mathrm{min}$ při snížené variabilitě), nebo **jednotlivá prolongovaná decelerace $> 5\\,\\mathrm{min}$**. Interpretace: vysoké riziko hypoxie/acidózy; nutná **okamžitá intervence**, doplňkové vyšetření nebo bezodkladné ukončení porodu."
+    },
+    {
+      "id": "ctg-quiz-10",
+      "type": "quiz",
+      "question": "Který z následujících nálezů řadí intrapartální CTG záznam podle směrnic FIGO 2015 jednoznačně do kategorie patologický?",
+      "options": [
+        "Bazální frekvence $145\\,\\mathrm{tepů/min}$, variabilita $15\\,\\mathrm{tepů/min}$ a dvě akcelerace doprovázející pohyby plodu.",
+        "Bazální frekvence $130\\,\\mathrm{tepů/min}$, zúžená variabilita $7\\,\\mathrm{tepů/min}$ po dobu 15 minut a ojedinělá časná decelerace.",
+        "Opakující se pozdní decelerace trvající déle než 30 minut nebo jednotlivá prolongovaná decelerace delší než 5 minut.",
+        "Bazální frekvence $155\\,\\mathrm{tepů/min}$, variabilita $10\\,\\mathrm{tepů/min}$ a pravidelné děložní kontrakce 4 za 10 minut."
+      ],
+      "correctIndex": 2,
+      "explanation": "Podle FIGO 2015 patří do kategorie patologický mimo jiné bazální FHR < 100/min, snížená variabilita > 50 min, opakující se pozdní či prolongované decelerace > 30 min (> 20 min při snížené variabilitě) nebo jednotlivá decelerace > 5 min."
+    },
+    {
+      "id": "ctg-seg-19",
+      "type": "segment",
+      "heading": "Doplňková intrapartální metoda STAN (ST analýza fetálního EKG)",
+      "body": "Protože samotné CTG má vysokou citlivost, ale nižší specificitu (část suspektních záznamů neodpovídá skutečné acidóze), vyvinuly se doplňkové intrapartální metody zpřesňující diagnostiku hypoxie. Nejvýznamnější z nich je **STAN (ST Analysis)** — automatická počítačová analýza **úseku ST a vlny T přímého fetálního EKG** snímaného spirální skalpovou elektrodou.\n\n**Patofyziologický princip změn ST úseku u plodu:**\n\n- **Vzestup ST a nárůst poměru $T/QRS$:** Při hypoxii a poklesu energetických zásob myokardu reaguje zralý plod vyplavením **katecholaminů** (adrenalinu), aktivací **$\\beta$-adrenergních receptorů** a přechodem na **anaerobní glykolýzu** (štěpení myokardiálního glykogenu). Při tomto procesu dochází k výstupu iontů $\\mathrm{K}^+$ z buněk myokardu, což se na FECG projeví **elevací úseku ST a zvýšením vlny T** — tedy **vzestupem bezrozměrného poměru $T/QRS$**.\n- **Deprese ST a bifázický úsek ST:** Nastává tehdy, když myokard již **nedokáže kompenzačně odpovědět na stres a hypoxii** (např. při vyčerpání zásob glykogenu, infekci či akutní těžké ischemii). **Deprese ST trvající déle než 10 minut** je spojena s patologickým CTG a těžkou acidózou (**$pH < 7{,}1$**).",
+      "image": {
+        "src": "images/ctg-stan-st-analyza.svg",
+        "alt": "Porovnání normálního fetálního EKG, elevace ST se vzestupem poměru T/QRS při anaerobní glykolýze a deprese ST při vyčerpání myokardu",
+        "caption": "Obr. 4. Princip metody STAN: normální FECG vs. kompenzační elevace ST (vzestup poměru T/QRS) vs. dekompenzační deprese/bifázický ST a postup zpracování 30 průměrovaných komplexů."
+      }
+    },
+    {
+      "id": "ctg-seg-20",
+      "type": "segment",
+      "heading": "Klinický přínos a omezení metody STAN",
+      "body": "Protože jednotlivý komplex fetálního EKG ze skalpové elektrody je stále zatížen šumem, provádí systém STAN automatické **synchronní průměrování 30 po sobě jdoucích EKG komplexů** (křížová korelace s šablonou a vyřazení artefaktů). Na začátku monitorování (u fyziologického plodu) přístroj stanoví individuální **bazální poměr $T/QRS$** a v dalším průběhu porodu automaticky hlásí tzv. **ST události (ST events)**:\n\n- **Epizodický vzestup $T/QRS$** (krátkodobý výkyv $> 0{,}10$ či $0{,}15$ při akutním stresu).\n- **Vzestup bazálního $T/QRS$** (trvalý posun $> 0{,}05$ proti výchozí hodnotě).\n- **Bifázický ST** (sestupný sklon úseku ST pod izolinii).\n\n**Klinický přínos a omezení:** Podle klinických studií a odborných doporučení může kombinace **CTG + STAN** snížit výskyt **metabolické acidózy novorozenců až o 60 %** a snížit počet **operativních porodů pro fetální tíseň přibližně o 25 %**. Zásadním omezením je však invazivní podmínka (odtok plodové vody a zavedení skalpové elektrody) a nutnost nasadit STAN **včas**, ještě dokud je záznam bez těžké preexistující acidózy — u již vyčerpaného plodu totiž nemusí dojít ke klasickému vzestupu $T/QRS$."
+    },
+    {
+      "id": "ctg-quiz-11",
+      "type": "quiz",
+      "question": "Jaký je patofyziologický význam vzestupu poměru $T/QRS$ oproti dlouhodobé depresi ST v metodě STAN?",
+      "options": [
+        "Vzestup T/QRS znamená fyziologický spánek plodu bez stresu, zatímco deprese ST ukazuje na běžnou kompresi hlavičky plodu.",
+        "Vzestup T/QRS odráží kompenzační tachykardii matky při porodu, zatímco deprese ST vzniká při chybném nulování TOCO sondy.",
+        "Vzestup T/QRS značí technické selhání signálu ze skalpové elektrody, zatímco deprese ST potvrzuje aerobní metabolismus.",
+        "Vzestup T/QRS značí reakci myokardu na hypoxii (anaerobní glykolýza), zatímco deprese ST (> 10 min) značí vyčerpání a acidózu."
+      ],
+      "correctIndex": 3,
+      "explanation": "Elevace ST a nárůst poměru T/QRS vznikají aktivací β-receptorů katecholaminy a anaerobní glykolýzou v myokardu (výtok K⁺). Naopak přetrvávající deprese či bifázický ST (> 10 min) ukazují, že myokard již nedokáže na hypoxii odpovědět a je přítomna těžká acidóza (pH < 7,1)."
+    },
+    {
+      "id": "ctg-seg-21",
+      "type": "segment",
+      "heading": "Fetální pulzní oxymetrie (FPO / fSpO₂): optický princip a senzor",
+      "body": "**Fetální pulzní oxymetrie (FPO)** je doplňková intrapartální metoda určená ke kontinuálnímu měření arteriální saturace krve plodu kyslíkem (**$fSpO_2$**). Využívá stejný spektrofotometrický a fotopletysmografický princip jako pulzní oxymetrie u dospělých, ale přizpůsobený obtížným anatomickým podmínkám v porodních cestách:\n\n- **Reflexní optický senzor:** Protože u plodu nelze prosvítit prst ani ušní boltec (transmisní geometrie), používá se **reflexní senzor** (LED diody i fotodetektor leží vedle sebe v jedné rovině). Senzor se zavádí vaginálně po odtoku plodové vody a přikládá se na **tvář nebo spánek plodu** (mimo oblast porostlou hustými vlásky a mimo porodní nádor).\n- **Dvě vlnové délky světla:** Do tkáně plodu proniká světlo v červené oblasti (**$\\approx 660\\,\\mathrm{nm}$**) a blízké infračervené oblasti (**$\\approx 920\\,\\mathrm{nm}$**; některé novější senzory využívají dvojici $735\\,\\mathrm{nm}$ a $890\\,\\mathrm{nm}$ pro vyšší přesnost v oblasti nízkých saturací).\n- **Výpočet saturace:** Oxyhemoglobin ($\\mathrm{HbO_2}$) a redukovaný deoxyhemoglobin ($\\mathrm{Hb}$) mají na těchto vlnových délkách výrazně odlišné absorpční koeficienty. Z poměru pulzní (arteriální, $AC$) a stálé (tkáňové/žilní, $DC$) složky odraženého světla na obou vlnových délkách přístroj vypočítá hodnotu **$fSpO_2$ v procentech**."
+    },
+    {
+      "id": "ctg-seg-22",
+      "type": "segment",
+      "heading": "Klinická interpretace fSpO₂ a fyziologické rozdíly oproti dospělým",
+      "body": "Zásadním rozdílem fetální pulzní oxymetrie oproti monitoringu dospělých pacientů jsou **referenční a kritické hodnoty saturace**:\n\n- **Fyziologická hodnota u plodu:** Plod žije intrauterinně v prostředí výrazně nižšího parciálního tlaku kyslíku, což kompenzuje vysokou koncentrací hemoglobinu a **fetálním hemoglobinem (HbF)** s posunutou disociační křivkou doleva (vyšší afinita ke kyslíku). Normální intrapartální **$fSpO_2$ se proto pohybuje kolem $30\\text{–}70\\,\\%$** (nejčastěji $40\\text{–}60\\,\\%$), na rozdíl od $95\\text{–}100\\,\\%$ u dospělého.\n- **Kritická hranice hypoxie:** Hodnota **$fSpO_2$ nesmí klesnout pod $30\\,\\%$ po dobu $\\ge 10\\,\\mathrm{minut}$** — takový pokles znamená přibližně **50% pravděpodobnost hypoxie a acidózy** plodu. Pokles saturace pod **$10\\,\\%$** svědčí prakticky jistě pro těžkou hypoxii.\n- **Klinické využití a limity:** FPO byla vyvinuta s cílem zpřesnit suspektní CTG a snížit počet zbytečných císařských řezů. V běžné praxi je však dnes méně rozšířená než STAN kvůli technickým obtížím — udržení stabilního kontaktu reflexního senzoru bez pohybových artefaktů, rušení hustými vlásky, mázkem (*vernix*) či krví a smíšeným výsledkům velkých randomizovaných studií."
+    },
+    {
+      "id": "ctg-quiz-12",
+      "type": "quiz",
+      "question": "Proč je kritická hranice saturace při fetální pulzní oxymetrii ($fSpO_2$) stanovena na $30\\,\\%$ po dobu 10 minut, a nikoli kolem $90\\,\\%$ jako u dospělých?",
+      "options": [
+        "Reflexní optický senzor při 660 nm a 920 nm systematicky podhodnocuje skutečnou saturaci o 60 procentních bodů.",
+        "Plod má fyziologicky mnohem nižší saturaci krve kyslíkem (běžně 30–70 %) kompenzovanou vlastnostmi hemoglobinu HbF.",
+        "Plodová voda absorbuje většinu infračervené složky světla, takže přístroj kalibruje stupnici pouze v rozsahu 0 až 50 %.",
+        "Senzor na tváři plodu měří výhradně venózní krev z povrchových žil, nikoli pulzní arteriální složku."
+      ],
+      "correctIndex": 1,
+      "explanation": "Plod žije v prostředí nižšího pO₂ a díky fetálnímu hemoglobinu (HbF) s vyšší afinitou ke kyslíku má fyziologickou intrapartální saturaci 30–70 % (typicky 40–60 %). Proto je kritickým prahem pokles fSpO₂ pod 30 % po dobu ≥ 10 minut."
+    },
+    {
+      "id": "ctg-seg-23",
+      "type": "segment",
+      "heading": "Konstrukce moderního CTG monitoru a snímání vícečetných těhotenství",
+      "body": "Moderní fetální monitor (kardiotokograf) je modulární přístroj kombinující snímání plodu a vitálních funkcí matky:\n\n- **Fetální kanály:** 1 až 3 ultrazvukové dopplerovské kanály (FHR1, FHR2, případně FHR3), vstup pro přímé skalpové FECG, kanál pro externí TOCO / interní IUPC a vstup pro ruční značkovač pohybů plodu.\n- **Mateřské vitální funkce:** integrované moduly pro **mateřské EKG (mEKG)**, neinvazivní krevní tlak (**NIBP**) a pulzní oxymetrii (**mSpO₂**), které zároveň slouží pro automatické odlišení tepu matky od tepu plodu.\n\n**Technické řešení monitoringu dvojčat a trojčat:**\n\n- **Frekvenční oddělení UZV kanálů:** Každá UZV sonda pracuje na mírně **odlišné nosné frekvenci** (např. sonda A na $1{,}0\\,\\mathrm{MHz}$, sonda B na $1{,}15\\,\\mathrm{MHz}$), aby se jejich ultrazvukové svazky vzájemně nerušily (**prevence přeslechů / interference**).\n- **Grafické oddělení křivek (offset):** Pro přehlednost na papíru i displeji lze křivku druhého plodu (FHR2) posunout o pevný **offset** (typicky $+20\\,\\mathrm{tepů/min}$), přičemž přístroj tuto skutečnost zřetelně vytiskne na okraj záznamu.\n- **Kontrola shody kanálů (cross-channel verification):** Algoritmus nepřetržitě porovnává oba fetální kanály (i kanál matky). Pokud se dvě křivky po určitou dobu překrývají a mají shodný průběh, monitor spustí **výstrahu duplicitního snímání**, protože hrozí, že obě sondy snímají totéž dítě a druhé zůstává nemonitorované."
+    },
+    {
+      "id": "ctg-quiz-13",
+      "type": "quiz",
+      "question": "Jakým technickým způsobem zabraňuje moderní CTG monitor při snímání dvojčat vzájemné interferenci ultrazvukových sond a nechtěnému snímání téhož plodu oběma sondami?",
+      "options": [
+        "Využívá odlišné nosné UZV frekvence pro sondy a algoritmus kontroly shody kanálů (cross-channel verification).",
+        "Střídavě vypíná druhou sondu každých pět minut a druhý plod sleduje výhradně pomocí externí TOCO sondy na fundu.",
+        "Připojí obě UZV sondy na stejnou frekvenci 1 MHz a oba plody rozliší pouze na základě amplitudy pohybů v aktografu.",
+        "Automaticky přepne rychlost posuvu papíru na 3 cm/min a vyřadí autokorelační filtraci signálu v druhém UZV kanálu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Vzájemnému akustickému rušení dvou UZV sond u dvojčat brání jejich odlišná pracovní frekvence (např. 1,0 MHz vs. 1,15 MHz). Riziko, že obě sondy zaměří totéž srdce, hlídá algoritmus cross-channel verification, který při shodném průběhu signálů vyhlásí alarm."
+    },
+    {
+      "id": "ctg-seg-24",
+      "type": "segment",
+      "heading": "Bezdrátová telemetrie CTG na porodním sále",
+      "body": "Klasické kabelové CTG výrazně omezuje mobilitu rodičky a poutá ji k lůžku. Moderním řešením na porodních sálech jsou **bezdrátové telemetrické CTG systémy**:\n\n- **Bezdrátové vodotěsné sondy:** Tělo UZV a TOCO sondy (případně i bezdrátového mSpO₂ senzoru) obsahuje vlastní akumulátor a rádiový vysílač pracující ve vyhrazených medicínských či ISM pásmech (např. WMTS, Bluetooth/2,4 GHz). Sondy jsou plně **vodotěsné** (krytí IPX7/IPX8).\n- **Klinický přínos:** Rodička se může v první době porodní **volně pohybovat**, chodit po pokoji, měnit úlevové polohy, sprchovat se nebo využít **porodní vanu**, aniž by byl přerušen kontinuální monitoring plodu.\n- **Centrální monitorovací stanice:** Signál z bezdrátového přijímače u lůžka je dále veden nemocniční sítí do **centrální stanice porodního sálu** (v českém prostředí např. telemetrický systém CTG a bezdrátových pulzních oxymetrů na Klinice gynekologie, porodnictví a neonatologie VFN v Praze — Apolinářská porodnice), kde personál přehledně sleduje více rodiček současně a archivuje záznamy do klinického informačního systému (KIS)."
+    },
+    {
+      "id": "ctg-seg-25",
+      "type": "segment",
+      "heading": "Telemedicínský (dálkový domácí) CTG monitoring rizikových těhotenství",
+      "body": "**Telemedicína** je forma poskytování zdravotní péče na dálku pomocí informačních a telekomunikačních technologií (ICT). V porodnictví se rozvíjí **domácí telemonitoring CTG** u vybraných rizikových těhotenství (např. těhotenská hypertenze, gestační diabetes, stav po předchozí komplikaci): pacientka si doma přiloží přenosnou UZV/TOCO sadu propojenou s mobilní aplikací a pořízený záznam se šifrovaně odešle přes internet do nemocničního centra k vyhodnocení lékařem.\n\n**Přínosy telemedicínského CTG:**\n\n- Zlepšení dostupnosti péče pro pacientky žijící v odlehlých oblastech a **snížení nákladů** i počtu nutných hospitalizací či dojíždění.\n- Rychlejší záchyt změn v domácím prostředí a aktivní zapojení i **edukace pacientky**.\n\n**Bezpečnostní limity a nevýhody:**\n\n- **Technická gramotnost a kvalita záznamu:** Riziko nesprávného přiložení sondy laickou pacientkou, ztráty signálu nebo **záměny FHR s tepem matky (MHR)** bez okamžité korekce porodní asistentkou.\n- **Infrastruktura a bezpečnost dat:** Nutnost spolehlivého internetového připojení, kyberbezpečnost a ochrana citlivých zdravotních dat (GDPR), finanční náklady na pořízení vybavení a případná **nedostatečná důvěra pacientek** v péči na dálku. Dálkové CTG nikdy plně nenahrazuje akutní osobní vyšetření při varovných příznacích.",
+      "image": {
+        "src": "images/ctg-telemetrie-telemedicina.svg",
+        "alt": "Dvouúrovňové schéma architektury bezdrátové telemetrie CTG na porodním sále a dálkového domácího telemedicínského monitoringu",
+        "caption": "Obr. 5. A) Bezdrátová telemetrie na porodním sále s vodotěsnými sondami a centrální stanicí; B) architektura domácího telemedicínského CTG monitoringu se šifrovaným přenosem do centra."
+      }
+    },
+    {
+      "id": "ctg-quiz-14",
+      "type": "quiz",
+      "question": "Jaký je hlavní klinický přínos nemocniční bezdrátové telemetrie CTG a jaké je typické bezpečnostní riziko domácího telemedicínského CTG?",
+      "options": [
+        "Telemetrie nahrazuje potřebu centrální monitorovací stanice na sále; rizikem domácího CTG je zvýšené ionizující záření sond.",
+        "Telemetrie umožňuje přímé měření pH krve plodu bez elektrody; rizikem domácího CTG je nemožnost záznamu rychlostí 1 cm/min.",
+        "Telemetrie eliminuje nutnost používat akustický gel pod UZV sondou; rizikem domácího CTG je nemožnost měřit děložní činnost.",
+        "Telemetrie umožňuje pohyb rodičky i pobyt ve vodě; rizikem domácího CTG je chybné přiložení sondy laikem a záměna s MHR."
+      ],
+      "correctIndex": 3,
+      "explanation": "Vodotěsná nemocniční telemetrie zachovává kontinuální monitoring při chůzi, sprchování či pobytu v porodní vaně. U domácí telemedicíny patří mezi hlavní bezpečnostní limity správnost přiložení sondy samotnou pacientkou (riziko záměny FHR/MHR), spolehlivost připojení a kyberbezpečnost."
+    },
+    {
+      "id": "ctg-seg-26",
+      "type": "segment",
+      "heading": "Elektrická a akustická bezpečnost CTG monitorů (IEC 60601)",
+      "body": "Kardiotokograf je aktivní zdravotnický prostředek pracující v dlouhodobém kontaktu se dvěma citlivými organismy současně (matkou i plodem), a proto podléhá přísným technickým normám řady **IEC 60601**:\n\n- **Elektrická bezpečnost (IEC 60601-1):** Veškeré pacientské vstupy jsou **galvanicky odděleny** od síťové napájecí části. Externí UZV a TOCO sondy jsou konstruovány minimálně jako **aplikovaná část typu BF** (plovoucí pacientský obvod s omezením unikajících proudů). U přímé interní skalpové elektrody (FECG), která narušuje kožní bariéru plodu, jsou kladeny mimořádné nároky na elektrickou izolaci a omezení unikajících proudů, aby nedošlo k mikroproudu či popálení tkáně.\n- **Akustická bezpečnost ultrazvuku (IEC 60601-2-37 / ALARA):** Protože CTG vystavuje vyvíjející se tkáně plodu ultrazvukovému poli po dlouhou dobu (často několik hodin), pracují CTG sondy s **velmi nízkou akustickou intenzitou** (řádově několik $\\mathrm{mW\\cdot cm^{-2}}$ $I_{\\mathrm{SPTA}}$ — násobně méně než diagnostický pulzní Doppler v sonografii). Platí princip **ALARA** (*As Low As Reasonably Achievable*) s minimálním tepelným (TI) i mechanickým (MI) indexem."
+    },
+    {
+      "id": "ctg-seg-27",
+      "type": "segment",
+      "heading": "Údržba, rychlé funkční testy, hygiena a dezinfekce CTG sond",
+      "body": "Spolehlivost CTG záznamu přímo závisí na technickém stavu sond, kabelů a dodržování hygienického režimu. Mechanicky poškozené sondy poskytují nepřesné nebo zcela falešné údaje:\n\n- **Kontrola krytů a kabelů:** Před každým použitím je nutné vizuálně zkontrolovat neporušenost krytu přístroje, pláště sond, konektorů a izolace kabelů. **Obzvláště rizikový je pád UZV sondy na zem** — může způsobit mikrotrhliny v krytu (vniknutí gelu/dezinfekce), odlepení nebo prasknutí piezoelektrických krystalů a ztrátu citlivosti.\n- **Rychlý funkční test UZV sondy:** Lehkým **poklepáním prsty na čelo UZV sondy** lze okamžitě ověřit její funkci — z reproduktoru musí zaznít zřetelný akustický signál a na displeji se musí zobrazit měnící se číselná hodnota.\n- **Rychlý funkční test TOCO sondy:** Jemným **stlačením snímacího pístku TOCO sondy prstem** se ověří odezva tenzometru — na displeji musí plynule vzrůst číselná hodnota (případně se vychýlí stopa na termopapíru) a po uvolnění se vrátit zpět.\n- **Hygiena a dezinfekce:** Po každém vyšetření je nutné důkladně setřít zbytky UZV gelu (zaschlý gel narušuje těsnění a podporuje růst bakterií) a sondy očistit výrobcem schválenými dezinfekčními ubrousky **bez agresivních organických rozpouštědel**, která by mohla poleptat plasty či membrány. Elastické pásy jsou jednorázové nebo se perou/dezinfikují po každé pacientce; u bezdrátových sond se pravidelně kontroluje stav nabití akumulátorů a čistota nabíjecích kontaktů."
+    },
+    {
+      "id": "ctg-quiz-15",
+      "type": "quiz",
+      "question": "Jakým jednoduchým funkčním testem lze před vyšetřením rychle ověřit základní funkčnost externí UZV sondy a externí TOCO sondy?",
+      "options": [
+        "UZV sondu ponoříme do destilované vody bez zapnutí přístroje; TOCO sondu vyzkoušíme přiložením na kovový rám porodního lůžka.",
+        "Na čelo UZV sondy poklepeme prsty (zvuk a čísla na displeji); u TOCO sondy zatlačíme na pístek (vzestup hodnoty či křivky).",
+        "UZV sondu přiložíme k TOCO sondě pro kontrolu interference; TOCO sondu kalibrujeme nafouknutím manžety NIBP na 100 mmHg.",
+        "Na čelo UZV sondy jemně zatlačíme bez pohybu (posun nuly); na TOCO sondu poklepeme pro ověření slyšitelného Dopplerova posuvu."
+      ],
+      "correctIndex": 1,
+      "explanation": "UZV sonda reaguje na pohyb (Dopplerův jev), proto poklepání prsty na její čelo vyvolá akustický zvuk v reproduktoru a číselnou odezvu na displeji. TOCO sonda je silový/tenzometrický snímač, takže jemný tlak prstem na centrální pístek musí vyvolat nárůst číselné hodnoty či vychýlení křivky."
+    },
+    {
+      "id": "ctg-seg-28",
+      "type": "segment",
+      "heading": "Syntéza: klinický kontext a zásady správného použití CTG v praxi",
+      "body": "Kardiotokografie je základním a celosvětově rozšířeným monitorovacím prostředkem v porodnictví, ale její správné využití vyžaduje pochopení jak **biomedicínsko-technických principů**, tak **klinických limitů**:\n\n- **Vysoká negativní, nižší pozitivní prediktivní hodnota:** Fyziologický CTG záznam (normální bazální frekvence $110\\text{–}160\\,\\mathrm{tepů/min}$, dobrá variabilita $5\\text{–}25\\,\\mathrm{tepů/min}$, přítomnost akcelerací, bez decelerací) s velmi vysokou spolehlivostí **vylučuje akutní hypoxii a acidózu plodu**. Naopak suspektní či hraniční záznamy nemusí vždy znamenat skutečné poškození plodu — právě zde pomáhají doplňkové metody (např. **STAN** či dříve **FPO**), které snižují počet zbytečných operativních porodů.\n- **Závěrečná pravidla praxe:** Změny na CTG křivce musí být **vždy vyhodnocovány v kontextu celkové klinické situace** (rychlost posuvu papíru, poloha matky, kontrakce, léky, gestační stáří) a nikdy z krátkého vytrženého úseku. Úkolem biomedicínského inženýra je zajistit technickou spolehlivost řetězce — od nepoškozených sond, správného zpracování signálu a prevence záměny FHR/MHR až po pravidelné bezpečnostně-technické kontroly (BTK) a spolehlivost telemetrických sítí."
+    },
+    {
+      "id": "ctg-quiz-16",
+      "type": "quiz",
+      "question": "Které tvrzení nejlépe vystihuje diagnostické vlastnosti a správný klinický postup při hodnocení kardiotokogramu (CTG)?",
+      "options": [
+        "Jediný izolovaný dvouminutový úsek suspektního záznamu je dostatečným důvodem k okamžitému císařskému řezu bez ohledu na klinický stav.",
+        "Fyziologický CTG záznam má nízkou spolehlivost při vyloučení hypoxie, a proto musí být u každého porodu povinně doplněn katetrem IUPC.",
+        "Fyziologický záznam spolehlivě vylučuje hypoxii; suspektní nálezy je nutné hodnotit v klinickém kontextu či doplnit metodou STAN.",
+        "Moderní automatický výpočet FHR zcela odstraňuje riziko záměny s tepem matky a umožňuje hodnotit záznam bez znalosti děložních kontrakcí."
+      ],
+      "correctIndex": 2,
+      "explanation": "CTG má vysokou negativní prediktivní hodnotu (normální záznam spolehlivě vylučuje akutní hypoxii), ale nižší specificitu u suspektních nálezů. Proto se záznam vždy hodnotí v celkovém klinickém kontextu (včetně TOCO) a v indikovaných případech se zpřesňuje doplňkovými metodami (např. STAN)."
+    }
+  ]
+}

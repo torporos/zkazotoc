@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370">
+  <defs>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+    <marker id="arrBlu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+    <marker id="arrGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#556B4D" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="370" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="368" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1D1A16">Fickův princip: klasická metoda (O₂) vs. neinvazivní zpětné dýchání CO₂ (NICO)</text>
+
+  <!-- LEFT PANEL: Classical Invasive Fick (O2) -->
+  <rect x="18" y="42" width="336" height="310" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="186" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#8D4B3F">A) Klasický (přímý) Fickův princip — O₂</text>
+
+  <!-- O2 Intake Arrow from top -->
+  <rect x="116" y="74" width="140" height="32" rx="4" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.3" />
+  <text x="186" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#556B4D">Příjem kyslíku V̇O₂</text>
+  <text x="186" y="101" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">(např. 250 mL/min)</text>
+  <line x1="186" y1="106" x2="186" y2="132" stroke="#556B4D" stroke-width="2" marker-end="url(#arrGrn)" />
+
+  <!-- Lungs box -->
+  <rect x="122" y="136" width="128" height="62" rx="10" fill="#556B4D" fill-opacity="0.16" stroke="#556B4D" stroke-width="1.8" />
+  <text x="186" y="162" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">PLÍCE</text>
+  <text x="186" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">výměna plynů</text>
+  <text x="186" y="190" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#556B4D">průtok = CO</text>
+
+  <!-- Mixed Venous Blood Inflow (Left) -->
+  <line x1="30" y1="167" x2="118" y2="167" stroke="#3A5A78" stroke-width="3.2" marker-end="url(#arrBlu)" />
+  <rect x="26" y="208" width="122" height="50" rx="4" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.2" />
+  <text x="87" y="223" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#3A5A78">Smíšená žilní krev</text>
+  <text x="87" y="236" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#1D1A16">C_vO₂ ≈ 140 mL/L</text>
+  <text x="87" y="249" text-anchor="middle" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">(odběr z a. pulmonalis)</text>
+  <line x1="74" y1="208" x2="74" y2="174" stroke="#3A5A78" stroke-width="1" stroke-dasharray="2,2" />
+
+  <!-- Arterial Blood Outflow (Right) -->
+  <line x1="250" y1="167" x2="338" y2="167" stroke="#8D4B3F" stroke-width="3.2" marker-end="url(#arrRed)" />
+  <rect x="224" y="208" width="120" height="50" rx="4" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.2" />
+  <text x="284" y="223" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#8D4B3F">Arteriální krev</text>
+  <text x="284" y="236" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#1D1A16">C_aO₂ ≈ 190 mL/L</text>
+  <text x="284" y="249" text-anchor="middle" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">(a. radialis / femoralis)</text>
+  <line x1="296" y1="208" x2="296" y2="174" stroke="#8D4B3F" stroke-width="1" stroke-dasharray="2,2" />
+
+  <!-- Classical Fick Equation Box -->
+  <rect x="32" y="270" width="308" height="68" rx="5" fill="#EFEAE0" stroke="#8D4B3F" stroke-width="1.3" />
+  <text x="186" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">CO = V̇O₂ / (C_aO₂ − C_vO₂)</text>
+  <text x="186" y="308" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1D1A16">= 250 / (190 − 140) = 5,0 L/min</text>
+  <text x="186" y="326" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">Invazivní, diskontinuální (nutná katetrizace plicnice)</text>
+
+  <!-- RIGHT PANEL: Non-invasive Partial CO2 Rebreathing (NICO) -->
+  <rect x="366" y="42" width="336" height="310" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="534" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#3A5A78">B) Neinvazivní Fick: částečné zpětné dýchání (NICO)</text>
+
+  <!-- Ventilator box -->
+  <rect x="380" y="82" width="84" height="44" rx="4" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.4" />
+  <text x="422" y="101" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">Ventilátor</text>
+  <text x="422" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">(UPV)</text>
+
+  <!-- Valve + Rebreathing Loop -->
+  <line x1="464" y1="104" x2="494" y2="104" stroke="#1D1A16" stroke-width="2" />
+  <!-- Normal path (top straight) -->
+  <line x1="494" y1="104" x2="576" y2="104" stroke="#556B4D" stroke-width="2" />
+  <text x="535" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#556B4D">Normální stav (N)</text>
+
+  <!-- Rebreathing Dead-Space Loop (bottom U-loop) -->
+  <path d="M 494 104 L 494 148 L 576 148 L 576 104" fill="none" stroke="#9A6B2F" stroke-width="2.4" stroke-dasharray="5,3" />
+  <rect x="498" y="135" width="74" height="26" rx="4" fill="#FBF9F4" stroke="#9A6B2F" stroke-width="1.3" />
+  <text x="535" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" font-weight="700" fill="#9A6B2F">Smyčka mrtvého</text>
+  <text x="535" y="156" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#9A6B2F">prostoru (50 s)</text>
+
+  <!-- Valve circles -->
+  <circle cx="494" cy="104" r="4.5" fill="#9A6B2F" />
+  <circle cx="576" cy="104" r="4.5" fill="#9A6B2F" />
+
+  <!-- Sensor (Capnograph + Flow) -->
+  <line x1="576" y1="104" x2="600" y2="104" stroke="#1D1A16" stroke-width="2" />
+  <rect x="600" y="80" width="90" height="48" rx="4" fill="#3A5A78" fill-opacity="0.14" stroke="#3A5A78" stroke-width="1.5" />
+  <text x="645" y="97" text-anchor="middle" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#3A5A78">Kapnograf +</text>
+  <text x="645" y="109" text-anchor="middle" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#3A5A78">průtokoměr</text>
+  <text x="645" y="121" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#5A5449">p_ET CO₂, V̇CO₂</text>
+
+  <!-- Connection to Patient Lungs -->
+  <line x1="645" y1="128" x2="645" y2="162" stroke="#1D1A16" stroke-width="2" marker-end="url(#arrBlk)" />
+  <rect x="596" y="166" width="96" height="40" rx="8" fill="#556B4D" fill-opacity="0.16" stroke="#556B4D" stroke-width="1.5" />
+  <text x="644" y="184" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#1D1A16">Plíce pacienta</text>
+  <text x="644" y="198" text-anchor="middle" font-family="Georgia, serif" font-size="8.3" fill="#5A5449">(korekce na zkrat)</text>
+
+  <!-- Effect explanation box -->
+  <rect x="380" y="174" width="204" height="84" rx="4" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="482" y="190" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">Během zpětného dýchání (R):</text>
+  <text x="390" y="206" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">• ↓ klesne vylučování V̇CO₂</text>
+  <text x="390" y="220" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">• ↑ stoupne end-tidální p_ET CO₂</text>
+  <text x="390" y="234" font-family="Georgia, serif" font-size="8.8" fill="#3A5A78">• C_vCO₂ zůstává krátce konstantní</text>
+  <text x="390" y="248" font-family="Georgia, serif" font-size="8.8" font-weight="700" fill="#556B4D">⇒ v rozdílu se C_vCO₂ vykrátí!</text>
+
+  <!-- Differential Fick Equation Box -->
+  <rect x="380" y="270" width="308" height="68" rx="5" fill="#EFEAE0" stroke="#3A5A78" stroke-width="1.3" />
+  <text x="534" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">PCBF = ΔV̇CO₂ / (S · Δp_ET CO₂)</text>
+  <text x="534" y="308" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1D1A16">CO = PCBF / (1 − Q_s / Q_t)</text>
+  <text x="534" y="326" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">Q_s/Q_t = intrapulmonální zkrat (limitace u ARDS)</text>
+</svg>

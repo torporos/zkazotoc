@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390">
+  <defs>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+    <marker id="arrBlu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="390" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="388" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Coleův model biologické tkáně, frekvenční dráhy proudu a Cole–Coleův graf</text>
+
+  <!-- LEFT TOP PANEL: Cole Equivalent Circuit -->
+  <rect x="16" y="40" width="332" height="148" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="182" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">1. Coleův (Fricke–Morseův) náhradní obvod</text>
+
+  <!-- Left and Right Terminals -->
+  <circle cx="42" cy="118" r="3.5" fill="#1D1A16" />
+  <circle cx="322" cy="118" r="3.5" fill="#1D1A16" />
+  <line x1="45" y1="118" x2="76" y2="118" stroke="#1D1A16" stroke-width="1.8" />
+  <line x1="288" y1="118" x2="319" y2="118" stroke="#1D1A16" stroke-width="1.8" />
+  <circle cx="76" cy="118" r="2.5" fill="#1D1A16" />
+  <circle cx="288" cy="118" r="2.5" fill="#1D1A16" />
+
+  <!-- Upper Branch: Re (Extracellular) -->
+  <polyline points="76,118 76,84 146,84" fill="none" stroke="#3A5A78" stroke-width="1.8" />
+  <rect x="146" y="75" width="72" height="18" rx="2" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+  <text x="182" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#3A5A78">Rₑ</text>
+  <polyline points="218,84 288,84 288,118" fill="none" stroke="#3A5A78" stroke-width="1.8" />
+  <text x="182" y="71" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">extracelulární tekutina (ECW)</text>
+
+  <!-- Lower Branch: Ri + Cm (Intracellular + Membrane) -->
+  <polyline points="76,118 76,148 110,148" fill="none" stroke="#8D4B3F" stroke-width="1.8" />
+  <rect x="110" y="139" width="64" height="18" rx="2" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.8" />
+  <text x="142" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">Rᵢ</text>
+  <line x1="174" y1="148" x2="218" y2="148" stroke="#8D4B3F" stroke-width="1.8" />
+  <!-- Capacitor Cm -->
+  <line x1="218" y1="134" x2="218" y2="162" stroke="#8D4B3F" stroke-width="2.4" />
+  <line x1="227" y1="134" x2="227" y2="162" stroke="#8D4B3F" stroke-width="2.4" />
+  <polyline points="227,148 288,148 288,118" fill="none" stroke="#8D4B3F" stroke-width="1.8" />
+  <text x="223" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#8D4B3F">Cₘ</text>
+  <text x="142" y="172" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">intracelulární (ICW)</text>
+  <text x="235" y="172" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">membrána (X_C)</text>
+
+  <!-- LEFT BOTTOM PANEL: Current Paths in Tissue -->
+  <rect x="16" y="198" width="332" height="176" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="182" y="216" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">2. Průchod proudu tkání podle frekvence</text>
+
+  <!-- Tissue Box -->
+  <rect x="30" y="226" width="304" height="106" rx="5" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <!-- Cells (rounded ellipses) -->
+  <ellipse cx="102" cy="256" rx="26" ry="15" fill="#EFEAE0" stroke="#787063" stroke-width="1.4" />
+  <ellipse cx="182" cy="260" rx="28" ry="16" fill="#EFEAE0" stroke="#787063" stroke-width="1.4" />
+  <ellipse cx="262" cy="256" rx="26" ry="15" fill="#EFEAE0" stroke="#787063" stroke-width="1.4" />
+  <ellipse cx="140" cy="302" rx="27" ry="15" fill="#EFEAE0" stroke="#787063" stroke-width="1.4" />
+  <ellipse cx="226" cy="302" rx="27" ry="15" fill="#EFEAE0" stroke="#787063" stroke-width="1.4" />
+
+  <!-- Low Frequency Path (Blue, winding around cells) -->
+  <path d="M 38 278 C 66 278, 72 284, 102 280 C 130 276, 146 280, 182 282 C 216 284, 232 276, 264 279 C 288 281, 304 278, 322 278" fill="none" stroke="#3A5A78" stroke-width="2.2" marker-end="url(#arrBlu)" />
+  <path d="M 38 234 C 76 234, 128 232, 182 236 C 236 240, 286 234, 322 234" fill="none" stroke="#3A5A78" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrBlu)" />
+
+  <!-- High Frequency Path (Red, straight through cells) -->
+  <line x1="38" y1="258" x2="322" y2="258" stroke="#8D4B3F" stroke-width="2.2" marker-end="url(#arrRed)" />
+  <line x1="38" y1="302" x2="322" y2="302" stroke="#8D4B3F" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrRed)" />
+
+  <!-- Legend below tissue box -->
+  <line x1="32" y1="347" x2="54" y2="347" stroke="#3A5A78" stroke-width="2.2" />
+  <text x="60" y="350" font-family="Georgia, serif" font-size="9.2" fill="#3A5A78" font-weight="700">Nízká f (&lt; 5 kHz):</text>
+  <text x="150" y="350" font-family="Georgia, serif" font-size="9.2" fill="#5A5449">jen extracelulárně (Z ≈ Rₑ)</text>
+
+  <line x1="32" y1="364" x2="54" y2="364" stroke="#8D4B3F" stroke-width="2.2" />
+  <text x="60" y="367" font-family="Georgia, serif" font-size="9.2" fill="#8D4B3F" font-weight="700">Vysoká f (&gt; 100 kHz):</text>
+  <text x="167" y="367" font-family="Georgia, serif" font-size="9.2" fill="#5A5449">i skrz buňky (Z ≈ Rₑ ∥ Rᵢ)</text>
+
+  <!-- RIGHT PANEL: Cole-Cole Impedance Locus -->
+  <rect x="362" y="40" width="342" height="334" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="533" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">3. Cole–Coleův graf v komplexní rovině</text>
+
+  <!-- Plot Area -->
+  <rect x="396" y="72" width="292" height="222" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Subtle Grid -->
+  <line x1="396" y1="126" x2="688" y2="126" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="396" y1="180" x2="688" y2="180" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="396" y1="234" x2="688" y2="234" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="466" y1="72" x2="466" y2="294" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="536" y1="72" x2="536" y2="294" stroke="#EFEAE0" stroke-width="1" />
+  <line x1="606" y1="72" x2="606" y2="294" stroke="#EFEAE0" stroke-width="1" />
+
+  <!-- Axes -->
+  <line x1="406" y1="274" x2="682" y2="274" stroke="#1D1A16" stroke-width="1.5" marker-end="url(#arrBlk)" />
+  <line x1="406" y1="274" x2="406" y2="80" stroke="#1D1A16" stroke-width="1.5" marker-end="url(#arrBlk)" />
+
+  <!-- Axis labels -->
+  <text x="678" y="290" text-anchor="end" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#1D1A16">Rezistance R (Ω)</text>
+  <text x="380" y="176" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#1D1A16" transform="rotate(-90, 380, 176)">Reaktance −X_C (Ω)</text>
+
+  <!-- Depressed Semicircle (Cole-Cole arc) -->
+  <!-- Center at (546, 286), radius 102 -> intersects y=274 at x=445 (R_inf) and x=647 (R_0) -->
+  <path d="M 647 274 A 102 102 0 0 0 445 274" fill="#556B4D" fill-opacity="0.10" stroke="#556B4D" stroke-width="2.6" />
+
+  <!-- Vector Z and phase angle phi at characteristic frequency fc -->
+  <line x1="406" y1="274" x2="546" y2="184" stroke="#9A6B2F" stroke-width="1.8" stroke-dasharray="4,2" />
+  <path d="M 454 274 A 48 48 0 0 0 446 248" fill="none" stroke="#9A6B2F" stroke-width="1.6" />
+  <text x="462" y="264" font-family="Georgia, serif" font-size="11.5" font-weight="700" font-style="italic" fill="#9A6B2F">φ</text>
+  <text x="470" y="220" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#9A6B2F">|Z|</text>
+
+  <!-- Key Points on Arc -->
+  <!-- R0 (f -> 0) -->
+  <circle cx="647" cy="274" r="4" fill="#3A5A78" />
+  <text x="647" y="264" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#3A5A78">R₀ = Rₑ</text>
+  <text x="647" y="287" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">f → 0 Hz</text>
+
+  <!-- R_inf (f -> inf) -->
+  <circle cx="445" cy="274" r="4" fill="#8D4B3F" />
+  <text x="445" y="264" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#8D4B3F">R∞</text>
+  <text x="445" y="287" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">f → ∞</text>
+
+  <!-- Characteristic frequency fc (~50 kHz) -->
+  <circle cx="546" cy="184" r="4.2" fill="#556B4D" />
+  <text x="546" y="162" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#556B4D">f_c ≈ 50 kHz</text>
+  <text x="546" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="8.8" fill="#5A5449">(maximum −X_C)</text>
+
+  <!-- Frequency direction arrow along top of arc -->
+  <path d="M 612 204 A 96 96 0 0 0 580 186" fill="none" stroke="#1D1A16" stroke-width="1.3" marker-end="url(#arrBlk)" />
+  <text x="625" y="196" font-family="Georgia, serif" font-size="9" font-style="italic" fill="#5A5449">rostoucí f</text>
+
+  <!-- Summary Equations inside Right Panel -->
+  <rect x="378" y="304" width="310" height="58" rx="4" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="533" y="321" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#1D1A16">Z = R + jX_C,   X_C = −1 / (2πfC),   tg φ = X_C / R</text>
+  <text x="533" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="9.3" fill="#5A5449">R∞ = (Rₑ · Rᵢ) / (Rₑ + Rᵢ)   |   fázový úhel φ ~ integrita buněk</text>
+  <text x="533" y="353" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">V biologické tkáni má Z kapacitní charakter: proud předbíhá napětí.</text>
+</svg>

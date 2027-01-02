@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 365" width="720" height="365">
+  <rect width="720" height="365" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="363" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1D1A16">Napěťové a frekvenční rozsahy hlavních biosignálů</text>
+
+  <!-- Plot background -->
+  <rect x="88" y="50" width="592" height="240" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Grid lines (Horizontal: 5 decades, 48px each: 100mV=50, 10mV=98, 1mV=146, 100uV=194, 10uV=242, 1uV=290) -->
+  <g stroke="#D4CEC0" stroke-width="0.9" stroke-dasharray="3,3">
+    <line x1="88" y1="98" x2="680" y2="98" />
+    <line x1="88" y1="146" x2="680" y2="146" />
+    <line x1="88" y1="194" x2="680" y2="194" />
+    <line x1="88" y1="242" x2="680" y2="242" />
+  </g>
+
+  <!-- Grid lines (Vertical: 6 decades from 0.01Hz to 10kHz, 98.67px each) -->
+  <g stroke="#D4CEC0" stroke-width="0.9" stroke-dasharray="3,3">
+    <line x1="187" y1="50" x2="187" y2="290" />
+    <line x1="285" y1="50" x2="285" y2="290" />
+    <line x1="384" y1="50" x2="384" y2="290" />
+    <line x1="483" y1="50" x2="483" y2="290" />
+    <line x1="581" y1="50" x2="581" y2="290" />
+  </g>
+
+  <!-- 50 Hz mains interference line (log10(50)=1.70 -> 3.70 decades from 0.01Hz -> x = 88 + 3.70*98.67 = 453) -->
+  <line x1="453" y1="45" x2="453" y2="290" stroke="#8D4B3F" stroke-width="1.4" stroke-dasharray="5,3" />
+  <text x="453" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">50 Hz (síť)</text>
+
+  <!-- Biosignal regions -->
+  <!-- EOG: 0.05 - 30 Hz (x=157..431), 50uV - 3.5mV (y=120..208) -->
+  <rect x="157" y="120" width="274" height="88" rx="6" fill="#556B4D" fill-opacity="0.16" stroke="#556B4D" stroke-width="1.6" />
+  <text x="172" y="140" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#556B4D">EOG</text>
+  <text x="172" y="153" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">0,05–30 Hz</text>
+
+  <!-- EGG: 0.02 - 0.5 Hz (x=118..255), 50 - 500 uV (y=160..208) -->
+  <rect x="112" y="162" width="136" height="46" rx="6" fill="#9A6B2F" fill-opacity="0.18" stroke="#9A6B2F" stroke-width="1.4" />
+  <text x="122" y="182" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#9A6B2F">EGG</text>
+  <text x="122" y="196" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">0,02–0,5 Hz</text>
+
+  <!-- EKG: 0.05 - 150 Hz (x=157..500), 0.5 - 5 mV (y=112..160) -->
+  <rect x="235" y="110" width="265" height="50" rx="6" fill="#8D4B3F" fill-opacity="0.22" stroke="#8D4B3F" stroke-width="1.8" />
+  <text x="342" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#8D4B3F">EKG</text>
+  <text x="342" y="147" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1D1A16">0,5–5 mV | 0,05–150 Hz</text>
+
+  <!-- EEG: 0.5 - 80 Hz (x=255..473), 10 - 150 uV (y=186..242) -->
+  <rect x="255" y="186" width="218" height="56" rx="6" fill="#3A5A78" fill-opacity="0.20" stroke="#3A5A78" stroke-width="1.8" />
+  <text x="364" y="211" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#3A5A78">EEG</text>
+  <text x="364" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1D1A16">10–100 µV | 0,5–80 Hz</text>
+
+  <!-- ERG: 0.2 - 200 Hz (x=216..512), 5 - 1000 uV (y=146..256) -->
+  <rect x="216" y="248" width="286" height="32" rx="6" fill="#787063" fill-opacity="0.18" stroke="#5A5449" stroke-width="1.4" stroke-dasharray="4,2" />
+  <text x="359" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#5A5449">ERG &amp; evokované potenciály (1–500 µV | 0,2–200 Hz)</text>
+
+  <!-- EMG: 10 Hz - 5 kHz (x=384..650), 50 uV - 10 mV (y=98..208) -->
+  <rect x="466" y="96" width="186" height="92" rx="6" fill="#9A6B2F" fill-opacity="0.22" stroke="#9A6B2F" stroke-width="1.8" />
+  <text x="559" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#9A6B2F">EMG</text>
+  <text x="559" y="144" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1D1A16">50 µV–10 mV</text>
+  <text x="559" y="159" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1D1A16">10 Hz–5 kHz</text>
+  <text x="559" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">(povrchové i jehlové)</text>
+
+  <!-- ENG: 100 Hz - 1 kHz (x=483..581), 10 uV - 1 mV (y=194..242) -->
+  <rect x="488" y="198" width="114" height="44" rx="6" fill="#556B4D" fill-opacity="0.22" stroke="#556B4D" stroke-width="1.5" />
+  <text x="545" y="217" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#556B4D">ENG</text>
+  <text x="545" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#1D1A16">100 Hz–1 kHz</text>
+
+  <!-- Axes -->
+  <line x1="88" y1="50" x2="88" y2="290" stroke="#1D1A16" stroke-width="1.6" />
+  <line x1="88" y1="290" x2="680" y2="290" stroke="#1D1A16" stroke-width="1.6" />
+
+  <!-- Y axis labels -->
+  <g font-family="Georgia, serif" font-size="11" fill="#1D1A16" text-anchor="end">
+    <text x="80" y="54">100 mV</text>
+    <text x="80" y="102">10 mV</text>
+    <text x="80" y="150">1 mV</text>
+    <text x="80" y="198">100 µV</text>
+    <text x="80" y="246">10 µV</text>
+    <text x="80" y="294">1 µV</text>
+  </g>
+  <text x="22" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#1D1A16" transform="rotate(-90 22 170)">Amplituda napětí (log)</text>
+
+  <!-- X axis labels -->
+  <g font-family="Georgia, serif" font-size="11" fill="#1D1A16" text-anchor="middle">
+    <text x="88" y="308">0,01 Hz</text>
+    <text x="187" y="308">0,1 Hz</text>
+    <text x="285" y="308">1 Hz</text>
+    <text x="384" y="308">10 Hz</text>
+    <text x="483" y="308">100 Hz</text>
+    <text x="581" y="308">1 kHz</text>
+    <text x="680" y="308">10 kHz</text>
+  </g>
+  <text x="384" y="328" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#1D1A16">Frekvence (logaritmická osa)</text>
+
+  <!-- Bottom note -->
+  <text x="360" y="352" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#787063">Překryv frekvenčních pásem a přítomnost síťové složky 50 Hz přímo uprostřed užitečného spektra komplikují separaci signálů.</text>
+</svg>

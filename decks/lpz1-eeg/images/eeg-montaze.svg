@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350">
+  <rect width="720" height="350" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="348" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <text x="360" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1D1A16">EEG montáže a princip fázové reverze</text>
+  <text x="360" y="46" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5A5449">Konvence EEG: negativní potenciál na vstupu G1 oproti G2 (G1 − G2 &lt; 0) vychyluje záznam NAHORU</text>
+
+  <!-- Divider -->
+  <line x1="360" y1="62" x2="360" y2="334" stroke="#D4CEC0" stroke-width="1.2" stroke-dasharray="4,3" />
+
+  <!-- LEFT PANEL: Unipolar (Referential) Montage -->
+  <text x="180" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#3A5A78">Unipolární (referenční) montáž</text>
+
+  <!-- Scalp line with electrodes F3, C3, P3 and focal negative source under C3 -->
+  <path d="M 38,128 Q 180,108 322,128" fill="none" stroke="#1D1A16" stroke-width="1.8" />
+  <!-- Focal negative source under C3 -->
+  <ellipse cx="180" cy="136" rx="34" ry="12" fill="#8D4B3F" opacity="0.2" stroke="#8D4B3F" stroke-width="1.2" stroke-dasharray="3,2" />
+  <text x="180" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">Ložisko (−100 μV)</text>
+
+  <!-- Electrodes -->
+  <circle cx="95" cy="119" r="12" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.6" />
+  <text x="95" y="123" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">F3</text>
+  <text x="95" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">−20 μV</text>
+
+  <circle cx="180" cy="114" r="12" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.8" />
+  <text x="180" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">C3</text>
+  <text x="180" y="98" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#8D4B3F">−100 μV</text>
+
+  <circle cx="265" cy="119" r="12" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.6" />
+  <text x="265" y="123" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">P3</text>
+  <text x="265" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">−20 μV</text>
+
+  <!-- Reference A1 -->
+  <rect x="292" y="146" width="46" height="22" rx="3" fill="#EFEAE0" stroke="#9A6B2F" stroke-width="1.4" />
+  <text x="315" y="161" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#9A6B2F">A1 (0)</text>
+
+  <!-- Unipolar traces -->
+  <g font-family="Georgia, serif" font-size="11" fill="#1D1A16">
+    <!-- Ch 1: F3 - A1 -->
+    <text x="34" y="200" font-weight="700">F3 − A1</text>
+    <text x="34" y="213" font-size="9.5" fill="#5A5449">−20 μV</text>
+    <path d="M 105,202 L 195,202 L 205,193 L 215,202 L 325,202" fill="none" stroke="#3A5A78" stroke-width="1.8" />
+
+    <!-- Ch 2: C3 - A1 -->
+    <text x="34" y="248" font-weight="700" fill="#8D4B3F">C3 − A1</text>
+    <text x="34" y="261" font-size="9.5" fill="#8D4B3F">−100 μV (max)</text>
+    <path d="M 105,252 L 195,252 L 205,216 L 215,252 L 325,252" fill="none" stroke="#8D4B3F" stroke-width="2.2" />
+
+    <!-- Ch 3: P3 - A1 -->
+    <text x="34" y="296" font-weight="700">P3 − A1</text>
+    <text x="34" y="309" font-size="9.5" fill="#5A5449">−20 μV</text>
+    <path d="M 105,298 L 195,298 L 205,289 L 215,298 L 325,298" fill="none" stroke="#3A5A78" stroke-width="1.8" />
+  </g>
+  <text x="180" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#5A5449">Lokalizace podle maximální amplitudy (kanál C3−A1)</text>
+
+  <!-- RIGHT PANEL: Bipolar Montage & Phase Reversal -->
+  <text x="540" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#556B4D">Bipolární montáž (řetězec)</text>
+
+  <!-- Scalp line with F3, C3, P3, O1 -->
+  <path d="M 398,128 Q 540,108 682,128" fill="none" stroke="#1D1A16" stroke-width="1.8" />
+  <ellipse cx="540" cy="136" rx="34" ry="12" fill="#8D4B3F" opacity="0.2" stroke="#8D4B3F" stroke-width="1.2" stroke-dasharray="3,2" />
+  <text x="540" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">Ložisko (−100 μV)</text>
+
+  <!-- Electrodes -->
+  <circle cx="455" cy="119" r="12" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.6" />
+  <text x="455" y="123" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#556B4D">F3</text>
+  <text x="455" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">−20 μV</text>
+
+  <circle cx="540" cy="114" r="12" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.8" />
+  <text x="540" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">C3</text>
+  <text x="540" y="98" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#8D4B3F">−100 μV</text>
+
+  <circle cx="625" cy="119" r="12" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.6" />
+  <text x="625" y="123" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#556B4D">P3</text>
+  <text x="625" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#5A5449">−20 μV</text>
+
+  <!-- Chain arrows -->
+  <line x1="468" y1="117" x2="526" y2="115" stroke="#556B4D" stroke-width="1.4" />
+  <line x1="554" y1="115" x2="612" y2="117" stroke="#556B4D" stroke-width="1.4" />
+
+  <!-- Bipolar traces showing phase reversal -->
+  <g font-family="Georgia, serif" font-size="11" fill="#1D1A16">
+    <!-- Ch 1: F3 - C3 = (-20) - (-100) = +80 -> DOWN -->
+    <text x="386" y="200" font-weight="700" fill="#8D4B3F">F3 − C3</text>
+    <text x="386" y="213" font-size="9.5" fill="#5A5449">+80 μV (dolů)</text>
+    <path d="M 465,198 L 555,198 L 565,232 L 575,198 L 690,198" fill="none" stroke="#8D4B3F" stroke-width="2.2" />
+
+    <!-- Ch 2: C3 - P3 = (-100) - (-20) = -80 -> UP -->
+    <text x="386" y="280" font-weight="700" fill="#8D4B3F">C3 − P3</text>
+    <text x="386" y="293" font-size="9.5" fill="#5A5449">−80 μV (nahoru)</text>
+    <path d="M 465,282 L 555,282 L 565,248 L 575,282 L 690,282" fill="none" stroke="#8D4B3F" stroke-width="2.2" />
+  </g>
+
+  <!-- Highlight box around phase reversal -->
+  <rect x="548" y="192" width="34" height="96" rx="4" fill="none" stroke="#556B4D" stroke-width="1.4" stroke-dasharray="3,2" />
+  <text x="635" y="236" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#556B4D">Fázová</text>
+  <text x="635" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#556B4D">reverze (C3)</text>
+
+  <text x="540" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-style="italic" fill="#5A5449">Protichůdné výchylky ukazují na společnou elektrodu C3</text>
+</svg>

@@ -1,0 +1,407 @@
+{
+  "id": "lpz1-emg",
+  "title": "LPZ I: Elektromyografie (EMG)",
+  "items": [
+    {
+      "id": "emg-seg-1",
+      "type": "segment",
+      "heading": "Terminologie a definice: EMG, ENG a evokované potenciály",
+      "body": "**Elektromyografie (EMG)** je elektrofyziologická diagnostická metoda zaměřená na snímání, registraci a analýzu elektrické aktivity kosterního svalstva a jeho nervového řízení. Dle technické normy **ČSN EN 60601-2-40** se přesně rozlišují základní pojmy:\n\n- **Elektromyograf:** zdravotnický elektrický přístroj pro detekci a analýzu biopotenciálů doprovázejících nervovou a svalovou činnost — ať už **spontánní** (klidovou), **volní** (při kontrakci) nebo **evokovanou** elektrickou či jinou stimulací.\n- **Elektroneurografie (ENG):** stimulační vyšetření vodivosti periferních motorických a senzitivních nervů (měření rychlosti vedení a latencí evokovaných odpovědí), které je v praxi nedílnou součástí moderních EMG přístrojů.\n- **Vyhodnocovač evokovaných potenciálů (EP):** přístroj pro detekci a analýzu biopotenciálů vyvolaných v centrálním nebo periferním nervovém systému definovanými stimuly — elektrickými, hmatovými, sluchovými, vizuálními či čichovými.\n\nV klinické praxi bývají funkce EMG, ENG a vyhodnocovače EP (vybaveného **audiostimulátorem** se sluchátkem/kostním měničem a **vizuálním stimulátorem** s bleskem nebo reverzací šachovnice) sdruženy v jediném modulárním přístroji."
+    },
+    {
+      "id": "emg-seg-2",
+      "type": "segment",
+      "heading": "Definice elektrického stimulátoru, vlny a délky impulzu",
+      "body": "Norma ČSN EN 60601-2-40 stanovuje přesnou terminologii i pro funkční části a signály na rozhraní přístroje a pacienta:\n\n- **Elektrický stimulátor:** část přístroje sloužící k přivedení elektrických proudů elektrodami v přímém styku s pacientem za účelem vyvolání biopotenciálů nebo jiného fyziologického děje (např. svalového záškubu).\n- **Vlna (waveform):** časový průběh velikosti elektrického stimulu — tj. napětí nebo proudu — na příložné části elektrického stimulátoru.\n- **Délka impulzu (pulse duration):** časové trvání vlny elektrického stimulačního impulzu měřené přesně na **$50\\,\\%$ špičkové amplitudy**.\n- **Část vstupu biopotenciálu:** příložná část (nebo skupina příložných částí) přístroje určená ke snímání a přivedení biologických potenciálů z těla pacienta do vstupního zesilovače.\n\nPřesné vymezení délky impulzu na polovině špičkové hodnoty je klíčové u reálných impulzů s konečnou dobou náběhu a doběhu, protože přímo určuje předaný elektrický náboj $Q = \\int I(t)\\,\\mathrm{d}t$ a tím i účinnost a bezpečnost stimulace."
+    },
+    {
+      "id": "emg-quiz-1",
+      "type": "quiz",
+      "question": "Jak je v normě ČSN EN 60601-2-40 přesně definována **délka impulzu** elektrického stimulátoru?",
+      "options": [
+        "Jako časový interval mezi okamžikem spuštění triggeru a dosažením maximální amplitudy proudu.",
+        "Jako celková doba od překročení šumové hladiny vstupního zesilovače až po návrat k nule.",
+        "Jako délka vlny elektrického stimulačního impulzu měřená na $50\\,\\%$ jeho špičkové amplitudy.",
+        "Jako perioda opakování stimulačních pulzů při standardní frekvenci repetitivní stimulace."
+      ],
+      "correctIndex": 2,
+      "explanation": "Podle normy ČSN EN 60601-2-40 se délka impulzu (pulse duration) měří jako šířka vlny na 50 % špičkové amplitudy (tzv. FWHM), což jednoznačně definuje trvání i u reálných impulzů se zkosenými hranami."
+    },
+    {
+      "id": "emg-seg-3",
+      "type": "segment",
+      "heading": "Klidový membránový potenciál a rozdělení iontů",
+      "body": "Fyzikální podstatou EMG signálu jsou změny elektrického napětí na polarizované semipermeabilní buněčné membráně nervových a svalových buněk. V klidovém stavu je vnitřek buňky elektricky negativní vůči extracelulárnímu prostředí:\n\n- **Neurony:** klidový membránový potenciál $V_m \\approx -60$ až $-75\\,\\mathrm{mV}$.\n- **Kosterní svalová vlákna:** klidový membránový potenciál $V_m \\approx -70$ až $-90\\,\\mathrm{mV}$.\n\nMembránové napětí vzniká jako důsledek **elektrochemického gradientu** a nerovnoměrného rozdělení iontů udržovaného selektivní propustností membrány a aktivním transportem ($\\mathrm{Na}^+/\\mathrm{K}^+$-ATPázou, která čerpá $3\\,\\mathrm{Na}^+$ ven a $2\\,\\mathrm{K}^+$ dovnitř buňky). Typické koncentrace (intracelulární vs. extracelulární v $\\mathrm{mmol/L}$):\n\n- **$\\mathrm{K}^+$:** $155$ uvnitř vs. $4$ vně (silný chemický gradient ven z buňky).\n- **$\\mathrm{Na}^+$:** $12$ uvnitř vs. $145$ vně (gradient dovnitř buňky).\n- **$\\mathrm{Cl}^-$:** $4$ uvnitř vs. $120$ vně.\n- **$\\mathrm{Ca}^{2+}$:** $10^{-7}$ až $10^{-9}$ uvnitř vs. $2$ vně (klíčový pro spuštění kontrakce).\n- **$\\mathrm{HCO}_3^-$:** $8$ uvnitř vs. $27$ vně; velké nedifuzibilní **proteiny $\\mathrm{A}^-$** ($155$ uvnitř vs. $0$ vně) přispívají k vnitřní negativitě."
+    },
+    {
+      "id": "emg-seg-4",
+      "type": "segment",
+      "heading": "Goldman–Hodgkin–Katzova (GHK) rovnice",
+      "body": "Zatímco Nernstova rovnice popisuje rovnovážný potenciál pouze jednoho iontu, reálný membránový potenciál $V_m$ za přítomnosti více propustných monovalentních iontů ($\\mathrm{K}^+$, $\\mathrm{Na}^+$, $\\mathrm{Cl}^-$) vyjadřuje **Goldman–Hodgkin–Katzova (GHK) rovnice**:\n\n$$V_m = \\frac{R \\cdot T}{F} \\ln \\frac{P_{\\mathrm{K}}[\\mathrm{K}^+]_e + P_{\\mathrm{Na}}[\\mathrm{Na}^+]_e + P_{\\mathrm{Cl}}[\\mathrm{Cl}^-]_i}{P_{\\mathrm{K}}[\\mathrm{K}^+]_i + P_{\\mathrm{Na}}[\\mathrm{Na}^+]_i + P_{\\mathrm{Cl}}[\\mathrm{Cl}^-]_e}$$\n\nkde $R = 8{,}314\\,\\mathrm{J}\\cdot\\mathrm{K}^{-1}\\cdot\\mathrm{mol}^{-1}$ je univerzální plynová konstanta, $T$ absolutní teplota v kelvinech, $F = 96\\,485\\,\\mathrm{C}\\cdot\\mathrm{mol}^{-1}$ Faradayova konstanta, $P_x$ relativní permeabilita membrány pro daný iont a $[\\cdot]_i, [\\cdot]_e$ intracelulární a extracelulární koncentrace.\n\nVšimněte si, že záporně nabitý aniont **$\\mathrm{Cl}^-$** má v čitateli koncentraci intracelulární a ve jmenovateli extracelulární (opačně než kationty). V **klidovém stavu** je permeabilita pro draslík řádově nejvyšší ($P_{\\mathrm{K}} : P_{\\mathrm{Na}} : P_{\\mathrm{Cl}} \\approx 1 : 0{,}04 : 0{,}45$), takže $V_m$ leží blízko rovnovážného potenciálu $\\mathrm{K}^+$ ($\\approx -90\\,\\mathrm{mV}$). Při **depolarizaci** se náhle otevřou napěťově řízené sodíkové kanály, $P_{\\mathrm{Na}}$ vzroste o několik řádů a potenciál se přiblíží rovnovážnému potenciálu $\\mathrm{Na}^+$ ($\\approx +30$ až $+60\\,\\mathrm{mV}$)."
+    },
+    {
+      "id": "emg-quiz-2",
+      "type": "quiz",
+      "question": "Proč se klidový membránový potenciál svalové a nervové buňky nachází v blízkosti rovnovážného potenciálu draselných iontů ($\\mathrm{K}^+$)?",
+      "options": [
+        "V klidovém stavu výrazně převyšuje permeabilita $P_{\\mathrm{K}}$ nad $P_{\\mathrm{Na}}$, takže člen $\\mathrm{K}^+$ v GHK rovnici dominuje.",
+        "V klidovém stavu jsou všechny sodíkové i chloridové kanály zcela uzavřeny a membrána propouští výhradně draselné ionty bez úniku.",
+        "V klidovém stavu má extracelulární prostředí vyšší koncentraci $\\mathrm{K}^+$ než intracelulární, což zcela brání dalšímu úniku kationtů.",
+        "V klidovém stavu vyrovnává aktivní vápníková pumpa záporný náboj intracelulárních proteinů přesně na hodnotu kolem $-80\\,\\mathrm{mV}$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Podle Goldman–Hodgkin–Katzovy rovnice rozhodují o výsledném potenciálu relativní permeability. V klidu je $P_{\\mathrm{K}}$ asi 25krát vyšší než $P_{\\mathrm{Na}}$, takže $V_m$ leží blízko rovnovážného potenciálu $\\mathrm{K}^+$, ale mírně posunuto k nule vlivem malé zbytkové propustnosti pro $\\mathrm{Na}^+$."
+    },
+    {
+      "id": "emg-seg-5",
+      "type": "segment",
+      "heading": "Vznik a šíření akčního potenciálu v periferním nervu",
+      "body": "Překročí-li depolarizace membrány prahovou hodnotu (cca $-55\\,\\mathrm{mV}$), otevřou se napěťově řízené $\\mathrm{Na}^+$ kanály a vzniká **akční potenciál (AP)** s charakteristickými fázemi:\n\n- **Depolarizace:** prudký vtok $\\mathrm{Na}^+$ do buňky způsobí přepólování membrány až na $+30\\,\\mathrm{mV}$ (řídí se zákonem **„vše nebo nic“** — amplituda AP nezávisí na velikosti nadprahového podnětu).\n- **Repolarizace a hyperpolarizace:** $\\mathrm{Na}^+$ kanály se inaktivují a otevírají se napěťově řízené $\\mathrm{K}^+$ kanály; výtok $\\mathrm{K}^+$ vrací potenciál k klidové hodnotě s krátkým podkmitnutím.\n- **Refrakterní fáze:** během absolutní refrakterní fáze nelze vyvolat nový AP, což zajišťuje jednosměrné šíření vzruchu a limituje maximální frekvenci palby.\n\nRychlost šíření AP po periferním nervu zásadně závisí na **myelinizaci** a průměru axonu:\n\n- **Myelinizovaná vlákna (např. $\\alpha$-motoneurony, $A\\alpha$):** izolační myelinová pochva (Schwannovy buňky) je přerušována **Ranvierovými zářezy**. Akční potenciál se šíří skokově (**saltatorní vedení**) z jednoho zářezu na další, což dosahuje rychlosti **$30\\text{–}120\\,\\mathrm{m/s}$** (u silných motorických vláken typicky $50\\text{–}70\\,\\mathrm{m/s}$) při nízké energetické náročnosti.\n- **Nemyelinizovaná vlákna (vlákna typu C):** depolarizace probíhá kontinuálně podél celé membrány, rychlost vedení je pouze **$0{,}5\\text{–}2\\,\\mathrm{m/s}$**."
+    },
+    {
+      "id": "emg-seg-6",
+      "type": "segment",
+      "heading": "Nervosvalová ploténka a vazba excitace–kontrakce",
+      "body": "Přenos vzruchu z terminálního větvení periferního motorického nervu na svalové vlákno probíhá na **nervosvalové ploténce** (synapsi):\n\n1. Příchod akčního potenciálu do presynaptického zakončení otevře napěťově řízené $\\mathrm{Ca}^{2+}$ kanály, což spustí exocytózu vezikul s mediátorem **acetylcholinem (ACh)** do synaptické štěrbiny.\n2. Vazba ACh na nikotinové receptory postsynaptické membrány (motorické ploténky) otevře kationtové kanály a vyvolá lokální **ploténkový potenciál (EPP — End-Plate Potential)**.\n3. EPP má za fyziologických podmínek velkou bezpečnostní rezervu, spolehlivě překročí práh a spustí **svalový akční potenciál**, který se šíří oběma směry po sarkolemě rychlostí cca **$3\\text{–}5\\,\\mathrm{m/s}$** a vniká do hloubky vlákna soustavou **T-tubulů**.\n\n**Vazba excitace–kontrakce:** Depolarizace T-tubulů vyvolá vyplavení **$\\mathrm{Ca}^{2+}$** ze sarkoplazmatického retikula do sarkoplazmy. Ionty $\\mathrm{Ca}^{2+}$ se vážou na troponin, posunou **tropomyozinový komplex** a uvolní vazebná místa na aktinu. Za přítomnosti **$\\mathrm{ATP}$** a **$\\mathrm{Mg}^{2+}$** dochází k cyklickému vytváření **příčných můstků** mezi myozinovými hlavami a aktinem: hydrolýza $\\mathrm{ATP} \\to \\mathrm{ADP} + \\mathrm{P}_i$ dodává energii pro silový záběr („nabití“ a sklonění myozinové hlavy), vazba nové molekuly $\\mathrm{ATP}$ umožní její oddálení a zahájení dalšího cyklu."
+    },
+    {
+      "id": "emg-quiz-3",
+      "type": "quiz",
+      "question": "Jakou bezprostřední roli hraje vyplavení iontů $\\mathrm{Ca}^{2+}$ do sarkoplazmy při vazbě excitace–kontrakce kosterního svalu?",
+      "options": [
+        "Spouští rychlou repolarizaci sarkolemy a ukončuje absolutní refrakterní fázi svalového vlákna.",
+        "Vyvolává enzymatický rozklad acetylcholinu v synaptické štěrbině nervosvalové ploténky svalu.",
+        "Urychluje saltatorní šíření akčního potenciálu mezi sousedními Ranvierovými zářezy motorického axonu.",
+        "Aktivuje tropomyozinový komplex a umožňuje cyklické vytváření příčných můstků aktinu a myozinu."
+      ],
+      "correctIndex": 3,
+      "explanation": "Depolarizace přenesená T-tubuly uvolní $\\mathrm{Ca}^{2+}$ ze sarkoplazmatického retikula. Vazbou $\\mathrm{Ca}^{2+}$ na troponin se posune tropomyozin, odkryjí se vazebná místa na aktinu a za účasti $\\mathrm{ATP}$ a $\\mathrm{Mg}^{2+}$ probíhá cyklus příčných můstků."
+    },
+    {
+      "id": "emg-seg-7",
+      "type": "segment",
+      "heading": "Motorická jednotka (MU) a inervační poměr",
+      "body": "Základní anatomicko-funkční jednotkou nervosvalového systému je **motorická jednotka (MU — Motor Unit)**. Tvoří ji **jeden $\\alpha$-motoneuron** (tělo v předním rohu míšním, jeho axon a terminální větvení) společně se **všemi svalovými vlákny**, která inervuje.\n\nPočet svalových vláken připadajících na jeden motoneuron se označuje jako **inervační poměr** a přímo souvisí s jemností řízení pohybu:\n\n- **Malý inervační poměr:** svaly vyžadující mimořádně přesné, jemné pohyby — např. **okohybné svaly** (kolem $5\\text{–}10$ vláken na 1 motoneuron) nebo drobné svaly ruky ($100\\text{–}300$ vláken).\n- **Velký inervační poměr:** mohutné posturální a silové svaly — např. **zádové svaly**, *m. gastrocnemius* či *m. quadriceps femoris* (až **$1000\\text{–}2000$ vláken** na jediný motoneuron).\n\nSvalová vlákna jedné motorické jednotky netvoří kompaktní svazek, ale jsou ve svalu rozložena **difuzně** a prokládají se s vlákny jiných jednotek. Toto uspořádání umožňuje, aby při stálém mírném napětí pracovaly jen některé jednotky, zatímco ostatní odpočívají, a v aktivitě se plynule střídaly bez vzniku kmitů síly.",
+      "image": {
+        "src": "images/emg-motoricka-jednotka.svg",
+        "alt": "Schéma motorické jednotky a vzniku trifázického potenciálu MUAP",
+        "caption": "Obr. 1. Motorická jednotka (α-motoneuron, myelinizovaný axon, nervosvalové ploténky a difuzně rozložená svalová vlákna) a vznik trifázického MUAP sumací akčních potenciálů."
+      }
+    },
+    {
+      "id": "emg-seg-8",
+      "type": "segment",
+      "heading": "Potenciál motorické jednotky (MUAP) a interferenční křivka",
+      "body": "Protože akční potenciál jednoho motoneuronu aktivuje téměř současně všechna vlákna své motorické jednotky, snímá jehlová elektroda zavedená ve svalu výsledný **potenciál motorické jednotky (MUAP — Motor Unit Action Potential)**. MUAP představuje časoprostorovou sumaci akčních potenciálů jednotlivých svalových vláken v dosahu elektrody, filtrovanou prostředím tkáně (objemovým vodičem).\n\nU zdravého svalu má MUAP typický **bifázický až trifázický tvar** (dán přibližováním, průchodem a vzdalováním depolarizační vlny kolem snímací elektrody) a hodnotí se podle tří hlavních parametrů:\n\n- **Amplituda:** typicky **$0{,}1\\text{–}2\\,\\mathrm{mV}$** (odpovídá zejména hustotě a průměru vláken v těsné blízkosti hrotu jehly).\n- **Trvání:** typicky **$5\\text{–}15\\,\\mathrm{ms}$** (odráží celkový počet vláken a rozptyl jejich aktivačních časů v rámci celé MU).\n- **Počet fází:** počet průchodů základní linií plus jedna — fyziologicky **2 až 4 fáze**; potenciály s více než 4 fázemi se nazývají **polyfázické** (normálně $< 10\\text{–}15\\,\\%$ všech MUAP).\n\nS rostoucí svalovou silou se aktivuje stále více MU na vyšších frekvencích a jednotlivé MUAP se překrývají do souvislé **interferenční křivky**, v níž už jednotlivé jednotky nelze rozlišit. Pro kvantitativní hodnocení EMG je nejvhodnější **izometrická kontrakce**, kdy se nemění délka svalu ani poloha elektrod vůči vláknům."
+    },
+    {
+      "id": "emg-quiz-4",
+      "type": "quiz",
+      "question": "Jaký je typický rozdíl v inervačním poměru motorických jednotek mezi okohybnými svaly a velkými zádovými svaly?",
+      "options": [
+        "Okohybné svaly mají vysoký inervační poměr (tisíce vláken), aby zajistily rychlé sakadické pohyby.",
+        "Okohybné svaly mají malý inervační poměr (kolem 10 vláken), zatímco zádové svaly až 1000–2000 vláken.",
+        "Oba typy svalů mají shodný inervační poměr kolem 100 vláken, liší se pouze rychlostí vedení axonu.",
+        "Zádové svaly mají menší inervační poměr, protože musí udržovat jemné posturální napětí bez únavy."
+      ],
+      "correctIndex": 1,
+      "explanation": "Jemnost a přesnost pohybu vyžaduje malé motorické jednotky (okohybné svaly cca 5–10 vláken na jeden motoneuron), zatímco silové a posturální svaly (zádové, lýtkové) mají velké motorické jednotky s až 1000–2000 vlákny."
+    },
+    {
+      "id": "emg-seg-9",
+      "type": "segment",
+      "heading": "Regulace svalové síly: prostorová a časová sumace",
+      "body": "Centrální nervová soustava řídí velikost svalové síly kombinací dvou základních mechanismů:\n\n- **Prostorová sumace (rekrutace motorických jednotek):** postupné zapojování většího počtu MU. Probíhá zákonitě podle **Hennemanova principu velikosti** — při nízké síle se nejprve aktivují nejmenší (často hlouběji uložené) pomalé jednotky typu I (malé tělo motoneuronu, vysoký vstupní odpor, nízký práh, vysoká odolnost proti únavě). Teprve se vzrůstající požadovanou silou se postupně rekrutují větší a rychlejší jednotky (typ IIa, nakonec silné, rychle unavitelné jednotky typu IIb).\n- **Časová sumace (frekvenční modulace):** zvyšování frekvence palby již aktivních MU. Na izolovaný impulz reaguje sval jedním **záškubem**; při vyšší frekvenci se mechanické záškuby překrývají do **neúplného (zubatého) tetanu** a při dostatečně vysoké frekvenci (cca $30\\text{–}50\\,\\mathrm{Hz}$) splývají v hladkou maximální kontrakci — **úplný tetanus**.\n\nStejné svalové síly lze při izotonické kontrakci dosáhnout buď zapojením menšího počtu MU na vyšší frekvenci, nebo většího počtu MU na frekvenci nižší (počet aktivních MU a jejich frekvence AP vykazují při konstantní síle negativní korelaci). Vztah mezi mechanickou silou a lokální elektrickou aktivitou jedné MU proto nelze jednoduše linearizovat.",
+      "image": {
+        "src": "images/emg-gradace-sily.svg",
+        "alt": "Regulace svalové síly časovou a prostorovou sumací",
+        "caption": "Obr. 2. Gradace svalové síly: časová sumace (záškub → neúplný tetanus → úplný tetanus) vlevo a prostorová rekrutace MU dle Hennemanova principu velikosti vpravo."
+      }
+    },
+    {
+      "id": "emg-quiz-5",
+      "type": "quiz",
+      "question": "Co vyjadřuje **Hennemanův princip velikosti** při stupňování volní svalové kontrakce?",
+      "options": [
+        "Velké rychlé motorické jednotky se aktivují jako první, aby spolehlivě překonaly počáteční mechanickou setrvačnost svalu.",
+        "Pořadí aktivace motorických jednotek je čistě náhodné, aby bylo rovnoměrně rozloženo metabolické zatížení vláken.",
+        "Při nárůstu síly se nejprve rekrutují malé MU s nízkým prahem a postupně větší jednotky s vyšším prahem.",
+        "Maximální síla motorické jednotky je přímo úměrná délce svalového vlákna a nepřímo úměrná frekvenci stimulace."
+      ],
+      "correctIndex": 2,
+      "explanation": "Hennemanův princip velikosti říká, že rekrutace probíhá uspořádaně od nejmenších motoneuronů (které mají nejvyšší vstupní elektrický odpor a nejnižší excitační práh, pomalé jednotky typu I) směrem k největším rychlým jednotkám typu II."
+    },
+    {
+      "id": "emg-seg-10",
+      "type": "segment",
+      "heading": "Funkční dělení elektrod a povrchové EMG elektrody",
+      "body": "V každém EMG zapojení rozlišujeme tři funkční typy elektrod:\n\n- **Registrační elektrody:** snímají vlastní biopotenciál. **Aktivní elektroda** se umisťuje nad bříško zkoumaného svalu (motorický bod), **referenční elektroda** nad elektricky neaktivní místo (nejčastěji nad šlachu). Výsledný EMG signál je rozdílem napětí mezi aktivní a referenční elektrodou.\n- **Zemnící elektroda:** vždy povrchová, obvykle ve formě fixovatelné páskové elektrody, slouží k ustavení společného referenčního potenciálu a potlačení souhlasného rušení.\n- **Stimulační elektrody:** speciálně upravené povrchové (bipolární vidlice/plstěné) nebo jehlové elektrody pro přivedení proudového stimulu.\n\n**Povrchové elektrody (neinvazivní sEMG)** se využívají v kineziologii, ergonomii, rehabilitaci, reflexologii a při měření rychlosti vedení nervem (ENG). Patří mezi ně:\n\n- **Pasivní diskové $\\mathrm{Ag/AgCl}$ elektrody** s vodivým gelem (nízký polarizační potenciál a stabilní přechodová impedance), páskové multielektrody (**strip** — řada $\\mathrm{Ag/AgCl}$ elektrod s komůrkami pro gel) a 2D maticové pole (**grid** — matice Ag elektrod na ohebné podložce pro mapování svalu).\n- **Aktivní diferenciální elektrody (např. Bagnolli / Delsys):** obsahují dvě paralelní stříbrné lišty a **integrovaný předzesilovač přímo v pouzdře elektrody**; pracují i bez gelu a zásadně potlačují kapacitní a pohybové rušení přívodních kabelů."
+    },
+    {
+      "id": "emg-seg-11",
+      "type": "segment",
+      "heading": "Vpichové (jehlové) elektrody a prostorová selektivita",
+      "body": "Pro detailní klinickou diagnostiku jednotlivých MUAP a patologické klidové aktivity v hloubce svalu se používají **vpichové intramuskulární (jehlové) elektrody** (dnes z hygienických důvodů téměř výhradně jednorázové sterilní):\n\n- **Koncentrická (koaxiální) jehlová elektroda:** dutá ocelová kanyla slouží jako referenční elektroda a uvnitř ní je zafixován izolovaný tenký platinový či ocelový drátek (aktivní elektroda), obnažený na zkoseném eliptickém hrotu. Snímá poloměr cca $0{,}5\\text{–}1\\,\\mathrm{mm}$ a tvoří zlatý standard klinické EMG.\n- **Monopolární jehlová elektroda:** velmi tenká ocelová jehla potažená teflonovou izolací kromě kuželovité špičky; měří oproti samostatné povrchové referenční elektrodě. Je pro pacienta méně bolestivá, má však větší, sférický snímací objem a vyšší náchylnost k rušení.\n- **Bipolární jehlová elektroda:** obsahuje v duté kanyle dva vzájemně izolované aktivní vodiče (kanyla slouží jako stínění/zem). Má velmi malý snímací objem a vysokou prostorovou selektivitu.\n- **Single-Fiber elektroda (SFEMG):** speciální jehla s mikroskopickým bočním otvorem o průměru cca **$25\\,\\mu\\mathrm{m}$** (snímací poloměr $\\sim 300\\,\\mu\\mathrm{m}$), která dokáže selektivně izolovat akční potenciály **1 až 2 jednotlivých svalových vláken**.\n\nOproti povrchovým elektrodám (velký snímací objem, riziko přeslechů, útlum vysokých frekvencí kůží a tukem) nabízejí jehlové elektrody **vysokou prostorovou selektivitu** a široké frekvenční pásmo až do $10\\,\\mathrm{kHz}$, avšak za cenu invazivity a diskomfortu pacienta.",
+      "image": {
+        "src": "images/emg-elektrody.svg",
+        "alt": "Srovnání povrchových a jehlových elektrod pro EMG",
+        "caption": "Obr. 3. Konstrukce a snímací objem povrchových elektrod (pasivní Ag/AgCl a aktivní diferenciální Bagnolli/Delsys) a jehlových elektrod (koncentrická, monopolární, SFEMG)."
+      }
+    },
+    {
+      "id": "emg-quiz-6",
+      "type": "quiz",
+      "question": "Který typ EMG elektrody poskytuje nejvyšší prostorovou selektivitu umožňující záznam akčního potenciálu jediného svalového vlákna?",
+      "options": [
+        "Single-fiber (SFEMG) jehlová elektroda s bočním snímacím otvorem o průměru $25\\,\\mu\\mathrm{m}$.",
+        "Monopolární teflonem izolovaná jehlová elektroda měřená vůči vzdálené povrchové referenční elektrodě.",
+        "Povrchová maticová multielektroda (grid) se stříbrnými kuličkami uspořádanými na ohebné podložce.",
+        "Aktivní diferenciální povrchová elektroda typu Bagnolli se dvěma paralelními stříbrnými lištami."
+      ],
+      "correctIndex": 0,
+      "explanation": "SFEMG elektroda má boční otvor průměru jen kolem 25 μm (snímací poloměr ~300 μm), což jí dává extrémní prostorovou selektivitu nutnou k izolaci 1–2 svalových vláken a měření nervosvalového jitteru."
+    },
+    {
+      "id": "emg-quiz-7",
+      "type": "quiz",
+      "question": "Jaké je správné standardní umístění registračních elektrod při měření sumárního svalového akčního potenciálu (CMAP) a jakou výhodu přinášejí aktivní povrchové elektrody?",
+      "options": [
+        "Aktivní elektroda nad šlachu a referenční nad bříško svalu; aktivní elektrody eliminují nutnost galvanické izolace.",
+        "Obě registrační elektrody přímo na nervový kmen; aktivní elektrody rozšiřují pásmo povrchového EMG nad $10\\,\\mathrm{kHz}$.",
+        "Aktivní elektroda na kostní výstupek a referenční na bříško svalu; aktivní elektrody umožňují hlubokou stimulaci nervu.",
+        "Aktivní elektroda nad bříško svalu a referenční nad šlachu; integrovaný předzesilovač potlačuje rušení přívodních kabelů."
+      ],
+      "correctIndex": 3,
+      "explanation": "V zapojení belly–tendon je aktivní elektroda nad bříškem svalu a referenční nad elektricky tichou šlachou. Aktivní povrchové elektrody (např. Bagnolli/Delsys) mají předzesilovač přímo na kůži, čímž snižují výstupní impedanci a potlačují pohybové i síťové rušení kabelů."
+    },
+    {
+      "id": "emg-seg-12",
+      "type": "segment",
+      "heading": "Nativní jehlová EMG: klidová aktivita, MUAP a volní kontrakce",
+      "body": "Klasické **nativní (jehlové) EMG vyšetření** probíhá ve třech postupných krocích, přičemž lékař sleduje signál současně vizuálně na obrazovce i akusticky v reproduktoru:\n\n1. **Inzerční a klidová (spontánní) aktivita:** Zcela relaxovaný zdravý kosterní sval vykazuje po odeznění krátké mechanické inzerční aktivity při vpichu **elektrické ticho** (izoelektrická linie). Přítomnost patologické spontánní aktivity v klidu je zásadním diagnostickým nálezem:\n   - **Fibrilační potenciály** (krátké bifázické/trifázické špičky $1\\text{–}5\\,\\mathrm{ms}$, $20\\text{–}200\\,\\mu\\mathrm{V}$) a **pozitivní ostré vlny (PSW):** spontánní výboje jednotlivých denervovaných svalových vláken — typická známka **denervace** (axonální léze) nastupující 2–3 týdny po poškození nervu.\n   - **Fascikulace:** spontánní výboje celých motorických jednotek (viditelné i jako drobné záškuby pod kůží); vyskytují se u lézí motoneuronů (např. ALS), ale i benigně u zdravých osob.\n2. **Mírná volní kontrakce:** hodnotí se morfologie izolovaných **MUAP** (amplituda, trvání, polyfázie, stabilita) a prahová frekvence rekrutace.\n3. **Maximální volní kontrakce:** hodnotí se hustota a amplituda výsledné **interferenční křivky** (plná interference u zdravého svalu vs. prořídlá/redukovaná u neurogenních lézí)."
+    },
+    {
+      "id": "emg-seg-13",
+      "type": "segment",
+      "heading": "Elektroneurografie (ENG): rychlost vedení motorickým nervem (MCV)",
+      "body": "**Elektroneurografie (ENG)** neboli **kondukční studie (NCV — Nerve Conduction Velocity)** kvantitativně hodnotí funkční stav periferních nervů pomocí jejich elektrické stimulace. Při vyšetření **motorického nervu** se aplikuje **supramaximální elektrický stimul** (proud o cca $20\\text{–}30\\,\\%$ vyšší než proud nutný k aktivaci všech motorických axonů nervu) a povrchovými elektrodami nad cílovým svalem se snímá **sumární svalový akční potenciál (CMAP — Compound Muscle Action Potential)** o amplitudě v řádu několika $\\mathrm{mV}$.\n\nPokud bychom stimulovali pouze v jednom (distálním) bodě, zahrnovala by naměřená **distální motorická latence ($t_1$, DML)** kromě času vedení nervem také neznámé zpoždění na nervosvalové ploténce a depolarizaci svalového vlákna. Proto se nerv stimuluje postupně ve **dvou místech** — distálně ($S_1$, latence $t_1$) a proximálně ($S_2$, latence $t_2$) — ve změřené vzdálenosti $\\Delta s$:\n\n$$v = \\frac{\\Delta s}{t_2 - t_1}$$\n\nOdečtením obou latencí se zpoždění nervosvalového přenosu přesně vyruší. Fyziologická rychlost vedení motorických nervů je na horních končetinách přibližně **$50\\text{–}65\\,\\mathrm{m/s}$** a na dolních končetinách **$40\\text{–}55\\,\\mathrm{m/s}$**. Výrazné zpomalení $v$ a prodloužení DML svědčí pro **demyelinizační lézi** (např. syndrom karpálního tunelu), zatímco pokles amplitudy CMAP při zachované rychlosti pro **axonální lézi**.",
+      "image": {
+        "src": "images/emg-kondukcni-studie.svg",
+        "alt": "Princip měření rychlosti vedení motorickým nervem",
+        "caption": "Obr. 4. Princip motorické neurografie (MCV): distální (S₁) a proximální (S₂) stimulace nervu, záznam CMAP a výpočet rychlosti vedení v = Δs / (t₂ − t₁)."
+      }
+    },
+    {
+      "id": "emg-quiz-8",
+      "type": "quiz",
+      "question": "Proč je při stanovení rychlosti vedení motorickým nervem (MCV) nutné stimulovat nerv ve dvou různých bodech (distálním a proximálním)?",
+      "options": [
+        "Aby bylo možné dosáhnout supramaximální depolarizace všech rychlých i pomalých vláken nervu současně.",
+        "Aby se rozdílem latencí ($t_2 - t_1$) vyloučilo zpoždění nervosvalového přenosu na ploténce.",
+        "Aby se spolehlivě potlačil stimulační artefakt, který se při jednobodové stimulaci překrývá s CMAP.",
+        "Aby bylo možné oddělit rychlost vedení myelinizovaných motorických axonů od nemyelinizovaných vláken C."
+      ],
+      "correctIndex": 1,
+      "explanation": "Distální motorická latence $t_1$ obsahuje kromě vedení nervem i zpoždění na nervosvalové ploténce a čas excitace svalu. Rozdíl $t_2 - t_1$ odpovídá čisté době šíření akčního potenciálu úsekem nervu délky $\\Delta s$."
+    },
+    {
+      "id": "emg-seg-14",
+      "type": "segment",
+      "heading": "Senzitivní neurografie (SNAP) a pozdní odpovědi (F-vlna, H-reflex)",
+      "body": "Kromě motorických kondukčních studií tvoří klíčovou součást ENG vyšetření senzitivních nervů a pozdních odpovědí:\n\n- **Senzitivní neurografie (SCV) a SNAP:** snímá se přímo **senzitivní nervový akční potenciál (SNAP)** z nervového kmene (ortodromně — po fyziologickém směru, nebo antidromně — proti němu). Protože zde není zapojen sval ani ploténka, stačí pro výpočet rychlosti jediné místo stimulace ($v = s / t$). Amplituda SNAP je však řádově menší než u CMAP (pouze **$5\\text{–}50\\,\\mu\\mathrm{V}$**), takže přístroj musí pro zvýšení poměru signál/šum použít **synchronní zprůměrování** (desítek až stovek odpovědí).\n- **F-vlna (pozdní motorická odpověď):** vzniká při supramaximální stimulaci motorického nervu. Vzruch se šíří **antidromně** (zpětně) po motorickém axonu až k tělu $\\alpha$-motoneuronu v předním rohu míšním, malou část motoneuronů zpětně vybudí a vrací se **ortodromně** zpět do svalu (pozdní malá vlnka za CMAP). Jde o čistě motorickou dráhu bez synapse, která testuje proximální úseky nervu a míšní kořeny (např. u polyradikuloneuritid).\n- **H-reflex (Hoffmannův reflex):** elektrofyziologický ekvivalent monosynaptického šlachového reflexu (vyšetřuje se zejména na *n. tibialis* / *m. soleus*). Vyvolává se **submaximální** stimulací: vzruch běží aferentními vlákny **Ia** do míchy, přes jedinou synapsi aktivuje $\\alpha$-motoneuron a vrací se do svalu. Při zvýšení stimulu k supramaximální hodnotě H-reflex mizí (kolize s antidromní motorickou vlnou)."
+    },
+    {
+      "id": "emg-seg-15",
+      "type": "segment",
+      "heading": "Repetitivní nervová stimulace (RNS) a SFEMG u poruch ploténky",
+      "body": "Při podezření na poruchu nervosvalového přenosu (nejčastěji autoimunitní **myasthenia gravis** nebo Lambert–Eatonův myastenický syndrom) se provádějí specializované stimulační a jehlové testy:\n\n- **Repetitivní nervová stimulace (RNS):** periferní nerv se opakovaně stimuluje supramaximálními pulzy nízké frekvence (typicky **$3\\text{–}5\\,\\mathrm{Hz}$**, délka impulzu $0{,}5\\text{–}1{,}5\\,\\mathrm{ms}$, série 5–10 stimulů) a snímá se amplituda po sobě jdoucích CMAP. U zdravého jedince zůstává amplituda konstantní. U **myasthenia gravis** (kde jsou blokovány postsynaptické ACh receptory a bezpečnostní rezerva ploténky je snížena) klesá postupné uvolňování ACh a objevuje se patologický **dekrement** — pokles amplitudy 4. či 5. CMAP o více než **$10\\,\\%$** oproti první odpovědi.\n- **EMG jednoho svalového vlákna (SFEMG):** nejcitlivější metoda pro diagnostiku poruch nervosvalové ploténky. Speciální SFEMG jehlou se snímají akční potenciály dvojice svalových vláken patřících téže motorické jednotce a měří se **jitter** (kolísání časového intervalu mezi výboji obou vláken, normálně v řádu desítek mikrosekund). Zvýšený jitter nebo výpadky přenosu (**blocking**) odhalí poruchu ploténky i při negativní RNS."
+    },
+    {
+      "id": "emg-quiz-9",
+      "type": "quiz",
+      "question": "Jaký je zásadní fyziologický rozdíl mezi **F-vlnou** a **H-reflexem** při vyšetření pozdních odpovědí v ENG?",
+      "options": [
+        "F-vlna je čistě motorická antidromně-ortodromní odpověď bez synapse, zatímco H-reflex je monosynaptický reflex přes Ia aferentní vlákna.",
+        "F-vlna se vyvolává submaximální stimulací senzitivních vláken, zatímco H-reflex vyžaduje supramaximální stimulaci motorického nervu.",
+        "F-vlna slouží výhradně k hodnocení distálního karpálního tunelu, zatímco H-reflex testuje funkci nervosvalové ploténky.",
+        "F-vlna má amplitudu v řádu desítek milivoltů, zatímco H-reflex dosahuje pouze jednotek mikrovoltů a vyžaduje zprůměrování."
+      ],
+      "correctIndex": 0,
+      "explanation": "F-vlna vzniká antidromním šířením vzruchu po motorickém axonu k α-motoneuronu a zpět (čistě motorická cesta, vyvolaná supramaximálním stimulem). H-reflex je pravý monosynaptický reflex (Ia aferentace → míšní synapse → α-motoneuron), který se vyvolává submaximálním stimulem."
+    },
+    {
+      "id": "emg-quiz-10",
+      "type": "quiz",
+      "question": "Jaký elektromyografický nález je typický pro **myasthenia gravis** při nízkofrekvenční repetitivní nervové stimulaci ($3\\text{–}5\\,\\mathrm{Hz}$)?",
+      "options": [
+        "Postupný nárůst (inkrement) amplitudy CMAP o více než $100\\,\\%$ již během prvních tří stimulů série.",
+        "Výrazné prodloužení distální motorické latence při zcela neměnné amplitudě všech následných vln CMAP.",
+        "Patologický pokles (dekrement) amplitudy 4. až 5. CMAP o více než $10\\,\\%$ oproti první vlně.",
+        "Úplné vymizení sumárního potenciálu CMAP a jeho nahrazení trvalými fibrilačními potenciály v klidu."
+      ],
+      "correctIndex": 2,
+      "explanation": "U myasthenia gravis jsou poškozeny postsynaptické ACh receptory. Při nízkofrekvenční RNS (3–5 Hz) fyziologicky klesá množství uvolňovaného ACh, což při snížené bezpečnostní rezervě vyřazuje část svalových vláken a projeví se poklesem (dekrementem) amplitudy CMAP > 10 %."
+    },
+    {
+      "id": "emg-seg-16",
+      "type": "segment",
+      "heading": "Standardizace a normy pro EMG přístroje",
+      "body": "Protože elektromyograf je klinický diagnostický prostředek vyráběný velkým počtem výrobců a přicházející do přímého invazivního i elektrického kontaktu s pacientem, podléhá přísné technické a bezpečnostní standardizaci:\n\n- **ČSN EN 60601-1 (IEC 60601-1):** základní všeobecná norma pro bezpečnost a základní funkčnost všech zdravotnických elektrických přístrojů (třídy ochrany, příložné části typu BF/CF, unikající proudy).\n- **ČSN EN 60601-2-40 (IEC 60601-2-40):** zvláštní požadavky na základní bezpečnost a nezbytnou funkčnost **elektromyografů a vyhodnocovačů evokovaných potenciálů** (požadavky na izolaci stimulátoru, omezení energie/proudu, ochranu proti popáleninám a nekróze tkáně).\n- **ANSI / AAMI a FDA:** americké oborové a závazné regulační standardy pro zdravotnickou techniku.\n- **Projekt SENIAM (Surface EMG for Non-Invasive Assessment of Muscles):** klíčová evropská metodická doporučení pro neinvazivní povrchovou EMG — sjednocují tvar a velikost elektrod, mezilektrodovou vzdálenost (standardně $20\\,\\mathrm{mm}$), anatomickou lokalizaci na jednotlivých svalech i doporučené postupy zpracování signálu."
+    },
+    {
+      "id": "emg-seg-17",
+      "type": "segment",
+      "heading": "Technické parametry: frekvenční pásmo, filtry a dynamický rozsah",
+      "body": "EMG signál má ze všech běžných klinických biopotenciálů (ve srovnání s EKG či EEG) **nejširší frekvenční spektrum** i mimořádně široký **dynamický rozsah** amplitud. Přístroj proto musí pokrýt oba extrémy:\n\n- **Frekvenční pásmo:**\n  - **Jehlové EMG:** vyžaduje široké pásmo **$10\\text{–}10\\,000\\,\\mathrm{Hz}$** (přístroje standardně specifikují $0\\text{–}10\\,\\mathrm{kHz}$), aby věrně zachytily strmé náběžné hrany jednotlivých svalových vláken a SFEMG potenciálů.\n  - **Povrchové EMG (sEMG):** užitečné spektrum leží v pásmu **$20\\text{–}500\\,\\mathrm{Hz}$** (dominantní energie kolem $50\\text{–}150\\,\\mathrm{Hz}$), protože vrstva podkožního tuku a kůže působí jako přirozená **dolní propust**, která vysoké frekvence výrazně tlumí.\n- **Přepínatelné analogové/digitální filtry:** horní propust (**HP**) nastavitelná v krocích od **$0{,}05\\,\\mathrm{Hz}$ do $200\\,\\mathrm{Hz}$** (např. $0{,}05; 0{,}5; 1{,}5; 10; 20; 50; 100; 200\\,\\mathrm{Hz}$); dolní propust (**DP**) od **$20\\,\\mathrm{Hz}$ do $10\\,\\mathrm{kHz}$** (např. $20; 50; 100; 200\\,\\mathrm{Hz}; 1; 3; 5; 10\\,\\mathrm{kHz}$).\n- **Dynamický rozsah a citlivost:** od jednotek $\\mu\\mathrm{V}$ (SNAP, klidové fibrilace) přes $0{,}1\\text{–}1\\,\\mathrm{mV}$ (povrchové EMG) až po desítky $\\mathrm{mV}$ (velké CMAP). Citlivost bývá nastavitelná v krocích od **$5\\,\\mu\\mathrm{V/dílek}$ až po $10\\,\\mathrm{mV/dílek}$**.\n- **Kalibrační signál a počet kanálů:** standardní klinické přístroje mívají **2–4 kanály** (kineziologické i 8–16+) a interní kalibrační generátor (např. obdélníkový signál **$100\\,\\mu\\mathrm{V}_{\\mathrm{šš}}$, $2\\,\\mathrm{Hz}$**)."
+    },
+    {
+      "id": "emg-seg-18",
+      "type": "segment",
+      "heading": "Vstupní impedance, CMRR, šum, vzorkování a audio výstup",
+      "body": "Kvalitní záznam mikrovoltových EMG/ENG signálů bez zkreslení a rušení vyžaduje špičkové parametry vstupního zesilovače i digitalizace:\n\n- **Vstupní impedance:** extrémně vysoká, typicky **$\\ge 100\\text{–}200\\,\\mathrm{M}\\Omega$** (u jehlových elektrod s malou plochou hrotu dosahuje přechodová impedance desítek až stovek $\\mathrm{k}\\Omega$; vysoká vstupní impedance zesilovače zabraňuje úbytku signálu na děliči napětí a minimalizuje konverzi souhlasného rušení na diferenční).\n- **Činitel potlačení souhlasného signálu (CMRR):** musí převyšovat **$100\\text{–}110\\,\\mathrm{dB}$** (na frekvenci $50/60\\,\\mathrm{Hz}$), aby spolehlivě potlačil všudypřítomné síťové rušení.\n- **Vlastní šum zesilovače:** velmi nízký, typicky **$< 0{,}5\\,\\mu\\mathrm{V}$** (RMS) v celém pásmu $2\\,\\mathrm{Hz}\\text{–}10\\,\\mathrm{kHz}$, což je nezbytné pro detekci slabých SNAP a fibrilací.\n- **Vzorkovací frekvence ($f_s$):** podle Shannon–Nyquistova teorému ($f_s > 2 f_{\\max}$) musí A/D převodník pro pásmo do $10\\,\\mathrm{kHz}$ vzorkovat rychlostí alespoň **$20\\text{–}50\\,\\mathrm{kHz}$ na kanál** (pro sEMG s pásmem do $500\\,\\mathrm{Hz}$ postačuje $1\\text{–}2\\,\\mathrm{kHz}$).\n- **Akustická (audio) reprodukce signálu:** specifický rys klinických EMG přístrojů! Protože frekvenční spektrum EMG ($20\\,\\mathrm{Hz}\\text{–}10\\,\\mathrm{kHz}$) přímo odpovídá **slyšitelnému pásmu lidského ucha**, vede se zesílený signál do reproduktoru. Zkušený lékař sluchem okamžitě rozliší ostrý zvuk fibrilací („praskání deště na střeše“), klesající tón myotonických výbojů („střemhlavý bombardér“) i správnou blízkost hrotu jehly k aktivnímu svalovému vláknu."
+    },
+    {
+      "id": "emg-quiz-11",
+      "type": "quiz",
+      "question": "Proč vyžaduje klinický jehlový elektromyograf výrazně vyšší vzorkovací frekvenci ($20\\text{–}50\\,\\mathrm{kHz}$) než běžné povrchové EMG ($1\\text{–}2\\,\\mathrm{kHz}$)?",
+      "options": [
+        "Protože jehlové elektrody snímají mnohem vyšší amplitudy napětí a potřebují větší bitovou hloubku A/D převodníku.",
+        "Protože při jehlové EMG je nutné současně digitalizovat nosnou frekvenci elektrického stimulátoru nad $15\\,\\mathrm{kHz}$.",
+        "Protože jehlové EMG má nízký CMRR a vysoká vzorkovací frekvence je jedinou cestou k potlačení rušení $50\\,\\mathrm{Hz}$.",
+        "Protože jehlový signál má složky až do $10\\,\\mathrm{kHz}$, zatímco u sEMG tkáň tlumí pásmo nad $500\\,\\mathrm{Hz}$."
+      ],
+      "correctIndex": 3,
+      "explanation": "Podkožní tuk a kůže tlumí vysoké frekvence, takže povrchové EMG má pásmo cca 20–500 Hz (stačí $f_s \\approx 1\\text{–}2\\,\\mathrm{kHz}$). Jehlová elektroda leží přímo u vláken a snímá strmé děje až do $10\\,\\mathrm{kHz}$, což dle Nyquistova kritéria vyžaduje $f_s \\ge 20\\text{–}50\\,\\mathrm{kHz}$."
+    },
+    {
+      "id": "emg-seg-19",
+      "type": "segment",
+      "heading": "Elektrický stimulátor: proudový vs. napěťový zdroj a parametry",
+      "body": "Elektrický stimulátor je klíčovou součástí EMG/ENG systémů pro vyvolání reprodukovatelných nervových a svalových odpovědí. Z elektrotechnického hlediska existují dvě koncepce, přičemž v moderní klinické praxi jasně převládá zdroj konstantního proudu:\n\n- **Proudový stimulátor (konstantní proud):** výstupní obvod udržuje nastavenou velikost proudu $I$ nezávisle na kolísání přechodové impedance mezi elektrodou a kůží (až do meze poddajnosti zdroje, např. $200\\text{–}400\\,\\mathrm{V}$). Protože excitace nervu je dána hustotou procházejícího proudu a dodaným nábojem, zajišťuje proudový zdroj **vysokou reprodukovatelnost** stimulace.\n- **Napěťový stimulátor (konstantní napětí):** udržuje pevné napětí $U$, takže výsledný proud $I = U/Z$ silně kolísá při vysychání gelu, pocení či pohybu elektrody; dnes se používá spíše výjimečně.\n\n**Standardní technické požadavky na stimulátor (dle přednášek a ČSN EN 60601-2-40):**\n\n- **Konstantní proudový výstup:** nastavitelný typicky v rozsahu **$0\\text{–}50\\,\\mathrm{mA}$** (u některých klinických přístrojů až $100\\,\\mathrm{mA}$ pro hluboké či postižené nervy).\n- **Doba trvání stimulu:** nastavitelná v širokém rozsahu **$0{,}05\\,\\mathrm{ms}$ až $1\\,\\mathrm{s}$** (v běžné ENG praxi nejčastěji $0{,}1\\text{–}1\\,\\mathrm{ms}$).\n- **Frekvence opakování:** nastavitelná od **$1$ do $100\\,\\mathrm{Hz}$**, včetně možnosti generovat **dvojstimuly** (paired pulses) a složitější programovatelné sekvence.\n- **Galvanická izolace:** výstupní svorky stimulátoru musí být přísně **odděleny (izolovány) od země**, aby stimulační proud protékal výhradně mezi katodou a anodou stimulátoru, nikoli přes zemnící elektrodu pacienta."
+    },
+    {
+      "id": "emg-seg-20",
+      "type": "segment",
+      "heading": "Bezpečnostní a specifické požadavky dle ČSN EN 60601-2-40",
+      "body": "Vzhledem k přímému zavádění proudů do pacienta a použití invazivních jehlových elektrod ukládá norma **ČSN EN 60601-2-40** řadu specifických bezpečnostních pravidel:\n\n- **Oddělení příložné části stimulátoru:** brání vzniku nežádoucích proudových cest přes tělo pacienta (včetně hrudníku) v důsledku parazitní kapacity nebo vodivého spojení se zemí.\n- **Ochrana proti stejnosměrné (DC) složce:** jakákoli nenulová stejnosměrná složka stimulační vlny musí být výrobcem explicitně deklarována, protože průchod DC proudu tkání vyvolává elektrolytické změny a riziko chemické **nekrózy tkáně**.\n- **Proudová hustota a rozměry elektrod:** nadměrná proudová hustota, vyschlý gel nebo nevhodná aplikace elektrod mohou způsobit **kožní reakce až elektrické popáleniny**.\n- **Bezpečné ovládání amplitudy:** malý přírůstek proudu může být pro pacienta bolestivý či nebezpečný — ovladač musí umožňovat plynulé nebo jemné krokové nastavení a při zapnutí/minimu zaručovat bezpečnou nízkou výstupní úroveň.\n- **Ochrana nezapojených elektrod:** konstrukce konektorů (tzv. touch-proof konektory) musí bránit dotyku nepoužívaných elektrod připojených k pacientskému obvodu s jinými vodivými předměty.\n- **Sterilizace a provoz:** jehlové elektrody musí být sterilní (standardně **jednorázové**, aby se vyloučil přenos infekcí a prionů) a přístroj musí být dimenzován pro **trvalý provoz** (vyšetření jednoho pacienta trvá až hodinu a přístroj ihned pokračuje s dalším)."
+    },
+    {
+      "id": "emg-seg-21",
+      "type": "segment",
+      "heading": "Riziko rušení implantovaných kardiostimulátorů a ICD",
+      "body": "Zvláště kritickým bezpečnostním rizikem při stimulačním EMG/ENG vyšetření je **elektromagnetická a proudová interference s aktivními implantabilními zdravotnickými prostředky** — zejména s **kardiostimulátory (PM)** a **implantabilními kardiovertery-defibrilátory (ICD)**.\n\nElektrické stimulační pulzy aplikované na povrch těla se tkání šíří jako objemové proudy a mohou být zachyceny snímacími elektrodami implantátu v srdci, což hrozí dvěma závažnými následky:\n\n- **Inhibice kardiostimulátoru:** přístroj mylně vyhodnotí stimulační pulzy jako vlastní srdeční aktivitu a zastaví životně nutnou stimulaci (riziko asystolie u pacientů závislých na stimulaci).\n- **Falešná detekce tachykardie u ICD:** série repetitivních stimulačních pulzů může být interpretována jako komorová fibrilace či tachykardie a spustit **neadekvátní defibrilační výboj**.\n\n**Preventivní opatření:** před vyšetřením je povinná cílená anamnéza implantátů; stimulace v oblasti hrudníku, krku, brachiálního plexu či v těsné blízkosti kapsy a elektrod implantátu je kontraindikována (nebo možná jen za kardiologické kontroly a monitorace EKG). Při bezpečné distální stimulaci na končetinách se používá **bipolární stimulace s malou mezilektrodovou vzdáleností**, minimální nutný proud a zemnící elektroda se umisťuje tak, aby proudová cesta nikdy neprocházela hrudníkem."
+    },
+    {
+      "id": "emg-quiz-12",
+      "type": "quiz",
+      "question": "Proč se v moderních klinických EMG/ENG přístrojích upřednostňuje **proudový stimulátor** (zdroj konstantního proudu) před napěťovým stimulátorem?",
+      "options": [
+        "Protože proudový stimulátor pracuje s nulovým napětím na elektrodách, čímž zcela vylučuje riziko kožních popálenin.",
+        "Protože udržuje konstantní stimulační proud nezávisle na změnách přechodové impedance mezi elektrodou a kůží.",
+        "Protože nevyžaduje galvanické oddělení výstupu od sítě a umožňuje přímé propojení se zemnící elektrodou.",
+        "Protože automaticky odstraňuje stimulační artefakt bez nutnosti používat synchronizované blokování zesilovače."
+      ],
+      "correctIndex": 1,
+      "explanation": "Excitace nervového vlákna závisí na proudové hustotě a předaném náboji. Proudový stimulátor kompenzuje změny kožní impedance (vysychání gelu, tlak elektrody) úpravou výstupního napětí a zaručuje reprodukovatelný stimul."
+    },
+    {
+      "id": "emg-quiz-13",
+      "type": "quiz",
+      "question": "Jaké konkrétní biologické riziko je důvodem, proč norma ČSN EN 60601-2-40 vyžaduje deklaraci jakékoli **stejnosměrné (DC) složky** výstupní vlny stimulátoru?",
+      "options": [
+        "Elektrolytické procesy pod elektrodami vyvolané stejnosměrným proudem mohou způsobit chemickou nekrózu tkáně.",
+        "Stejnosměrná složka způsobuje trvalou synchronizaci motorických jednotek a vyvolává patologický úplný tetanus.",
+        "Stejnosměrný proud výrazně zvyšuje rychlost vedení myelinizovaných axonů a zkresluje měření MCV.",
+        "Stejnosměrná složka trvale snižuje vstupní impedanci diferenciálního zesilovače pod hranici $100\\,\\mathrm{M}\\Omega$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Průchod stejnosměrného (DC) proudu biologickou tkání vyvolává elektrolýzu a změny pH v okolí elektrod, což může vést k vážnému chemickému poškození a nekróze tkáně. Proto se v praxi upřednostňují krátké bifázické či nábojově vyvážené pulzy."
+    },
+    {
+      "id": "emg-seg-22",
+      "type": "segment",
+      "heading": "Blokové schéma EMG přístroje (snímací řetězec)",
+      "body": "Moderní vícekanálový elektromyograf se skládá ze dvou úzce synchronizovaných subsystémů — **snímacího (registračního) řetězce** a **elektrického stimulátoru**. Snímací řetězec pro každý kanál typicky zahrnuje:\n\n1. **Příložnou část a vstupní přepínač funkcí:** připojení aktivní, referenční a zemnící elektrody, ochranné obvody proti přepětí a vstup pro **kalibrační zdroj napětí** ($100\\,\\mu\\mathrm{V}_{\\mathrm{šš}}, 2\\,\\mathrm{Hz}$).\n2. **Vstupní diferenciální předzesilovač:** umístěn co nejblíže pacientovi (často v odděleném pacientském předzesilovacím boxu — *headboxu*), zajišťuje vysokou vstupní impedanci ($> 200\\,\\mathrm{M}\\Omega$), vysoký CMRR ($> 110\\,\\mathrm{dB}$) a minimální šum.\n3. **Galvanická izolace (BF/CF):** optické nebo transformátorové oddělení pacientské plovoucí části od zbytku přístroje a síťového napájení.\n4. **Filtry HP a DP + útlumový člen / zesilovač s nastavitelným ziskem:** analogové omezení pásma (potlačení DC posunu, pohybových artefaktů a antialiasing před digitalizací) a nastavení citlivosti ($5\\,\\mu\\mathrm{V}$ až $10\\,\\mathrm{mV/dílek}$).\n5. **A/D převodník a řídicí/zpracovávací jednotka (DSP/PC):** rychlé vzorkování ($20\\text{–}50\\,\\mathrm{kHz}$), digitální filtrace, synchronní průměrování (pro SNAP a EP), automatická analýza MUAP/CMAP, zobrazení na monitoru a tisk (termotiskárna / inkoustová tiskárna).\n6. **Akustický výstup:** paralelní audio zesilovač s regulací hlasitosti a reproduktorem pro poslech EMG signálu v reálném čase.",
+      "image": {
+        "src": "images/emg-blokove-schema.svg",
+        "alt": "Kompletní blokové schéma EMG přístroje a izolovaného elektrického stimulátoru",
+        "caption": "Obr. 5. Blokové schéma elektromyografu: snímací řetězec s galvanickou izolací a akustickým výstupem (nahoře) a synchronizovaný izolovaný elektrický stimulátor s blokováním artefaktu (dole)."
+      }
+    },
+    {
+      "id": "emg-seg-23",
+      "type": "segment",
+      "heading": "Blokové schéma elektrického stimulátoru, triggerování a potlačení artefaktu",
+      "body": "Druhým pilířem přístroje je **elektrický stimulátor**, jehož bloková struktura zajišťuje přesné časování, tvarování a bezpečnost stimulu:\n\n- **Pulzní generátor s nastavitelnou frekvencí ($1\\text{–}100\\,\\mathrm{Hz}$):** řídí opakovací kmitočet, jednorázové spouštění i generování dvojstimulů.\n- **Monostabilní klopný obvod (MKO) s nastavitelnou šířkou pulzu:** přesně vymezuje dobu trvání stimulačního impulzu ($0{,}05\\,\\mathrm{ms}$ až $1\\,\\mathrm{s}$).\n- **Výstupní zesilovač s nastavitelným zesílením (proudový regulátor):** nastavuje výslednou amplitudu proudu ($0\\text{–}50\\,\\mathrm{mA}$) od bezpečného minima.\n- **Izolační obvod:** galvanicky odděluje výstupní stimulační elektrody od země i od napájení přístroje.\n\n**Synchronizace (triggerování) a potlačení stimulačního artefaktu:** Řídicí jednotka synchronizuje spuštění stimulu se začátkem časové základny záznamu (trigger), aby bylo možné přesně měřit latence ($t_1, t_2$) a zprůměrovávat slabé odpovědi (SNAP). Protože silný stimulační pulz (řádově desítky $\\mathrm{mA}$) se objemovým vodičem tkáně přenáší i na registrační elektrody a zahltil by citlivý vstupní zesilovač (**stimulační artefakt**), využívá se **blokovací obvod (blanking / sample-and-hold)** — během trvání stimulu na zlomek milisekundy odpojí nebo uzemní vstup zesilovače, aby nedošlo k jeho saturaci a dlouhému zotavování."
+    },
+    {
+      "id": "emg-quiz-14",
+      "type": "quiz",
+      "question": "Jakou funkci plní v blokovém uspořádání EMG přístroje **blokovací obvod (blanking)** synchronizovaný s elektrickým stimulátorem?",
+      "options": [
+        "Zvyšuje výstupní napětí stimulátoru při náhlém poklesu přechodové impedance pokožky pod elektrodou.",
+        "Převádí analogový výstupní signál snímacího řetězce na akustický signál pro poslechový reproduktor.",
+        "Dočasně odpojuje či blokuje zesilovač během stimulačního pulzu, aby zabránil jeho saturaci artefaktem.",
+        "Nastavuje přesnou šířku stimulačního impulzu v rozsahu $0{,}05\\,\\mathrm{ms}$ až $1\\,\\mathrm{s}$ místo monostabilního obvodu."
+      ],
+      "correctIndex": 2,
+      "explanation": "Stimulační pulz má o několik řádů vyšší napětí než snímané biopotenciály a bez ochrany by saturoval vstupní zesilovač (vznikl by dlouhý stimulační artefakt). Blanking během krátkého trvání stimulu dočasně zablokuje vstupní cestu zesilovače."
+    },
+    {
+      "id": "emg-seg-24",
+      "type": "segment",
+      "heading": "Nejčastější artefakty v EMG a metody jejich potlačení",
+      "body": "Protože EMG pracuje s velmi slabými napětími v širokém frekvenčním pásmu, je záznam citlivý na řadu rušivých vlivů, které musí obsluha i konstrukce přístroje cíleně potlačovat:\n\n- **Síťové rušení ($50\\,\\mathrm{Hz}$ a jeho harmonické):** vzniká kapacitní a indukční vazbou ze silnoproudých rozvodů. Potlačuje se vysokým CMRR ($> 110\\,\\mathrm{dB}$), důkladnou přípravou kůže (nízké a především **symetrické impedance** obou registračních elektrod), kvalitním uzemněním pacienta, stíněnými/kroucenými kabely a aktivními elektrodami. Úzkopásmový zádržný (**notch**) filtr $50\\,\\mathrm{Hz}$ se používá jen nouzově, protože odstraňuje i významnou část užitečného spektra povrchového EMG.\n- **Pohybové artefakty ($< 10\\text{–}20\\,\\mathrm{Hz}$):** způsobené pohybem kabelů a mechanickým posunem rozhraní elektroda–gel–kůže. Omezují se mechanickou fixací kabelů, aktivními elektrodami a nastavením horní propusti (HP) na $10\\text{–}20\\,\\mathrm{Hz}$.\n- **EKG artefakt:** u svalů trupu a pletence horní končetiny proniká do záznamu mnohem silnější signál srdce; odstraňuje se adaptivní filtrací, šablonovým odečítáním nebo zvýšením HP filtru (za cenu částečné ztráty nízkých složek).\n- **Přeslechy (crosstalk):** u povrchového EMG může elektroda snímat aktivitu sousedních svalů; omezuje se zmenšením velikosti elektrod, dodržením malé mezilektrodové vzdálenosti ($20\\,\\mathrm{mm}$ dle SENIAM) a použitím dvojité diferenciace."
+    },
+    {
+      "id": "emg-seg-25",
+      "type": "segment",
+      "heading": "Zpracování povrchového EMG (sEMG) v časové oblasti",
+      "body": "Surový signál povrchového EMG má stochastický (náhodný) charakter a symetricky kmitá kolem nuly (jeho prostý časový průměr je přibližně nulový). Pro kvantitativní vyjádření míry svalové aktivace v kineziologii, rehabilitaci či biomechanice se proto v časové oblasti provádí řada úprav:\n\n- **Celovlnné usměrnění (full-wave rectification):** převod všech záporných hodnot signálu $x(t)$ na kladné pomocí absolutní hodnoty $|x(t)|$, čímž získáme nenulovou střední hodnotu.\n- **Lineární obálka (linear envelope):** průchod usměrněného signálu dolní propustí s nízkým mezním kmitočtem (typicky $3\\text{–}10\\,\\mathrm{Hz}$), která vyhladí rychlé kmity a vytvoří hladkou křivku sledující časový průběh svalového zapojení.\n- **Efektivní hodnota (RMS — Root Mean Square):** nejpoužívanější kvantitativní ukazatel okamžitého výkonu EMG signálu v klouzavém časovém okně o $N$ vzorcích:\n\n$$\\mathrm{RMS} = \\sqrt{\\frac{1}{N} \\sum_{i=1}^{N} x_i^2}$$\n\n- **Integrované EMG (iEMG):** plocha pod křivkou usměrněného signálu za zvolený časový interval ($\\int |x(t)|\\,\\mathrm{d}t$).\n\nProtože absolutní amplituda sEMG silně závisí na tloušťce podkožního tuku, odporu kůže a přesné poloze elektrod, je pro srovnání mezi svaly či pacienty nutná **normalizace** — nejčastěji vyjádřením jako procento aktivity při **maximální volní izometrické kontrakci ($\\%\\,\\mathrm{MVC}$)**."
+    },
+    {
+      "id": "emg-seg-26",
+      "type": "segment",
+      "heading": "Spektrální analýza sEMG a hodnocení svalové únavy",
+      "body": "Kromě časové oblasti poskytuje cennou fyziologickou informaci **spektrální analýza** povrchového EMG pomocí rychlé Fourierovy transformace (**FFT**), ze které se vypočte výkonová spektrální hustota (**PSD**, $P(f)$). Hlavními spektrálními deskriptory jsou:\n\n- **Mediánová frekvence ($f_{\\mathrm{med}}$):** frekvence, která dělí celkovou plochu pod křivkou výkonového spektra na dvě přesně stejné poloviny:\n\n$$\\int_{0}^{f_{\\mathrm{med}}} P(f)\\,\\mathrm{d}f = \\int_{f_{\\mathrm{med}}}^{\\infty} P(f)\\,\\mathrm{d}f = \\frac{1}{2} \\int_{0}^{\\infty} P(f)\\,\\mathrm{d}f$$\n\n- **Průměrná (střední) frekvence ($f_{\\mathrm{mean}}$):** těžiště výkonového spektra. Mediánová frekvence $f_{\\mathrm{med}}$ se v praxi upřednostňuje, protože je méně citlivá na vysokofrekvenční šum.\n\n**Elektromyografické projevy lokalizované svalové únavy:** Při delší udržované izometrické kontrakci dochází v důsledku metabolických změn (akumulace laktátu a iontů $\\mathrm{H}^+$, pokles intracelulárního pH) ke **zpomalení rychlosti vedení akčních potenciálů po svalových vláknech** (MFCV) a ke zvýšené synchronizaci motorických jednotek. Na sEMG spektru se únava spolehlivě projeví **kompresí a posunem výkonového spektra k nižším frekvencím** — tedy měřitelným **poklesem mediánové frekvence $f_{\\mathrm{med}}$** — při současném **nárůstu amplitudy (RMS)** v důsledku rekrutace dalších MU pro udržení konstantní síly."
+    },
+    {
+      "id": "emg-quiz-15",
+      "type": "quiz",
+      "question": "Jak se v signálu povrchového EMG (sEMG) typicky projeví nastupující **lokalizovaná svalová únava** při udržované izometrické kontrakci konstantní silou?",
+      "options": [
+        "Posunem výkonového spektra k vyšším frekvencím (nárůst $f_{\\mathrm{med}}$) a výrazným poklesem hodnoty RMS.",
+        "Posunem výkonového spektra k nižším frekvencím (pokles $f_{\\mathrm{med}}$) a současným nárůstem hodnoty RMS.",
+        "Úplným vymizením složek pod $100\\,\\mathrm{Hz}$ při konstantní efektivní hodnotě RMS a nulovém iEMG.",
+        "Poklesem efektivní hodnoty RMS k nule bez jakéhokoli vlivu na rozložení výkonového spektra signálu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Při svalové únavě se v důsledku akumulace metabolitů (laktát, $\\mathrm{H}^+$) zpomaluje vedení akčního potenciálu po svalových vláknech, což posouvá výkonové spektrum k nižším frekvencím (klesá mediánová frekvence $f_{\\mathrm{med}}$). Pro udržení síly se zároveň rekrutují další MU, takže roste RMS."
+    },
+    {
+      "id": "emg-seg-27",
+      "type": "segment",
+      "heading": "Základní klinická diferenciace: myogenní vs. neurogenní léze",
+      "body": "Jedním z nejdůležitějších klinických úkolů jehlové elektromyografie je rozlišení mezi primárním postižením samotného svalu (**myogenní léze**) a postižením periferního nervu či motoneuronu (**neurogenní léze**):\n\n- **Myogenní léze (myopatie, svalové dystrofie, myozitidy):** dochází k náhodnému úbytku a atrofii jednotlivých svalových vláken uvnitř jinak zachovaných motorických jednotek.\n  - **Klid:** většinou bez spontánní aktivity (výjimkou jsou zánětlivé myozitidy).\n  - **Morfologie MUAP:** **krátké trvání, nízká amplituda a zvýšená polyfázie** (méně vláken v MU generuje slabší, roztříštěný potenciál).\n  - **Rekrutace a interference:** **časná (předčasná) rekrutace** — již při velmi malé síle musí pacient zapojit velké množství oslabených MU; interferenční křivka je **plná (hustá), ale s nízkou amplitudou**.\n- **Neurogenní léze (poškození motoneuronu, kořene nebo periferního axonu):** zanikají celé motorické jednotky a přežívající sousední axony postupně kolaterálně reinervují osiřelá vlákna.\n  - **Klid:** přítomnost **patologické spontánní aktivity** (fibrilační potenciály, pozitivní ostré vlny, případně fascikulace).\n  - **Morfologie MUAP (v chronické fázi):** **dlouhé trvání, vysoká amplituda a polyfázie** (zvětšené, reinervované MU).\n  - **Rekrutace a interference:** **redukovaná (prořídlá) interferenční křivka** při maximálním úsilí (zbylo méně funkčních MU, které pálí vysokou frekvencí)."
+    },
+    {
+      "id": "emg-seg-28",
+      "type": "segment",
+      "heading": "Závěrečné zkouškové shrnutí: klíčové hodnoty a principy",
+      "body": "Pro úspěšné zvládnutí ústní či písemné zkoušky z předmětu LPZ I si upevněte klíčové souvislosti a číselné orientační hodnoty:\n\n- **Biofyzikální základy:** klidový membránový potenciál svalů $-70$ až $-90\\,\\mathrm{mV}$ (neuronů $-60$ až $-75\\,\\mathrm{mV}$), popis pomocí **GHK rovnice** (v klidu dominuje $P_{\\mathrm{K}}$, při AP strmě roste $P_{\\mathrm{Na}}$). Saltatorní vedení myelinizovanými axony $30\\text{–}120\\,\\mathrm{m/s}$ vs. nemyelinizovanými $0{,}5\\text{–}2\\,\\mathrm{m/s}$.\n- **Motorická jednotka a MUAP:** inervační poměr ~10 (okohybné svaly) až ~2000 (zádové svaly); MUAP trifázický, $0{,}1\\text{–}2\\,\\mathrm{mV}$, $5\\text{–}15\\,\\mathrm{ms}$; gradace síly kombinací **Hennemanova principu velikosti** a **frekvenční modulace** (záškub $\\to$ neúplný $\\to$ úplný tetanus).\n- **Elektrody a modality:** povrchové (neinvazivní, Ag/AgCl, aktivní Bagnolli/Delsys, $20\\text{–}500\\,\\mathrm{Hz}$) vs. jehlové (koncentrická, monopolární, bipolární, SFEMG $\\varnothing\\,25\\,\\mu\\mathrm{m}$, $10\\,\\mathrm{Hz}\\text{–}10\\,\\mathrm{kHz}$). ENG: motorická rychlost $v = \\Delta s / (t_2 - t_1)$ z CMAP, senzitivní SNAP (řád $\\mu\\mathrm{V}$, průměrování), F-vlna (motorická) vs. H-reflex (monosynaptický), RNS ($3\\text{–}5\\,\\mathrm{Hz}$, dekrement $> 10\\,\\%$ u myasthenia gravis).\n- **Přístroj a bezpečnost (ČSN EN 60601-2-40):** vstupní impedance $\\ge 200\\,\\mathrm{M}\\Omega$, **CMRR $> 110\\,\\mathrm{dB}$**, šum $< 0{,}5\\,\\mu\\mathrm{V}$, vzorkování $20\\text{–}50\\,\\mathrm{kHz}$, **audio výstup**. Proudový stimulátor $0\\text{–}50\\,\\mathrm{mA}$, $0{,}05\\,\\mathrm{ms}\\text{–}1\\,\\mathrm{s}$, $1\\text{–}100\\,\\mathrm{Hz}$, galvanicky izolovaný, **blanking** proti stimulačnímu artefaktu; pozor na **DC složku** (nekróza) a **kardiostimulátory / ICD**."
+    },
+    {
+      "id": "emg-quiz-16",
+      "type": "quiz",
+      "question": "Která kombinace nálezů při jehlové elektromyografii jednoznačně svědčí pro **chronickou neurogenní lézi** (na rozdíl od myopatie)?",
+      "options": [
+        "Krátké, nízkoamplitudové polyfázické MUAP, časná rekrutace a hustá interferenční křivka malé amplitudy.",
+        "Elektrické ticho v klidu, normální trifázické MUAP a výrazný pokles mediánové frekvence bez fibrilací.",
+        "Krátké monofázické potenciály při mírné kontrakci a okamžitý dekrement CMAP při frekvenci $3\\,\\mathrm{Hz}$.",
+        "Klidové fibrilace, dlouhé vysokoamplitudové polyfázické MUAP a prořídlá (redukovaná) interferenční křivka."
+      ],
+      "correctIndex": 3,
+      "explanation": "Chronická neurogenní léze kombinuje známky denervace v klidu (fibrilace, pozitivní ostré vlny), velké přestavěné reinervované MUAP (dlouhé, vysokoamplitudové, polyfázické) a redukovanou interferenční křivku kvůli úbytku celých motorických jednotek."
+    }
+  ]
+}

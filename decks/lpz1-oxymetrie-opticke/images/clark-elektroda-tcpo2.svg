@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 385" width="720" height="385">
+  <defs>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+    <marker id="arrGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#556B4D" />
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="385" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="383" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Transkutánní oxymetrie (tcPO₂): Clarkova polarografická elektroda</text>
+
+  <!-- ==================== LEFT: CROSS SECTION OF SENSOR ==================== -->
+  <rect x="18" y="40" width="430" height="328" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="233" y="59" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#3A5A78">Průřez transkutánním tcPO₂ senzorem na kůži</text>
+
+  <!-- Polarizing voltage & Ammeter circuit at top -->
+  <rect x="148" y="70" width="74" height="26" rx="4" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.3" />
+  <text x="185" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="8.6" font-weight="700" fill="#1D1A16">−0,6 až −0,8 V</text>
+
+  <circle cx="272" cy="83" r="14" fill="#FBF9F4" stroke="#556B4D" stroke-width="1.5" />
+  <text x="272" y="87" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#556B4D">nA</text>
+  <line x1="222" y1="83" x2="258" y2="83" stroke="#1D1A16" stroke-width="1.4" />
+
+  <!-- Wires down to cathode and anode -->
+  <path d="M 148 83 L 130 83 L 130 112 L 210 112 L 210 124" fill="none" stroke="#1D1A16" stroke-width="1.4" />
+  <path d="M 286 83 L 304 83 L 304 124" fill="none" stroke="#1D1A16" stroke-width="1.4" />
+
+  <!-- Sensor Housing (outer shell) -->
+  <rect x="114" y="108" width="238" height="122" rx="10" fill="#EFEAE0" stroke="#1D1A16" stroke-width="1.6" />
+
+  <!-- Electrolyte Chamber inside housing -->
+  <rect x="136" y="124" width="194" height="92" rx="5" fill="#3A5A78" fill-opacity="0.14" stroke="#3A5A78" stroke-width="1" />
+  <text x="144" y="140" font-family="Georgia, serif" font-size="8" font-weight="700" fill="#3A5A78">Elektrolyt (KCl)</text>
+
+  <!-- Glass insulator & Pt Cathode in center -->
+  <rect x="196" y="124" width="28" height="86" fill="#FBF9F4" stroke="#787063" stroke-width="1" />
+  <rect x="206" y="124" width="8" height="92" fill="#1D1A16" />
+  <text x="210" y="119" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#1D1A16">Pt katoda (−)</text>
+
+  <!-- Ag/AgCl Reference Anode Ring -->
+  <rect x="284" y="124" width="24" height="72" rx="2" fill="#9A6B2F" fill-opacity="0.75" stroke="#1D1A16" stroke-width="1" />
+  <text x="314" y="119" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#9A6B2F">Ag/AgCl anoda (+)</text>
+
+  <!-- Heating Element Ring + Thermistor (43-45 °C) -->
+  <rect x="120" y="176" width="16" height="44" rx="2" fill="#8D4B3F" />
+  <rect x="330" y="176" width="16" height="44" rx="2" fill="#8D4B3F" />
+  <text x="72" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="8.4" font-weight="700" fill="#8D4B3F">Topný prstenec</text>
+  <text x="72" y="208" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#8D4B3F">(43–45 °C)</text>
+  <line x1="106" y1="198" x2="119" y2="198" stroke="#8D4B3F" stroke-width="1.2" marker-end="url(#arrRed)" />
+
+  <!-- Gas-permeable membrane (Teflon / Polypropylene) -->
+  <rect x="124" y="220" width="218" height="10" fill="#556B4D" fill-opacity="0.6" stroke="#556B4D" stroke-width="1.2" />
+  <text x="392" y="228" text-anchor="middle" font-family="Georgia, serif" font-size="7.8" font-weight="700" fill="#556B4D">O₂ membrána</text>
+  <line x1="358" y1="225" x2="344" y2="225" stroke="#556B4D" stroke-width="1.1" />
+
+  <!-- Contact gel / Adhesive ring -->
+  <rect x="86" y="230" width="294" height="8" fill="#D4CEC0" stroke="#787063" stroke-width="0.8" />
+
+  <!-- Skin Layers: Epidermis & Dermis -->
+  <rect x="32" y="238" width="402" height="28" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="42" y="255" font-family="Georgia, serif" font-size="8.4" font-weight="700" fill="#5A5449">Epidermis (stratum corneum)</text>
+
+  <rect x="32" y="266" width="402" height="88" rx="4" fill="#8D4B3F" fill-opacity="0.14" stroke="#8D4B3F" stroke-width="1" />
+  <text x="42" y="284" font-family="Georgia, serif" font-size="8.8" font-weight="700" fill="#8D4B3F">Dermis — tepelně arterializované kapiláry</text>
+
+  <!-- Dilated Capillary Loops -->
+  <path d="M 110 342 C 110 294, 152 294, 152 342" fill="none" stroke="#8D4B3F" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M 182 342 C 182 290, 236 290, 236 342" fill="none" stroke="#8D4B3F" stroke-width="5" stroke-linecap="round" />
+  <path d="M 268 342 C 268 294, 316 294, 316 342" fill="none" stroke="#8D4B3F" stroke-width="4.5" stroke-linecap="round" />
+  <text x="233" y="348" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A5449">Vazodilatace teplem → kožní pO₂ se blíží arteriálnímu PaO₂</text>
+
+  <!-- O2 Diffusion Arrows upward from capillaries to Pt cathode -->
+  <line x1="210" y1="286" x2="210" y2="224" stroke="#556B4D" stroke-width="2" stroke-dasharray="3,2" marker-end="url(#arrGrn)" />
+  <line x1="176" y1="288" x2="196" y2="226" stroke="#556B4D" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arrGrn)" />
+  <line x1="244" y1="288" x2="224" y2="226" stroke="#556B4D" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arrGrn)" />
+  <text x="256" y="256" font-family="Georgia, serif" font-size="8.4" font-weight="700" fill="#556B4D">Difuze O₂</text>
+
+  <!-- ==================== RIGHT: ELECTROCHEMISTRY & CLINICAL NOTES ==================== -->
+  <rect x="460" y="40" width="242" height="328" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="581" y="59" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#8D4B3F">Princip a klinická pravidla</text>
+
+  <!-- Card 1: Cathode Reaction -->
+  <rect x="472" y="72" width="218" height="78" rx="5" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.2" />
+  <text x="581" y="89" text-anchor="middle" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#3A5A78">1. Redukce O₂ na Pt katodě</text>
+  <text x="581" y="109" text-anchor="middle" font-family="Georgia, serif" font-size="9.6" font-weight="700" fill="#1D1A16">O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻</text>
+  <text x="581" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#5A5449">Polarografický proud I je přímo</text>
+  <text x="581" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#5A5449">úměrný parciálnímu tlaku pO₂</text>
+
+  <!-- Card 2: Anode Reaction -->
+  <rect x="472" y="160" width="218" height="58" rx="5" fill="#FBF9F4" stroke="#9A6B2F" stroke-width="1.2" />
+  <text x="581" y="177" text-anchor="middle" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#9A6B2F">2. Oxidace na Ag/AgCl anodě</text>
+  <text x="581" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#1D1A16">4 Ag + 4 Cl⁻ → 4 AgCl + 4 e⁻</text>
+  <text x="581" y="211" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A5449">Uzavírá elektrochemický obvod</text>
+
+  <!-- Card 3: Heating & Safety -->
+  <rect x="472" y="228" width="218" height="128" rx="5" fill="#EFEAE0" stroke="#8D4B3F" stroke-width="1.2" />
+  <text x="581" y="246" text-anchor="middle" font-family="Georgia, serif" font-size="9.2" font-weight="700" fill="#8D4B3F">3. Tepelná arterializace a rizika</text>
+  <text x="482" y="264" font-family="Georgia, serif" font-size="8.2" fill="#1D1A16">• Ohřev na 43–45 °C (novorozenci</text>
+  <text x="490" y="276" font-family="Georgia, serif" font-size="8.2" fill="#1D1A16">často 42–44 °C) zvyšuje difuzi O₂.</text>
+  <text x="482" y="293" font-family="Georgia, serif" font-size="8.2" fill="#1D1A16">• Nutno přemisťovat každé 2–4 h</text>
+  <text x="490" y="305" font-family="Georgia, serif" font-size="8.2" fill="#1D1A16">prevence tepelných popálenin!</text>
+  <text x="482" y="322" font-family="Georgia, serif" font-size="8.2" fill="#1D1A16">• Měří pO₂ (mmHg/kPa) — zachytí</text>
+  <text x="490" y="334" font-family="Georgia, serif" font-size="8.2" fill="#1D1A16">i hyperoxii (SpO₂ má strop 100 %).</text>
+  <text x="482" y="348" font-family="Georgia, serif" font-size="8" fill="#5A5449">• Vyžaduje pravidelnou kalibraci.</text>
+</svg>

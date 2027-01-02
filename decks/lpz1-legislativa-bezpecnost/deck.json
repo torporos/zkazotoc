@@ -1,0 +1,401 @@
+{
+  "id": "lpz1-legislativa-bezpecnost",
+  "title": "LPZ I: Legislativa ZP a elektrická bezpečnost",
+  "items": [
+    {
+      "id": "bezp-seg-1",
+      "type": "segment",
+      "heading": "Kategorizace zdravotnické techniky (ZT)",
+      "body": "Zdravotnická technika (ZT) představuje rozsáhlou oblast prostředků určených k prevenci, diagnostice, monitorování, terapii a kompenzaci onemocnění či poranění. V rámci výuky lékařských přístrojů se ZT tradičně člení do tří základních funkčních kategorií:\n\n- **Diagnostické přístroje:** vyšetřovací přístroje a pomůcky, prohlížecí a zobrazovací systémy (RTG, CT, MR, UZV), přístroje pro vyšetření fyziologických funkcí (EKG, EEG, spirometry), laboratorní a testovací přístroje a komplexní vyšetřovací systémy.\n\n- **Terapeutické přístroje:** jednoduché léčebné přístroje, přístroje pro fyzikální terapii, chirurgické přístroje (elektrokautery, lasery), vybavení operačních sálů a jednotek intenzivní péče (JIP/ARO), ozařovací přístroje, stomatologická technika, přístroje pro externí podporu a náhradu orgánů (ventilátory, dialýza, ECMO), implantabilní náhrady orgánů a protézy.\n\n- **Zařízení zdravotnických pracovišť:** technické vybavení středisek, poliklinik a nemocnic, sterilizační technika, pojízdná zdravotnická technika a zařízení lékáren.\n\nToto funkční členění doplňuje právní klasifikace zdravotnických prostředků podle míry klinického rizika, která určuje přísnost posuzování shody před uvedením na trh i nároky na provozní kontroly."
+    },
+    {
+      "id": "bezp-seg-2",
+      "type": "segment",
+      "heading": "Třídy rizika zdravotnických prostředků dle MDR",
+      "body": "Evropské nařízení **MDR (EU) 2017/745** rozděluje zdravotnické prostředky (ZP) do čtyř rizikových tříd podle **invazivity**, **doby působení** (přechodné $< 60\\,\\mathrm{min}$, krátkodobé $\\le 30\\,\\mathrm{dnů}$, dlouhodobé $> 30\\,\\mathrm{dnů}$), **aktivity** (přítomnost zdroje energie) a **kontaktu s kritickými systémy** (srdce, centrální krevní oběh, CNS):\n\n- **Třída I (nízké riziko):** neaktivní (bez zdroje energie) a neinvazivní prostředky, např. mechanické tonometry, nemocniční lůžka, obvazy, chirurgické nástroje pro opakované použití (třída Ir), sterilní (Is) či s měřicí funkcí (Im).\n\n- **Třída IIa (středně nízké riziko):** většina diagnostických a monitorovacích přístrojů (EKG, UZV, digitální tonometry, odsávačky), prostředky pro uchování tělesných tekutin, chirurgicky invazivní ZP pro **přechodné použití** ($< 60\\,\\mathrm{min}$) a běžný diagnostický software.\n\n- **Třída IIb (středně vysoké riziko):** chirurgicky invazivní ZP pro **krátkodobé použití** ($\\le 30\\,\\mathrm{dnů}$), aktivní terapeutické přístroje předávající energii potenciálně nebezpečným způsobem (defibrilátory, plicní ventilátory, infuzní pumpy, dialyzační monitory, externí stimulátory, radioterapeutické ZP) a kontraceptiva.\n\n- **Třída III (vysoké riziko):** prostředky v přímém kontaktu s **centrálním nervovým systémem (CNS)** nebo se **srdcem** (kardiostimulátory, srdeční chlopně, intrakardiální katétry), implantabilní a **dlouhodobě invazivní** ZP ($> 30\\,\\mathrm{dnů}$), vstřebatelné ZP a prostředky obsahující léčivou látku.\n\nNa typickém pracovišti **JIP/ARO** tvoří podle pořizovací hodnoty přístroje **třídy IIb přibližně $90\\,\\%$** vybavení (ventilátory, monitory vitálních funkcí, infuzní technika, defibrilátory, dialýza), zatímco třída IIa představuje zhruba $5\\text{–}8\\,\\%$ a třída I pouze zlomek hodnoty."
+    },
+    {
+      "id": "bezp-quiz-1",
+      "type": "quiz",
+      "question": "Který z následujících zdravotnických prostředků spadá podle nařízení MDR (EU) 2017/745 jednoznačně do rizikové třídy III?",
+      "options": [
+        "Digitální neinvazivní tonometr používaný k rutinnímu měření krevního tlaku na lůžkovém oddělení.",
+        "Plicní ventilátor zajišťující umělou plicní ventilaci pacienta na jednotce intenzivní péče.",
+        "Intrakardiální katétr určený k přímému monitorování a stimulaci v srdečních dutinách.",
+        "Chirurgicky invazivní jednorázový nástroj určený pouze pro přechodné použití pod 60 minut."
+      ],
+      "correctIndex": 2,
+      "explanation": "Prostředky přicházející do přímého kontaktu se srdcem, centrálním oběhem nebo CNS spadají vždy do nejvyšší rizikové třídy III. Plicní ventilátor patří do třídy IIb, digitální tonometr a přechodně invazivní nástroj (< 60 min) typicky do třídy IIa."
+    },
+    {
+      "id": "bezp-seg-3",
+      "type": "segment",
+      "heading": "Národní a evropská legislativa pro zdravotnickou techniku",
+      "body": "Vývoj, uvádění na trh, provoz i vyřazování zdravotnické techniky se řídí provázanou soustavou evropských nařízení a českých zákonů:\n\n- **Nařízení (EU) 2017/745 (MDR — Medical Device Regulation):** přímo závazný předpis EU nahrazující starší směrnice MDD (93/42/EHS) a AIMDD. Stanovuje přísné požadavky na klinické hodnocení, posuzování shody za účasti notifikovaných osob, značku **CE**, jedinečnou identifikaci prostředků (**UDI**) a centrální databázi **EUDAMED**.\n\n- **Zákon č. 375/2022 Sb. o zdravotnických prostředcích a diagnostických ZP in vitro:** současný český zákon (navazující na historický zákon č. 123/2000 Sb., 268/2014 Sb. a 89/2021 Sb.), který upravuje kompetence **SÚKL**, registraci osob, provozní povinnosti poskytovatelů zdravotních služeb (instruktáž, servis, BTK) a systém vigilance.\n\n- **Zákon č. 505/1990 Sb. o metrologii:** upravuje povinné metrologické ověřování tzv. **stanovených měřidel** (např. tonometrů, lékařských teploměrů, osobních vah ve zdravotnictví, očních tonometrů) v předepsaných lhůtách.\n\n- **Zákon č. 263/2016 Sb. (atomový zákon, dříve 18/1997 Sb.):** reguluje provoz zdrojů ionizujícího záření (RTG, CT, angiografie, nukleární medicína, radioterapie) pod dozorem **SÚJB** (Státní úřad pro jadernou bezpečnost) včetně zkoušek dlouhodobé stability a provozní stálosti."
+    },
+    {
+      "id": "bezp-seg-4",
+      "type": "segment",
+      "heading": "Systémy jakosti, vigilance a provozní kontroly (BTK)",
+      "body": "Bezpečnost zdravotnického prostředku nekončí jeho výrobou, ale je sledována po celou dobu jeho životního cyklu:\n\n- **Systém řízení jakosti (QMS dle ISO 13485):** výrobce musí prokázat řízený návrh, analýzu rizik (**ISO 14971**), sledovatelnost komponent a klinické hodnocení. Vyšší rizikové třídy (IIa, IIb, III) vyžadují posouzení nezávislou **notifikovanou osobou** (její čtyřmístný kód je uveden vedle značky CE).\n\n- **Systém vigilance a PMS (Post-Market Surveillance):** povinné sledování prostředku po uvedení na trh a hlášení **závažných nežádoucích příhod** (selhání přístroje, které vedlo nebo mohlo vést ke smrti či vážnému poškození zdraví pacienta nebo obsluhy) národnímu regulátorovi (**SÚKL**). Cílem je včasné stažení vadných šarží či vydání bezpečnostního upozornění (FSN).\n\n- **Bezpečnostně technické kontroly (BTK):** periodické prohlídky provozovaných ZP (typicky každých 12 nebo 24 měsíců dle výrobce), které ověřují elektrickou bezpečnost, mechanickou integritu a správnou funkci. Mohou je provádět pouze proškolené osoby s příslušným oprávněním."
+    },
+    {
+      "id": "bezp-quiz-2",
+      "type": "quiz",
+      "question": "Jaký je hlavní účel systému vigilance podle nařízení MDR (EU) 2017/745 a zákona č. 375/2022 Sb.?",
+      "options": [
+        "Hlášení a šetření závažných nežádoucích příhod po uvedení prostředku na trh s cílem předejít jejich opakování.",
+        "Periodické metrologické ověřování stanovených měřidel, jako jsou lékařské teploměry a mechanické tonometry.",
+        "Dozor nad radiační ochranou a provádění zkoušek dlouhodobé stability u rentgenových a CT pracovišť.",
+        "Pravidelné revize pevného elektrického rozvodu a izolačního stavu zdravotnických sítí IT na operačních sálech."
+      ],
+      "correctIndex": 0,
+      "explanation": "Systém vigilance slouží k hlášení, vyhodnocování a řešení závažných nežádoucích příhod u provozovaných ZP (v ČR přes SÚKL). Metrologii řeší zákon č. 505/1990 Sb., radiační ochranu atomový zákon č. 263/2016 Sb. a rozvody norma ČSN 33 2000-7-710."
+    },
+    {
+      "id": "bezp-seg-5",
+      "type": "segment",
+      "heading": "Norma IEC 60601-1 a princip jedné poruchy (SFC)",
+      "body": "Základní technickou normou pro konstrukci a zkoušení zdravotnických elektrických přístrojů je řada **IEC 60601-1** (v ČR ČSN EN 60601-1). Jejím základním bezpečnostním paradigmatem je **princip bezpečnosti při jedné poruše (SFC — Single Fault Condition)**.\n\nZdravotnický přístroj musí zůstat bezpečný nejen v **normálním stavu (NC — Normal Condition)**, kdy jsou všechny ochranné prvky neporušeny, ale také v případě vzniku **jakékoli jediné poruchy** — například při přerušení ochranného vodiče PE, přerušení jednoho napájecího vodiče, poruše základní izolace nebo objevení síťového napětí na signálovém vstupu či příložné části.\n\nProto třetí edice IEC 60601-1 zavádí pojem **prostředky ochrany (MOP — Means of Protection)**, a rozlišuje přísnější požadavky pro pacienta (**2× MOPP** — *Means of Patient Protection*) a standardní požadavky pro obsluhu (**2× MOOP** — *Means of Operator Protection*). Zajištění dvou nezávislých ochranných bariér zaručuje, že selhání jedné bariéry nezpůsobí úraz elektrickým proudem."
+    },
+    {
+      "id": "bezp-seg-6",
+      "type": "segment",
+      "heading": "Třídy ochrany elektrických spotřebičů (I, II a vnitřní zdroj)",
+      "body": "Klasifikace podle **třídy ochrany před úrazem elektrickým proudem** popisuje způsob konstrukční ochrany samotného přístroje proti nebezpečnému dotykovému napětí na krytu:\n\n- **Třída ochrany I:** přístroj má **základní izolaci** a všechny přístupné vodivé (kovové) části jsou trvale spojeny s **ochranným vodičem PE** v třížilovém přívodním kabelu. Při poruše základní izolace se poruchový proud bezpečně odvede přes PE do země a vybaví jistič nebo hlídač izolace. Bezpečnost tedy závisí na bezvadnosti pevného rozvodu v místnosti.\n\n- **Třída ochrany II (symbol dvou soustředných čtverců):** přístroj je vybaven **dvojitou nebo zesílenou izolací** a **nemá ochranný vodič PE** (dvoužilový přívod). Nepřítomnost uzemnění krytu eliminuje riziko zavlečení cizího potenciálu a snižuje závislost na kvalitě instalace v zásuvce.\n\n- **Přístroje s vnitřním zdrojem napájení:** napájeny výhradně z interní baterie bez připojení k síti během provozu (např. přenosné pulzní oxymetry, některé defibrilátory v bateriovém režimu).\n\nTřída ochrany 0 (pouze základní izolace bez PE) je ve zdravotnictví **zcela nepřípustná**. Třída III (napájení bezpečným malým napětím SELV) se v IEC 60601-1 neuvádí jako samostatná třída ochrany, neboť samotné nízké napětí nemusí stačit proti mikrošoku při přímém kontaktu se srdcem."
+    },
+    {
+      "id": "bezp-seg-7",
+      "type": "segment",
+      "heading": "Příložné části typu B, BF a CF",
+      "body": "Zatímco třída ochrany (I, II) charakterizuje napájecí ochranu krytu přístroje, **typ příložné části (applied part)** definuje úroveň ochrany pacienta v místě fyzického kontaktu se senzorem, elektrodou či sondou:\n\n- **Typ B (Body):** základní úroveň ochrany pacienta před úrazem proudem. Příložná část **může být spojena se zemí** (není plovoucí). Není vhodná pro přímou aplikaci na srdce (např. vyšetřovací lůžka, fototerapeutické lampy, některé laserové přístroje).\n\n- **Typ BF (Body Floating):** příložná část je **galvanicky oddělena (plovoucí — F)** od všech ostatních částí přístroje včetně země. Používá se pro přístroje s delším nebo vodivým kontaktem s pacientem mimo srdce (např. ultrazvukové sondy, manžety NIBP, pulzní oxymetry, běžné stimulátory).\n\n- **Typ CF (Cardiac Floating):** nejvyšší stupeň ochrany. Příložná část je plovoucí s extrémně nízkými mezními unikajícími proudy a **je povinná pro přímý kontakt se srdcem** (intrakardiální katétry, EKG monitory na JIP/ARO, dialyzační přístroje, externí kardiostimulátory).\n\nPokud jsou kolem symbolu B, BF či CF nakreslena dvě boční pádla, znamená to navíc **odolnost příložné části proti defibrilačnímu impulzu**.",
+      "image": {
+        "src": "images/tridy-prilozne-casti.svg",
+        "alt": "Přehled tříd ochrany spotřebičů I a II a typů příložných částí B, BF a CF dle IEC 60601-1",
+        "caption": "Obr. 1. Třídy ochrany spotřebičů (I, II) a standardní symboly, izolace a mezní unikající proudy příložných částí B, BF a CF."
+      }
+    },
+    {
+      "id": "bezp-quiz-3",
+      "type": "quiz",
+      "question": "Jaký je zásadní rozdíl mezi označením přístroje „Třída II“ a označením příložné části „Typ CF“ podle IEC 60601-1?",
+      "options": [
+        "Třída II vyžaduje třížilový přívod s vodičem PE, zatímco typ CF znamená napájení výhradně z interní baterie.",
+        "Třída II udává střední rizikovou kategorii dle MDR, zatímco typ CF označuje nejvyšší rizikovou třídu implantátů.",
+        "Třída II zakazuje jakýkoli kontakt přístroje s pacientem, zatímco typ CF povoluje uzemnění pacientských elektrod.",
+        "Třída II popisuje dvojitou izolaci krytu bez PE, zatímco typ CF označuje plovoucí příložnou část pro srdce."
+      ],
+      "correctIndex": 3,
+      "explanation": "Třída ochrany spotřebiče (I, II) a typ příložné části (B, BF, CF) jsou dvě nezávislé klasifikace: třída II znamená dvojitou/zesílenou izolaci samotného spotřebiče bez PE, zatímco typ CF značí galvanicky oddělenou příložnou část s limitem 10 μA vhodnou pro přímý kontakt se srdcem."
+    },
+    {
+      "id": "bezp-seg-8",
+      "type": "segment",
+      "heading": "Unikající proudy a jejich mezní hodnoty (IEC 60601-1)",
+      "body": "V každém elektrickém přístroji protékají parazitními kapacitami a nedokonalou izolací malé **unikající proudy (leakage currents)**. Norma IEC 60601-1 rozlišuje čtyři základní typy unikajících proudů a přísně limituje jejich hodnoty v normálním stavu (**NC**) i při jedné poruše (**SFC**):\n\n- **Zemní unikající proud (Earth Leakage):** proud tekoucí ze síťové části izolací do ochranného vodiče PE. Mezní hodnota pro zdravotnické přístroje je **$500\\,\\mu\\mathrm{A}$ (NC)** a **$1000\\,\\mu\\mathrm{A}$ (SFC)** (v provozu se v praxi často vyžadují ještě přísnější hodnoty).\n\n- **Dotykový proud krytu (Touch / Enclosure Leakage):** proud tekoucí z krytu přístroje, který není určen k přiložení na pacienta, přes osobu do země. Limit činí **$100\\,\\mu\\mathrm{A}$ (NC)** a **$500\\,\\mu\\mathrm{A}$ (SFC)**.\n\n- **Unikající proud pacientem (Patient Leakage):** proud tekoucí z příložné části přes pacienta do země (nebo ze sítě přes pacienta do příložné části). Pro **typ B a BF** je AC limit **$100\\,\\mu\\mathrm{A}$ (NC) / $500\\,\\mu\\mathrm{A}$ (SFC)**; pro **typ CF** je desetkrát přísnější: **$10\\,\\mu\\mathrm{A}$ (NC) / $50\\,\\mu\\mathrm{A}$ (SFC)**.\n\n- **Pomocný proud pacientem (Patient Auxiliary Current):** proud tekoucí za normálního provozu mezi dvěma příložnými částmi přes pacienta, který není určen k vyvolání fyziologického účinku (např. měření impedance kontaktu elektrod či dýchání). Má stejné limity jako unikající proud pacientem ($100\\,\\mu\\mathrm{A}$ pro B/BF, $10\\,\\mu\\mathrm{A}$ AC pro CF)."
+    },
+    {
+      "id": "bezp-quiz-4",
+      "type": "quiz",
+      "question": "Jaká je maximální povolená hodnota střídavého (AC) unikajícího proudu pacientem pro příložnou část typu **CF** v normálním stavu (NC) a při jedné poruše (SFC)?",
+      "options": [
+        "100 μA v normálním stavu (NC) a 500 μA ve stavu jedné poruchy (SFC).",
+        "10 μA v normálním stavu (NC) a 50 μA ve stavu jedné poruchy (SFC).",
+        "500 μA v normálním stavu (NC) a 1000 μA ve stavu jedné poruchy (SFC).",
+        "1 mA v normálním stavu (NC) a 10 mA ve stavu jedné poruchy (SFC)."
+      ],
+      "correctIndex": 1,
+      "explanation": "Příložná část typu CF je určena pro přímý kontakt se srdcem (prevence mikrošoku), proto je limit unikajícího proudu pacientem pouhých 10 μA v normálním stavu a 50 μA při jedné poruše. Hodnoty 100 μA / 500 μA platí pro typy B a BF, a 500 μA / 1000 μA pro zemní unikající proud."
+    },
+    {
+      "id": "bezp-seg-9",
+      "type": "segment",
+      "heading": "Fyziologické účinky střídavého proudu (50 Hz) a makrošok",
+      "body": "Při průchodu nízkofrekvenčního střídavého proudu ($50\\text{–}60\\,\\mathrm{Hz}$) přes neporušenou kůži (tzv. **makrošok**) závisí závažnost úrazu především na **velikosti proudu**, jeho **dráze tělem** a **době působení**. Typické fyziologické prahy pro dospělého člověka (dráha ruka–ruka, 50 Hz AC) jsou:\n\n- **$0{,}5\\text{–}1\\,\\mathrm{mA}$ — práh vnímání:** jemné mravenčení či brnění v místě dotyku.\n\n- **$10\\text{–}15\\,\\mathrm{mA}$ — práh uvolnění (let-go current):** tetanická křeč flexorů předloktí; postižený nedokáže vlastní vůlí pustit držený vodič.\n\n- **$20\\text{–}50\\,\\mathrm{mA}$ — dechová paralýza:** křeč dýchacích svalů (bránice a mezižeberních svalů) vedoucí k udušení při delším trvání.\n\n- **$75\\text{–}100\\,\\mathrm{mA}$ — komorová fibrilace:** nekoordinované chvění myokardu, srdce přestává čerpat krev; bez rychlé defibrilace nastává smrt.\n\n- **$> 1\\text{–}6\\,\\mathrm{A}$ — trvalá kontrakce myokardu a těžké tepelné popáleniny:** srdce se zastaví v systole, dochází k destrukci tkání Jouleovým teplem.\n\nKlíčovou ochrannou bariérou těla je **suchá neporušená kůže**, jejíž odpor dosahuje **$10\\text{–}100\\,\\mathrm{k}\\Omega$** (při napětí $230\\,\\mathrm{V}$ omezí proud). Pokud je však kůže **mokrá, poraněná nebo ošetřená elektrodovým gelem**, klesá celkový odpor těla pod **$500\\text{–}1000\\,\\Omega$** a síťové napětí vyvolá smrtelný proud stovek miliampér."
+    },
+    {
+      "id": "bezp-seg-10",
+      "type": "segment",
+      "heading": "Mikrošok a ohrožení katetrizovaného pacienta",
+      "body": "**Mikrošok** je specifické a mimořádně zrádné riziko klinické praxe, kdy elektrický proud prochází **přímo do myokardu** a zcela obchází ochranný odpor kůže. Vzniká u pacientů s zavedeným **intrakardiálním katétrem**, centrálním žilním katétrem naplněným vodivým fyziologickým roztokem, dočasnou kardiostimulační elektrodou nebo při kardiochirurgických výkonech.\n\nZatímco při makrošoku se proud v hrudníku rozprostře velkým průřezem tkání a samotným srdcem projde jen malý zlomek celkového proudu (proto je k fibrilaci potřeba kolem $100\\,\\mathrm{mA}$), při mikrošoku se veškerý proud soustředí do drobné plochy hrotu katétru v bezprostředním kontaktu se srdečním svalem. Tím vzniká extrémně vysoká lokální **proudová hustota** $J = I / S$.\n\nK vyvolání smrtelné **komorové fibrilace** proto u mikrošoku postačuje proud pouhých **$20\\text{–}100\\,\\mu\\mathrm{A}$** (tisíckrát méně než při makrošoku — proud, který lidská kůže vůbec necítí!). Právě z tohoto důvodu stanovuje norma IEC 60601-1 pro příložné části typu **CF** bezpečnostní limit unikajícího proudu **$10\\,\\mu\\mathrm{A}$**.",
+      "image": {
+        "src": "images/makrosok-mikrosok.svg",
+        "alt": "Srovnání fyziologických prahů makrošoku a mikrošoku na logaritmické škále proudu a frekvenční závislost dráždivosti",
+        "caption": "Obr. 2. Logaritmická škála účinků proudu 50 Hz (makrošok vs. mikrošok), mechanismus průchodu proudu srdcem a frekvenční závislost prahu dráždivosti."
+      }
+    },
+    {
+      "id": "bezp-quiz-5",
+      "type": "quiz",
+      "question": "Proč může u pacienta se zavedeným intrakardiálním katétrem vyvolat komorovou fibrilaci proud řádově o tři řády menší než při běžném dotyku kůží?",
+      "options": [
+        "Katétr obchází ochranný odpor kůže a koncentruje veškerou proudovou hustotu přímo do malé oblasti myokardu.",
+        "Katétr snižuje frekvenci unikajícího proudu z 50 Hz na stejnosměrný proud, který má nejnižší práh fibrilace.",
+        "Kovový katétr zesiluje procházející proud indukčním jevem z okolního elektromagnetického pole místnosti.",
+        "Fyziologický roztok v katétru mění pH krve v komorách, čímž vyvolává elektrolytickou koagulaci myokardu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Podstatou mikrošoku je obejití odporu kůže a soustředění proudu na malou kontaktní plochu přímo v myokardu. Lokální proudová hustota J = I / S dosáhne fibrilačního prahu již při celkovém proudu 20–100 μA."
+    },
+    {
+      "id": "bezp-seg-11",
+      "type": "segment",
+      "heading": "Vliv frekvence, doby působení a fáze srdečního cyklu",
+      "body": "Nebezpečnost elektrického proudu výrazně závisí na jeho **frekvenci**, **době působení** a okamžiku průchodu vůči srdečnímu cyklu:\n\n- **Síťová frekvence ($50\\text{–}60\\,\\mathrm{Hz}$):** z hlediska biofyziky je bohužel **nejnebezpečnější**. Doba půlperiody ($10\\,\\mathrm{ms}$) odpovídá časovým konstantám depolarizace vzrušivých membrán nervů a kardiomyocytů, takže práh vnímání i komorové fibrilace je zde na svém **minimu**.\n\n- **Stejnosměrný proud (DC, $0\\,\\mathrm{Hz}$):** práh vnímání a fibrilace je přibližně **3× až 5× vyšší** než u střídavého proudu $50\\,\\mathrm{Hz}$ (chybí opakovaná dráždivá změna polarity). Při delším průchodu však vyvolává nebezpečné **elektrolytické popáleniny** (iontoforéza, chemická destrukce tkáně pod elektrodami).\n\n- **Vysokofrekvenční proudy ($> 100\\,\\mathrm{kHz}$):** směrové změny proudu jsou tak rychlé, že buněčné membrány nestíhají depolarizovat — **nervosvalový dráždivý účinek mizí** a dominuje čistě **tepelný (Jouleův) efekt**. Tohoto jevu využívá vysokofrekvenční elektrochirurgie ($0{,}3\\text{–}3\\,\\mathrm{MHz}$).\n\n- **Vulnerabilní fáze srdečního cyklu:** nejcitlivější okamžik pro vznik fibrilace nastává během repolarizace komor — na EKG odpovídá **vzestupné části a vrcholu vlny T** (přibližně $150\\text{–}200\\,\\mathrm{ms}$ trvání). Delší působení proudu ($> 1\\,\\mathrm{s}$) téměř jistě zasáhne vulnerabilní fázi a prudce snižuje práh fibrilace."
+    },
+    {
+      "id": "bezp-quiz-6",
+      "type": "quiz",
+      "question": "Jak se mění fyziologický účinek elektrického proudu při zvýšení jeho frekvence ze síťových 50 Hz na 500 kHz?",
+      "options": [
+        "Práh komorové fibrilace klesne o dva řády, protože buněčné membrány reagují rychleji na vysoké kmitočty.",
+        "Převládne elektrolytický účinek s chemickým rozpadem tkáně pod elektrodami, podobně jako u stejnosměrného proudu.",
+        "Dráždivý účinek na nervy a myokard prakticky vymizí a dominuje tepelný účinek využívaný v elektrochirurgii.",
+        "Frekvence nemá na dráždivost myokardu vliv; rozhodující je výhradně efektivní hodnota proudu a doba působení."
+      ],
+      "correctIndex": 2,
+      "explanation": "Síťová frekvence 50–60 Hz leží v minimu prahu dráždivosti. Nad cca 1 kHz práh dráždivosti strmě roste a při frekvencích nad 100 kHz (např. 500 kHz v elektrochirurgii) membrány nestíhají depolarizovat, takže zůstává pouze tepelný (Jouleův) účinek."
+    },
+    {
+      "id": "bezp-seg-12",
+      "type": "segment",
+      "heading": "Zdravotnické prostory: přímé/nepřímé nebezpečí a skupiny 0, 1, 2",
+      "body": "Bezpečnost provozu nezávisí jen na samotném přístroji, ale také na **elektrickém rozvodu v místnostech pro lékařské účely**, který v ČR upravuje norma **ČSN 33 2000-7-710** (nahradila starší ČSN 33 2140 z roku 1986; pro rentgenová pracoviště platí navíc ČSN 34 1720). Rozvod zajišťuje ochranu proti dvěma kategoriím rizik:\n\n- **Přímé elektrické nebezpečí:** ohrožení pacienta nebo personálu nebezpečným dotykovým napětím a úrazem elektrickým proudem (makrošok, mikrošok).\n\n- **Nepřímé elektrické nebezpečí:** ohrožení způsobené **přerušením dodávky elektrické energie**, výbuchem či požárem, nebezpečnými účinky statické elektřiny a elektromagnetickým rušením (EMI) citlivých zdravotnických přístrojů.\n\nPodle způsobu použití příložných částí a dopadu výpadku napájení rozděluje norma zdravotnické prostory do tří skupin:\n\n- **Skupina 0:** místnosti, kde se nepoužívají příložné části a výpadek napájení neohrožuje život (např. čekárny, běžné ambulance, masérny).\n\n- **Skupina 1:** místnosti, kde se používají příložné části (mimo přímé zásahy na srdci) a výpadek napájení bezprostředně neohrozí život pacienta (lůžkové pokoje, vyšetřovny EKG/UZV, fyzioterapie, endoskopie).\n\n- **Skupina 2:** místnosti pro **intrakardiální výkony**, operační sály a prostory životně důležitých výkonů (JIP, ARO, katetrizační a angiografické sály, hemodialýza), kde výpadek napájení nebo mikrošok **bezprostředně ohrožuje život pacienta**."
+    },
+    {
+      "id": "bezp-seg-13",
+      "type": "segment",
+      "heading": "Systém požadavků P1–P7, nouzových zdrojů a ochrany A, I",
+      "body": "V české technické praxi (historicky zakotvené v ČSN 33 2140 a vyučované v rámci LPZ I) se pro jednotlivé typy místností předepisuje kombinace konkrétních závazných či doporučených opatření:\n\n- **P1 — Ochranné uzemnění** a **P2 — Doplňující ochranné pospojování:** základní opatření pro vyrovnání potenciálů všech vodivých částí v dosahu pacienta.\n\n- **P3 — Omezení dotykového napětí při přímých zásazích na srdci:** extrémně přísné omezení rozdílu potenciálů (typ místností: operační sály, katetrizační sály, hemodialýza, klinické porodní sály).\n\n- **P4 — Proudové chrániče (RCD)** a **P5 — Zdravotnická IT soustava:** splnění požadavku P4 může být nahrazeno splněním vyššího požadavku P5. Pro přístroje s příkonem nad $5\\,\\mathrm{kVA}$ a rentgeny (RTG) platí specifická pravidla (v tabulkách označena písmenem *b*).\n\n- **P6 — Ochrana oddělením obvodů** a **P7 — Ochrana bezpečným malým napětím (SELV/PELV)**.\n\n- **Nouzové zdroje:** hlavní nouzový zdroj (**GE**, typicky dieselagregát s náběhem do $15\\,\\mathrm{s}$), speciální nouzový zdroj (**E1**, záloha UPS pro klíčové přístroje s přepnutím do $0{,}5\\,\\mathrm{s}$) a speciální nouzový zdroj pro **operační svítidla (E2)**.\n\n- **Požadavek A:** ochrana proti výbuchu, požáru a nebezpečným účinkům statické elektřiny (závazné např. na operačních sálech). **Požadavek I:** ochrana před rušivými účinky elektromagnetických polí (EMC, závazné např. na operačních sálech a radiologii)."
+    },
+    {
+      "id": "bezp-quiz-7",
+      "type": "quiz",
+      "question": "Který z následujících prostorů spadá dle ČSN 33 2000-7-710 do zdravotnické skupiny 2 a co patří mezi nepřímá elektrická nebezpečí?",
+      "options": [
+        "Běžný lůžkový pokoj (skupina 2); nepřímým nebezpečím je dotykové napětí na kovovém krytu přístroje.",
+        "Katetrizační sál a JIP/ARO (skupina 2); nepřímým nebezpečím je výpadek napájení, požár a EMC rušení.",
+        "Endoskopická vyšetřovna (skupina 2); nepřímým nebezpečím je mikrošok z unikajícího proudu příložné části.",
+        "Čekárna ambulance a laboratoř (skupina 2); nepřímým nebezpečím je překročení prahu uvolnění při 50 Hz."
+      ],
+      "correctIndex": 1,
+      "explanation": "Do skupiny 2 patří operační sály, JIP/ARO a katetrizační pracoviště, kde probíhají přímé zásahy na srdci nebo podpora života. Nepřímé elektrické nebezpečí zahrnuje výpadek napájení, výbuch/požár, statickou elektřinu a EMC rušení, zatímco úraz proudem (dotykové napětí, mikrošok) je přímé nebezpečí."
+    },
+    {
+      "id": "bezp-seg-14",
+      "type": "segment",
+      "heading": "Doplňující ochranné pospojování (P2) a prevence zemních smyček",
+      "body": "V místnostech skupin 1 a 2 nestačí pouhé uzemnění jednotlivých zásuvek. Musí být vybudováno **doplňující ochranné pospojování (PO)**, které hvězdicově spojuje všechny přístupné neživé vodivé části v **okolí pacienta** (vymezeno vzdáleností $1{,}5\\,\\mathrm{m}$ horizontálně a $2{,}5\\,\\mathrm{m}$ vertikálně od pacienta) se společnou **přípojnicí ochranného pospojování**.\n\nNa tuto přípojnici se připojují ochranné vodiče všech zásuvek, kovové části lůžek a operačních stolů, rozvody medicinálních plynů, stínění podlah a speciální **kolíky (svorky) pro vyrovnání potenciálů** na stěně u pacienta. V místnostech skupiny 2 nesmí odpor vodičů a spojů mezi přípojnicí a kteroukoliv pospojovanou částí překročit **$R \\le 0{,}2\\,\\Omega$**.\n\nHlavním cílem pospojování je udržet **rozdíl potenciálů** mezi jakýmikoli dvěma vodivými předměty v dosahu pacienta pod **$10\\,\\mathrm{mV}$** (při poruše či průchodu unikajících proudů). Pokud má totiž pacient zavedený katétr (odpor vnitřních tkání cca $500\\text{–}1000\\,\\Omega$), rozdíl potenciálů pouhých $50\\,\\mathrm{mV}$ mezi dvěma přístroji připojenými k různě uzemněným zásuvkám může vyvolat nebezpečný proud přes srdce:\n\n$$I = \\frac{\\Delta U}{R} = \\frac{50\\,\\mathrm{mV}}{500\\,\\Omega} = 100\\,\\mu\\mathrm{A}$$\n\nHvězdicové pospojování na jednu přípojnici rovněž brání vzniku **zemních smyček**, které indukují silné síťové rušení $50\\,\\mathrm{Hz}$ do měřených biosignálů (EKG, EEG)."
+    },
+    {
+      "id": "bezp-quiz-8",
+      "type": "quiz",
+      "question": "Jaký je hlavní biofyzikální důvod povinného doplňujícího ochranného pospojování (R ≤ 0,2 Ω) v místnostech skupiny 2?",
+      "options": [
+        "Umožňuje provozovat zdravotnické přístroje třídy I bez ochranného vodiče PE v přívodním kabelu.",
+        "Zajišťuje okamžité přepnutí napájení na záložní akumulátor UPS při výpadku městské rozvodné sítě.",
+        "Zvyšuje izolační odpor pacientského lůžka vůči zemi nad 50 kΩ pro správnou funkci hlídače izolace.",
+        "Minimalizuje potenciálový rozdíl v okolí pacienta, čímž brání vzniku mikrošoku a zemních smyček."
+      ],
+      "correctIndex": 3,
+      "explanation": "Doplňující pospojování spojuje všechny vodivé části v okolí pacienta na jeden ekvipotenciální uzel s odporem ≤ 0,2 Ω. Tím omezuje potenciálové rozdíly (pod 10 mV), které by u katetrizovaného pacienta vyvolaly mikrošok, a omezuje zemní smyčky."
+    },
+    {
+      "id": "bezp-seg-15",
+      "type": "segment",
+      "heading": "Proudový chránič (RCD — požadavek P4)",
+      "body": "**Proudový chránič (RCD — Residual Current Device)** chrání před úrazem elektrickým proudem v běžných zemněných sítích (TN-S) rychlým odpojením vadného obvodu. Jeho srdcem je **součtový proudový transformátor** (toroidní jádro), kterým společně procházejí pracovní vodiče **L** (fázový) a **N** (střední), nikoli však ochranný vodič PE.\n\nV normálním bezporuchovém stavu je proud tekoucí do přístroje roven proudu vracejícímu se zpět ($I_L = I_N$), takže jejich magnetické toky v jádře se navzájem vyruší ($\\Phi_{\\mathrm{celk}} = 0$). Jakmile dojde k poruše izolace nebo dotyku osoby a část proudu odteče mimo obvod do země jako **rozdílový (reziduální) proud**:\n\n$$I_{\\Delta} = I_L - I_N \\neq 0$$\n\nvznikne v jádře výsledný magnetický tok, který ve snímací cívce indukuje napětí a přes vypínací relé **okamžitě odpojí obvod** (typicky do $40\\,\\mathrm{ms}$). Ve zdravotnických prostorách se používají chrániče s citlivostí **$I_{\\Delta n} \\le 30\\,\\mathrm{mA}$** typu **A** (citlivé i na pulzující stejnosměrné proudy ze spínaných zdrojů) nebo **B**.\n\n**Zásadní omezení v medicíně:** proudový chránič při poruše **vypne napájení**! Proto se **nesmí používat** pro hlavní napájení přístrojů zajišťujících vitální funkce (ventilátory, mimotělní oběh, operační stoly na sálech skupiny 2), kde by náhlý výpadek proudu pacienta usmrtil. Navíc práh $30\\,\\mathrm{mA}$ chrání pouze proti makrošoku, nikoli proti mikrošoku."
+    },
+    {
+      "id": "bezp-seg-16",
+      "type": "segment",
+      "heading": "Barevné značení zdravotnických zásuvek a zálohování",
+      "body": "Aby zdravotnický personál na první pohled rozpoznal, jaký typ ochrany a zálohování daný okruh poskytuje, jsou zásuvky v nemocnicích rozlišeny barevně (podle metodiky přednášek LPZ I a nemocniční praxe):\n\n- **Oranžová zásuvka:** velmi důležité obvody s **okamžitým záložním zdrojem** (UPS, doba přepnutí $< 0{,}5\\,\\mathrm{s}$). Určeno pro přístroje zajišťující vitální funkce a jejich monitoraci (**plicní ventilátory, monitory vitálních funkcí**).\n\n- **Žlutá zásuvka:** **zdravotnická izolovaná soustava (IT)** se záložním zdrojem (dieselagregát, v normě do $15\\,\\mathrm{s}$, v obecné klasifikaci z přednášky do $2\\,\\mathrm{min}$). Určeno pro ostatní přístroje u pacienta (**infuzní pumpy, inkubátory**).\n\n- **Hnědá zásuvka:** vyhrazené obvody pro **rentgenové přístroje (RTG)** a pojízdné zobrazovací systémy s vysokým příkonem ($> 5\\,\\mathrm{kVA}$).\n\n- **Zelená zásuvka:** méně důležité obvody napájené ze záložního zdroje (náběh do $2\\,\\mathrm{min}$, resp. $15\\,\\mathrm{s}$), určené pro nezdravotnické přístroje a podpůrnou techniku.\n\n- **Bílá zásuvka:** běžné nezálohované obvody (síť TN-S) pro běžnou nezdravotnickou a úklidovou techniku (vysavače, nabíječky apod.).",
+      "image": {
+        "src": "images/proudovy-chranic-zasuvky.svg",
+        "alt": "Princip proudového chrániče se součtovým transformátorem a barevné značení zdravotnických zásuvek",
+        "caption": "Obr. 3. Vlevo princip proudového chrániče (RCD, požadavek P4); vpravo barevné značení zásuvek a zálohování elektrické energie ve zdravotnických prostorech."
+      }
+    },
+    {
+      "id": "bezp-quiz-9",
+      "type": "quiz",
+      "question": "Jakou funkci plní proudový chránič (RCD) a do jaké zásuvky na JIP musí být zapojen plicní ventilátor zajišťující vitální funkce?",
+      "options": [
+        "RCD udržuje provoz při první poruše bez vypnutí; ventilátor se zapojuje do bílé zásuvky s přímým napojením na TN-S.",
+        "RCD měří izolační odpor proti zemi (prahově 50 kΩ); ventilátor se zapojuje do zelené zásuvky se zálohou do 2 minut.",
+        "RCD odpojí obvod při rozdílovém proudu (typicky ≥ 30 mA); ventilátor patří do oranžové zásuvky s okamžitou zálohou UPS.",
+        "RCD vyrovnává potenciálové rozdíly pod 10 mV; ventilátor se zapojuje do hnědé zásuvky vyhrazené pro vysoké příkony."
+      ],
+      "correctIndex": 2,
+      "explanation": "Proudový chránič (RCD) reaguje na rozdílový proud mezi L a N (I_Δ ≥ 30 mA) a rychle odpojí obvod. Přístroje zajišťující vitální funkce (ventilátory, monitory) se zapojují do oranžových zásuvek s okamžitým záložním zdrojem (UPS)."
+    },
+    {
+      "id": "bezp-seg-17",
+      "type": "segment",
+      "heading": "Zdravotnická izolovaná síť IT (požadavek P5)",
+      "body": "V místnostech **skupiny 2** (operační sály, JIP/ARO, katetrizace) je klíčovým požadavkem **nepřerušitelnost dodávky energie** i při vzniku poruchy izolace. Proto se zde pro napájení přístrojů podporujících život používá **zdravotnická izolovaná soustava IT** (I = *isolé*, izolovaný uzel od země; T = *terre*, neživé části přístrojů jsou uzemněny přes PE).\n\nZdrojem IT sítě je **zdravotnický jednofázový oddělovací transformátor** (typicky $1:1$, jmenovitý výkon $0{,}5\\text{–}10\\,\\mathrm{kVA}$, sekundární napětí $\\le 250\\,\\mathrm{V}$, malé svodové proudy a elektrostatické stínění mezi vinutími). Žádný ze sekundárních vodičů ($L1'$, $L2'$) **není spojen se zemí**.\n\nCo se stane při **první poruše izolace** (například fázový vodič $L1'$ se dotkne uzemněné kovové kostry přístroje)? Protože sekundární vinutí nemá spojení se zemí, **neuzavře se zkratová smyčka**! Místem poruchy teče pouze zanedbatelný kapacitní proud parazitními kapacitami kabeláže (řádově jednotky mA), nevznikne nebezpečné dotykové napětí a **jistič nevypne**. Operační výkon nebo umělá ventilace tak mohou bezpečně pokračovat až do řádného dokončení zákroku."
+    },
+    {
+      "id": "bezp-seg-18",
+      "type": "segment",
+      "heading": "Hlídač izolačního stavu (IMD) a riziko druhé poruchy",
+      "body": "Protože první porucha izolace v IT síti nezpůsobí vypnutí jističe, mohla by bez monitorování zůstat skrytá. V tom případě by IT síť fakticky přešla na uzemněnou síť TN a jakákoli **druhá porucha izolace** na opačném vodiči ($L2'$) by již způsobila tvrdý zkrat a okamžité vyhození jističe uprostřed operace.\n\nProto musí být každá zdravotnická IT soustava povinně vybavena **hlídačem izolačního stavu (IMD — Insulation Monitoring Device)**, který nepřetržitě měří celkový izolační odpor obou vodičů vůči zemi (vnitřní impedance IMD $\\ge 100\\,\\mathrm{k}\\Omega$, měřicí proud $\\le 1\\,\\mathrm{mA}$):\n\n- **Prahová hodnota alarmu:** jakmile izolační odpor klesne pod **$50\\,\\mathrm{k}\\Omega$**, IMD okamžitě spustí **optický (žlutá kontrolka)** a **akustický signál** na signalizačním panelu přímo na sále či JIP (zelená kontrolka značí bezporuchový stav).\n\n- **Klíčová vlastnost:** IMD **nikdy sám nevypíná napájení**! Akustický alarm lze ztišit tlačítkem, ale optická signalizace trvá až do odstranění poruchy technikem. Signalizační panel navíc hlídá **přetížení** a **přehřátí oddělovacího transformátoru** a obsahuje testovací tlačítko pro ověření funkce.",
+      "image": {
+        "src": "images/it-sit-hlidac.svg",
+        "alt": "Schéma zdravotnické izolované sítě IT s oddělovacím transformátorem, hlídačem izolačního stavu IMD a pospojováním",
+        "caption": "Obr. 4. Zdravotnická izolovaná síť IT: při první poruše izolace nevzniká zkratový proud a provoz pokračuje; hlídač IMD (limit 50 kΩ) poruchu signalizuje."
+      }
+    },
+    {
+      "id": "bezp-quiz-10",
+      "type": "quiz",
+      "question": "Co nastane v bezvadně fungující zdravotnické izolované síti IT při vzniku první poruchy izolace (spojení jednoho pracovního vodiče s kostrou přístroje)?",
+      "options": [
+        "Napájení pokračuje bez vypnutí jističe, poruchový proud je zanedbatelný a IMD spustí alarm.",
+        "Proudový chránič odpojí postižený obvod do 40 ms, aby se zabránilo vzniku dotykového napětí na kostře přístroje.",
+        "Oddělovací transformátor se automaticky odpojí od primární sítě TN-S a spotřebiče přejdou na interní baterie.",
+        "Dojde k okamžitému mezifázovému zkratu přes ochranné pospojování a vybavení hlavního jističe operačního sálu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hlavním přínosem zdravotnické IT sítě je zachování kontinuity napájení při první poruše izolace: obvod se neuzavře přes zem, teče jen minimální kapacitní proud, jistič nevypne a hlídač IMD upozorní personál na nutnost odstranit poruchu dříve, než dojde k poruše druhé."
+    },
+    {
+      "id": "bezp-quiz-11",
+      "type": "quiz",
+      "question": "Při jaké prahové hodnotě izolačního odporu musí hlídač izolačního stavu (IMD) v zdravotnické IT síti aktivovat signalizaci poruchy?",
+      "options": [
+        "Při poklesu izolačního odporu pod 0,2 Ω, kdy hrozí selhání doplňujícího ochranného pospojování.",
+        "Při poklesu izolačního odporu pod 10 kΩ, přičemž IMD současně okamžitě odpojí napájení sálu.",
+        "Při poklesu izolačního odporu pod 1 MΩ, což odpovídá meznímu odporu suché lidské kůže.",
+        "Při poklesu izolačního odporu pod 50 kΩ, přičemž IMD poruchu pouze signalizuje a napájení nevypíná."
+      ],
+      "correctIndex": 3,
+      "explanation": "Podle ČSN 33 2000-7-710 hlásí hlídač izolačního stavu (IMD) opticky i akusticky pokles izolačního odporu IT sítě pod 50 kΩ a nikdy sám nevypíná napájení. Hodnota 0,2 Ω je maximální odpor doplňujícího pospojování."
+    },
+    {
+      "id": "bezp-seg-19",
+      "type": "segment",
+      "heading": "Princip vysokofrekvenční elektrochirurgie (ESU)",
+      "body": "**Vysokofrekvenční elektrochirurgie (ESU — Electrosurgical Unit)** využívá tepelný účinek střídavého proudu o frekvenci **$300\\,\\mathrm{kHz}$ až $3\\,\\mathrm{MHz}$** k řezání tkáně a stavění krvácení (koagulaci). Protože se pracuje vysoko nad hranicí nervosvalové dráždivosti ($> 100\\,\\mathrm{kHz}$), nedochází k dráždění svalů ani ke komorové fibrilaci, ale k lokálnímu **Jouleovu ohřevu** tkáně, jehož objemový výkon roste s kvadrátem proudové hustoty $J$:\n\n$$p = \\frac{J^2}{\\sigma} = \\rho \\cdot J^2$$\n\nkde $\\sigma$ je elektrická vodivost a $\\rho$ měrný odpor tkáně. Rozlišujeme dvě základní techniky:\n\n- **Monopolární elektrochirurgie:** VF proud vstupuje do pacienta přes **aktivní elektrodu** o extrémně malé ploše (hrot skalpelu/jehly $\\rightarrow$ obrovská proudová hustota $J \\rightarrow$ okamžité odpaření vody v buňkách a řez či koagulace), prochází tělem a vrací se zpět do generátoru přes velkoplošnou **neutrální (disperzní) elektrodu** (velká plocha $S \\rightarrow$ nízká hustota $J \\rightarrow$ žádné zahřátí tkáně).\n\n- **Bipolární elektrochirurgie:** oba póly tvoří hroty speciální pinzety. Proud prochází pouze malým objemem tkáně sevřeným mezi hroty — není potřeba neutrální elektroda a riziko bludných proudů je minimální (ideální pro neurochirurgii a mikrochirurgii)."
+    },
+    {
+      "id": "bezp-seg-20",
+      "type": "segment",
+      "heading": "Zemněné vs. izolované elektrochirurgické systémy a rizika popálenin",
+      "body": "V monopolární elektrochirurgii je zásadní konstrukce výstupního obvodu generátoru. Z hlediska elektrické bezpečnosti rozlišujeme dva přístupy:\n\n- **Zemněné VF systémy (zastaralé, NEBEZPEČNÉ):** návratový (neutrální) pól generátoru je spojen se zemí. Pokud se neutrální elektroda odlepí nebo má špatný kontakt, VF proud si najde **alternativní cestu zpět do země** přes jakýkoli jiný uzemněný bod dotýkající se pacienta — typicky přes **EKG elektrodu**, teplotní čidlo nebo kovovou část operačního stolu. Protože EKG elektroda má malou plochu, vznikne pod ní vysoká proudová hustota a **těžká lokalizovaná popálenina**.\n\n- **Izolované (plovoucí) VF systémy (POVINNÝ STANDARD):** výstup generátoru je galvanicky oddělen od země vysokofrekvenčním oddělovacím transformátorem. Proud se proto snaží vrátit výhradně do neutrální elektrody a při jejím odpojení nevzniká přímá cesta přes uzemněné EKG elektrody.\n\nI u izolovaných systémů je však nutná obezřetnost: na vysokých frekvencích ($\\sim 500\\,\\mathrm{kHz}$) se uplatňuje **kapacitní vazba** (parazitní kapacita mezi kabely, pacientem a stolem má nízkou reaktanci $X_C = 1 / (2\\pi f C)$). Kabely aktivní elektrody se proto nesmí křížit s kabely EKG ani obtáčet kolem kovových svorek.",
+      "image": {
+        "src": "images/elektrochirurgie-rizika.svg",
+        "alt": "Srovnání zemněného a izolovaného elektrochirurgického systému a mechanismus vzniku popálenin alternativní cestou",
+        "caption": "Obr. 5. Zemněný VF generátor (vlevo) umožňuje návrat proudu alternativní cestou přes uzemněnou EKG elektrodu s rizikem popáleniny; izolovaný systém se sledováním dělené neutrální elektrody REM (vpravo) toto riziko eliminuje."
+      }
+    },
+    {
+      "id": "bezp-seg-21",
+      "type": "segment",
+      "heading": "Zásady bezpečné aplikace neutrální elektrody a systém REM",
+      "body": "Většina popálenin v moderní elektrochirurgii vzniká nesprávným přiložením nebo částečným odlepením **neutrální (disperzní) elektrody**, kdy se kontaktní plocha $S$ zmenší a proudová hustota $J = I / S$ překročí bezpečnou mez. Podle přednášek LPZ I platí tyto klíčové bezpečnostní zásady:\n\n- **Mezní proudová hustota pod neutrální elektrodou:** nesmí překročit **$300\\text{–}400\\,\\mathrm{mA/cm^2}$** (nad tuto hodnotu tkáň nestačí odvádět vzniklé teplo krevním průtokem a dochází k termálnímu poškození).\n\n- **Výběr místa aplikace:** elektroda se přikládá co nejblíže operačnímu poli na **dobře prokrvenou, hladkou svalovou tkáň** (např. stehno, hýždě, paže), která teplo účinně odvádí krevním oběhem.\n\n- **Nevhodná místa:** nutné je vyhnout se **neprokrvené tkáni**, **nepravidelným konturám** (kostní výstupky), jizvám, silné vrstvě tuku, ochlupení a oblastem nad kovovými implantáty (endoprotézy), kde hrozí lokální koncentrace proudu.\n\n- **Dělená neutrální elektroda se systémem REM (Return Electrode Monitoring / CQM):** moderní elektrody jsou rozděleny na dvě izolované poloviny, mezi nimiž generátor trvale měří kontaktní impedanci malým testovacím proudem. Při částečném odlepení impedance stoupne a generátor se **automaticky zablokuje** se zvukovým alarmem."
+    },
+    {
+      "id": "bezp-quiz-12",
+      "type": "quiz",
+      "question": "Proč se v moderní monopolární elektrochirurgii smějí používat výhradně izolované (plovoucí) generátory namísto starších zemněných systémů?",
+      "options": [
+        "Izolované generátory pracují se stejnosměrným proudem, čímž zcela eliminují parazitní kapacitní vazby v kabelech.",
+        "U zemněného systému se proud při poruše NE vrací přes uzemněné body (např. EKG) a způsobuje popáleniny.",
+        "Zemněné systémy nemohou dosáhnout frekvence nad 100 kHz, a proto u pacienta vyvolávají komorovou fibrilaci.",
+        "Izolovaný systém nepotřebuje neutrální (disperzní) elektrodu ani v monopolárním režimu řezání tkáně."
+      ],
+      "correctIndex": 1,
+      "explanation": "U zemněného elektrochirurgického generátoru se VF proud při poruše kontaktu neutrální elektrody vrací do země alternativní cestou (např. přes malou EKG elektrodu nebo kovový stůl), kde vysoká proudová hustota způsobí těžké popáleniny. Izolovaný výstup tento návrat přes zem blokuje."
+    },
+    {
+      "id": "bezp-quiz-13",
+      "type": "quiz",
+      "question": "Jaká je přibližná mezní proudová hustota pod neutrální elektrodou v elektrochirurgii a na jakou tkáň se má elektroda přikládat?",
+      "options": [
+        "Mezní hustota je 300–400 mA/cm²; elektroda patří na dobře prokrvenou svalovou tkáň mimo kosti a jizvy.",
+        "Mezní hustota je 10–50 μA/cm²; elektroda se přikládá přednostně na kostní výstupky kvůli nízké tepelné vodivosti.",
+        "Mezní hustota je 30–40 mA/cm²; elektroda se přikládá na neprokrvenou tukovou tkáň co nejdále od operačního pole.",
+        "Mezní hustota je 3–4 A/cm²; elektroda se přikládá přímo nad kovové endoprotézy pro snížení přechodového odporu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bezpečná mezní proudová hustota pod neutrální elektrodou je 300–400 mA/cm². Elektroda patří na dobře prokrvenou svalovou tkáň (krev odvádí teplo) mimo kosti, jizvy, tuk, ochlupení a kovové implantáty."
+    },
+    {
+      "id": "bezp-seg-22",
+      "type": "segment",
+      "heading": "Požár, výbuch, statická elektřina a chirurgický kouř (požadavek A)",
+      "body": "Kromě úrazu elektrickým proudem představují na operačních sálech závažné riziko **požár, výbuch a statická elektřina** (požadavek **A** v normách pro zdravotnické prostory). Pro vznik požáru musí být současně přítomny tři složky tzv. **požárního trojúhelníku**, které se na operačním sále běžně setkávají:\n\n- **Okysličovadlo:** kyslík ($\\mathrm{O}_2$) a oxid dusný ($\\mathrm{N}_2\\mathrm{O}$) v dýchacích okruzích a pod operačními rouškami (v atmosféře obohacené kyslíkem hoří i běžně nehořlavé materiály).\n\n- **Palivo:** alkoholové dezinfekční roztoky (pokud před zapnutím elektrokauteru důkladně nezaschnou a jejich páry se hromadí pod rouškou), operační roušky, tampony a tělesné plyny (metan, vodík v trávicím traktu).\n\n- **Zdroj zážehu:** aktivní elektroda elektrochirurgického přístroje, chirurgický laser, horké světlovody endoskopů nebo **elektrostatický výboj (ESD)**.\n\nPrevencí statické elektřiny jsou **antistatické podlahy** s řízeným svodovým odporem (typicky $50\\,\\mathrm{k}\\Omega$ až $1\\,\\mathrm{M}\\Omega$ — dostatečně vodivé pro odvod náboje, ale zároveň dostatečně izolační pro bezpečnost proti úrazu proudem), antistatická obuv a regulovaná relativní vlhkost vzduchu ($45\\text{–}60\\,\\%$). Souvisejícím hygienickým rizikem při elektrochirurgii je **chirurgický kouř a zápach** obsahující toxické plyny a biologické aerosoly, který vyžaduje lokální odsávání s HEPA/uhlíkovými filtry."
+    },
+    {
+      "id": "bezp-seg-23",
+      "type": "segment",
+      "heading": "Elektromagnetická kompatibilita (EMC) a rušení ZP (požadavek I)",
+      "body": "**Elektromagnetická kompatibilita (EMC)** vyjadřuje schopnost zdravotnického přístroje spolehlivě pracovat v daném elektromagnetickém prostředí, aniž by sám nepřípustně rušil ostatní zařízení. Pro zdravotnickou techniku platí specifická norma **IEC 60601-1-2** (a požadavek **I** pro prostory). EMC má dvě složky:\n\n- **Elektromagnetická emise (EMI):** omezení rušivé energie, kterou přístroj vyzařuje do prostoru nebo vysílá zpět do napájecí sítě.\n\n- **Elektromagnetická imunita (odolnost):** schopnost přístroje odolat vnějšímu rušení (elektrostatické výboje ESD, VF pole z vysílačů, rychlé přechodné jevy EFT, poklesy síťového napětí) bez ztráty základní bezpečnosti a nezbytné funkčnosti.\n\nRušení se šíří **vedením** (po napájecích a signálových kabelech), **kapacitní a indukční vazbou** nebo **elektromagnetickým vyzařováním**. Hlavními zdroji rušení v nemocnici jsou elektrochirurgické generátory, silná magnetická a RF pole MR tomografů, mobilní telefony a bezdrátové vysílače v těsné blízkosti citlivých senzorů, zářivky a síťové rozvody $50\\,\\mathrm{Hz}$. Následkem může být znehodnocení záznamu EKG/EEG, falešné alarmy, chybné dávkování infuzní pumpy nebo **inhibice implantovaného kardiostimulátoru**."
+    },
+    {
+      "id": "bezp-quiz-14",
+      "type": "quiz",
+      "question": "Jaké parametry musí splňovat antistatická podlaha na operačním sále (požadavek A) a co vyjadřuje elektromagnetická imunita dle IEC 60601-1-2?",
+      "options": [
+        "Podlaha musí mít nulový odpor (< 0,2 Ω) pro okamžitý svod; imunita udává maximální úroveň záření vysílaného přístrojem.",
+        "Podlaha musí být dokonalým izolantem (> 100 MΩ) proti statice; imunita udává odolnost přístroje proti defibrilačnímu pulzu.",
+        "Podlaha má řízenou svodivost (odvádí statický náboj bez rizika úrazu proudem); imunita udává odolnost přístroje vůči vnějšímu EM rušení.",
+        "Podlaha se pokládá pouze v místnostech skupiny 0 bez kyslíku; imunita vyjadřuje schopnost přístroje tlumit síťový kmitočet 50 Hz."
+      ],
+      "correctIndex": 2,
+      "explanation": "Antistatická podlaha má řízený odpor (cca 50 kΩ až 1 MΩ), takže bezpečně odvádí statický náboj, ale nezvyšuje riziko úrazu proudem. Elektromagnetická imunita je odolnost přístroje proti vnějšímu rušení (opakem je emise)."
+    },
+    {
+      "id": "bezp-seg-24",
+      "type": "segment",
+      "heading": "Konstrukce bezpečných přístrojů: galvanické oddělení",
+      "body": "Dosažení extrémně nízkých unikajících proudů (zejména $10\\,\\mu\\mathrm{A}$ u typu CF) vyžaduje v konstrukci zdravotnických přístrojů důsledné **galvanické oddělení** pacientské (plovoucí) části od síťové a vyhodnocovací části. Mezi oběma částmi nesmí existovat žádné přímé vodivé propojení a izolační bariéra musí splňovat požadavek **2× MOPP** (zkušební izolační pevnost typicky **$4000\\,\\mathrm{V}$ AC** po dobu $1\\,\\mathrm{min}$, předepsané vzdušné vzdálenosti *clearance* a povrchové cesty *creepage* na plošném spoji).\n\nPro přenos energie a měřeného biosignálu přes izolační bariéru se používají dva oddělené kanály:\n\n- **Galvanické oddělení napájení:** zajišťují zdravotnické **izolované DC-DC měniče** nebo speciální síťové oddělovací transformátory s extrémně nízkou parazitní vazební kapacitou ($C_{\\mathrm{iso}} < 10\\text{–}30\\,\\mathrm{pF}$), aby přes ně neprotékal kapacitní síťový proud $50\\,\\mathrm{Hz}$.\n\n- **Galvanické oddělení signálu:** přenos digitalizovaného (nebo modulovaného) biosignálu přes bariéru realizují **optočleny** (optická vazba LED–fototranzistor), **kapacitní digitální izolátory** nebo **indukční (magnetické) izolátory** (integrované mikrotransformátory)."
+    },
+    {
+      "id": "bezp-seg-25",
+      "type": "segment",
+      "heading": "Ochrana vstupů diagnostických přístrojů proti přepětí",
+      "body": "Diagnostické přístroje připojené k pacientovi (typicky EKG monitor na JIP či operačním sále) mohou být během provozu vystaveny extrémnímu přepětí — především při aplikaci **defibrilačního impulzu** (napětí až **$5000\\,\\mathrm{V}$**, energie až $360\\,\\mathrm{J}$) nebo při použití **vysokofrekvenční elektrochirurgie**.\n\nVstupní obvody biopotenciálových zesilovačů proto musí splňovat dva zdánlivě protichůdné požadavky: bezpečně **přežít přepětí bez poškození** elektroniky a zároveň **neodvést významnou část defibrilační energie** mimo hrudník pacienta (norma vyžaduje zachování alespoň $90\\,\\%$ energie pro pacienta). Konstrukčně se to řeší kaskádou prvků:\n\n- **Sériové omezovací rezistory** (řádově $10\\text{–}50\\,\\mathrm{k}\\Omega$ v každém pacientském svodu, často přímo v kabelu): omezují špičkový proud tekoucí do přístroje.\n\n- **Přepěťové omezovače (doutnavky / plynové bleskojistky a TVS transilové diody):** při normálním signálu (mV) mají nekonečný odpor; při přepětí (např. $> 90\\,\\mathrm{V}$ u doutnavky) se okamžitě zapálí a svedou energii mimo citlivý přístrojový zesilovač.\n\n- **VF filtry (dolní propust RC/LC):** potlačují vysokofrekvenční rušení z elektrokauteru.\n\nPo odeznění defibrilačního výboje musí přístroj splňovat krátkou **dobu zotavení při přebuzení (recovery time)** — typicky do **$5\\text{–}10\\,\\mathrm{s}$**, aby lékař okamžitě viděl, zda defibrilace obnovila sinusový rytmus."
+    },
+    {
+      "id": "bezp-quiz-15",
+      "type": "quiz",
+      "question": "Jakým způsobem se u moderního EKG monitoru realizuje galvanické oddělení pacientské části a ochrana vstupu proti defibrilačnímu impulzu (5000 V)?",
+      "options": [
+        "Galvanické oddělení zajišťuje proudový chránič 30 mA na vstupu; před defibrilací chrání tavná pojistka v pacientském kabelu.",
+        "Galvanické oddělení zajišťuje spojení všech elektrod s vodičem PE; před defibrilací chrání aktivní pásmová propust 50 Hz.",
+        "Galvanické oddělení zajišťuje hlídač izolačního stavu IMD; před defibrilací chrání manuální odpojení kabelů obsluhou.",
+        "Oddělení tvoří izolovaný DC-DC měnič a optočleny; vstup chrání omezovací rezistory, doutnavky a transily."
+      ],
+      "correctIndex": 3,
+      "explanation": "Napájení plovoucí části odděluje izolovaný DC-DC měnič a přenos signálu zajišťují optočleny či digitální izolátory (s izolační pevností 4 kV AC). Vstup před defibrilací chrání sériové omezovací rezistory v kombinaci s doutnavkami/bleskojistkami a transily (TVS diodami)."
+    },
+    {
+      "id": "bezp-seg-26",
+      "type": "segment",
+      "heading": "Periodické zkoušky elektrické bezpečnosti v provozu (ČSN EN 62353)",
+      "body": "Zatímco výrobce podrobuje nový typ přístroje náročným a potenciálně destruktivním typovým zkouškám podle **IEC 60601-1**, pro opakované kontroly v klinickém provozu (v rámci **BTK** a po opravách) platí šetrnější norma **ČSN EN 62353** (Zdravotnické elektrické přístroje – Opakované zkoušky a zkoušky po opravách).\n\nTypický protokol zkoušky elektrické bezpečnosti dle ČSN EN 62353 zahrnuje:\n\n- **Vizuální kontrolu:** neporušenost krytu, síťového přívodu, vidlice, konektorů, čitelnost štítků a symbolů (CE, třída I/II, B/BF/CF).\n\n- **Měření odporu ochranného vodiče (PE)** u přístrojů třídy I: limit je **$\\le 0{,}3\\,\\Omega$** (včetně odpojitelného síťového přívodu; samotný přístroj $\\le 0{,}2\\,\\Omega$) při zkušebním proudu nejméně $200\\,\\mathrm{mA}$.\n\n- **Měření izolačního odporu** (volitelně, typicky $500\\,\\mathrm{V}$ DC — pozor na přepěťové prvky, které mohou měření zkreslit).\n\n- **Měření unikajících proudů přístroje a příložné části:** norma připouští tři metody — **přímou metodu** (měření skutečného unikajícího proudu za provozu), **rozdílovou metodu** (měření rozdílu proudů v L a N jako u RCD) a **náhradní metodu** (měření při zkratovaných L a N s externím zkušebním napětím, kdy je přístroj odpojen od sítě).\n\n- **Funkční zkoušku:** ověření klíčových měřicích/terapeutických parametrů a alarmů."
+    },
+    {
+      "id": "bezp-seg-27",
+      "type": "segment",
+      "heading": "Souhrn klíčových vazeb a mezních hodnot pro zkoušku",
+      "body": "Elektrická bezpečnost ve zdravotnictví funguje jako **vícevrstvý systém**, kde se legislativa, konstrukce přístroje a nemocniční elektroinstalace vzájemně doplňují. Pro zkoušku z LPZ I je zásadní nezaměňovat jednotlivé vrstvy a jejich klíčové číselné limity:\n\n- **Legislativa a riziko:** MDR (EU) 2017/745 (třídy I, IIa, IIb, III; na JIP/ARO cca $90\\,\\%$ hodnoty v IIb), zákon č. 375/2022 Sb. (ZP, SÚKL, vigilance, BTK), č. 505/1990 Sb. (metrologie), č. 263/2016 Sb. (atomový zákon, SÚJB).\n\n- **Konstrukce přístroje (IEC 60601-1):** třída I (PE) vs. třída II (dvojitá izolace); příložné části B/BF ($100\\,\\mu\\mathrm{A}$ NC / $500\\,\\mu\\mathrm{A}$ SFC) vs. **CF ($10\\,\\mu\\mathrm{A}$ NC / $50\\,\\mu\\mathrm{A}$ SFC)**; galvanické oddělení (2× MOPP, $4\\,\\mathrm{kV}$ AC); defibrilační ochrana vstupů ($5\\,\\mathrm{kV}$, zotavení $\\le 5\\text{–}10\\,\\mathrm{s}$).\n\n- **Biofyzika proudu (50 Hz):** makrošok — vnímání $\\sim 1\\,\\mathrm{mA}$, uvolnění $10\\text{–}15\\,\\mathrm{mA}$, fibrilace $\\sim 100\\,\\mathrm{mA}$; mikrošok — fibrilace již při **$20\\text{–}100\\,\\mu\\mathrm{A}$**; VF proudy ($> 100\\,\\mathrm{kHz}$) nedráždí, ale zahřívají.\n\n- **Rozvody (ČSN 33 2000-7-710):** skupina 2 vyžaduje **IT síť (P5)** + **IMD (alarm $< 50\\,\\mathrm{k}\\Omega$, nevypíná)** + **doplňující pospojování P2 ($R \\le 0{,}2\\,\\Omega$, $\\Delta U < 10\\,\\mathrm{mV}$)** + záložní napájení (oranžová UPS $< 0{,}5\\,\\mathrm{s}$). Chránič **RCD (P4, $30\\,\\mathrm{mA}$)** se nepoužívá pro hlavní napájení podpory života.\n\n- **Elektrochirurgie:** výhradně izolované VF generátory, dělená neutrální elektroda (REM), mezní hustota **$300\\text{–}400\\,\\mathrm{mA/cm^2}$**, přikládat na dobře prokrvený sval."
+    },
+    {
+      "id": "bezp-quiz-16",
+      "type": "quiz",
+      "question": "Na katetrizačním sále (skupina 2) se u pacienta provádí intrakardiální výkon. Jaká kombinace technického zabezpečení odpovídá požadavkům norem?",
+      "options": [
+        "Přístroje s příložnou částí typu B, napájení ze sítě TN-S jištěné proudovým chráničem 30 mA a bílé zásuvky bez zálohy.",
+        "Příložná část typu CF (10 μA), zdravotnická síť IT s hlídačem IMD (50 kΩ) a doplňující pospojování (≤ 0,2 Ω).",
+        "Přístroje třídy ochrany 0 bez vodiče PE, napájení přes zemněný VF generátor a antistatická podlaha s odporem pod 0,1 Ω.",
+        "Přístroje s příložnou částí typu BF (limit 500 μA), automatické vypnutí napájení při první poruše izolace a zelené zásuvky."
+      ],
+      "correctIndex": 1,
+      "explanation": "Pro přímé zásahy na srdci na katetrizačním sále (skupina 2) je povinná příložná část typu CF (NC limit 10 μA proti mikrošoku), zdravotnická izolovaná síť IT s hlídačem izolačního stavu IMD (alarm pod 50 kΩ bez vypnutí) a doplňující ochranné pospojování (R ≤ 0,2 Ω)."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A5449" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="380" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="378" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1D1A16">Legální metrologie tonometrů v ČR (zákon č. 505/1990 Sb.)</text>
+
+  <!-- Top Legislation Banner -->
+  <rect x="40" y="42" width="640" height="44" rx="5" fill="#EFEAE0" stroke="#8D4B3F" stroke-width="1.5" />
+  <text x="360" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#8D4B3F">Zákon č. 505/1990 Sb., o metrologii  +  Vyhláška MPO č. 345/2002 Sb.</text>
+  <text x="360" y="77" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">Kategorizace měřidel (etalony • pracovní • stanovená • CRM) — ochrana veřejného zájmu a zdraví</text>
+
+  <!-- Arrow down to MPO -->
+  <line x1="360" y1="86" x2="360" y2="106" stroke="#5A5449" stroke-width="1.5" marker-end="url(#arrM)" />
+
+  <!-- Row 2: MPO (left-center) and ÚNMZ (right-center) -->
+  <rect x="40" y="108" width="290" height="64" rx="5" fill="#F4EFE6" stroke="#3A5A78" stroke-width="1.5" />
+  <text x="185" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#3A5A78">MPO (Ministerstvo průmyslu a obchodu)</text>
+  <text x="185" y="145" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1D1A16">Ústřední orgán státní správy pro metrologii</text>
+  <text x="185" y="160" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">Vydává vyhlášku 345/2002 Sb. (seznam a lhůty)</text>
+
+  <line x1="330" y1="140" x2="386" y2="140" stroke="#5A5449" stroke-width="1.5" marker-end="url(#arrM)" />
+
+  <rect x="390" y="108" width="290" height="64" rx="5" fill="#F4EFE6" stroke="#3A5A78" stroke-width="1.5" />
+  <text x="535" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#3A5A78">ÚNMZ (Metrologický dozor)</text>
+  <text x="535" y="145" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1D1A16">Autorizuje AMS, spolupracuje se SÚKL</text>
+  <text x="535" y="160" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8D4B3F">Sankce při porušení povinností až 1 000 000 Kč</text>
+
+  <!-- Arrows down to ČMI & AMS -->
+  <line x1="185" y1="172" x2="185" y2="196" stroke="#5A5449" stroke-width="1.5" marker-end="url(#arrM)" />
+  <line x1="535" y1="172" x2="535" y2="196" stroke="#5A5449" stroke-width="1.5" marker-end="url(#arrM)" />
+
+  <!-- Row 3: ČMI (left) and AMS (right) -->
+  <rect x="40" y="198" width="290" height="72" rx="5" fill="#EFEAE0" stroke="#556B4D" stroke-width="1.5" />
+  <text x="185" y="218" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#556B4D">ČMI (Český metrologický institut)</text>
+  <text x="185" y="235" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1D1A16">Uchovávání státních etalonů a schvalování typu</text>
+  <text x="185" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">Prvotní a následné ověřování v laboratořích ČMI</text>
+  <text x="185" y="263" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#787063">(normy ČSN EN 1060 / ČSN EN ISO 81060)</text>
+
+  <rect x="390" y="198" width="290" height="72" rx="5" fill="#EFEAE0" stroke="#9A6B2F" stroke-width="1.5" />
+  <text x="535" y="218" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#9A6B2F">AMS (Autorizovaná metrologická střediska)</text>
+  <text x="535" y="235" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1D1A16">Autorizována ÚNMZ k ověřování stanovených měřidel</text>
+  <text x="535" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">Ověřování přímo v ordinacích / nemocnicích</text>
+  <text x="535" y="263" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" fill="#787063">(vedení evidence a hlídání lhůt na smlouvu)</text>
+
+  <!-- Converging arrows to Bottom Tonometr Verification Box -->
+  <line x1="185" y1="270" x2="275" y2="294" stroke="#5A5449" stroke-width="1.5" marker-end="url(#arrM)" />
+  <line x1="535" y1="270" x2="445" y2="294" stroke="#5A5449" stroke-width="1.5" marker-end="url(#arrM)" />
+
+  <!-- Bottom Box: Stanovené měřidlo — Tonometr -->
+  <rect x="40" y="296" width="640" height="68" rx="6" fill="#F4EFE6" stroke="#1D1A16" stroke-width="1.6" />
+  <text x="360" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="#1D1A16">STANOVENÉ MĚŘIDLO: Měřidlo krevního tlaku (tonometr)</text>
+
+  <!-- 3 badges inside bottom box -->
+  <rect x="56" y="325" width="192" height="30" rx="4" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1" />
+  <text x="152" y="344" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">Lhůta ověření: 2 roky</text>
+
+  <rect x="264" y="325" width="192" height="30" rx="4" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1" />
+  <text x="360" y="344" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">Mezní chyba: ±3 mmHg (±0,4 kPa)</text>
+
+  <rect x="472" y="325" width="192" height="30" rx="4" fill="#FBF9F4" stroke="#556B4D" stroke-width="1" />
+  <text x="568" y="344" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#556B4D">Výstup: úřední značka + list</text>
+</svg>

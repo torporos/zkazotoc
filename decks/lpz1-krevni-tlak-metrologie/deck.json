@@ -1,0 +1,407 @@
+{
+  "id": "lpz1-krevni-tlak-metrologie",
+  "title": "LPZ I: Měření krevního tlaku a metrologie",
+  "items": [
+    {
+      "id": "tk-seg-1",
+      "type": "segment",
+      "heading": "Fyzikální definice tlaku, jednotky a základy hemodynamiky",
+      "body": "**Tlak ($p$)** je definován jako velikost tlakové síly $F$ působící kolmo na jednotkovou plochu $S$, tedy $p = F/S$. V soustavě SI je základní jednotkou **pascal ($\\mathrm{Pa} = \\mathrm{N\\cdot m^{-2}}$)**, případně jeho násobek kilopascal ($\\mathrm{kPa}$). V klinické medicíně se však historicky i v současné praxi používá jednotka **milimetr rtuťového sloupce ($\\mathrm{mmHg}$, dříve $\\mathrm{torr}$)**.\n\nKlíčové přepočtové vztahy:\n\n$$1\\,\\mathrm{mmHg} \\approx 133{,}322\\,\\mathrm{Pa} \\approx 0{,}1333\\,\\mathrm{kPa}, \\qquad 1\\,\\mathrm{kPa} \\approx 7{,}50\\,\\mathrm{mmHg}$$\n\nNormální atmosférický tlak činí $1\\,\\mathrm{atm} = 760\\,\\mathrm{mmHg} = 101{,}325\\,\\mathrm{kPa}$. Krevní tlak udávaný v medicíně je vždy **přetlakem** vztaženým k okolnímu atmosférickému tlaku.\n\nProudění krve cévním řečištěm popisují dva základní zákony mechaniky tekutin:\n\n- **Rovnice kontinuity:** $S_1 v_1 = S_2 v_2$ — při zúžení průřezu cévy $S$ (např. při stlačení manžetou nebo při stenóze) roste rychlost proudění $v$.\n- **Bernoulliho rovnice:** $p + \\rho g h + \\frac{1}{2}\\rho v^2 = \\mathrm{konst.}$ — součet statického, hydrostatického a dynamického tlaku v ideální tekutině zůstává konstantní; při prudkém zrychlení proudu ve zúženém místě klesá lokální statický tlak a při překročení kritického **Reynoldsova čísla** přechází laminární proudění v **turbulentní**."
+    },
+    {
+      "id": "tk-seg-2",
+      "type": "segment",
+      "heading": "Fyziologie krevního tlaku: STK, DTK, pulzní tlak a MAP",
+      "body": "**Krevní tlak (TK)** je tlak, kterým krev působí na stěny systémových tepen a který zajišťuje perfuzi orgánů a tkání. Vzhledem k periodické čerpací činnosti levé komory srdeční kolísá během každého srdečního cyklu mezi dvěma extrémy:\n\n- **Systolický tlak krve (STK / ST):** maximální tlak dosažený během ejekční fáze systoly levé komory (fyziologicky kolem $120\\,\\mathrm{mmHg}$). Je určován především **tepovým objemem (SV)**, rychlostí ejekce a **poddajností (elasticitou) aorty** a velkých tepen (při arterioskleróze a ztuhnutí tepen STK roste).\n- **Diastolický tlak krve (DTK / DT):** minimální tlak na konci diastoly před otevřením aortální chlopně (fyziologicky kolem $80\\,\\mathrm{mmHg}$). Odráží především **celkový periferní cévní odpor (TPR)** arteriol a délku diastoly (srdeční frekvenci).\n- **Pulzní tlak (PP / PT):** rozdíl mezi systolickým a diastolickým tlakem, $PP = STK - DTK$ (fyziologicky $35\\text{–}50\\,\\mathrm{mmHg}$). Charakterizuje pružnost cévního řečiště a tepový objem.\n- **Střední arteriální tlak (MAP / StT):** časový průměr arteriálního tlaku během jednoho srdečního cyklu délky $T$, tedy $MAP = \\frac{1}{T}\\int_0^T p(t)\\,\\mathrm{d}t$. Protože diastola trvá při klidové frekvenci zhruba dvakrát déle než systola, aproximuje se vztahem:\n\n$$MAP \\approx DTK + \\frac{1}{3}(STK - DTK) = \\frac{STK + 2\\cdot DTK}{3}$$\n\nPro udržení dostatečné perfuze životně důležitých orgánů (mozek, ledviny) v intenzivní medicíně se obvykle vyžaduje $MAP \\ge 65\\,\\mathrm{mmHg}$."
+    },
+    {
+      "id": "tk-seg-3",
+      "type": "segment",
+      "heading": "Hydrostatický efekt a význam referenční úrovně srdce",
+      "body": "Krevní řečiště tvoří souvislý sloupec tekutiny v gravitačním poli Země. Podle zákona hydrostatického tlaku vzniká mezi dvěma místy o výškovém rozdílu $h$ tlakový rozdíl:\n\n$$\\Delta p = \\rho \\cdot g \\cdot h$$\n\nkde hustota krve činí $\\rho \\approx 1055\\,\\mathrm{kg\\cdot m^{-3}}$ a tíhové zrychlení $g = 9{,}81\\,\\mathrm{m\\cdot s^{-2}}$. Protože rtuť má hustotu $\\rho_{\\mathrm{Hg}} = 13\\,595\\,\\mathrm{kg\\cdot m^{-3}}$, odpovídá každých **$10\\,\\mathrm{cm}$** výškového rozdílu změně tlaku přibližně **$7{,}7\\text{–}7{,}8\\,\\mathrm{mmHg}$** (zhruba $1\\,\\mathrm{mmHg}$ na každých $1{,}3\\,\\mathrm{cm}$ výšky sloupce krve).\n\nV praxi z toho plynou dva zásadní důsledky:\n\n- **Fyziologický gradient ve stoje:** u stojícího dospělého je tlak v tepnách dolních končetin (kotník $\\approx 120\\,\\mathrm{cm}$ pod srdcem) téměř o $90\\,\\mathrm{mmHg}$ vyšší než na úrovni srdce, zatímco v mozkových tepnách ($\\approx 40\\,\\mathrm{cm}$ nad srdcem) je zhruba o $30\\,\\mathrm{mmHg}$ nižší.\n- **Chyba měření při nesprávné poloze:** pokud je při neinvazivním měření paže s manžetou spuštěna pod úroveň srdce (nebo je u invazivního měření tlakový snímač umístěn níže než pravá síň), přičítá se kladný hydrostatický sloupec a naměřený TK je **falešně vyšší**. Naopak poloha manžety nebo snímače nad úrovní srdce vede k **falešně nižší** naměřené hodnotě."
+    },
+    {
+      "id": "tk-quiz-1",
+      "type": "quiz",
+      "question": "Jaká je přibližná hodnota středního arteriálního tlaku (MAP) u pacienta s krevním tlakem $135/75\\,\\mathrm{mmHg}$ a jaký tlak odpovídá výškovému posunu paže o $10\\,\\mathrm{cm}$ pod úroveň srdce?",
+      "options": [
+        "$MAP \\approx 105\\,\\mathrm{mmHg}$; spuštění paže pod srdce hodnotu sníží přibližně o $7{,}8\\,\\mathrm{mmHg}$.",
+        "$MAP \\approx 95\\,\\mathrm{mmHg}$; spuštění paže pod srdce hodnotu zvýší přibližně o $7{,}8\\,\\mathrm{mmHg}$.",
+        "$MAP \\approx 95\\,\\mathrm{mmHg}$; spuštění paže pod srdce hodnotu sníží přibližně o $13{,}3\\,\\mathrm{mmHg}$.",
+        "$MAP \\approx 115\\,\\mathrm{mmHg}$; spuštění paže pod srdce hodnotu zvýší přibližně o $13{,}3\\,\\mathrm{mmHg}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Podle přibližného vztahu platí $MAP \\approx DTK + \\frac{1}{3}(STK - DTK) = 75 + \\frac{1}{3}(135 - 75) = 75 + 20 = 95\\,\\mathrm{mmHg}$. Při poloze paže $10\\,\\mathrm{cm}$ pod úrovní srdce se přičítá hydrostatický tlak $\\Delta p = \\rho g h \\approx 1055 \\cdot 9{,}81 \\cdot 0{,}10 \\approx 1035\\,\\mathrm{Pa} \\approx 7{,}8\\,\\mathrm{mmHg}$, takže naměřený TK je falešně vyšší."
+    },
+    {
+      "id": "tk-seg-4",
+      "type": "segment",
+      "heading": "Klasifikace krevního tlaku a vliv prostředí měření",
+      "body": "Pro diagnostiku a stratifikaci kardiovaskulárního rizika se v Evropě používá klasifikace **ESC/ESH** založená na klidových hodnotách měřených v ordinaci (v $\\mathrm{mmHg}$). Spadají-li STK a DTK do různých kategorií, řadí se pacient vždy do **vyšší** kategorie:\n\n- **Optimální TK:** $STK < 120$ a zároveň $DTK < 80$.\n- **Normální TK:** $STK = 120\\text{–}129$ a/nebo $DTK = 80\\text{–}84$.\n- **Vysoký normální TK:** $STK = 130\\text{–}139$ a/nebo $DTK = 85\\text{–}89$.\n- **Hypertenze 1. stupně (mírná):** $STK = 140\\text{–}159$ a/nebo $DTK = 90\\text{–}99$.\n- **Hypertenze 2. stupně (středně závažná):** $STK = 160\\text{–}179$ a/nebo $DTK = 100\\text{–}109$.\n- **Hypertenze 3. stupně (těžká):** $STK \\ge 180$ a/nebo $DTK \\ge 110$.\n- **Izolovaná systolická hypertenze:** $STK \\ge 140$ při současném $DTK < 90$ (typická pro starší pacienty se sníženou poddajností aorty).\n\nKrevní tlak výrazně reaguje na psychický stav, denní dobu i stres ze zdravotnického prostředí. **Hypertenze bílého pláště** označuje zvýšený TK v ordinaci ($\\ge 140/90\\,\\mathrm{mmHg}$) při normálních hodnotách doma ($< 135/85\\,\\mathrm{mmHg}$). Opačným jevem je **maskovaná hypertenze** (normální TK v ordinaci, ale zvýšený v běžném životě), kterou odhalí domácí měření (HBPM) nebo 24hodinové ambulantní monitorování (ABPM)."
+    },
+    {
+      "id": "tk-quiz-2",
+      "type": "quiz",
+      "question": "Jak se podle evropské klasifikace ESC/ESH zařadí dospělý pacient s opakovaně naměřeným klidovým krevním tlakem v ordinaci $164/86\\,\\mathrm{mmHg}$?",
+      "options": [
+        "Vysoký normální krevní tlak, protože rozhodující pro klasifikaci je nižší z obou hodnot.",
+        "Hypertenze 1. stupně, protože průměrná hodnota spadá do pásma mírné arteriální hypertenze.",
+        "Izolovaná diastolická hypertenze, protože diastolický tlak překračuje hranici optimálního tlaku.",
+        "Hypertenze 2. stupně, protože při rozdílných kategoriích se pacient řadí vždy do vyšší z nich."
+      ],
+      "correctIndex": 3,
+      "explanation": "Hodnota $STK = 164\\,\\mathrm{mmHg}$ spadá do pásma hypertenze 2. stupně ($160\\text{–}179\\,\\mathrm{mmHg}$), zatímco $DTK = 86\\,\\mathrm{mmHg}$ odpovídá vysokému normálnímu tlaku. V klasifikaci ESC/ESH platí pravidlo zařazení do vyšší kategorie (současně jde o izolovanou systolickou hypertenzi 2. stupně, neboť $DTK < 90\\,\\mathrm{mmHg}$)."
+    },
+    {
+      "id": "tk-seg-5",
+      "type": "segment",
+      "heading": "Rozdělení metod měření TK a princip transmurálního tlaku",
+      "body": "Metody měření krevního tlaku dělíme podle fyzikálního přístupu k cévnímu řečišti na dvě hlavní skupiny:\n\n- **Nepřímé (neinvazivní) metody — NIBP (*Non-Invasive Blood Pressure*):** nevyžadují porušení kožní bariéry. K přenosu informace o tlaku uvnitř tepny je nutný **prostředník** — nejčastěji pneumatická nafukovací manžeta obepínající paži (příp. zápěstí či prst). Patří sem metoda **palpační**, **auskultační**, **oscilometrická** a speciální kontinuální metody (např. fotopletysmografická metoda *volume-clamp* dle Peňáze).\n- **Přímé (invazivní) metody — IBP (*Invasive Blood Pressure*):** tlak se měří přímo uvnitř kanylované tepny buď pomocí hydrodynamického vedení s externím tlakovým převodníkem, nebo mikromanometrem umístěným přímo ve hrotu katetru.\n\nKlíčovou fyzikální veličinou u všech manžetových metod je **transmurální tlak ($p_{\\mathrm{tm}}$)** — rozdíl mezi vnitřním arteriálním tlakem $p_{\\mathrm{a}}$ a vnějším tlakem v manžetě $p_{\\mathrm{c}}$:\n\n$$p_{\\mathrm{tm}} = p_{\\mathrm{a}} - p_{\\mathrm{c}}$$\n\nKdyž $p_{\\mathrm{c}} > STK$, je $p_{\\mathrm{tm}} < 0$ po celý srdeční cyklus a tepna je zcela **okludována** (uzavřena). Při postupném vypouštění manžety pod $STK$ se tepna v systole otevírá a v diastole kolabuje; jakmile $p_{\\mathrm{c}}$ klesne pod $DTK$, zůstává tepna trvale otevřená."
+    },
+    {
+      "id": "tk-seg-6",
+      "type": "segment",
+      "heading": "Palpační metoda (Riva-Rocci)",
+      "body": "**Palpační metoda**, zavedená Scipionem Riva-Roccim (1896), je historicky nejstarší klinickou neinvazivní metodou a nevyžaduje fonendoskop.\n\nPostup měření:\n\n- Vyšetřující nahmatá pulz na distální tepně (typicky *a. radialis* na zápěstí) a současně nafukuje manžetu na paži až do okamžiku, kdy pulz zcela **vymizí**, a poté tlak zvýší ještě o $20\\text{–}30\\,\\mathrm{mmHg}$.\n- Následuje pomalé vypouštění manžety rychlostí $2\\text{–}3\\,\\mathrm{mmHg\\cdot s^{-1}}$.\n- Tlak na manometru v okamžiku, kdy se pod prsty objeví **první hmatná pulzová vlna**, odpovídá **systolickému tlaku krve (STK)**.\n\nZásadní omezení spočívá v tom, že palpační metoda umožňuje určit **pouze STK** (obvykle o $5\\text{–}10\\,\\mathrm{mmHg}$ nižší než auskultační), protože prsty nelze spolehlivě rozlišit přechod mezi turbulentním a laminárním prouděním v diastole — **DTK tedy nelze změřit**. Přesto má palpační metoda v praxi nezastupitelný význam: jednak v extrémně hlučném prostředí (sanitní vůz, vrtulník RZP), jednak jako **orientační předměření před auskultací**, které spolehlivě zabrání chybě způsobené tzv. auskultační mezerou."
+    },
+    {
+      "id": "tk-seg-7",
+      "type": "segment",
+      "heading": "Auskultační metoda, Korotkovovy fenomény a auskultační mezera",
+      "body": "**Auskultační metoda** (Nikolaj Korotkov, 1905) kombinuje tlakovou manžetu s **fonendoskopem** přiloženým nad *a. brachialis* v loketní jamce (distálně od okraje manžety). Za normálních podmínek proudí krev tepnou laminárně a neslyšně. Při částečném stlačení tepny manžetou ($DTK < p_{\\mathrm{c}} < STK$) se průsvit zúží, rychlost proudu prudce vzroste a vzniká **turbulentní proudění** doprovázené kmitáním cévní stěny — slyšitelné **Korotkovovy ozvy (fenomény)**.\n\nBěhem pomalého vypouštění manžety ($2\\text{–}3\\,\\mathrm{mmHg\\cdot s^{-1}}$) procházejí ozvy pěti fázemi:\n\n- **Fáze I:** objevení prvních jasných, ostrých klepavých tónů — označuje **STK**.\n- **Fáze II:** tóny se změkčují a nabývají šelestivého charakteru; u některých pacientů (zejména starších hypertoniků) mohou v této fázi ozvy přechodně zcela vymizet a znovu se objevit při nižším tlaku — tento jev se nazývá **auskultační mezera (*auscultatory gap*)** a bez předchozího palpačního ověření STK může vést k hrubému podhodnocení STK nebo nadhodnocení DTK.\n- **Fáze III:** tóny opět zesilují, jsou hlasité, ostré a čistě klepavé.\n- **Fáze IV:** náhlé **oslabení (ztlumení)** tónů; jako hranice DTK se používá u dětí, těhotných a u stavů s hyperkinetickou cirkulací (např. aortální regurgitace), kdy ozvy nevymizí ani při $0\\,\\mathrm{mmHg}$.\n- **Fáze V:** **úplné vymizení ozev** po obnovení laminárního proudění — standardní odečet **DTK** u dospělých.",
+      "image": {
+        "src": "images/korotkov-auskultacni.svg",
+        "alt": "Graf auskultační metody znázorňující pokles tlaku v manžetě, arteriální tlakovou křivku a pět fází Korotkovových ozev",
+        "caption": "Obr. 1. Princip auskultační metody: vztah mezi klesajícím tlakem v manžetě, arteriálním tlakem a jednotlivými fázemi (I–V) Korotkovových fenoménů."
+      }
+    },
+    {
+      "id": "tk-quiz-3",
+      "type": "quiz",
+      "question": "Jaký je klinický význam tzv. auskultační mezery v rámci Korotkovových fenoménů a jak se jí při měření předchází?",
+      "options": [
+        "Jde o přechodné vymizení ozev ve fázi II, kterému předcházíme orientačním palpačním určením STK.",
+        "Jde o trvalé přetrvávání ozev až k nule, kterému předcházíme odečtením diastolického tlaku ve fázi IV.",
+        "Jde o opožděný nástup fáze I při bradykardii, kterému předcházíme zrychlením vypouštění nad $5\\,\\mathrm{mmHg/s}$.",
+        "Jde o záměnu žilního šelestu za arteriální ozvy, kterému předcházíme přiložením fonendoskopu pod manžetu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Auskultační mezera je přechodné ticho vyskytující se nejčastěji ve fázi II u hypertoniků a seniorů. Pokud vyšetřující nenafoukne manžetu dostatečně vysoko (nad skutečný STK ověřený palpací), může začít poslouchat uvnitř mezery a falešně podhodnotit STK o desítky mmHg."
+    },
+    {
+      "id": "tk-seg-8",
+      "type": "segment",
+      "heading": "Rtuťový tonometr — fyzikální přednosti a důvody ústupu",
+      "body": "**Rtuťový sfygmomanometr (tonometr)** sloužil více než sto let jako **zlatý standard** nepřímého měření krevního tlaku. Pracuje na principu otevřeného U-manometru, v němž tlak vzduchu v manžetě vytlačuje sloupec kapalné rtuti do kalibrované skleněné trubice proti gravitační síle.\n\nDůvody, proč měla rtuť ($\\mathrm{Hg}$) z metrologického hlediska ideální fyzikální vlastnosti:\n\n- **Vysoká hustota ($\\rho = 13\\,595\\,\\mathrm{kg\\cdot m^{-3}}$):** umožňuje kompaktní výšku sloupce (tlak $300\\,\\mathrm{mmHg}$ odpovídá sloupci jen $30\\,\\mathrm{cm}$, zatímco vodní sloupec by musel být vysoký přes $4\\,\\mathrm{m}$).\n- **Kapalné skupenství a časová stálost:** je kapalná při pokojové teplotě, nevypařuje se rychle, má nízkou tepelnou roztažnost a nedeformuje se únavou materiálu — stupnice daná gravitačním polem prakticky nedriftuje.\n- **Vysoké povrchové napětí:** rtuť nesmáčí sklo a vytváří zřetelný konvexní meniskus, což usnadňuje přesný odečet bez ulpívání na stěně trubice.\n\nHlavní nevýhodou je **vysoká toxicita rtuti** a jejích par pro člověka i životní prostředí (riziko při rozbití trubice). Na základě nařízení EU (REACH) bylo uvádění nových rtuťových tonometrů na trh zakázáno; stávající funkční kusy však mohou být za splnění metrologického ověření nadále používány (příp. jako referenční etalony v laboratořích)."
+    },
+    {
+      "id": "tk-seg-9",
+      "type": "segment",
+      "heading": "Bezrtuťový, aneroidní a automatický auskultační tonometr",
+      "body": "Náhradou rtuťových přístrojů pro auskultační měření jsou tři konstrukční typy tonometrů:\n\n- **Bezrtuťový elektronický sloupcový tonometr:** vizuálně i obsluhou napodobuje rtuťový tonometr — místo skleněné trubice se rtutí využívá **elektronický tlakový snímač** a sloupec LED diod nebo segmentový LCD displej s digitálním zobrazením tlaku. Neobsahuje toxickou rtuť, je vysoce přesný a odolný, nevýhodou je vyšší pořizovací cena a potřeba napájení bateriemi.\n- **Aneroidní (deformační) tonometr:** neobsahuje žádnou kapalinu; tlak v manžetě způsobuje elastickou **deformaci pružného kovového tlakoměrného prvku** (vlnovcové membrány / kapslového manometru), která se pákovým a ozubeným převodem přenáší na ručičku ciferníku. Výhodou jsou malé rozměry, nízká hmotnost a nezávislost na poloze. Zásadní nevýhodou je **únava a stárnutí pružného prvku** a **velká náchylnost k mechanickému poškození** (pád či náraz snadno rozladí nulu a přesnost).\n- **Automatický auskultační tonometr:** klasický fonendoskop nahrazuje citlivým **mikrofonem** integrovaným přímo v manžetě, který snímá Korotkovovy ozvy a předává je mikroprocesoru. Přístroj vyžaduje přesné umístění mikrofonu nad *a. brachialis*, je silně citlivý na **okolní hluk** a pohybové artefakty; v praxi je dnes na ústupu ve prospěch oscilometrických přístrojů."
+    },
+    {
+      "id": "tk-quiz-4",
+      "type": "quiz",
+      "question": "Která z následujících charakteristik přesně vystihuje hlavní technickou nevýhodu aneroidního (deformačního) tonometru oproti bezrtuťovému elektronickému sloupcovému tonometru?",
+      "options": [
+        "Obsahuje toxickou kovovou kapalinu s rizikem kontaminace pracoviště při mechanickém prasknutí trubice.",
+        "Vyžaduje přesné umístění integrovaného mikrofonu nad tepnu a je silně rušen okolním hlukem.",
+        "Jeho pružný kovový tlakoměrný prvek podléhá únavě materiálu a je vysoce citlivý na nárazy či pády.",
+        "Nedokáže určit diastolický krevní tlak a slouží výhradně pro orientační palpační odhad systoly."
+      ],
+      "correctIndex": 2,
+      "explanation": "Aneroidní tonometr měří tlak deformací pružné kovové membrány (kapsle) spojené s jemným převodovým mechanismem. Tento systém časem mění elastické vlastnosti a snadno se rozkalibruje po pádu nebo nárazu, což vyžaduje pečlivé zacházení a pravidelné ověřování."
+    },
+    {
+      "id": "tk-seg-10",
+      "type": "segment",
+      "heading": "Oscilometrická metoda — fyzikální princip a transmurální tlak",
+      "body": "**Oscilometrická metoda** je dnes dominantním principem automatických neinvazivních měřičů krevního tlaku (domácí tonometry, 24h ABPM i moduly NIBP v pacientských monitorech). Na rozdíl od auskultační metody nesnímá akustické šelesty, nýbrž drobné **tlakové pulzace (oscilace)** přenášené z tepny přímo do vzduchu uvnitř nafukovací manžety.\n\nV elektronice přístroje je signál z tlakového snímače rozdělen pomocí filtrů na dvě složky:\n\n- **Stejnosměrná / pomalu se měnící složka (DC):** představuje aktuální statický tlak v manžetě $p_{\\mathrm{c}}(t)$ během jejího plynulého či stupňovitého vypouštění.\n- **Střídavá složka (AC):** oddělená pásmovým filtrem (typicky $0{,}5\\text{–}10\\,\\mathrm{Hz}$), představuje tlakové oscilace vyvolané objemovými změnami tepny pod manžetou. Jejich amplituda je velmi malá — řádově **$1\\text{–}3\\,\\mathrm{mmHg}$**.\n\nAmplituda oscilací je funkcí **transmurálního tlaku** $p_{\\mathrm{tm}} = p_{\\mathrm{a}} - p_{\\mathrm{c}}$. Jakmile tlak v manžetě dosáhne hodnoty středního arteriálního tlaku ($p_{\\mathrm{c}} = MAP$), je střední transmurální tlak **nulový ($p_{\\mathrm{tm}} = 0$)**. Cévní stěna je v tomto okamžiku zcela uvolněná (nezatížená předpětím), vykazuje **maximální poddajnost (compliance)** a při každém srdečním stahu vykoná největší objemovou změnu — proto amplituda tlakových oscilací v manžetě dosahuje svého **maxima ($A_{\\max}$)** právě při **$MAP$**."
+    },
+    {
+      "id": "tk-seg-11",
+      "type": "segment",
+      "heading": "Obálka oscilací a empirické algoritmy výpočtu STK a DTK",
+      "body": "Spojením vrcholů jednotlivých extrahovaných oscilací během vypouštění manžety vzniká zvonovitá křivka — **obálka oscilací (*oscillometric waveform envelope*, OWE)**. Zásadní vlastností oscilometrie je, že **přímo a fyzikálně přesně měří pouze $MAP$** (tlak v manžetě odpovídající vrcholu obálky $A_{\\max}$), zatímco hodnoty **$STK$ a $DTK$ nejsou přímo měřeny, nýbrž vypočítávány empirickým algoritmem** výrobce.\n\nV praxi se používají dva hlavní algoritmické přístupy:\n\n- **Metoda charakteristických poměrů (*fixed-ratio / height-based*):** vyhledá se tlak na vysokotlaké (vzestupné) straně obálky, kde amplituda dosahuje pevného podílu maxima — typicky **$A_{STK} \\approx (0{,}45\\text{–}0{,}55)\\cdot A_{\\max}$** — a tlak na nízkotlaké (sestupné) straně obálky, kde amplituda klesne na **$A_{DTK} \\approx (0{,}70\\text{–}0{,}85)\\cdot A_{\\max}$**. Přesné koeficienty jsou obchodním tajemstvím jednotlivých výrobců a validují se klinicky oproti auskultační nebo invazivní referenci.\n- **Metoda derivace obálky (*slope-based*):** hodnotí se první derivace obálky podle tlaku $\\mathrm{d}A/\\mathrm{d}p_{\\mathrm{c}}$. Nulová hodnota derivace odpovídá vrcholu obálky ($MAP$), zatímco extrémy derivace (nejstrmější nárůst a nejstrmější pokles obálky) slouží k odhadu $STK$ a $DTK$.",
+      "image": {
+        "src": "images/oscilometricka-obalka.svg",
+        "alt": "Dvoupanelový graf oscilometrické metody s poklesem tlaku v manžetě nahoře a obálkou oscilací s vrcholem v MAP a prahy pro STK a DTK dole",
+        "caption": "Obr. 2. Oscilometrická metoda: oddělení tlakových oscilací od statického tlaku v manžetě, konstrukce obálky oscilací s přímým určením MAP v maximu A_max a empirickým výpočtem STK a DTK."
+      }
+    },
+    {
+      "id": "tk-quiz-5",
+      "type": "quiz",
+      "question": "Který parametr krevního tlaku určuje oscilometrická metoda nejbezprostředněji z fyzikálního maxima amplitudy oscilací a proč?",
+      "options": [
+        "Systolický tlak krve (STK), protože v okamžiku prvního otevření tepny vzniká nejsilnější akustický ráz.",
+        "Střední arteriální tlak (MAP), protože při nulovém transmurálním tlaku má stěna tepny maximální poddajnost.",
+        "Diastolický tlak krve (DTK), protože po plném uvolnění manžety dosahuje laminární proud nejvyšší rychlosti.",
+        "Pulzní tlak krve (PP), protože rozdíl mezi maximem a minimem obálky přímo odpovídá tepovému objemu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Při rovnosti tlaku v manžetě a středního arteriálního tlaku ($p_c = MAP$) je transmurální tlak nulový, cévní stěna není předepjatá a její poddajnost je maximální. To generuje největší tlakové oscilace v manžetě ($A_{\\max}$). Hodnoty STK a DTK se pak pouze dopočítávají empirickými poměry či derivací obálky."
+    },
+    {
+      "id": "tk-seg-12",
+      "type": "segment",
+      "heading": "Výhody a klinické limitace oscilometrické metody",
+      "body": "Oscilometrická metoda přinesla zásadní usnadnění klinické praxe i domácího self-monitoringu:\n\n- **Hlavní výhody:** nevyžaduje fonendoskop ani přesné polohování mikrofonu nad tepnou, odstraňuje subjektivní sluchovou chybu obsluhy (zaokrouhlování na $0$ či $5\\,\\mathrm{mmHg}$), umožňuje plně automatické opakované měření v nastavených intervalech na JIP/ARO i při 24h ABPM a spolehlivě měří $MAP$ i v hlučném prostředí.\n- **Limitace při srdečních arytmiích:** algoritmus předpokládá pravidelný rytmus a ustálený tvar obálky oscilací. Při **fibrilaci síní**, častých extrasystolách, **pulsus alternans** (střídání silných a slabých tepů při selhávání levé komory) nebo **pulsus paradoxus** se amplituda pulzů mění tep od tepu, což deformuje obálku a vede k nespolehlivým hodnotám STK a DTK (některé moderní přístroje mají detekci arytmie a zobrazí varovný symbol).\n- **Další zdroje chyb:** **pohybové artefakty** (třes, chvění, převoz pacienta v sanitce vyvolávají falešné tlakové špičky v manžetě), velmi **nízká perfuze / šokové stavy** (slabé oscilace na hranici šumu) a **výrazná ateroskleróza či kalcifikace tepen** u seniorů (tuhá cévní stěna mění průběh obálky a posouvá empirické prahy)."
+    },
+    {
+      "id": "tk-quiz-6",
+      "type": "quiz",
+      "question": "Proč selhává nebo ztrácí přesnost oscilometrická metoda u pacientů s fibrilací síní či výrazným třesem končetiny?",
+      "options": [
+        "Protože při arytmii i třesu klesá hustota krve a mění se hydrostatický převodní faktor v manžetě.",
+        "Protože integrovaný mikrofon v manžetě nedokáže odlišit Korotkovovy ozvy fáze II od svalového šumu.",
+        "Protože vysoká srdeční frekvence znemožňuje pneumatickému ventilu dosáhnout dostatečného inflačního tlaku.",
+        "Protože proměnlivé amplitudy tepů a pohybové špičky deformují obálku oscilací potřebnou pro výpočet."
+      ],
+      "correctIndex": 3,
+      "explanation": "Oscilometrický algoritmus rekonstruuje hladkou obálku amplitud tlakových oscilací napříč postupně klesajícím tlakem v manžetě. Při fibrilaci síní se mění tepový objem od stahu ke stahu a pohyb pacienta vnáší do manžety velké parazitní tlakové pulzy, čímž se obálka zkreslí."
+    },
+    {
+      "id": "tk-seg-13",
+      "type": "segment",
+      "heading": "Zásady správného neinvazivního měření TK (NIBP)",
+      "body": "Přesnost neinvazivního měření závisí nejen na přístroji, ale z velké části na dodržení standardizovaného postupu vyšetření:\n\n- **Klid a příprava pacienta:** pacient má před měřením alespoň **5–10 minut v klidu sedět** v tiché místnosti o příjemné teplotě, alespoň 30 minut předem nekouřit, nepít kávu ani alkohol a necvičit; močový měchýř má být vyprázdněný.\n- **Poloha těla a paže:** pacient sedí s **opřenými zády**, chodidly volně na podlaze (**nekřížit nohy** — překřížení zvyšuje STK o $2\\text{–}8\\,\\mathrm{mmHg}$), během měření nemluví. Paže musí být obnažená (nevyhrnovat těsný rukáv, který by fungoval jako škrtidlo), **předloktí volně podloženo** na stole a střed manžety přesně **v úrovni srdce**.\n- **Opakování měření:** při prvním vyšetření se měří tlak na obou pažích (dále se používá paže s vyšší hodnotou). Doporučuje se provést **tři měření** s pauzou na obnovení žilního návratu a ustálení (v praxi $1\\text{–}2\\,\\mathrm{min}$, v přednáškách se u klasického postupu uvádí i delší pauza $5\\text{–}10\\,\\mathrm{min}$) a výsledný tlak stanovit jako **průměr** (často ze 2. a 3. měření).\n- **Rychlost vypouštění (u auskultace):** optimálně **$2\\text{–}3\\,\\mathrm{mmHg\\cdot s^{-1}}$**. Příliš rychlé vypouštění vede k podhodnocení STK a nadhodnocení DTK, příliš pomalé způsobuje žilní městnání v paži a zkresluje DTK směrem nahoru."
+    },
+    {
+      "id": "tk-seg-14",
+      "type": "segment",
+      "heading": "Správná šíře manžety a chyby při nevhodné velikosti",
+      "body": "Jednou z nejčastějších metodických chyb při měření NIBP je použití nesprávné velikosti manžety (tzv. *miscuffing*). Pro rovnoměrný přenos tlaku z manžety přes měkké tkáně až ke stěně *a. brachialis* musí rozměry nafukovacího vaku odpovídat obvodu paže:\n\n- **Obecné pravidlo (AHA/ESC):** šíře nafukovacího vaku má činit přibližně **$40\\,\\%$ obvodu paže** a jeho délka **$80\\text{–}100\\,\\%$ obvodu paže**.\n- **Praktické rozměry manžet (dle klinických doporučení a přednášky):** šíře **$12\\,\\mathrm{cm}$** pro standardní paži o obvodu $\\le 33\\,\\mathrm{cm}$, šíře **$15\\,\\mathrm{cm}$** pro silnější paži o obvodu $33\\text{–}41\\,\\mathrm{cm}$ a šíře **$18\\,\\mathrm{cm}$** pro obézní paži o obvodu $\\ge 41\\,\\mathrm{cm}$ (u dětí a novorozenců se používají odpovídající úzké pediatrické/neonatální manžety).\n\nFyzikální důsledek nesprávné šíře manžety je zásadní a snadno odvoditelný:\n\n- **Příliš úzká (malá) manžeta:** tlak se přes silnou vrstvu měkkých tkání nepřenese na tepnu v plné výši, takže k její okluzi je zapotřebí vyšší tlak vzduchu v manžetě — výsledkem je **falešně vysoký TK (nadhodnocení)**, klidně o $10\\text{–}30\\,\\mathrm{mmHg}$ („manžetová hypertenze“).\n- **Příliš široká (velká) manžeta:** tlak působí na delší úsek tepny a okluze nastává snadněji — výsledkem je **falešně nízký TK (podhodnocení)**."
+    },
+    {
+      "id": "tk-quiz-7",
+      "type": "quiz",
+      "question": "Jakou systematickou chybu zavedeme, pokud obéznímu pacientovi s obvodem paže $42\\,\\mathrm{cm}$ změříme tlak standardní manžetou o šíři $12\\,\\mathrm{cm}$ a současně necháme paži volně viset pod úrovní srdce?",
+      "options": [
+        "Oba faktory se sčítají ve stejném směru a povedou k výraznému nadhodnocení krevního tlaku.",
+        "Oba faktory působí opačně a jejich vliv se v běžném klinickém rozsahu téměř vyruší.",
+        "Oba faktory se sčítají ve stejném směru a povedou k výraznému podhodnocení krevního tlaku.",
+        "Úzká manžeta zkreslí pouze systolický tlak nahoru, zatímco poloha paže ovlivní výhradně diastolu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Pro obvod paže $42\\,\\mathrm{cm}$ je nutná manžeta o šíři $18\\,\\mathrm{cm}$; standardní $12\\,\\mathrm{cm}$ manžeta je příliš úzká a tlak výrazně nadhodnocuje. Současně paže spuštěná pod úroveň srdce přičítá kladný hydrostatický tlak $\\Delta p = \\rho g h$. Obě chyby tedy výslednou hodnotu STK i DTK falešně zvyšují."
+    },
+    {
+      "id": "tk-seg-15",
+      "type": "segment",
+      "heading": "Přímé invazivní měření TK (IBP): indikace a koncepce snímačů",
+      "body": "**Přímé (invazivní) měření krevního tlaku (IBP)** představuje zlatý standard hemodynamické monitorace na odděleních **JIP, ARO** a na **operačních sálech** při náročných kardiochirurgických, neurochirurgických či cévních výkonech. Umožňuje **kontinuální sledování tlaku tep po tepu (*beat-to-beat*)**, okamžitou reakci na rychlé změny tlaku při podávání vazoaktivních léků (katecholaminů), přesné měření i v těžkém šoku (kde NIBP selhává) a zároveň zajišťuje arteriální přístup pro opakované odběry krve na acidobazickou rovnováhu a krevní plyny.\n\nZ technického hlediska existují dvě základní koncepce IBP:\n\n- **Extravaskulární systém (hydrodynamické vedení):** do tepny se zavede tenký plastový katetr naplněný nestlačitelným **fyziologickým roztokem**, který přenáší tlakové vlny nepoddajnou hadičkou k externímu elektromechanickému tlakovému snímači mimo tělo pacienta. V rutinní klinické praxi dominuje díky příznivé ceně a jednorázovým sterilním setům.\n- **Intravaskulární systém (katetr se snímačem ve hrotu):** miniaturní piezorezistivní, kapacitní nebo optický tlakový mikromanometr je integrován přímo ve špičce katetru (např. Millarův katetr). Protože zcela odpadá sloupec kapaliny v hadičce, poskytuje **nejvyšší přesnost a nejširší frekvenční pásmo** bez hydrodynamického zkreslení; pro vysokou cenu se však používá hlavně v katetrizačních laboratořích a ve výzkumu."
+    },
+    {
+      "id": "tk-seg-16",
+      "type": "segment",
+      "heading": "Arteriální kanylace, hydrodynamické vedení a proplachovací systém",
+      "body": "Klinický systém extravaskulárního IBP vyžaduje pečlivou přípravu všech mechanických a hydraulických částí, protože každá netěsnost či bublina znehodnocuje záznam:\n\n- **Místa arteriální kanylace:** nejčastější volbou je ***a. radialis*** na zápěstí (dobrá přístupnost, snadná komprese po vytažení a duální zásobení ruky přes *a. ulnaris* — před kanylací se ověřuje kolaterální oběh **Allenovým testem**). Alternativami jsou *a. femoralis* (vhodná u těžkého šoku s vazokonstrikcí), *a. brachialis* nebo *a. dorsalis pedis*.\n- **Hydrodynamické vedení:** mezi kanylou a snímačem musí být **krátká, mechanicky tuhá (nepoddajná) tlaková hadička** (obvykle $< 120\\,\\mathrm{cm}$). Běžná měkká infuzní hadička by pohlcovala tlakovou energii a záznam nepřípustně tlumila.\n- **Kontinuální proplachovací systém:** napojen na vak s $500\\,\\mathrm{ml}$ fyziologického roztoku ($0{,}9\\,\\%\\,\\mathrm{NaCl}$, dříve rutinně s přídavkem heparinu, dnes často čistý fyziologický roztok) stlačený přetlakovou manžetou na **$300\\,\\mathrm{mmHg}$** (musí spolehlivě převyšovat jakýkoliv STK pacienta, aby nedošlo ke zpětnému průniku krve do linky). Kapilární omezovač průtoku zajišťuje stálý mikroproplach **$2\\text{–}4\\,\\mathrm{ml\\cdot h^{-1}}$**, který brání trombotizaci špičky katetru; zatažením za pojistku (*fast-flush* ventil) lze linku krátce propláchnout plným přetlakem a provést dynamický test systému."
+    },
+    {
+      "id": "tk-seg-17",
+      "type": "segment",
+      "heading": "Tenzometrický snímač tlaku ve Wheatstoneově můstku",
+      "body": "Srdcem moderního jednorázového IBP setu je **piezorezistivní tenzometrický tlakový snímač**. Tlak přenášený sloupcem fyziologického roztoku působí na pružnou silikonovou membránu (oddělenou sterilní gelovou bariérou od elektroniky), na níž jsou integrovány **čtyři křemíkové tenzometry** zapojené do **plného Wheatstoneova můstku**.\n\nPři prohnutí membrány se odpor jedné dvojice protilehlých tenzometrů zvýší o $+\\Delta R$ (tah) a druhé dvojice sníží o $-\\Delta R$ (tlak). Při napájecím napětí můstku $U_{\\mathrm{nap}}$ vzniká na výstupní diagonále diferenciální napětí přímo úměrné tlaku $p$:\n\n$$U_{\\mathrm{v\\acute{y}st}} = U_{\\mathrm{nap}} \\cdot \\frac{\\Delta R}{R} \\propto p$$\n\nPlné zapojení můstku zajišťuje **teplotní kompenzaci** (teplotní změna odporu ovlivní všechna čtyři ramena stejně a vyruší se) a **čtyřnásobnou citlivost** oproti jedinému tenzometru. Mezinárodní norma (ANSI/AAMI BP22) standardizuje citlivost jednorázových snímačů na **$5\\,\\mathrm{\\mu V/(V\\cdot mmHg)}$**, což umožňuje jejich zaměnitelnost mezi pacientskými monitory různých výrobců. Z hlediska elektrické bezpečnosti musí být vstup IBP proveden jako galvanicky oddělená aplikovaná část typu **CF** (ochrana proti mikrošoku při přímém kontaktu vodivé linky s krevním oběhem).",
+      "image": {
+        "src": "images/ibp-hydrodynamika-mustek.svg",
+        "alt": "Schéma invazivního měření krevního tlaku s arteriálním katetrem, proplachovacím vakem 300 mmHg, trojcestným kohoutem ve flebostatické ose a detailem Wheatstoneova můstku",
+        "caption": "Obr. 3. Přímé invazivní měření TK (IBP): hydrodynamické vedení s proplachem, vyrovnání snímače do flebostatické osy a zapojení tenzometrů v plném Wheatstoneově můstku."
+      }
+    },
+    {
+      "id": "tk-quiz-8",
+      "type": "quiz",
+      "question": "Jaký je hlavní technický důvod zapojení čtyř křemíkových tenzometrů v IBP snímači do plného Wheatstoneova můstku a jaká je role přetlaku $300\\,\\mathrm{mmHg}$ na proplachovacím vaku?",
+      "options": [
+        "Můstek zajišťuje galvanické oddělení typu CF; přetlak slouží k přímému měření maximálního systolického tlaku.",
+        "Můstek filtruje vysokofrekvenční artefakty z hadičky; přetlak zajišťuje odstranění vzduchových bublin z tepny.",
+        "Můstek poskytuje teplotní kompenzaci a vyšší citlivost; přetlak udržuje pomalý mikroproplach proti trombóze.",
+        "Můstek převádí střídavé oscilace na stejnosměrný signál; přetlak kompenzuje hydrostatický tlak pod úrovní srdce."
+      ],
+      "correctIndex": 2,
+      "explanation": "Plný Wheatstoneův můstek kompenzuje teplotní drift (všechna čtyři ramena se s teplotou mění stejně) a maximalizuje citlivost převodu $\\Delta R / R$ na napětí ($5\\,\\mathrm{\\mu V/(V\\cdot mmHg)}$). Přetlak $300\\,\\mathrm{mmHg}$ na vaku překonává arteriální tlak a přes kapilární restrikci udržuje proplach $2\\text{–}4\\,\\mathrm{ml/h}$, který brání srážení krve v kanylovaném katetru."
+    },
+    {
+      "id": "tk-seg-18",
+      "type": "segment",
+      "heading": "Nulování (zeroing) a vyrovnání ve flebostatické ose",
+      "body": "Protože tenzometrický snímač měří absolutní či diferenční tlak vůči okolí a navíc podléhá hydrostatickému efektu kapalinového sloupce, musí před zahájením měření (a při každé změně výšky lůžka či polohy pacienta) proběhnout **vyrovnání (*leveling*)** a **nulování (*zeroing*)**.\n\n- **Flebostatická osa:** anatomická referenční úroveň odpovídající poloze pravé síně srdeční. Určuje se jako průsečík dvou rovin: **4. mezižebří** při okraji sterna a **střední axilární čáry** (u ležícího pacienta přibližně v polovině předozadního průměru hrudníku). Do této výšky se upevní trojcestný kohout / membrána tlakového snímače (často pomocí vodováhy nebo laserového nivelačního přístroje).\n- **Postup nulování:** trojcestný kohout u snímače se otočí tak, že se **uzavře cesta směrem k pacientovi** a snímač se **otevře volně do okolní atmosféry** (sejme se sterilní krytka). Na monitoru se stiskne tlačítko *Zero* — aktuální atmosférický tlak se tak definuje jako **$0\\,\\mathrm{mmHg}$**. Poté se kohout vrátí do měřicí polohy směrem k tepně.\n- **Chyba výškového nastavení:** každých $10\\,\\mathrm{cm}$ posunu snímače pod flebostatickou osu přidá $+7{,}8\\,\\mathrm{mmHg}$ (falešná hypertenze / přehlédnutí šoku!), naopak posun o $10\\,\\mathrm{cm}$ nad flebostatickou osu odečte $-7{,}8\\,\\mathrm{mmHg}$ (falešná hypotenze a riziko zbytečného podání vazopresorů)."
+    },
+    {
+      "id": "tk-quiz-9",
+      "type": "quiz",
+      "question": "Pacientovi na JIP byla po nulování IBP zvýšena poloha lůžka o $20\\,\\mathrm{cm}$, aniž by byl snímač na stojanu posunut do nové úrovně flebostatické osy. Jak se tato chyba projeví na monitoru?",
+      "options": [
+        "Monitor zobrazí krevní tlak přibližně o $15{,}5\\,\\mathrm{mmHg}$ nižší, než je skutečný tlak v pravé síni.",
+        "Monitor zobrazí krevní tlak přibližně o $15{,}5\\,\\mathrm{mmHg}$ vyšší, než je skutečný tlak pacienta.",
+        "Monitor zobrazí nezměněný střední arteriální tlak MAP, ale dojde k výraznému zúžení pulzního tlaku.",
+        "Monitor zobrazí chybové hlášení o ztrátě signálu, protože hydrostatický sloupec přeruší mikroproplach."
+      ],
+      "correctIndex": 1,
+      "explanation": "Zvýšením lůžka o $20\\,\\mathrm{cm}$ se pacient (a jeho flebostatická osa) dostal o $20\\,\\mathrm{cm}$ **nad** nehybný snímač — snímač je tedy o $20\\,\\mathrm{cm}$ pod úrovní srdce. Přičítá se hydrostatický sloupec $2 \\times 7{,}8 \\approx +15{,}5\\,\\mathrm{mmHg}$, takže monitor ukazuje falešně vysoký TK."
+    },
+    {
+      "id": "tk-seg-19",
+      "type": "segment",
+      "heading": "Tvar arteriální tlakové křivky, dikrotický zářez a periferní amplifikace",
+      "body": "Invazivní arteriální křivka poskytuje kromě číselných hodnot STK, DTK a MAP také bohatou hemodynamickou informaci zakódovanou ve svém tvaru:\n\n- **Systolický vzestup (anakrotické rameno):** strmý nárůst tlaku po otevření aortální chlopně; jeho maximální strmost ($\\mathrm{d}p/\\mathrm{d}t_{\\max}$) koreluje s kontraktilitou levé komory.\n- **Systolický vrchol:** odpovídá hodnotě **STK**.\n- **Dikrotický zářez (*incisura*):** zřetelný zářez na sestupném (katakrotickém) rameni křivky, který fyziologicky odpovídá **uzavření aortální chlopně** a krátkému zpětnému rázu krve v aortě na konci systoly (v periferních tepnách je posunut a částečně modifikován odraženými tlakovými vlnami). Plocha pod systolickou částí křivky po dikrotický zářez souvisí s tepovým objemem.\n- **Diastolický pokles:** plynulý odtok krve do periferie až k minimu (**DTK**); jeho sklon odráží periferní cévní odpor.\n- **Periferní amplifikace pulzové vlny:** směrem od centrální aorty k periferním tepnám (*a. radialis*, *a. dorsalis pedis*) se křivka v důsledku nižší poddajnosti periferních tepen a superpozice odražených vln mění — **STK roste** (o $10\\text{–}20\\,\\mathrm{mmHg}$), **DTK mírně klesá** a vrchol se zužuje, zatímco **MAP zůstává v celém arteriálním stromu téměř konstantní**."
+    },
+    {
+      "id": "tk-seg-20",
+      "type": "segment",
+      "heading": "Dynamické vlastnosti katetrového systému 2. řádu",
+      "body": "Hydrodynamické vedení naplněné kapalinou se z pohledu teorie systémů chová jako **tlumený harmonický oscilátor (systém 2. řádu)**, který lze modelovat elektrickou analogií sériového obvodu RLC:\n\n- **Inertance (setrvačnost) kapalinového sloupce $L$:** úměrná hustotě tekutiny $\\rho$ a délce hadičky $l$, nepřímo úměrná ploše průřezu ($L = \\rho l / \\pi r^2$).\n- **Hydraulický odpor $R$:** určený viskozitou tekutiny $\\eta$, délkou $l$ a silně závislý na poloměru lumen ($R = 8\\eta l / \\pi r^4$ dle Poiseuilleova zákona).\n- **Poddajnost (compliance) systému $C$:** součet poddajnosti stěn hadičky, membrány snímače a zejména **případných vzduchových bublin** (vzduch je vysoce stlačitelný a dramaticky zvyšuje $C$).\n\nDynamickou věrnost přenosu určují dva parametry — **vlastní (rezonanční) frekvence $f_n$** a **činitel tlumení $\\zeta$**:\n\n$$f_n = \\frac{1}{2\\pi}\\sqrt{\\frac{1}{LC}}, \\qquad \\zeta = \\frac{R}{2}\\sqrt{\\frac{C}{L}}$$\n\nArteriální tlaková křivka obsahuje diagnosticky významné harmonické složky až do **$10\\text{–}20\\,\\mathrm{Hz}$** (zhruba 10. harmonická při tepové frekvenci $120\\,\\mathrm{min^{-1}}$). Aby systém křivku nezkresloval rezonancí ani útlumem, musí mít **vysokou vlastní frekvenci** (ideálně $f_n > 15\\text{–}20\\,\\mathrm{Hz}$, tj. krátká tuhá hadička bez bublin) a **optimální činitel tlumení $\\zeta \\approx 0{,}6\\text{–}0{,}7$**."
+    },
+    {
+      "id": "tk-seg-21",
+      "type": "segment",
+      "heading": "Podtlumený vs. přetlumený systém a test čtvercovou vlnou (fast-flush)",
+      "body": "Dynamické chování IBP linky se u lůžka pacienta ověřuje **testem čtvercovou vlnou (*square-wave / fast-flush test*)**: rychlým zatažením a uvolněním proplachovacího ventilu se do linky pustí skokový tlak $300\\,\\mathrm{mmHg}$ a sleduje se přechodová odezva při náhlém uvolnění ventilu:\n\n- **Optimálně tlumený systém ($\\zeta \\approx 0{,}6\\text{–}0{,}7$):** po sestupné hraně čtvercového impulzu se objeví **$1\\text{–}2$ malé rychle doznívající překmity** a křivka se ihned vrací k jasně vykreslenému arteriálnímu tvaru s patrným dikrotickým zářezem. Hodnoty STK, DTK i MAP jsou přesné.\n- **Podtlumený systém (*underdamped*, $\\zeta < 0{,}4$):** po uvolnění ventilu následuje **řada pomalu tlumících se oscilací** ($> 2$ kmity — tzv. *ringing*). Vzniká rezonanční zesílení vysokých harmonických (typicky při příliš tuhé dlouhé hadičce s nízkým odporem): výsledkem jsou umělé ostré špičky, **nadhodnocení STK** (falešně vysoký) a mírné **podhodnocení DTK** (rozšířený pulzní tlak).\n- **Přetlumený systém (*overdamped*, $\\zeta > 1$):** po uvolnění ventilu se křivka vrací **pomalu a bez jediného překmitu**; arteriální křivka je zploštělá a **mizí dikrotický zářez**. Nejčastější příčinou jsou **vzduchové bubliny** (prudce zvyšují $C$ a snižují $f_n$), **krevní sraženina (koagulum)** na špičce katetru, zalomení katetru nebo měkká hadička. Výsledkem je **podhodnocení STK** a **nadhodnocení DTK** (zúžený pulzní tlak). Důležitá klinická zásada: v obou případech chybného tlumení zůstává **MAP poměrně přesný**.",
+      "image": {
+        "src": "images/ibp-tlumeni-flush.svg",
+        "alt": "Porovnání tří záznamů fast-flush testu a arteriální křivky: optimálně tlumený, podtlumený s mnoha překmity a přetlumený se zploštělou křivkou",
+        "caption": "Obr. 4. Hodnocení dynamiky IBP systému pomocí fast-flush testu (testu čtvercovou vlnou): rozlišení optimálního, podtlumeného a přetlumeného chování a jejich vlivu na STK, DTK a MAP."
+      }
+    },
+    {
+      "id": "tk-quiz-10",
+      "type": "quiz",
+      "question": "Jak se v invazivním systému IBP projeví přítomnost drobných vzduchových bublin v tlakové hadičce na dynamických parametrech a zobrazených hodnotách tlaku?",
+      "options": [
+        "Bubliny sníží poddajnost systému $C$, vyvolají podtlumení a výrazně nadhodnotí systolický tlak STK.",
+        "Bubliny zvýší vlastní frekvenci $f_n$, zvýrazní dikrotický zářez a rozšíří měřený pulzní tlak.",
+        "Bubliny přeruší galvanickou izolaci snímače a způsobí posun všech tlaků o $+7{,}8\\,\\mathrm{mmHg}$.",
+        "Bubliny zvýší poddajnost $C$, vyvolají přetlumení, podhodnotí STK a nadhodnotí DTK při zachovaném MAP."
+      ],
+      "correctIndex": 3,
+      "explanation": "Vzduch je na rozdíl od fyziologického roztoku silně stlačitelný, takže bubliny prudce zvyšují poddajnost (compliance) $C$, snižují vlastní frekvenci $f_n$ a způsobují přetlumení křivky. Výsledkem je zploštělá křivka bez dikrotického zářezu s falešně nižším STK a vyšším DTK, zatímco MAP zůstává relativně spolehlivý."
+    },
+    {
+      "id": "tk-quiz-11",
+      "type": "quiz",
+      "question": "Při provedení fast-flush testu u pacienta s kanylovanou *a. radialis* se po uvolnění proplachovacího ventilu objeví pět výrazných oscilací nad i pod základní linií a arteriální křivka vykazuje ostré špičky. O jaký stav jde a jak zkresluje STK?",
+      "options": [
+        "Jde o podtlumený (underdamped) systém, který falešně nadhodnocuje systolický tlak krve STK.",
+        "Jde o přetlumený (overdamped) systém, který falešně podhodnocuje systolický tlak krve STK.",
+        "Jde o optimálně tlumený systém s fyziologickou periferní amplifikací a správně měřeným STK.",
+        "Jde o chybu nulování nad flebostatickou osou, která posouvá STK i DTK shodně směrem dolů."
+      ],
+      "correctIndex": 0,
+      "explanation": "Více než dva výrazné kmity po skokovém uvolnění fast-flush ventilu jsou typickým znakem podtlumeného systému ($\\zeta < 0{,}4$). Rezonanční překmit způsobuje falešné špičky v systole a systematicky nadhodnocuje STK (a mírně podhodnocuje DTK)."
+    },
+    {
+      "id": "tk-seg-22",
+      "type": "segment",
+      "heading": "Integrace NIBP a IBP v pacientských monitorech životních funkcí",
+      "body": "V nemocničním prostředí jsou moduly NIBP (oscilometrické) a IBP (často 2 a více kanálů současně — např. arteriální tlak + centrální žilní tlak CVP či tlak v plicnici) nedílnou součástí **pacientských monitorů životních funkcí**. Podle legislativy zdravotnických prostředků spadají tyto monitory do **rizikové třídy IIb**.\n\nKlíčové konstrukční a provozní vlastnosti:\n\n- **Kompaktní (*all-in-one*) vs. modulární řešení:** kompaktní monitory mají pevně danou konfiguraci parametrů a hodí se do vozů RZP či pro transport (bateriové napájení); modulární monitory na JIP/ARO umožňují zasouvat přídavné moduly (např. duplikace IBP kanálů, $\\mathrm{etCO_2}$, BIS).\n- **Pacientské profily:** před zahájením měření je nutné nastavit správný profil (**dospělý / dítě / novorozenec**). U novorozeneckého profilu monitor automaticky omezuje maximální inflační tlak NIBP manžety (např. kolem $120\\text{–}140\\,\\mathrm{mmHg}$ místo $180\\text{–}300\\,\\mathrm{mmHg}$) a upravuje alarmové meze.\n- **Alarm management a centrální monitoring:** monitory sledují nastavené meze STK, DTK i MAP s optickými a akustickými alarmy odstupňovanými podle priority a přes síťovou infrastrukturu přenášejí křivky, trendy i alarmy na **centrální monitorovací stanici** a do nemocničního informačního systému (NIS/KIS)."
+    },
+    {
+      "id": "tk-seg-23",
+      "type": "segment",
+      "heading": "Metrologie: definice, členění a hlavní náplň oboru",
+      "body": "Přesnost měření krevního tlaku není dána jen dovedností obsluhy, ale i technickým stavem a přesností samotného přístroje. Pravidelným dohledem nad měřicími vlastnostmi přístrojů se zabývá **metrologie** — vědní a technický obor představující **soubor činností a znalostí zabývajících se měřením**.\n\nMetrologii dělíme do tří základních oblastí:\n\n- **Obecná (vědecká) metrologie:** zabývá se jednotkami SI, teorií chyb a nejistot měření, společnými principy a vlastnostmi měřidel.\n- **Aplikovaná (technická / průmyslová) metrologie:** řeší konkrétní metodiky měření daných veličin v průmyslu, laboratořích a zdravotnictví.\n- **Legální (zákonná) metrologie:** státem regulovaná oblast metrologie zaměřená na měřidla, jejichž nesprávný údaj může poškodit veřejný zájem (ochrana zdraví, obchodní styk, bezpečnost).\n\nNáplň metrologie tvoří čtyři pilíře: (1) **jednotky fyzikálních veličin** a jejich realizace, reprodukce a uchovávání, (2) **metodika měření**, zpracování a vyhodnocení dat, (3) **měřidla a měřicí přístroje** včetně jejich metrologických vlastností a (4) **kvalifikace osob** provádějících měření."
+    },
+    {
+      "id": "tk-seg-24",
+      "type": "segment",
+      "heading": "Zákon č. 505/1990 Sb., o metrologii a kategorie měřidel",
+      "body": "Právním základem metrologie v České republice je **zákon č. 505/1990 Sb., o metrologii**, v platném znění. Tento zákon člení měřidla do čtyř zákonných kategorií:\n\n- **Etalony:** měřidla sloužící k realizaci, uchovávání a přenosu jednotek fyzikálních veličin (od státních etalonů až po etalony pracovní).\n- **Pracovní měřidla:** měřidla, která nejsou etalonem ani stanoveným měřidlem; jejich přesnost se zajišťuje dobrovolnou či normativně požadovanou **kalibrací**.\n- **Stanovená měřidla:** měřidla, která stát (vyhláškou MPO) určil k **povinnému ověřování** s ohledem na jejich význam tam, kde může být ohrožen oprávněný zájem — konkrétně v obchodním styku, při stanovení sankcí a poplatků, pro **ochranu zdraví**, ochranu životního prostředí a bezpečnost při práci.\n- **Certifikované referenční materiály (CRM):** látky se zaručenými hodnotami vlastností pro ověřování a kalibraci analytických měřidel.\n\nMezi typická **stanovená měřidla ve zdravotnictví** (zařazená z důvodu ochrany zdraví) patří **měřidla krevního tlaku (tonometry)**, **oční tonometry**, **lékařské teploměry**, **lékařské a laboratorní váhy** (třídy I–III používané pro dávkování léčiv či diagnostiku) a **měřidla ionizujícího záření** (dozimetry, RTG/CT měřicí systémy)."
+    },
+    {
+      "id": "tk-quiz-12",
+      "type": "quiz",
+      "question": "Do které kategorie měřidel podle zákona č. 505/1990 Sb. spadají lékařské tonometry a z jakého zákonného důvodu?",
+      "options": [
+        "Mezi pracovní měřidla s doporučenou kalibrací, protože jejich odchylka neohrožuje přímou bezpečnost pacienta.",
+        "Mezi sekundární etalony zdravotnické techniky, protože slouží k přenosu jednotky tlaku do pacientských monitorů.",
+        "Mezi stanovená měřidla s povinným ověřováním, protože se používají v oblasti ochrany zdraví občanů.",
+        "Mezi certifikované referenční systémy, protože vyžadují typové schválení u Státního ústavu pro kontrolu léčiv."
+      ],
+      "correctIndex": 2,
+      "explanation": "Zákon č. 505/1990 Sb. řadí měřidla používaná pro ochranu zdraví (včetně měřidel krevního tlaku) mezi **stanovená měřidla**, u nichž je ze zákona povinné používat výhradně platně ověřené přístroje."
+    },
+    {
+      "id": "tk-seg-25",
+      "type": "segment",
+      "heading": "Institucionální hierarchie legální metrologie v ČR",
+      "body": "Výkon státní správy, dozoru a odborného ověřování v legální metrologii ČR je rozdělen mezi několik specializovaných institucí:\n\n- **MPO (Ministerstvo průmyslu a obchodu):** ústřední orgán státní správy v oblasti metrologie; vydává prováděcí předpisy, především **vyhlášku č. 345/2002 Sb.**, která stanovuje seznam druhů měřidel k povinnému ověřování a jejich **dobu platnosti ověření**.\n- **ÚNMZ (Úřad pro technickou normalizaci, metrologii a státní zkušebnictví):** orgán podřízený MPO; zajišťuje metrologický dozor, uděluje **autorizace** metrologickým střediskům (AMS) a ve spolupráci se **SÚKL** kontroluje dodržování povinností ve zdravotnických zařízeních. Za používání neověřeného stanoveného měřidla může ÚNMZ uložit **pokutu až $1\\,000\\,000\\,\\mathrm{Kč}$**.\n- **ČMI (Český metrologický institut):** státní příspěvková organizace; uchovává státní etalony, provádí **schvalování typu měřidla** a vykonává prvotní i následné ověřování měřidel ve svých laboratořích.\n- **AMS (Autorizovaná metrologická střediska):** soukromé či specializované subjekty (např. servisní organizace zdravotnické techniky) autorizované ÚNMZ k provádění ověřování vybraných stanovených měřidel — velkou praktickou výhodou pro nemocnice a ordinace je možnost **ověření tonometrů přímo na pracovišti** a smluvní hlídání termínů.\n- **ČIA (Český institut pro akreditaci):** akredituje zkušební a kalibrační laboratoře podle mezinárodních norem.",
+      "image": {
+        "src": "images/metrologie-hierarchie.svg",
+        "alt": "Organizační schéma legální metrologie tonometrů v ČR od zákona 505/1990 Sb. přes MPO, ÚNMZ, ČMI a AMS až k parametrům ověření tonometru",
+        "caption": "Obr. 5. Institucionální struktura legální metrologie v ČR a klíčové požadavky na povinné ověřování tonometrů jako stanovených měřidel."
+      }
+    },
+    {
+      "id": "tk-quiz-13",
+      "type": "quiz",
+      "question": "Jak jsou v systému legální metrologie ČR rozděleny pravomoci mezi MPO, ÚNMZ, ČMI a AMS?",
+      "options": [
+        "ČMI vydává prováděcí vyhlášky a ukládá pokuty, zatímco MPO provádí laboratorní ověřování tonometrů.",
+        "MPO vydává vyhlášku 345/2002 Sb., ÚNMZ autorizuje AMS a uděluje sankce, ČMI a AMS ověřují měřidla.",
+        "ÚNMZ uchovává státní etalony tlaku, zatímco AMS vydávají seznam stanovených měřidel pro nemocnice.",
+        "AMS schvalují nové typy měřidel pro trh EU, zatímco SÚKL provádí pravidelnou kalibraci etalonů ČMI."
+      ],
+      "correctIndex": 1,
+      "explanation": "MPO je ústředním orgánem vydávajícím vyhlášku č. 345/2002 Sb., ÚNMZ vykonává dozor, autorizuje AMS a může ukládat pokuty až $1\\,000\\,000\\,\\mathrm{Kč}$. Samotné ověřování tonometrů provádí ČMI (případně schvaluje typy a drží státní etalony) nebo autorizovaná metrologická střediska (AMS)."
+    },
+    {
+      "id": "tk-seg-26",
+      "type": "segment",
+      "heading": "Prvotní a následné ověřování tonometrů, lhůty a technické normy",
+      "body": "Každý klinicky používaný neinvazivní měřič krevního tlaku (mechanický i elektronický, včetně NIBP modulů v pacientských monitorech) podléhá požadavkům technických norem (historicky řada **ČSN EN 1060-1, -2, -3**, nověji harmonizovaná řada **ČSN EN ISO 81060**) a režimu **prvotního a následného ověřování** dle vyhlášky MPO č. 345/2002 Sb.:\n\n- **Prvotní ověření (resp. posouzení shody při uvedení na trh):** provádí se před prvním uvedením měřidla do používání; potvrzuje, že vyrobený kus splňuje požadavky schváleného typu a technických norem.\n- **Následné ověření:** periodická kontrola měřidla v průběhu jeho používání. **Doba platnosti ověření** u měřidel krevního tlaku činí **2 roky** (platí jednotně pro mechanické rtuťové i aneroidní tonometry a po novelizacích vyhlášky č. 345/2002 Sb. rovněž **2 roky** pro elektronické/oscilometrické tonometry; ve starších přednáškových materiálech se u elektrických tonometrů dříve uváděla kratší perioda 1 rok).\n- **Mimořádné následné ověření:** je nutné provést vždy po **opravě** měřidla nebo po poškození či ztrátě úřední značky, a to ještě před jeho znovuzařazením do provozu.\n- **Odpovědnost za hlídání lhůt:** zákonnou odpovědnost nese **uživatel (poskytovatel zdravotních služeb — nemocnice, lékař)**; při využití ČMI musí přístroj do laboratoře sám doručit, zatímco specializovaná AMS často přebírají smluvní hlídání termínů a provádějí ověření přímo v ordinaci."
+    },
+    {
+      "id": "tk-seg-27",
+      "type": "segment",
+      "heading": "Průběh ověřování, mezní chyba a ověřovací značky",
+      "body": "Samotný proces metrologického ověřování tonometru (dle metodiky ČMI a norem ČSN EN 1060 / ISO 81060) má přesně stanovený průběh:\n\n- **Kontrola technického stavu:** vizuální prohlídka celistvosti přístroje, čitelnosti stupnice či displeje, stavu manžety a hadiček, plynulosti vypouštěcího ventilu a **zkouška těsnosti pneumatického systému** (pokles tlaku nesmí překročit stanovenou mez, typicky $\\le 4\\,\\mathrm{mmHg\\cdot min^{-1}}$).\n- **Kontrola přesnosti měření statického tlaku:** tonometr se přes T-kus připojí k referenčnímu **etalonovému tlakoměru** a porovnávají se jejich údaje v několika tlakových bodech v celém měřicím rozsahu (např. po $50\\,\\mathrm{mmHg}$ při vzestupu i poklesu tlaku; u elektronických přístrojů v servisním/statickém režimu).\n- **Maximální dovolená chyba (MPE):** pro statické měření tlaku v manžetě činí mezní dovolená chyba **$\\pm 3\\,\\mathrm{mmHg}$ (tj. $\\pm 0{,}4\\,\\mathrm{kPa}$)** (pro doplnění: při klinické validaci automatického algoritmu dle ISO 81060-2 na vzorku pacientů je požadována průměrná odchylka $\\le \\pm 5\\,\\mathrm{mmHg}$ a směrodatná odchylka $SD \\le 8\\,\\mathrm{mmHg}$).\n- **Úřední (ověřovací) značka:** vyhoví-li tonometr všem požadavkům, pracovník ČMI nebo AMS jej opatří **úřední značkou** (zajišťovací/samolepicí značka s kódem metrologického pracoviště a posledním dvojčíslím roku ověření, např. *26*) a na vyžádání vystaví **ověřovací list**."
+    },
+    {
+      "id": "tk-quiz-14",
+      "type": "quiz",
+      "question": "Jaká je standardní lhůta následného ověřování tonometrů podle platné vyhlášky č. 345/2002 Sb. a jakou maximální dovolenou chybu statického tlaku nesmí tonometr při ověření překročit?",
+      "options": [
+        "Lhůta činí 5 let a maximální dovolená chyba statického tlaku v manžetě je $\\pm 5\\,\\mathrm{mmHg}$ ($\\pm 0{,}67\\,\\mathrm{kPa}$).",
+        "Lhůta činí 1 rok a maximální dovolená chyba statického tlaku v manžetě je $\\pm 1\\,\\mathrm{mmHg}$ ($\\pm 0{,}13\\,\\mathrm{kPa}$).",
+        "Lhůta činí 3 roky a maximální dovolená chyba statického tlaku v manžetě je $\\pm 8\\,\\mathrm{mmHg}$ ($\\pm 1{,}07\\,\\mathrm{kPa}$).",
+        "Lhůta činí 2 roky a maximální dovolená chyba statického tlaku v manžetě je $\\pm 3\\,\\mathrm{mmHg}$ ($\\pm 0{,}4\\,\\mathrm{kPa}$)."
+      ],
+      "correctIndex": 3,
+      "explanation": "Podle platné vyhlášky MPO č. 345/2002 Sb. je doba platnosti ověření měřidel krevního tlaku **2 roky** a maximální dovolená chyba (MPE) indikace statického tlaku v manžetě činí **$\\pm 3\\,\\mathrm{mmHg}$**, což odpovídá **$\\pm 0{,}4\\,\\mathrm{kPa}$**."
+    },
+    {
+      "id": "tk-seg-28",
+      "type": "segment",
+      "heading": "Význam pravidelného ověřování v praxi a rozdíl ověření vs. kalibrace",
+      "body": "Každý měřicí přístroj pracuje s určitou chybou, která je **časově nestálá** — pružiny aneroidních tonometrů stárnou, elektronické snímače podléhají driftu, hadičky a ventily ztrácejí těsnost a přístroje utrpí drobné nárazy při každodenním provozu. Klinické studie i přednášková praxe ukazují, že u neověřených tonometrů v běžném provozu existuje přibližně **$30\\,\\%$ pravděpodobnost**, že přístroj měří mimo povolenou toleranci. Pravidelné ověřování zaručuje **srovnatelnost naměřených hodnot** napříč ordinacemi a nemocnicemi a brání nesprávné diagnóze či nesprávnému dávkování antihypertenziv.\n\nPro zkoušku i praxi biomedicínského inženýra je klíčové přesně rozlišovat dva metrologické pojmy:\n\n- **Ověření (verifikace):** týká se výhradně **stanovených měřidel** a je dáno zákonem č. 505/1990 Sb. Provádí jej pouze ČMI nebo autorizované AMS. Výsledkem je úřední potvrzení, že měřidlo splňuje zákonné limity (vyhovuje / nevyhovuje), opatření **úřední značkou** a případně vydání ověřovacího listu.\n- **Kalibrace:** týká se **pracovních měřidel** a etalonů (není uložena zákonem o metrologii, ale často normami kvality ISO). Provádí ji akreditovaná či firemní kalibrační laboratoř. Výsledkem není úřední značka, nýbrž **kalibrační list**, který kvantitativně udává odchylku údaje měřidla od etalonu spolu s **nejistotou měření**."
+    },
+    {
+      "id": "tk-quiz-15",
+      "type": "quiz",
+      "question": "Jaký je zásadní právní a věcný rozdíl mezi metrologickým ověřením a kalibrací měřidla?",
+      "options": [
+        "Ověření je zákonná povinnost pro stanovená měřidla končící úřední značkou; kalibrace stanovuje odchylku a nejistotu pracovních měřidel v kalibračním listu.",
+        "Ověření provádí výrobce pouze před prodejem přístroje; kalibrace je ze zákona povinná každé dva roky u všech nemocničních tonometrů.",
+        "Ověření slouží ke změně a seřízení vnitřních parametrů přístroje; kalibrace je pouze vizuální kontrola těsnosti manžety a ventilu.",
+        "Ověření se provádí výhradně u invazivních snímačů IBP; kalibrace se ze zákona vztahuje pouze na rtuťové a aneroidní tonometry."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ověření je zákonem vyžadovaný úkon u stanovených měřidel (ČMI/AMS), jehož výstupem je rozhodnutí vyhovuje/nevyhovuje a úřední značka. Kalibrace slouží pro pracovní měřidla a etalony — vyjadřuje vztah mezi údajem měřidla a etalonu včetně nejistoty měření v kalibračním listu."
+    },
+    {
+      "id": "tk-quiz-16",
+      "type": "quiz",
+      "question": "Která z následujících situací vyžaduje u klinicky používaného elektronického NIBP tonometru okamžité mimořádné následné ověření ještě před jeho dalším použitím u pacientů?",
+      "options": [
+        "Přepnutí pacientského profilu monitoru z režimu dospělý na režim novorozenec s výměnou manžety.",
+        "Zjištění rozdílu $12\\,\\mathrm{mmHg}$ mezi systolickým tlakem měřeným v *a. radialis* (IBP) a na paži (NIBP).",
+        "Provedení servisní opravy pneumatického bloku spojené s porušením platné úřední ověřovací značky.",
+        "Opakované zobrazení varovného symbolu arytmie při měření pacienta s permanentní fibrilací síní."
+      ],
+      "correctIndex": 2,
+      "explanation": "Jakýkoliv servisní zásah (oprava) nebo poškození/ztráta úřední značky ruší platnost dosavadního ověření stanoveného měřidla a vyžaduje nové následné ověření u ČMI nebo AMS před návratem přístroje do klinického provozu. Ostatní situace jsou normální provozní či fyziologické jevy."
+    }
+  ]
+}

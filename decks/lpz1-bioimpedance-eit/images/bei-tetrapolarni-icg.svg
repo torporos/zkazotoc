@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390">
+  <defs>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D1A16" />
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8D4B3F" />
+    </marker>
+    <marker id="arrBlu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A78" />
+    </marker>
+  </defs>
+
+  <!-- Background & Border -->
+  <rect width="720" height="390" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="388" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#1D1A16">Tetrapolární (4-elektrodové) zapojení a princip impedanční kardiografie (ICG)</text>
+
+  <!-- LEFT PANEL: Tetrapolar ICG Thorax Setup -->
+  <rect x="16" y="40" width="292" height="284" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="162" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">1. Čtyřelektrodové zapojení na hrudníku</text>
+
+  <!-- Stylized Neck & Torso Silhouette -->
+  <path d="M 134 76 L 134 114 C 110 120, 92 134, 88 158 L 88 268 L 220 268 L 220 158 C 216 134, 198 120, 174 114 L 174 76 Z" fill="#EFEAE0" stroke="#787063" stroke-width="1.6" />
+  <!-- Stylized Aorta / Heart inside Thorax -->
+  <path d="M 150 186 C 142 162, 166 150, 168 176 L 166 238" fill="none" stroke="#8D4B3F" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round" />
+  <ellipse cx="148" cy="198" rx="16" ry="13" fill="#8D4B3F" fill-opacity="0.22" stroke="#8D4B3F" stroke-width="1.2" />
+  <text x="154" y="201" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#8D4B3F">srdce</text>
+
+  <!-- 4 Band Electrodes -->
+  <!-- I1 (outer top, neck) -->
+  <rect x="130" y="84" width="48" height="8" rx="2" fill="#8D4B3F" />
+  <!-- U1 (inner top, base of neck) -->
+  <rect x="130" y="102" width="48" height="8" rx="2" fill="#3A5A78" />
+  <!-- U2 (inner bottom, xiphoid) -->
+  <rect x="86" y="232" width="136" height="8" rx="2" fill="#3A5A78" />
+  <!-- I2 (outer bottom, lower thorax) -->
+  <rect x="86" y="250" width="136" height="8" rx="2" fill="#8D4B3F" />
+
+  <!-- Dimension L between inner voltage electrodes -->
+  <line x1="114" y1="106" x2="114" y2="236" stroke="#556B4D" stroke-width="1.4" stroke-dasharray="3,2" />
+  <text x="105" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" font-style="italic" fill="#556B4D">L</text>
+
+  <!-- AC Current Source (Left side) -->
+  <circle cx="46" cy="172" r="16" fill="#FBF9F4" stroke="#8D4B3F" stroke-width="1.8" />
+  <text x="46" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#8D4B3F">I_AC</text>
+  <text x="46" y="181" text-anchor="middle" font-family="Georgia, serif" font-size="7.5" fill="#5A5449">~70 kHz</text>
+  <polyline points="46,156 46,88 130,88" fill="none" stroke="#8D4B3F" stroke-width="1.5" />
+  <polyline points="46,188 46,254 86,254" fill="none" stroke="#8D4B3F" stroke-width="1.5" />
+  <text x="46" y="202" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#8D4B3F">1–4 mA</text>
+
+  <!-- High-Z Voltmeter (Right side) -->
+  <circle cx="268" cy="172" r="16" fill="#FBF9F4" stroke="#3A5A78" stroke-width="1.8" />
+  <text x="268" y="171" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#3A5A78">V</text>
+  <text x="268" y="181" text-anchor="middle" font-family="Georgia, serif" font-size="7.2" fill="#5A5449">Z_in→∞</text>
+  <polyline points="268,156 268,106 178,106" fill="none" stroke="#3A5A78" stroke-width="1.5" />
+  <polyline points="268,188 268,236 222,236" fill="none" stroke="#3A5A78" stroke-width="1.5" />
+  <text x="268" y="202" text-anchor="middle" font-family="Georgia, serif" font-size="8.2" fill="#3A5A78">ΔU → Z</text>
+
+  <!-- Note at bottom of left panel -->
+  <rect x="26" y="278" width="272" height="36" rx="4" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+  <text x="162" y="293" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#1D1A16">Vnější pár: konstantní AC proud (I)</text>
+  <text x="162" y="307" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#5A5449">Vnitřní pár: napětí bez proudu ⇒ eliminace Z_kůže</text>
+
+  <!-- RIGHT PANEL: Synchronized Waveforms (ECG, -Delta Z, -dZ/dt) -->
+  <rect x="320" y="40" width="384" height="284" rx="6" fill="#F4EFE6" stroke="#D4CEC0" stroke-width="1" />
+  <text x="512" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">2. Synchronní křivky: EKG, −ΔZ(t) a −dZ/dt</text>
+
+  <!-- Waveform Canvas -->
+  <rect x="358" y="68" width="332" height="226" fill="#FBF9F4" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Vertical guide lines for B (aortic valve open), C (peak), X (aortic valve close) -->
+  <line x1="450" y1="68" x2="450" y2="294" stroke="#556B4D" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="484" y1="68" x2="484" y2="294" stroke="#8D4B3F" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="564" y1="68" x2="564" y2="294" stroke="#556B4D" stroke-width="1" stroke-dasharray="3,3" />
+
+  <!-- Track 1: ECG -->
+  <text x="352" y="102" text-anchor="end" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#1D1A16">EKG</text>
+  <line x1="358" y1="110" x2="690" y2="110" stroke="#EFEAE0" stroke-width="1" />
+  <path d="M 366 110 L 388 110 Q 396 101 404 110 L 418 110 L 423 115 L 430 78 L 437 118 L 442 110 L 486 110 Q 504 94 522 110 L 606 110 Q 614 101 622 110 L 636 110 L 641 115 L 648 78 L 655 118 L 660 110 L 684 110" fill="none" stroke="#1D1A16" stroke-width="1.6" />
+  <text x="430" y="75" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#1D1A16">R</text>
+  <text x="504" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" fill="#5A5449">T</text>
+
+  <!-- Track 2: -Delta Z(t) -->
+  <text x="352" y="168" text-anchor="end" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#3A5A78">−ΔZ</text>
+  <line x1="358" y1="184" x2="690" y2="184" stroke="#EFEAE0" stroke-width="1" />
+  <path d="M 366 184 L 446 184 C 464 184, 476 138, 502 136 C 528 134, 548 164, 568 172 C 594 182, 626 184, 666 184 C 674 184, 680 176, 684 166" fill="none" stroke="#3A5A78" stroke-width="2" />
+  <text x="518" y="132" font-family="Georgia, serif" font-size="8.8" fill="#3A5A78">ΔZ ≈ 0,1–0,2 Ω / tep</text>
+
+  <!-- Track 3: -dZ/dt -->
+  <text x="352" y="246" text-anchor="end" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#8D4B3F">−dZ/dt</text>
+  <line x1="358" y1="258" x2="690" y2="258" stroke="#D4CEC0" stroke-width="1" />
+  <path d="M 366 258 L 440 258 L 450 256 C 462 246, 472 204, 484 202 C 498 200, 514 252, 544 260 L 564 274 L 580 254 C 592 250, 608 258, 660 258 L 684 258" fill="none" stroke="#8D4B3F" stroke-width="2.2" />
+
+  <!-- Key ICG Fiducial Points B, C, X -->
+  <circle cx="450" cy="256" r="3.2" fill="#556B4D" />
+  <text x="444" y="272" text-anchor="end" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#556B4D">B</text>
+
+  <circle cx="484" cy="202" r="3.5" fill="#8D4B3F" />
+  <text x="492" y="202" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#8D4B3F">C: (−dZ/dt)_max</text>
+
+  <circle cx="564" cy="274" r="3.2" fill="#556B4D" />
+  <text x="572" y="278" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#556B4D">X</text>
+
+  <!-- LVET Bracket -->
+  <line x1="450" y1="286" x2="564" y2="286" stroke="#556B4D" stroke-width="1.6" />
+  <line x1="450" y1="281" x2="450" y2="291" stroke="#556B4D" stroke-width="1.6" />
+  <line x1="564" y1="281" x2="564" y2="291" stroke="#556B4D" stroke-width="1.6" />
+  <text x="507" y="308" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#556B4D">LVET (doba ejekce LK: B → X)</text>
+
+  <!-- BOTTOM FORMULA BANNER -->
+  <rect x="16" y="334" width="688" height="44" rx="6" fill="#EFEAE0" stroke="#8D4B3F" stroke-width="1.3" />
+  <text x="360" y="352" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Kubicekova rovnice:   SV = ρ · (L² / Z₀²) · (−dZ/dt)_max · LVET</text>
+  <text x="360" y="369" text-anchor="middle" font-family="Georgia, serif" font-size="9.3" fill="#5A5449">Z₀ = základní hrudní impedance (TFC = 1000 / Z₀)   |   Sramek–Bernstein: válcový model nahrazen komolým kuželem (VEPT)</text>
+</svg>

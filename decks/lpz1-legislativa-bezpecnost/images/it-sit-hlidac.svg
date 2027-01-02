@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <rect width="720" height="340" fill="#FBF9F4" />
+  <rect x="1" y="1" width="718" height="338" fill="none" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Title -->
+  <text x="360" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1D1A16">Zdravotnická izolovaná síť IT a hlídač izolačního stavu (IMD)</text>
+  <line x1="20" y1="36" x2="700" y2="36" stroke="#D4CEC0" stroke-width="1" />
+
+  <!-- Left: Primary TN-S network -->
+  <rect x="20" y="56" width="96" height="118" rx="4" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="68" y="75" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">Síť TN-S</text>
+  <text x="68" y="91" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">230 V / 50 Hz</text>
+  <text x="42" y="114" font-family="Georgia, serif" font-size="11" fill="#8D4B3F" font-weight="700">L</text>
+  <text x="42" y="148" font-family="Georgia, serif" font-size="11" fill="#3A5A78" font-weight="700">N</text>
+  <line x1="58" y1="110" x2="152" y2="110" stroke="#8D4B3F" stroke-width="2" />
+  <line x1="58" y1="144" x2="152" y2="144" stroke="#3A5A78" stroke-width="2" />
+
+  <!-- Isolation Transformer -->
+  <rect x="140" y="64" width="128" height="110" rx="4" fill="#F4EFE6" stroke="#1D1A16" stroke-width="1.3" />
+  <text x="204" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#1D1A16">Oddělovací trafo</text>
+  <text x="204" y="164" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#5A5449">1:1 (≤ 10 kVA, ≤ 250 V)</text>
+  <!-- Primary coil -->
+  <path d="M 152,110 L 170,110 C 178,110 178,121 170,121 C 178,121 178,132 170,132 C 178,132 178,144 170,144 L 152,144" fill="none" stroke="#1D1A16" stroke-width="1.8" />
+  <!-- Core + electrostatic shield -->
+  <line x1="196" y1="96" x2="196" y2="150" stroke="#1D1A16" stroke-width="1.5" />
+  <line x1="204" y1="96" x2="204" y2="150" stroke="#556B4D" stroke-width="1.4" stroke-dasharray="3,2" />
+  <line x1="212" y1="96" x2="212" y2="150" stroke="#1D1A16" stroke-width="1.5" />
+  <!-- Shield to PE -->
+  <line x1="204" y1="150" x2="204" y2="262" stroke="#556B4D" stroke-width="1.5" stroke-dasharray="4,2" />
+  <!-- Secondary coil (IT) -->
+  <path d="M 256,110 L 238,110 C 230,110 230,121 238,121 C 230,121 230,132 238,132 C 230,132 230,144 238,144 L 256,144" fill="none" stroke="#1D1A16" stroke-width="1.8" />
+
+  <!-- Secondary IT lines (L1', L2') -->
+  <line x1="256" y1="110" x2="530" y2="110" stroke="#9A6B2F" stroke-width="2.2" />
+  <line x1="256" y1="144" x2="530" y2="144" stroke="#9A6B2F" stroke-width="2.2" />
+  <text x="282" y="102" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#9A6B2F">L1&apos; (izolovaný)</text>
+  <text x="282" y="160" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#9A6B2F">L2&apos; (izolovaný)</text>
+
+  <!-- IMD (Insulation Monitoring Device) -->
+  <rect x="334" y="178" width="144" height="66" rx="4" fill="#EFEAE0" stroke="#3A5A78" stroke-width="1.6" />
+  <text x="406" y="197" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#3A5A78">Hlídač izolace (IMD)</text>
+  <text x="406" y="214" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1D1A16">Alarm: R_iso &lt; 50 kΩ</text>
+  <text x="406" y="231" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8D4B3F">Nevypíná napájení!</text>
+  <!-- Connections to IMD -->
+  <line x1="386" y1="110" x2="386" y2="178" stroke="#3A5A78" stroke-width="1.4" />
+  <circle cx="386" cy="110" r="3" fill="#3A5A78" />
+  <line x1="426" y1="144" x2="426" y2="178" stroke="#3A5A78" stroke-width="1.4" />
+  <circle cx="426" cy="144" r="3" fill="#3A5A78" />
+  <line x1="406" y1="244" x2="406" y2="262" stroke="#556B4D" stroke-width="1.8" />
+
+  <!-- Medical Device (Class I) -->
+  <rect x="530" y="74" width="166" height="106" rx="4" fill="#F4EFE6" stroke="#1D1A16" stroke-width="1.8" />
+  <text x="613" y="95" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#1D1A16">Zdravotnický přístroj</text>
+  <text x="613" y="111" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#5A5449">(např. ventilátor, monitor)</text>
+  <!-- Internal load -->
+  <rect x="580" y="120" width="66" height="28" fill="#FBF9F4" stroke="#1D1A16" stroke-width="1.2" />
+  <text x="613" y="138" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1D1A16">Zátěž</text>
+  <line x1="530" y1="110" x2="554" y2="110" stroke="#9A6B2F" stroke-width="2" />
+  <line x1="554" y1="110" x2="554" y2="128" stroke="#9A6B2F" stroke-width="2" />
+  <line x1="554" y1="128" x2="580" y2="128" stroke="#9A6B2F" stroke-width="2" />
+  <line x1="530" y1="144" x2="580" y2="144" stroke="#9A6B2F" stroke-width="2" />
+
+  <!-- First fault lightning arrow to enclosure -->
+  <path d="M 554,128 L 564,158 L 558,158 L 568,180" fill="none" stroke="#8D4B3F" stroke-width="2.2" />
+  <circle cx="568" cy="180" r="3.5" fill="#8D4B3F" />
+  <text x="626" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-weight="700" fill="#8D4B3F">1. porucha izolace</text>
+
+  <!-- PE & Equipotential Bonding Busbar -->
+  <line x1="70" y1="262" x2="660" y2="262" stroke="#556B4D" stroke-width="2.8" />
+  <line x1="613" y1="180" x2="613" y2="262" stroke="#556B4D" stroke-width="1.8" />
+  <rect x="498" y="251" width="160" height="22" rx="3" fill="#EFEAE0" stroke="#556B4D" stroke-width="1.4" />
+  <text x="578" y="266" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#556B4D">Pospojování PO (R ≤ 0,2 Ω)</text>
+  <!-- Ground symbol at left of PE -->
+  <line x1="70" y1="262" x2="70" y2="278" stroke="#556B4D" stroke-width="1.8" />
+  <line x1="58" y1="278" x2="82" y2="278" stroke="#556B4D" stroke-width="1.8" />
+  <line x1="62" y1="283" x2="78" y2="283" stroke="#556B4D" stroke-width="1.8" />
+  <line x1="66" y1="288" x2="74" y2="288" stroke="#556B4D" stroke-width="1.8" />
+  <text x="96" y="280" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#556B4D">PE (zem)</text>
+
+  <!-- Summary explanation box at bottom -->
+  <rect x="20" y="298" width="680" height="30" rx="3" fill="#EFEAE0" stroke="#D4CEC0" stroke-width="1" />
+  <text x="360" y="317" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#1D1A16">
+    1. porucha: obvod se neuzavře přes zem (jen mikrokapacitní proud) → provoz pokračuje, IMD hlásí poruchu. 2. porucha = zkrat a vypnutí!
+  </text>
+</svg>
