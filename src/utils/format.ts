@@ -137,3 +137,33 @@ export function generateShortId(prefix = ''): string {
       : Math.random().toString(36).slice(2, 10);
   return prefix ? `${prefix}-${rand}` : rand;
 }
+
+export function buildGitHubPatCreationUrl(params: {
+  owner: string;
+  repo: string;
+  handle?: string;
+  displayName?: string;
+  expiresInDays?: number;
+}): string {
+  const cleanHandle = params.handle ? sanitizeHandle(params.handle) : '';
+  const rawName = cleanHandle ? `zkazotoc-${cleanHandle}` : 'zkazotoc-pristup';
+  const name = rawName.slice(0, 40);
+  const descParts = ['Zkázotoč PAT'];
+  if (cleanHandle) {
+    descParts.push(
+      params.displayName && params.displayName.trim() !== `@${cleanHandle}`
+        ? `pro @${cleanHandle} (${params.displayName.trim()})`
+        : `pro @${cleanHandle}`
+    );
+  }
+  descParts.push(`– repozitář ${params.owner}/${params.repo}`);
+
+  const query = new URLSearchParams({
+    name,
+    description: descParts.join(' ').slice(0, 1000),
+    target_name: params.owner.trim(),
+    expires_in: String(params.expiresInDays ?? 90),
+    contents: 'write',
+  });
+  return `https://github.com/settings/personal-access-tokens/new?${query.toString()}`;
+}

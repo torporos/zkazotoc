@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import type { AppSettings, LocalProfileSettings } from '../types';
 import { PAT_REQUEST_EMAIL } from '../storage/settings';
-import { sanitizeHandle } from '../utils/format';
+import { buildGitHubPatCreationUrl, sanitizeHandle } from '../utils/format';
 
 interface AccessRequestModalProps {
   settings: AppSettings;
@@ -65,6 +65,17 @@ export function AccessRequestModal({
     [effectiveHandle]
   );
 
+  const ownerPatCreationUrl = useMemo(
+    () =>
+      buildGitHubPatCreationUrl({
+        owner: settings.owner,
+        repo: settings.repo,
+        handle: effectiveHandle,
+        displayName,
+      }),
+    [settings.owner, settings.repo, effectiveHandle, displayName]
+  );
+
   const emailBody = useMemo(() => {
     const lines = [
       'Ahoj,',
@@ -77,10 +88,12 @@ export function AccessRequestModal({
       'Ověřovací zpráva:',
       verificationMsg.trim() || '(doplňte krátkou zprávu, podle které vás poznám)',
       '',
-      'Díky!',
+      '---',
+      `Rychlý odkaz pro správce (předvyplní název, popis, platnost 90 dní a Contents: write — stačí vybrat repozitář „${settings.repo}“ a kliknout Generate token):`,
+      ownerPatCreationUrl,
     ];
     return lines.join('\n');
-  }, [displayName, effectiveHandle, settings.owner, settings.repo, verificationMsg]);
+  }, [displayName, effectiveHandle, settings.owner, settings.repo, verificationMsg, ownerPatCreationUrl]);
 
   const mailtoHref = useMemo(() => {
     const params = new URLSearchParams({

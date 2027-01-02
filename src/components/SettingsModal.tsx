@@ -2,7 +2,7 @@ import { useEffect, useState, type FormEvent } from 'react';
 import type { AppSettings, SyncProgress } from '../types';
 import { DEFAULT_GITHUB_REPO } from '../storage/settings';
 import { fetchGitHubUser } from '../sync/githubSync';
-import { sanitizeHandle } from '../utils/format';
+import { buildGitHubPatCreationUrl, sanitizeHandle } from '../utils/format';
 
 interface SettingsModalProps {
   settings: AppSettings;
@@ -213,6 +213,18 @@ export function SettingsModal({
               >
                 Požádat o PAT / nastavit @handle
               </button>
+              <a
+                className="btn btn-sm"
+                href={buildGitHubPatCreationUrl({
+                  owner: form.owner || DEFAULT_GITHUB_REPO.owner,
+                  repo: form.repo || DEFAULT_GITHUB_REPO.repo,
+                })}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Otevře předvyplněný formulář GitHubu pro vytvoření nového fine-grained PAT"
+              >
+                Vygenerovat PAT (správce) ↗
+              </a>
               <button
                 type="button"
                 className="btn btn-sm"

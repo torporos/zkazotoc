@@ -198,6 +198,7 @@ textarea {
   line-height: 1.25;
   cursor: pointer;
   color: var(--text-primary);
+  text-decoration: none;
 }
 
 .btn:hover:not(:disabled) {
